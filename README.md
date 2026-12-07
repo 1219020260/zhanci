@@ -3,7 +3,7 @@
 > **你当前在 HyperOS 分支。** 普通 OPPO/一加/realme 手机请使用 **OPPO/ColorOS 稳定版 v1.9.4**：  
 > https://github.com/1219020260/zhanci/releases/tag/v1.9.4
 
-本分支是词芽的 **小米/Redmi/POCO 澎湃OS（HyperOS）版**，包含大屏 / 折叠屏 / 键鼠 / PiP 等 HyperOS 适配能力。与 OPPO 版**同包名、同签名、同 versionCode 15**，可直接覆盖安装切换，学习数据保留；两版不能同时安装。
+本分支是词芽的 **小米/Redmi/POCO 澎湃OS（HyperOS）版**，兼容大屏 / 折叠屏 / 键鼠 / PiP 等场景。与 OPPO 版**同包名、同签名、同 versionCode 15**，可直接覆盖安装切换，学习数据保留；两版不能同时安装。
 
 | 设备 | 推荐 | 下载 |
 | --- | --- | --- |
