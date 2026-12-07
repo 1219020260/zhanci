@@ -10,6 +10,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <queries>
         <intent>
@@ -90,6 +91,12 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/zhanci_widget_info" />
         </receiver>
+
+        <provider
+            android:name=".update.UpdateFileProvider"
+            android:authorities="com.zhanci.app.updates"
+            android:exported="false"
+            android:grantUriPermissions="true" />
 
         <receiver
             android:name=".system.MemoryReceiver"

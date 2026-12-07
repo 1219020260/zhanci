@@ -6,6 +6,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.io.BufferedReader;
@@ -28,13 +29,20 @@ public final class UpdateChecker {
         public final String latestTag;
         public final String latestUrl;
         public final String notes;
+        public final String apkUrl;
+        public final String apkSha256;
+        public final long apkSize;
         public final String error;
 
-        Result(boolean hasUpdate, String latestTag, String latestUrl, String notes, String error) {
+        Result(boolean hasUpdate, String latestTag, String latestUrl, String notes,
+               String apkUrl, String apkSha256, long apkSize, String error) {
             this.hasUpdate = hasUpdate;
             this.latestTag = latestTag;
             this.latestUrl = latestUrl;
             this.notes = notes;
+            this.apkUrl = apkUrl;
+            this.apkSha256 = apkSha256;
+            this.apkSize = apkSize;
             this.error = error;
         }
     }
@@ -81,11 +89,38 @@ public final class UpdateChecker {
                     if (notes.length() > 1000) {
                         notes = notes.substring(0, 1000);
                     }
+                    String apkUrl = null;
+                    String apkSha = null;
+                    long apkSize = 0L;
+                    JSONArray assets = json.optJSONArray("assets");
+                    if (assets != null) {
+                        for (int i = 0; i < assets.length(); i++) {
+                            JSONObject asset = assets.optJSONObject(i);
+                            if (asset == null) {
+                                continue;
+                            }
+                            String name = asset.optString("name", "");
+                            String assetUrl = asset.optString("browser_download_url", "");
+                            String digest = asset.optString("digest", "");
+                            long size = asset.optLong("size", 0L);
+                            if (!name.endsWith(".apk")
+                                    || !assetUrl.startsWith("https://github.com/1219020260/zhanci/releases/download/")
+                                    || !digest.toLowerCase().startsWith("sha256:")
+                                    || size <= 0L || size > 100L * 1024L * 1024L) {
+                                continue;
+                            }
+                            apkUrl = assetUrl;
+                            apkSha = digest.substring("sha256:".length()).trim();
+                            apkSize = size;
+                            break;
+                        }
+                    }
                     String current = currentVersion(context);
-                    result = new Result(compare(tag, current) > 0, tag, pageUrl, notes, null);
+                    result = new Result(compare(tag, current) > 0, tag, pageUrl, notes,
+                            apkUrl, apkSha, apkSize, null);
                 } catch (Throwable e) {
                     Log.w(TAG, "check failed", e);
-                    result = new Result(false, null, null, null, e.getMessage());
+                    result = new Result(false, null, null, null, null, null, 0L, e.getMessage());
                 } finally {
                     if (connection != null) {
                         connection.disconnect();

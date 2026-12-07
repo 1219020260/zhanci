@@ -6,7 +6,33 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
-> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 延续该口径并新增真题在线释义。
+> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据）。
+
+## [1.9.1] · 应用内更新 + 不透明弹窗 - 2026-12-08（待 QA/发布）
+
+> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.1.apk` 656,063 字节，versionCode 12，SHA-256 `488551DBB79331F5D6A86B37D940DE509767515707C9F97CE3894C9353265662`；GitHub tag/Release 尚未创建（v1.9.0 为最新已发布版本）。
+
+### 新增
+
+- 应用内更新：检查更新发现新版本后可直接下载 APK 并调起系统安装器；下载进度为不透明弹窗、可取消
+- 下载前校验：仅接受 GitHub Release 的 `.apk` asset（`github.com` 固定域名、重定向仅 `*.githubusercontent.com`、总大小 ≤100MB），并校验 GitHub API 提供的 `sha256`
+- 安装前校验：包名 `com.zhanci.app`、versionCode 必须更高、与当前安装包相同签名证书，任一失败即阻止；需用户允许「安装未知应用」
+- 所有弹窗 / 底部 Sheet / 时间选择 / 更新确认 / 下载进度改为不透明背景
+
+### 变更
+
+- 检查更新弹窗按钮改为「下载并安装」，并提示「下载后会校验 SHA-256 与安装包签名」；下载失败可跳转 Release 手动下载
+- 弹窗视觉统一：`dialog_surface` 不透明底（浅色 `#FFFFFF` / 深色 `#FF182A30`），不再透出页面内容
+
+### 权限
+
+- 新增 `REQUEST_INSTALL_PACKAGES`（普通权限）：仅用于应用内下载更新后调起系统安装器；用户还需在系统设置允许「安装未知应用」
+- 新增只读 `FileProvider`（authority `com.zhanci.app.updates`，`exported=false`，`grantUriPermissions=true`），只向系统安装器暴露缓存中的更新 APK
+
+### 数据
+
+- 包名/签名不变，versionCode 12；**未改 SharedPreferences 结构与词库**；v1.9.0 → v1.9.1 覆盖安装保留学习数据（待 QA 最终确认）
+- 新的更新提示版本会触发一次「安全与隐私更新」确认（`notice_version` 机制不变）
 
 ## [1.9.0] · 考研英语二真题 + 安全加固 - 2026-12-07
 
@@ -181,9 +207,10 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-> v1.9.0 已于 2026-12-07 发布：[tag v1.9.0](https://github.com/1219020260/zhanci/releases/tag/v1.9.0)；v1.8.0 未单独发版、无 tag。
+> v1.9.0 已于 2026-12-07 发布：[tag v1.9.0](https://github.com/1219020260/zhanci/releases/tag/v1.9.0)；v1.9.1 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.8.0 未单独发版、无 tag。
 
 - [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.0...HEAD
+- [1.9.1]: https://github.com/1219020260/zhanci/compare/v1.9.0...v1.9.1
 - [1.9.0]: https://github.com/1219020260/zhanci/compare/v1.7.0...v1.9.0
 - [1.7.0]: https://github.com/1219020260/zhanci/compare/v1.6.0...v1.7.0
 - [1.6.0]: https://github.com/1219020260/zhanci/compare/v1.5.0...v1.6.0

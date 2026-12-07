@@ -2,16 +2,28 @@
 <resources>
     <string name="app_name">词芽</string>
     <string name="app_slogan">每天，长出一个新词</string>
-    <string name="app_version">1.9.0</string>
+    <string name="app_version">1.9.1</string>
     <string name="update_notice_title">安全与隐私更新</string>
     <string name="update_notice_sub">词芽 v%1$s · 请阅读后继续</string>
     <string name="update_notice_update_title">本次更新</string>
-    <string name="update_notice_update_body">· 考研英语二：2010–2026 真题 68 篇 / 340 题，文章内点词查释义\n· 词汇森林：每 10 个学过的词长成一棵树，掌握的词结金色果实\n· 每日目标：支持自定义、无上限\n· ColorOS 17 流体视觉与动效\n· 修复「连续点提示字母可直接拼完」的问题</string>
+    <string name="update_notice_update_body">· 应用内直接下载并安装更新，自动校验 SHA-256 与安装包签名\n· 全部弹窗改为不透明背景，阅读更清晰\n· 考研英语二真题：2010–2026 68 篇 / 340 题，文章内点词查释义\n· 词汇森林、每日目标自定义（无上限）\n· 拼写提示防作弊与安全加固</string>
     <string name="update_notice_privacy_title">安全与隐私</string>
-    <string name="update_notice_privacy_body">· 学习记录、昵称与设置只保存在本机；无广告、无统计 SDK。\n· 联网只用于三项可选功能：在线真人发音、真题未收录单词在线释义、检查更新；不上传学习记录、昵称或设备标识。\n· 在线真人发音默认关闭；访客模式不联网。\n· 权限仅有：通知（可选）、开机广播、震动、INTERNET / ACCESS_NETWORK_STATE；无存储、定位、通讯录、麦克风权限。\n· 本次安全加固：仅 HTTPS、更新链接白名单、备份导入 2MB 限制、防界面遮挡点击、内存查杀前落盘、移除调试日志。</string>
+    <string name="update_notice_privacy_body">· 学习记录、昵称与设置只保存在本机；无广告、无统计 SDK。\n· 联网只用于三项可选功能：在线真人发音、真题未收录单词在线释义、检查更新；不上传学习记录、昵称或设备标识。\n· 在线真人发音默认关闭；访客模式不联网。\n· 权限仅有：通知（可选）、开机广播、震动、INTERNET / ACCESS_NETWORK_STATE、REQUEST_INSTALL_PACKAGES（仅用于你主动更新后调起系统安装器）；无存储、定位、通讯录、麦克风权限。\n· 本次安全加固：仅 HTTPS、更新链接白名单、备份导入 2MB 限制、防界面遮挡点击、内存查杀前落盘、移除调试日志。\n· 应用内更新只从 GitHub Release 下载 APK，校验 SHA-256、包名、版本与签名后调起系统安装器；需你允许「安装未知应用」，不会静默安装。</string>
     <string name="update_notice_policy">查看完整隐私政策  ›</string>
     <string name="update_notice_decline">退出</string>
     <string name="update_notice_agree">同意并继续</string>
+    <string name="update_download_title">正在下载 %1$s</string>
+    <string name="update_download_preparing">准备下载并校验安装包…</string>
+    <string name="update_download_progress">%1$d%% · 仅从词芽 GitHub Release 下载</string>
+    <string name="update_download_verifying">校验 SHA-256 与签名…</string>
+    <string name="update_download_cancel">取消下载</string>
+    <string name="update_go_download">下载并安装</string>
+    <string name="update_download_failed">下载失败</string>
+    <string name="update_download_failed_msg">%1$s\n\n可前往 Release 手动下载。</string>
+    <string name="update_open_release">打开 Release</string>
+    <string name="update_install_failed">安装未完成</string>
+    <string name="update_cancelled">已取消下载</string>
+    <string name="update_security_tip">下载后会校验文件 SHA-256 与安装包签名，只安装同包名、同签名、更高版本的应用。</string>
 
     <string name="tab_home">首页</string>
     <string name="tab_books">词书</string>
@@ -193,9 +205,9 @@
     <string name="word_status_new">未学</string>
 
     <string name="privacy_title">隐私政策</string>
-    <string name="privacy_updated">更新日期：2026 年 12 月 7 日</string>
+    <string name="privacy_updated">更新日期：2026 年 12 月 8 日</string>
     <string name="about_title">关于词芽</string>
-    <string name="about_text">词芽 v%1$s\n\n一个核心离线的背单词应用（可选联网真人发音、检查更新、真题查词）。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换\n· 复习：基于间隔重复安排复习\n\n核心词库与学习记录不联网；在线真人发音、更新检查、真题在线释义需联网，且不发送学习记录。无广告、无第三方广告 SDK。所有学习记录仅保存在本机。\n\n兼容 Android 6.0 及以上，已针对 OPPO/ColorOS 及 Android 15 做适配。</string>
+    <string name="about_text">词芽 v%1$s\n\n一个核心离线的背单词应用（可选联网真人发音、检查更新、真题查词、应用内更新）。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换\n· 复习：基于间隔重复安排复习\n\n核心词库与学习记录不联网；在线真人发音、更新检查、真题在线释义需联网，且不发送学习记录。无广告、无第三方广告 SDK。所有学习记录仅保存在本机。\n\n兼容 Android 6.0 及以上，已针对 OPPO/ColorOS 及 Android 15 做适配。</string>
 
     <string name="name_hint">输入昵称</string>
     <string name="goal_dialog_title">每日目标</string>
@@ -243,7 +255,7 @@
     <string name="translation_counter">%1$d / %2$d</string>
     <string name="translation_correct">答对啦</string>
     <string name="translation_wrong">再辨析一次</string>
-    <string name="privacy_body">词芽（以下简称“本应用”）是一个核心离线的背单词工具。核心词库、学习记录和复习算法都在本机运行；联网功能是可选的。\n\n一、信息收集\n本应用不收集、不上传设备信息、位置、通讯录、相册、麦克风、剪贴板或账号信息。没有广告，没有第三方统计/推送/广告 SDK。\n\n二、数据存储\n学习进度、单词状态、打卡记录、昵称与设置仅保存在本机应用的私有存储（SharedPreferences）中。我们不提供云同步，也关闭了系统自动备份。卸载或清除应用数据后记录会删除；可手动「导出学习数据」，文件由系统选择器保存，不经过网络。\n\n三、联网与权限\n1. INTERNET / ACCESS_NETWORK_STATE：仅用于可选的「在线真人发音」和「检查更新」；核心学习功能不需要网络。\n2. 在线真人发音（默认关闭）：开启后，单字发音会把当前英文单词发送给 有道词典发音服务 dict.youdao.com 获取真人音频；不发送学习记录、昵称或设备信息。失败/断网时自动回退系统 TTS。\n3. 检查更新（手动触发）：向 api.github.com 查询公开 Release 版本信息；不上传任何学习数据。\n4. 真题查词（用户主动点击）：在考研英语二文章中点击单词时，先查本地词书；未收录时把该单词发送给有道词典查询中文释义，不发送学习记录。\n5. 考研英语二真题内容来自公开练习数据整理，App 内注明来源；如权利人提出异议会下架相关内容。\n6. 通知权限（可选）：仅用于每日学习提醒，内容只包含本机学习进度。\n7. 开机广播：重启后恢复提醒计划。\n8. 拼写练习使用手机系统输入法的英文键盘；本应用只接收输入字母用于本地判分，不收集、不上传输入内容。\n9. 发音功能优先调用本机 TTS；启用在线真人发音时才访问上述词典服务。系统 TTS/输入法的数据处理取决于对应提供方的隐私政策。\n\n四、未成年人保护\n本应用不面向未成年人收集任何个人信息。建议在监护人指导下使用。\n\n五、政策更新\n若联网功能或个人信息处理方式发生变化，会更新本政策并在应用内提示。\n\n六、联系我们\n可通过应用商店开发者联系方式或 GitHub 仓库反馈。\n\n生效日期：2026 年 12 月 7 日</string>
+    <string name="privacy_body">词芽（以下简称“本应用”）是一个核心离线的背单词工具。核心词库、学习记录和复习算法都在本机运行；联网功能是可选的。\n\n一、信息收集\n本应用不收集、不上传设备信息、位置、通讯录、相册、麦克风、剪贴板或账号信息。没有广告，没有第三方统计/推送/广告 SDK。\n\n二、数据存储\n学习进度、单词状态、打卡记录、昵称与设置仅保存在本机应用的私有存储（SharedPreferences）中。我们不提供云同步，也关闭了系统自动备份。卸载或清除应用数据后记录会删除；可手动「导出学习数据」，文件由系统选择器保存，不经过网络。\n\n三、联网与权限\n1. INTERNET / ACCESS_NETWORK_STATE：仅用于可选的「在线真人发音」「检查更新」与真题在线释义；REQUEST_INSTALL_PACKAGES 仅用于你主动下载更新后调起系统安装器，不静默安装。核心学习功能不需要网络。\n2. 在线真人发音（默认关闭）：开启后，单字发音会把当前英文单词发送给 有道词典发音服务 dict.youdao.com 获取真人音频；不发送学习记录、昵称或设备信息。失败/断网时自动回退系统 TTS。\n3. 检查更新（手动触发）：向 api.github.com 查询公开 Release 版本信息；不上传任何学习数据。\n4. 真题查词（用户主动点击）：在考研英语二文章中点击单词时，先查本地词书；未收录时把该单词发送给有道词典查询中文释义，不发送学习记录。\n5. 考研英语二真题内容来自公开练习数据整理，App 内注明来源；如权利人提出异议会下架相关内容。\n6. 通知权限（可选）：仅用于每日学习提醒，内容只包含本机学习进度。\n7. 开机广播：重启后恢复提醒计划。\n8. 拼写练习使用手机系统输入法的英文键盘；本应用只接收输入字母用于本地判分，不收集、不上传输入内容。\n9. 发音功能优先调用本机 TTS；启用在线真人发音时才访问上述词典服务。系统 TTS/输入法的数据处理取决于对应提供方的隐私政策。\n10. 应用内更新（用户主动点击）：只从 GitHub Release 下载 APK 到应用私有缓存，校验 SHA-256、包名、更高版本和相同签名后调起系统安装器；需你允许「安装未知应用」，可随时取消，不会静默安装。\n\n四、未成年人保护\n本应用不面向未成年人收集任何个人信息。建议在监护人指导下使用。\n\n五、政策更新\n若联网功能或个人信息处理方式发生变化，会更新本政策并在应用内提示。\n\n六、联系我们\n可通过应用商店开发者联系方式或 GitHub 仓库反馈。\n\n生效日期：2026 年 12 月 8 日</string>
 
     <string name="widget_name">词芽 · 今日计划</string>
     <string name="widget_desc">在桌面查看今天的学习进度，一键开始学习或复习</string>

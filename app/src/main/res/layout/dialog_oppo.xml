@@ -12,7 +12,7 @@
         android:id="@+id/dialog_card"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@drawable/bg_card"
+        android:background="@drawable/bg_dialog"
         android:elevation="18dp"
         android:orientation="vertical"
         android:paddingLeft="24dp"

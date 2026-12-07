@@ -2,6 +2,7 @@
 <resources>
     <color name="bg">#FFF2FBFB</color>
     <color name="surface">#FFFFFFFF</color>
+    <color name="dialog_surface">#FFFFFFFF</color>
     <color name="surface_alt">#FFEAF8F7</color>
     <color name="text_primary">#FF13201D</color>
     <color name="text_secondary">#FF5F7875</color>
