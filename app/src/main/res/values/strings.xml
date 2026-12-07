@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">斩词</string>
     <string name="app_slogan">把单词，一刀斩下</string>
-    <string name="app_version">1.4.0</string>
+    <string name="app_version">1.4.1</string>
 
     <string name="tab_home">首页</string>
     <string name="tab_books">词书</string>

@@ -366,10 +366,13 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/quote_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:background="@drawable/bg_card_soft"
+            android:clickable="true"
+            android:focusable="true"
             android:orientation="vertical"
             android:padding="20dp">
 
@@ -382,6 +385,7 @@
                 android:textSize="12sp" />
 
             <TextView
+                android:id="@+id/tv_quote_en"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
@@ -391,12 +395,22 @@
                 android:textSize="15sp" />
 
             <TextView
+                android:id="@+id/tv_quote_zh"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="5dp"
                 android:text="@string/daily_quote_zh"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tv_quote_hint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="轻点换一句 · 自动轮播"
+                android:textColor="@color/text_tertiary"
+                android:textSize="11sp" />
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

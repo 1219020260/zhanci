@@ -6,6 +6,18 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
+## [1.4.1] · 移除单词配图 - 2026-12-07
+
+### 新增
+
+- 首页「今日一句」升级为 14 句中英双语鼓励语轮播（8 秒自动切换，可点按换句）
+
+### 变更
+
+- 学习卡移除单词 emoji/插图区域，页码标签移到顶部标签行；页面更紧凑
+- 拼写页移除单词 emoji/插图，只保留释义、词性、字母框、提示与系统键盘
+- 不改变词库字段与学习逻辑；覆盖安装 v1.4.0 → v1.4.1 实测保留学习数据（versionCode 6）
+
 ## [1.4.0] · 练习册词书 + 系统键盘 + 完整动效 - 2026-12-07
 
 ### 新增
@@ -73,7 +85,8 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.4.0...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.4.1...HEAD
+- [1.4.1]: https://github.com/1219020260/zhanci/compare/v1.4.0...v1.4.1
 - [1.4.0]: https://github.com/1219020260/zhanci/compare/v1.2.0...v1.4.0
 - [1.2.0]: https://github.com/1219020260/zhanci/compare/v1.1.0...v1.2.0
 - [1.1.0]: https://github.com/1219020260/zhanci/releases/tag/v1.1.0

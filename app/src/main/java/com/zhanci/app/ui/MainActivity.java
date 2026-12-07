@@ -14,6 +14,8 @@ import android.graphics.PorterDuff;
 import android.graphics.Typeface;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.text.InputType;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -33,6 +35,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.text.SimpleDateFormat;
+import java.util.Calendar;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
@@ -100,6 +103,38 @@ public class MainActivity extends Activity {
     private TextView tvStatLearned;
     private TextView tvStatMastered;
     private TextView tvStatDays;
+
+    private static final String[][] QUOTES = {
+            {"A little progress each day adds up to big results.", "每天进步一点点，日积月累就是大成就。"},
+            {"You don't have to be great to start, but you have to start to be great.", "不必等厉害了才开始，开始了才会变厉害。"},
+            {"Small steps every day.", "每天一小步，也能走到很远。"},
+            {"The expert in anything was once a beginner.", "任何高手都曾是新手的开始。"},
+            {"Discipline beats motivation.", "自律，比一时的热情更可靠。"},
+            {"One word at a time, one day at a time.", "一次一个词，一天进一步。"},
+            {"Mistakes are proof that you are trying.", "犯错，说明你在努力。"},
+            {"Your future self will thank you.", "未来的你，会感谢现在坚持的自己。"},
+            {"Keep going. You're closer than you think.", "再坚持一下，你比想象中更接近目标。"},
+            {"Consistency is the key.", "坚持，是唯一的捷径。"},
+            {"Every review counts.", "每一次复习都算数。"},
+            {"Don't quit. One more word.", "别放弃，再记一个词。"},
+            {"Progress, not perfection.", "追求进步，不必追求完美。"},
+            {"The best time to start was yesterday. The next best time is now.", "最好的开始是昨天，其次就是现在。"}
+    };
+
+    private View quoteCard;
+    private TextView tvQuoteEn;
+    private TextView tvQuoteZh;
+    private TextView tvQuoteHint;
+    private int quoteIndex;
+    private boolean quoteAnimating;
+    private final Handler quoteHandler = new Handler(Looper.getMainLooper());
+    private final Runnable quoteRunnable = new Runnable() {
+        @Override
+        public void run() {
+            nextQuote(true);
+            quoteHandler.postDelayed(this, 8000L);
+        }
+    };
 
     private FrameLayout btnSwitchBook;
     private TextView tvBookEmoji;
@@ -232,6 +267,22 @@ public class MainActivity extends Activity {
         tvStatLearned = panelHome.findViewById(R.id.tv_stat_learned);
         tvStatMastered = panelHome.findViewById(R.id.tv_stat_mastered);
         tvStatDays = panelHome.findViewById(R.id.tv_stat_days);
+        quoteCard = panelHome.findViewById(R.id.quote_card);
+        tvQuoteEn = panelHome.findViewById(R.id.tv_quote_en);
+        tvQuoteZh = panelHome.findViewById(R.id.tv_quote_zh);
+        tvQuoteHint = panelHome.findViewById(R.id.tv_quote_hint);
+        quoteIndex = Calendar.getInstance().get(Calendar.DAY_OF_YEAR) % QUOTES.length;
+        applyQuote();
+        quoteCard.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (store.haptic()) {
+                    Haptics.tick();
+                }
+                nextQuote(true);
+            }
+        });
+        Anim.pressFeedback(quoteCard);
 
         btnStart.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -269,6 +320,56 @@ public class MainActivity extends Activity {
         });
         Anim.pressFeedback(btnStart, panelHome.findViewById(R.id.card_review),
                 panelHome.findViewById(R.id.card_spell));
+    }
+
+    private void applyQuote() {
+        String[] quote = QUOTES[quoteIndex % QUOTES.length];
+        if (tvQuoteEn != null) {
+            tvQuoteEn.setText(quote[0]);
+            tvQuoteZh.setText(quote[1]);
+            tvQuoteHint.setText("第 " + (quoteIndex % QUOTES.length + 1) + " / " + QUOTES.length + " 句 · 轻点换一句");
+        }
+    }
+
+    private void nextQuote(boolean animate) {
+        if (quoteCard == null || quoteAnimating) {
+            return;
+        }
+        quoteAnimating = true;
+        quoteCard.animate().cancel();
+        if (!animate) {
+            applyQuote();
+            quoteAnimating = false;
+            return;
+        }
+        final float shift = Ui.dp(this, 6);
+        quoteCard.animate().alpha(0.25f).translationY(-shift).setDuration(150L)
+                .withEndAction(new Runnable() {
+                    @Override
+                    public void run() {
+                        quoteIndex = (quoteIndex + 1) % QUOTES.length;
+                        applyQuote();
+                        quoteCard.setTranslationY(shift);
+                        quoteCard.animate().alpha(1f).translationY(0f).setDuration(260L)
+                                .withEndAction(new Runnable() {
+                                    @Override
+                                    public void run() {
+                                        quoteAnimating = false;
+                                    }
+                                }).start();
+                    }
+                }).start();
+    }
+
+    private void startQuoteRotation() {
+        quoteHandler.removeCallbacks(quoteRunnable);
+        if (quoteCard != null) {
+            quoteHandler.postDelayed(quoteRunnable, 8000L);
+        }
+    }
+
+    private void stopQuoteRotation() {
+        quoteHandler.removeCallbacks(quoteRunnable);
     }
 
     private void bindBooks() {
@@ -814,6 +915,11 @@ public class MainActivity extends Activity {
         if (index == 2 && heatmap != null) {
             heatmap.revealIfPending();
         }
+        if (index == 0) {
+            startQuoteRotation();
+        } else {
+            stopQuoteRotation();
+        }
         tabShown = true;
     }
 
@@ -853,6 +959,13 @@ public class MainActivity extends Activity {
         ReminderScheduler.schedule(this);
         WidgetUpdater.updateAll(this);
         refreshAll();
+        startQuoteRotation();
+    }
+
+    @Override
+    protected void onPause() {
+        stopQuoteRotation();
+        super.onPause();
     }
 
     private void refreshAll() {

@@ -316,9 +316,6 @@ public class LearnActivity extends Activity {
         View view = inflatePhase(R.layout.view_learn_card);
         Word word = currentItem.word;
         ((TextView) view.findViewById(R.id.tv_tag)).setText(tagText(getString(R.string.learn_new_tag)));
-        TextView emoji = view.findViewById(R.id.tv_emoji);
-        emoji.setText(word.emojiOr("📖"));
-        Anim.pop(emoji);
         TextView pageView = view.findViewById(R.id.tv_page);
         if (word.page > 0) {
             pageView.setText("workbook".equals(deck.id)
@@ -556,7 +553,6 @@ public class LearnActivity extends Activity {
         } else {
             metaView.setText(meta.toString());
         }
-        ((TextView) view.findViewById(R.id.tv_spell_emoji)).setText(word.emojiOr("🔤"));
         TextView exampleView = view.findViewById(R.id.tv_spell_example);
         if (word.example.isEmpty()) {
             exampleView.setVisibility(View.GONE);
@@ -690,8 +686,7 @@ public class LearnActivity extends Activity {
                 speaker.speak(word.term);
             }
         });
-        // 拼写页：emoji 弹入，释义 / 系统输入框 / 提示按钮依次出现
-        Anim.pop(view.findViewById(R.id.tv_spell_emoji));
+        // 拼写页：释义 / 系统输入框 / 提示按钮依次出现
         Anim.staggerIn(45L, view.findViewById(R.id.tv_tag),
                 view.findViewById(R.id.tv_spell_meaning),
                 metaView,

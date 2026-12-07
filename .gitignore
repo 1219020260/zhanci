@@ -19,6 +19,7 @@ dist/*.apk
 !dist/zhanci-1.2.0.apk
 !dist/zhanci-1.3.0.apk
 !dist/zhanci-1.4.0.apk
+!dist/zhanci-1.4.1.apk
 dist/*.idsig
 dist/*-source.zip
 dist/斩词*.apk

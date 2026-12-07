@@ -15,46 +15,37 @@
         android:paddingRight="20dp"
         android:paddingBottom="24dp">
 
-        <TextView
-            android:id="@+id/tv_tag"
-            style="@style/Widget.ZhanCi.Tag"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="新词 · 1/20" />
-
-        <FrameLayout
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="188dp"
-            android:layout_marginTop="14dp"
-            android:background="@drawable/bg_illustration">
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
 
             <TextView
-                android:id="@+id/tv_emoji"
+                android:id="@+id/tv_tag"
+                style="@style/Widget.ZhanCi.Tag"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:text="🌱"
-                android:textSize="82sp" />
+                android:text="新词 · 1/20" />
 
             <TextView
                 android:id="@+id/tv_page"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="bottom|end"
-                android:layout_margin="12dp"
+                android:layout_marginStart="8dp"
                 android:background="@drawable/bg_badge"
                 android:fontFamily="sans-serif-medium"
                 android:text="P01 · 手写原稿"
                 android:textColor="@color/brand"
                 android:textSize="10sp" />
-        </FrameLayout>
+        </LinearLayout>
 
         <TextView
             android:id="@+id/tv_term"
             style="@style/Text.ZhanCi.Display"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="18dp"
             android:text="abandon" />
 
         <LinearLayout
