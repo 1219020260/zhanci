@@ -148,16 +148,26 @@
         },
         {
           "index": 15,
-          "en": "But Edward Dolman, Christie’s chief executive, says: “I’m pretty confident we’re at the bottom.”\n\nWhat makes this slump different from the last, he says, is that there are still buyers in the market.",
-          "correct": "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”他表示，这轮低迷与上一轮的不同之处在于，市场上仍然有买家。",
+          "en": "But Edward Dolman, Christie’s chief executive, says: “I’m pretty confident we’re at the bottom.”",
+          "correct": "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”",
           "distractors": [
-            "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们尚未触底。”他表示，这轮低迷与上一轮的不同之处在于，市场上仍然有买家。",
-            "但苏富比首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”他表示，这轮低迷与上一轮并无不同，因为市场上仍然有买家。",
-            "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”他表示，这轮低迷与上一轮的不同之处在于，市场上已经没有买家。"
+            "但苏富比首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”",
+            "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们尚未触底。”",
+            "但佳士得董事长爱德华·多尔曼说：“我相当确信我们已经触底。”"
           ]
         },
         {
           "index": 16,
+          "en": "What makes this slump different from the last, he says, is that there are still buyers in the market.",
+          "correct": "他表示，这轮低迷与上一轮的不同之处在于，市场上仍然有买家。",
+          "distractors": [
+            "他表示，这轮低迷与上一轮相同，因为市场上仍然有买家。",
+            "他表示，这轮低迷与上一轮的不同之处在于，市场上已经没有买家。",
+            "她表示，这轮繁荣与上一轮的不同之处在于，市场上仍然有买家。"
+          ]
+        },
+        {
+          "index": 17,
           "en": "Almost everyone who was interviewed for this special report said that the biggest problem at the moment is not a lack of demand but a lack of good work to sell.",
           "correct": "接受本专题报道采访的人几乎都说，眼下最大的问题不是需求不足，而是缺少可供出售的好作品。",
           "distractors": [
@@ -167,7 +177,7 @@
           ]
         },
         {
-          "index": 17,
+          "index": 18,
           "en": "The three Ds – death, debt and divorce – still deliver works of art to the market.",
           "correct": "死亡、债务和离婚这“三D”仍在为艺术市场输送作品。",
           "distractors": [
@@ -177,7 +187,7 @@
           ]
         },
         {
-          "index": 18,
+          "index": 19,
           "en": "But anyone who does not have to sell is keeping away, waiting for confidence to return.",
           "correct": "但那些不必出售作品的人都在袖手旁观，等待信心回升。",
           "distractors": [
@@ -235,16 +245,26 @@
         },
         {
           "index": 5,
-          "en": "He gestured toward his wife and said, “She’s the talker in our family.” The room burst into laughter; the man looked puzzled and hurt.",
-          "correct": "他朝妻子比划了一下，说：“在我们家，她才是那个爱说话的人。”满屋子人哄堂大笑；这位男士却显得困惑又受伤。",
+          "en": "He gestured toward his wife and said, “She’s the talker in our family.”",
+          "correct": "他朝妻子比划了一下，说：“在我们家，她才是那个爱说话的人。”",
           "distractors": [
-            "他朝妻子比划了一下，说：“在我们家，我才是那个爱说话的人。”满屋子人哄堂大笑；这位男士却显得困惑又受伤。",
-            "他朝妻子比划了一下，说：“在我们家，她才是那个不爱说话的人。”满屋子人鸦雀无声；这位男士显得得意洋洋。",
-            "他朝妻子比划了一下，说：“在我们家，她才是那个爱说话的人。”满屋子人哄堂大笑；他的妻子却显得困惑又受伤。"
+            "他朝妻子比划了一下，说：“在我们家，我才是那个爱说话的人。”",
+            "他朝妻子比划了一下，说：“在我们家，她才是那个不爱说话的人。”",
+            "他朝妻子比划了一下，说：“在我们家，孩子才是那个爱说话的人。”"
           ]
         },
         {
           "index": 6,
+          "en": "The room burst into laughter; the man looked puzzled and hurt.",
+          "correct": "满屋子人哄堂大笑；这位男士却显得困惑又受伤。",
+          "distractors": [
+            "满屋子人鸦雀无声；这位男士却显得困惑又受伤。",
+            "满屋子人哄堂大笑；他的妻子却显得困惑又受伤。",
+            "满屋子人哄堂大笑；这位男士显得得意洋洋。"
+          ]
+        },
+        {
+          "index": 7,
           "en": "“It’s true,” he explained.",
           "correct": "“这是真的，”他解释道。",
           "distractors": [
@@ -254,7 +274,7 @@
           ]
         },
         {
-          "index": 7,
+          "index": 8,
           "en": "“When I come home from work I have nothing to say.",
           "correct": "“我下班回到家，就没什么话可说。",
           "distractors": [
@@ -264,17 +284,27 @@
           ]
         },
         {
-          "index": 8,
-          "en": "If she didn't keep the conversation going, we’d spend the whole evening in silence.”\n\nThis episode crystallizes the irony that although American men tend to talk more than women in public situations, they often talk less at home.",
-          "correct": "“要不是她一直找话头，我们整晚都会在沉默中度过。”这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更健谈，在家里却常常更沉默。",
+          "index": 9,
+          "en": "If she didn't keep the conversation going, we’d spend the whole evening in silence.”",
+          "correct": "“要不是她一直找话头，我们整晚都会在沉默中度过。”",
           "distractors": [
-            "“如果她一直找话头，我们整晚都会在沉默中度过。”这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更健谈，在家里却常常更沉默。",
-            "“要不是她一直找话头，我们整晚都会聊个不停。”这一幕集中体现了这样一种讽刺：美国女性在公共场合往往比男性更健谈，在家里却常常更沉默。",
-            "“要不是她一直找话头，我们整晚都会在沉默中度过。”这一幕掩盖了这样一个事实：美国男性在公共场合和家里都比女性更健谈。"
+            "“如果她一直找话头，我们整晚都会在沉默中度过。”",
+            "“要不是她一直找话头，我们整晚都会聊个不停。”",
+            "“即使她一直找话头，我们整晚还是会在沉默中度过。”"
           ]
         },
         {
-          "index": 9,
+          "index": 10,
+          "en": "This episode crystallizes the irony that although American men tend to talk more than women in public situations, they often talk less at home.",
+          "correct": "这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更健谈，在家里却常常更沉默。",
+          "distractors": [
+            "这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更沉默，在家里却常常更健谈。",
+            "这一幕集中体现了这样一种现象：美国女性在公共场合往往比男性更健谈，在家里也常常更健谈。",
+            "这一幕掩盖了这样一个事实：美国男性在公共场合和家里都比女性更健谈。"
+          ]
+        },
+        {
+          "index": 11,
           "en": "And this pattern is wreaking havoc with marriage.",
           "correct": "而这种模式正在对婚姻造成严重破坏。",
           "distractors": [
@@ -284,7 +314,7 @@
           ]
         },
         {
-          "index": 10,
+          "index": 12,
           "en": "The pattern was observed by political scientist Andrew Hacker in the late 1970s.",
           "correct": "政治学家安德鲁·哈克在20世纪70年代末观察到了这种模式。",
           "distractors": [
@@ -294,7 +324,7 @@
           ]
         },
         {
-          "index": 11,
+          "index": 13,
           "en": "Sociologist Catherine Kohler Riessman reports in her new book Divorce Talk that most of the women she interviewed – but only a few of the men – gave lack of communication as the reason for their divorces.",
           "correct": "社会学家凯瑟琳·科勒·里斯曼在其新书《离婚谈话》中报告说，她采访的女性大多——但男性只有少数——把缺乏沟通作为离婚原因。",
           "distractors": [
@@ -304,7 +334,7 @@
           ]
         },
         {
-          "index": 12,
+          "index": 14,
           "en": "Given the current divorce rate of nearly 50 percent, that amounts to millions of cases in the United States every year – a virtual epidemic of failed conversation.",
           "correct": "考虑到目前近50%的离婚率，这意味着美国每年有数百万起这样的案例——简直是一场沟通失败的大流行病。",
           "distractors": [
@@ -314,7 +344,7 @@
           ]
         },
         {
-          "index": 13,
+          "index": 15,
           "en": "In my own research, complaints from women about their husbands most often focused not on tangible inequities such as having given up the chance for a career to accompany a husband to his, or doing far more than their share of daily life-support work like cleaning, cooking and social arrangements.",
           "correct": "在我自己的研究中，女性对丈夫的抱怨往往并不集中在看得见的不平等上，比如为了陪伴丈夫的事业而放弃自己的职业机会，或者承担远超过自己份额的日常家务——如打扫、做饭和社交安排。",
           "distractors": [
@@ -324,17 +354,37 @@
           ]
         },
         {
-          "index": 14,
-          "en": "Instead, they focused on communication: “He doesn't listen to me.” “He doesn't talk to me.” I found, as Hacker observed years before, that most wives want their husbands to be, first and foremost, conversational partners, but few husbands share this expectation of their wives.",
-          "correct": "相反，她们的抱怨集中在沟通上：“他不听我说话。”“他不跟我说话。”我发现，正如哈克多年前观察到的那样，大多数妻子希望丈夫首先成为谈话伙伴，但很少有丈夫对妻子抱有同样的期待。",
+          "index": 16,
+          "en": "Instead, they focused on communication: “He doesn't listen to me.”",
+          "correct": "相反，她们的抱怨集中在沟通上：“他不听我说话。”",
           "distractors": [
-            "相反，她们的抱怨集中在沟通上：“他不听我说话。”“他不跟我说话。”我发现，正如哈克多年前观察到的那样，大多数丈夫希望妻子首先成为谈话伙伴，但很少有妻子对丈夫抱有同样的期待。",
-            "相反，她们的抱怨集中在沟通上：“她不听我说话。”“她不跟我说话。”我发现，大多数妻子希望丈夫首先成为经济支柱，但很少有丈夫对妻子抱有同样的期待。",
-            "不过，她们并不在意沟通问题：“他从不听我说话。”调查发现，几乎所有丈夫都希望妻子成为谈话伙伴。"
+            "相反，她们的抱怨集中在沟通上：“她不听我说话。”",
+            "不过，她们并不在意沟通问题：“他不听我说话。”",
+            "相反，她们的抱怨集中在财务上：“他不听我说话。”"
           ]
         },
         {
-          "index": 15,
+          "index": 17,
+          "en": "“He doesn't talk to me.”",
+          "correct": "“他不跟我说话。”",
+          "distractors": [
+            "“他不听我说话。”",
+            "“她不跟我说话。”",
+            "“他总是跟我说话。”"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "I found, as Hacker observed years before, that most wives want their husbands to be, first and foremost, conversational partners, but few husbands share this expectation of their wives.",
+          "correct": "我发现，正如哈克多年前观察到的那样，大多数妻子希望丈夫首先成为谈话伙伴，但很少有丈夫对妻子抱有同样的期待。",
+          "distractors": [
+            "我发现，正如哈克多年前观察到的那样，大多数丈夫希望妻子首先成为谈话伙伴，但很少有妻子对丈夫抱有同样的期待。",
+            "我发现，大多数妻子希望丈夫首先成为经济支柱，但很少有丈夫对妻子抱有同样的期待。",
+            "我发现，正如哈克多年前观察到的那样，大多数妻子希望丈夫首先成为谈话伙伴，而且大多数丈夫也对妻子抱有同样的期待。"
+          ]
+        },
+        {
+          "index": 19,
           "en": "In short, the image that best represents the current crisis is the stereotypical cartoon scene of a man sitting at the breakfast table with a newspaper held up in front of his face, while a woman glares at the back of it, wanting to talk.",
           "correct": "简而言之，最能代表当前危机的是那幅老套的漫画场景：一个男人坐在早餐桌旁，把报纸举在面前，而一个女人盯着报纸背面，想要说话。",
           "distractors": [
@@ -382,22 +432,22 @@
         },
         {
           "index": 4,
-          "en": "“We wanted to learn from private industry how to create new behaviors that happen automatically.”\n\nThe companies that Dr.",
-          "correct": "“我们想向私营企业学习，弄清如何创造会自动发生的新行为。”……这位博士所求助的公司。",
+          "en": "“We wanted to learn from private industry how to create new behaviors that happen automatically.”",
+          "correct": "“我们想向私营企业学习，弄清如何创造会自动发生的新行为。”",
           "distractors": [
-            "“我们想向公共部门学习，弄清如何创造会自动发生的新行为。”……这位博士所求助的公司。",
-            "“我们想向私营企业学习，弄清如何阻止自动发生的新行为。”……这位博士所求助的公司。",
-            "“我们想向私营企业学习，弄清如何创造会自动发生的新行为。”……其他研究人员所求助的公司。"
+            "“我们想向公共部门学习，弄清如何创造会自动发生的新行为。”",
+            "“我们想向私营企业学习，弄清如何阻止自动发生的新行为。”",
+            "“我们想向私营企业学习，弄清如何创造会自动消失的新行为。”"
           ]
         },
         {
           "index": 5,
-          "en": "Curtis turned to – Procter & Gamble, Colgate- Palmolive and Unilever – had invested hundreds of millions of dollars finding the subtle cues in consumers’ lives that corporations could use to introduce new routines.",
-          "correct": "柯蒂斯求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
+          "en": "The companies that Dr. Curtis turned to – Procter & Gamble, Colgate- Palmolive and Unilever – had invested hundreds of millions of dollars finding the subtle cues in consumers’ lives that corporations could use to introduce new routines.",
+          "correct": "柯蒂斯博士求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
           "distractors": [
-            "柯蒂斯求助的公司——宝洁、高露洁-棕榄和联合利华——只投入了数百万美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
-            "柯蒂斯求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来消除新日常习惯的明显信号。",
-            "柯蒂斯拒绝了宝洁、高露洁-棕榄和联合利华，因为这几家公司已投入数亿美元寻找消费者生活中的细微线索，用来引入新的日常习惯。"
+            "柯蒂斯博士求助的公司——宝洁、高露洁-棕榄和联合利华——只投入了数百万美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
+            "柯蒂斯博士求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来消除新日常习惯的明显信号。",
+            "柯蒂斯博士拒绝了宝洁、高露洁-棕榄和联合利华，因为这几家公司已投入数亿美元寻找消费者生活中的细微线索，用来引入新的日常习惯。"
           ]
         },
         {
@@ -482,16 +532,26 @@
         },
         {
           "index": 14,
-          "en": "“Creating positive habits is a huge part of improving our consumers’ lives, and it’s essential to making new products commercially viable.”\n\nThrough experiments and observation, social scientists like Dr. Berning have learned that there is power in tying certain behaviors to habitual cues through ruthless advertising.",
-          "correct": "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，会产生力量。",
+          "en": "“Creating positive habits is a huge part of improving our consumers’ lives, and it’s essential to making new products commercially viable.”",
+          "correct": "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”",
           "distractors": [
-            "“培养积极的习惯是改善消费者生活的次要一环，对新产品能否在商业上成功无关紧要。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，会产生力量。",
-            "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示割裂开来，会产生力量。",
-            "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过温和的广告把某些行为与习惯性提示联系起来，并不会有任何作用。"
+            "“培养积极的习惯是改善消费者生活的次要一环，对新产品能否在商业上成功无关紧要。”",
+            "“打破积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”",
+            "“培养积极的习惯是改善消费者生活的重要一环，但无助于新产品在商业上获得成功。”"
           ]
         },
         {
           "index": 15,
+          "en": "Through experiments and observation, social scientists like Dr. Berning have learned that there is power in tying certain behaviors to habitual cues through ruthless advertising.",
+          "correct": "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，会产生力量。",
+          "distractors": [
+            "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示割裂开来，会产生力量。",
+            "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过温和的广告把某些行为与习惯性提示联系起来，并不会有任何作用。",
+            "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，只会带来危害。"
+          ]
+        },
+        {
+          "index": 16,
           "en": "As this new science of habit has emerged, controversies have erupted when the tactics have been used to sell questionable beauty creams or unhealthy foods.",
           "correct": "随着这门关于习惯的新科学兴起，当这些策略被用来推销可疑的美容霜或不健康食品时，争议便爆发了。",
           "distractors": [
@@ -2018,16 +2078,26 @@
         },
         {
           "index": 14,
-          "en": "In October the Department of Justice filed a brief in the Myriad case, arguing that an isolated DNA molecule “is no less a product of nature…than are cotton fibres that have been separated from cotton seeds.”\n\nDespite the appeals court’s decision, big questions remain unanswered.",
-          "correct": "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
+          "en": "In October the Department of Justice filed a brief in the Myriad case, arguing that an isolated DNA molecule “is no less a product of nature…than are cotton fibres that have been separated from cotton seeds.”",
+          "correct": "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。",
           "distractors": [
-            "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维不同，并非自然的产物”。尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
-            "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“是自然的产物”。由于上诉法院已作出裁决，所有重大疑问都已得到解答。",
-            "12月，卫生部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“是自然的产物”。尽管上诉法院已作出裁决，重大疑问仍未得到解答。"
+            "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维不同，并非自然的产物”。",
+            "12月，卫生部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。",
+            "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是人造的产物”。"
           ]
         },
         {
           "index": 15,
+          "en": "Despite the appeals court’s decision, big questions remain unanswered.",
+          "correct": "尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
+          "distractors": [
+            "尽管上诉法院尚未作出裁决，重大疑问仍未得到解答。",
+            "由于上诉法院已作出裁决，所有重大疑问都已得到解答。",
+            "尽管上诉法院已作出裁决，重大疑问已经全部澄清。"
+          ]
+        },
+        {
+          "index": 16,
           "en": "For example, it is unclear whether the sequencing of a whole genome violates the patents of individual genes within it.",
           "correct": "例如，目前尚不清楚对完整基因组进行测序是否会侵犯其中各个基因的专利。",
           "distractors": [
@@ -2037,7 +2107,7 @@
           ]
         },
         {
-          "index": 16,
+          "index": 17,
           "en": "The case may yet reach the Supreme Court.",
           "correct": "此案可能最终会诉至最高法院。",
           "distractors": [
@@ -2047,7 +2117,7 @@
           ]
         },
         {
-          "index": 17,
+          "index": 18,
           "en": "As the industry advances, however, other suits may have an even greater impact.",
           "correct": "然而，随着该行业的发展，其他诉讼可能产生更大的影响。",
           "distractors": [
@@ -2057,7 +2127,7 @@
           ]
         },
         {
-          "index": 18,
+          "index": 19,
           "en": "Companies are unlikely to file many more patents for human DNA molecules – most are already patented or in the public domain.",
           "correct": "各公司不太可能再为人类DNA分子申请更多专利——大多数已经获得专利或属于公共领域。",
           "distractors": [
@@ -2067,7 +2137,7 @@
           ]
         },
         {
-          "index": 19,
+          "index": 20,
           "en": "Firms are now studying how genes interact, looking for correlations that might be used to determine the causes of disease or predict a drug’s efficacy.",
           "correct": "如今，各公司正在研究基因之间如何相互作用，寻找可用于确定疾病成因或预测药物疗效的关联。",
           "distractors": [
@@ -2077,7 +2147,7 @@
           ]
         },
         {
-          "index": 20,
+          "index": 21,
           "en": "Companies are eager to win patents for “connecting the dots,” explains Hans Sauer, a lawyer for the BIO.",
           "correct": "生物技术产业组织的律师汉斯·绍尔解释说，各公司都渴望赢得“把点连起来”这类专利。",
           "distractors": [
@@ -2087,7 +2157,7 @@
           ]
         },
         {
-          "index": 21,
+          "index": 22,
           "en": "Their success may be determined by a suit related to this issue, brought by the Mayo Clinic, which the Supreme Court will hear in its next term.",
           "correct": "它们的成败可能取决于梅奥诊所就此问题提起的一桩诉讼，最高法院将在下一开庭期审理该案。",
           "distractors": [
@@ -2097,7 +2167,7 @@
           ]
         },
         {
-          "index": 22,
+          "index": 23,
           "en": "The BIO recently held a convention which included sessions to coach lawyers on the shifting landscape for patents.",
           "correct": "生物技术产业组织最近召开了一次大会，其中安排多场会议，指导律师应对专利领域不断变化的格局。",
           "distractors": [
@@ -2107,7 +2177,7 @@
           ]
         },
         {
-          "index": 23,
+          "index": 24,
           "en": "Each meeting was packed.",
           "correct": "每场会议都座无虚席。",
           "distractors": [

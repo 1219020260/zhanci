@@ -1,1 +1,2309 @@
-{"range":"2016-2018","passages":[{"id":"ky2-2016-t1","year":2016,"textNum":1,"sentences":[{"index":1,"en":"It’s true that high-school coding classes aren't essential for learning computer science in college.","correct":"诚然，高中编程课并非在大学学习计算机科学的必要条件。","distractors":["毫无疑问，高中编程课是大学计算机科学学习中不可或缺的一环。","高中编程课确实无助于大学阶段的计算机科学学习。","大学开始学计算机科学之后，高中编程课就不再重要了。"]},{"index":2,"en":"Students without experience can catch up after a few introductory courses, said Tom Cortina, the assistant dean at Carnegie Mellon’s School of Computer Science.","correct":"卡内基梅隆大学计算机科学学院副院长汤姆·科尔蒂纳表示，没有基础的学生在上了几门入门课程后就能追赶上来。","distractors":["汤姆·科尔蒂纳说，缺乏经验的学生即使上了几门入门课也难以跟上进度。","卡内基梅隆大学计算机科学学院院长汤姆·科尔蒂纳指出，没有经验的学生入学前就要补修几门课程。","科尔蒂纳表示，有经验的学生在几门入门课后会领先更多。"]},{"index":3,"en":"However, Cortina said, early exposure is beneficial.","correct":"不过，科尔蒂纳表示，早期接触是有益的。","distractors":["然而科尔蒂纳认为，过早接触收效甚微。","科尔蒂纳补充说，早期接触只对少数孩子有益。","不过，科尔蒂纳表示，早期接触并无必要。"]},{"index":4,"en":"When younger kids learn computer science, they learn that it’s not just a confusing, endless string of letters and numbers – but a tool to build apps, or create artwork, or test hypotheses.","correct":"年幼的孩子学习计算机科学时会认识到，它不只是令人困惑、没完没了的字母和数字串，而是可以用来开发应用、创作艺术作品或验证假设的工具。","distractors":["当孩子学习计算机科学时，他们会发现它不过是令人困惑的无尽字母数字，而非实用的工具。","年龄较小的孩子学计算机科学，只是为了记住一串字母和数字，用于开发应用或创作艺术。","孩子学习计算机科学后会明白，它只是开发应用和创作艺术的工具，与逻辑思维无关。"]},{"index":5,"en":"It’s not as hard for them to transform their thought processes as it is for older students.","correct":"对他们来说，转变思维方式并不像对年龄较大的学生那样困难。","distractors":["对他们而言，转变思维方式的难度与年长学生不相上下。","年长学生转变思维过程比年幼孩子容易得多。","他们很难像年长学生那样改变自己的思维过程。"]},{"index":6,"en":"Breaking down problems into bite-sized chunks and using code to solve them becomes normal.","correct":"把问题拆解成小块的片段、再用代码去解决，这成为一件平常的事。","distractors":["把问题拆成小块再用代码解决，对他们来说变得很困难。","将问题拼成大块并用代码解决，已成为常规做法。","只有把问题拆成小块并背下代码，学习才算正常。"]},{"index":7,"en":"Giving more children this training could increase the number of people interested in the field and help fill the jobs gap, Cortina said.","correct":"科尔蒂纳表示，让更多孩子接受这种训练，可能会增加对该领域感兴趣的人数，并有助于填补岗位缺口。","distractors":["科尔蒂纳说，让更多孩子接受训练会减少对该领域感兴趣的人数，但能填补岗位缺口。","科尔蒂纳认为，只有让更多孩子受训，才能缩小行业人才缺口，尽管这会降低人们的兴趣。","科尔蒂纳表示，给更多孩子提供培训可能会扩大岗位缺口，但能提高人们的兴趣。"]},{"index":8,"en":"Students also benefit from learning something about coding before they get to college, where introductory computer-science classes are packed to the brim, which can drive the less-experienced or -determined students away.","correct":"学生在进入大学前学一点编程同样有好处：大学里的计算机入门课往往座无虚席，这会把经验不足或决心不够的学生挡在门外。","distractors":["学生在进大学前学编程好处不大，因为入门课人数众多，反而会筛掉基础薄弱的学生。","学生进入大学后才开始学编程更有优势，毕竟入门课程资源紧张，会劝退缺乏经验的学生。","学生在入校前接触编程有益处，因为入门课程名额充足，能让缺乏经验或决心不足的学生坚持下来。"]},{"index":9,"en":"The Flatiron School, where people pay to learn programming, started as one of the many coding bootcamps that have become popular for adults looking for a career change.","correct":"弗拉蒂伦学院是一家付费学习编程的机构，它最初只是众多编程集训营之一，这类集训营在寻求转行的成年人中很受欢迎。","distractors":["弗拉蒂伦学院免学费教人编程，是专为在职成年人开设的众多编程训练营之一。","弗拉蒂伦学院最初是一所面向转行成年人的热门编程学校，后来才变成付费的编程集训营。","弗拉蒂伦学院是众多面向大学生的免费编程训练营之一，如今已发展成付费学习编程的学校。"]},{"index":10,"en":"The high-schoolers get the same curriculum, but “we try to gear lessons toward things they’re interested in,” said Victoria Friedman, an instructor.","correct":"高中生学习的课程内容相同，但“我们尽量让课程贴近他们感兴趣的东西，”讲师维多利亚·弗里德曼说。","distractors":["高中生的课程与别人不同，讲师弗里德曼说，我们尽量按他们感兴趣的内容来教。","高中生和大学生课程一致，但弗里德曼说，我们会让学生按既定教学计划学习。","高中生拿到同样的课表，教师维多利亚·弗里德曼表示，我们要求他们关注自己完全不感兴趣的内容。"]},{"index":11,"en":"For instance, one of the apps the students are developing suggests movies based on your mood.","correct":"例如，学生们正在开发的一款应用会根据你的心情推荐电影。","distractors":["比如，学生们开发的应用会依据电影类型来推测你的心情。","例如，学生开发的一款应用会根据你的年龄推荐电影。","比如，学生们正在开发一款只能记录心情的应用，与电影推荐无关。"]},{"index":12,"en":"The students in the Flatiron class probably won’t drop out of high school and build the next Facebook.","correct":"弗拉蒂伦班上的学生大概不会从高中辍学，然后去打造下一个脸书。","distractors":["弗拉蒂伦班上的学生很可能中途退学，去创建下一个脸书。","这些学生大概不会高中毕业，更不会做出下一个脸书。","弗拉蒂伦班上的学生或许不会辍学，但多数人会成为下一个脸书的创始人。"]},{"index":13,"en":"Programming languages have a quick turnover, so the “Ruby on Rails” language they learned may not even be relevant by the time they enter the job market.","correct":"编程语言更新换代很快，因此他们所学“Ruby on Rails”语言等到进入职场时可能已经派不上用场。","distractors":["编程语言更替很慢，所以他们学的“Ruby on Rails”到就业时依然很有用。","编程语言更新很快，因此他们学的“Ruby on Rails”在找工作时反而更吃香。","编程语言的流行变化不大，所以他们入职后不必再学新的语言。"]},{"index":14,"en":"But the skills they learn – how to think logically through a problem and organize the results – apply to any coding language, said Deborah Seehorn, an education consultant for the state of North Carolina.","correct":"但北卡罗来纳州的教育顾问黛博拉·西霍恩说，他们学到的技能——如何逻辑地思考问题并整理结果——适用于任何编程语言。","distractors":["北卡罗来纳州教育顾问黛博拉·西霍恩表示，他们学到的技能只适用于自己正在使用的编程语言。","但黛博拉·西霍恩指出，如何逻辑思考、整理结果这类能力只对编程有用，不能迁移到其他语言。","北卡罗来纳州教育顾问西霍恩说，他们学的技能——如何背诵问题并组织结果——只适用于特定语言。"]},{"index":15,"en":"Indeed, the Flatiron students might not go into IT at all.","correct":"事实上，弗拉蒂伦的学生也许根本不会进入信息技术行业。","distractors":["确实，弗拉蒂伦的学生将来一定会从事信息技术工作。","事实上，弗拉蒂伦的学生可能只会进入信息技术行业，别无选择。","不过，弗拉蒂伦的学生或许都不具备学习信息技术的能力。"]},{"index":16,"en":"But creating a future army of coders is not the sole purpose of the classes.","correct":"但培养一支未来的程序员大军并不是这些课程的唯一目的。","distractors":["但培养未来的程序员正是这些课程的唯一目的。","然而，这些课程的根本目的就是让所有学生成为程序员。","不过，这些课程并不打算培养任何程序员。"]},{"index":17,"en":"These kids are going to be surrounded by computers – in their pockets, in their offices, in their homes – for the rest of their lives.","correct":"这些孩子在余生中将一直被计算机包围——口袋里的、办公室里的、家里的。","distractors":["这些孩子在今后一段时间里会经常接触计算机，但主要是在学校和实验室。","这些孩子余生都不会再接触计算机，无论是在家里还是办公室。","这些孩子一辈子只在办公室里使用计算机。"]},{"index":18,"en":"The younger they learn how computers think, how to coax the machine into producing what they want – the earlier they learn that they have the power to do that – the better.","correct":"他们越早了解计算机如何思考、如何引导机器产出自己想要的东西——越早明白自己拥有这种能力——就越好。","distractors":["他们越晚了解计算机的思维方式、越晚学会让机器为自己所用，反而越好。","他们越早学会如何让机器产生自己想要的结果，但越早明白这种力量就越危险。","他们越早了解计算机如何思考，就越难掌握让机器听从自己意愿的能力。"]}]},{"id":"ky2-2016-t2","year":2016,"textNum":2,"sentences":[{"index":1,"en":"Biologists estimate that as many as 2 million lesser prairie chickens – a kind of bird living on stretching grasslands – once lent red to the often grey landscape of the midwestern and southwestern United States.","correct":"生物学家估计，曾有多达200万只小草原松鸡——一种生活在辽阔草原上的鸟——为中西部和西南部常显灰暗的景观添上一抹红色。","distractors":["生物学家估计，目前仍有约200万只小草原松鸡生活在中西部和西南部辽阔的草原上。","生物学家认为，多达200万只小草原松鸡曾使美国东部地区灰暗的景色变得鲜艳。","生物学家估计，这种生活在草原上的鸟曾多达200万只，使中西部和西南部灰色的景观变得更加单调。"]},{"index":2,"en":"But just some 22,000 birds remain today, occupying about 16% of the species’ historic range.","correct":"但如今仅存约2.2万只，分布范围约占该物种历史栖息地的16%。","distractors":["但如今约有22万只鸟，占该物种历史栖息地的60%。","然而今天仅存约2.2万只，却占据该物种历史栖息地的近60%。","如今这种鸟已几乎消失，仅留下16%的历史栖息地。"]},{"index":3,"en":"The crash was a major reason the U.S. Fish and Wildlife Service (USFWS) decided to formally list the bird as threatened.","correct":"数量骤降是美国鱼类及野生动物管理局（USFWS）决定正式将这种鸟列为“受威胁”物种的主要原因。","distractors":["数量骤降是美国鱼类及野生动物管理局决定将该鸟列为濒危物种的唯一原因。","数量回升是美国鱼类及野生动物管理局决定正式将这种鸟从名单中移除的主要原因。","这种鸟的灭绝是美国鱼类及野生动物管理局决定正式将其列为受威胁物种的主要原因。"]},{"index":4,"en":"“The lesser prairie chicken is in a desperate situation,” said USFWS Director Daniel Ashe.","correct":"美国鱼类及野生动物管理局局长丹尼尔·阿什说：“小草原松鸡正处于绝境。”","distractors":["美国鱼类及野生动物管理局局长丹尼尔·阿什说：“小草原松鸡的处境令人放心。”","USFWS发言人丹尼尔·阿什表示：“小草原松鸡的数量正在迅速回升。”","局长阿什说：“小草原松鸡虽身处困境，但前景乐观。”"]},{"index":5,"en":"Some environmentalists, however, were disappointed.","correct":"然而，一些环保人士对此感到失望。","distractors":["不过，大多数环保人士对此感到满意。","然而，环保人士对此非常愤怒，并拒绝表态。","不过，少数环保人士感到失望，但多数人表示支持。"]},{"index":6,"en":"They had pushed the agency to designate the bird as “endangered,” a status that gives federal officials greater regulatory power to crack down on threats.","correct":"他们曾敦促该机构将这种鸟列为“濒危”物种，这一身份赋予联邦官员更大的监管权力来打击各种威胁。","distractors":["他们曾要求该机构将这种鸟列为“受威胁”物种，这一身份会削弱联邦官员的监管权力。","他们曾敦促州政府将该鸟列为“濒危”物种，以便联邦官员减少对威胁的干预。","他们曾建议该机构放弃给这种鸟定级，以免联邦官员获得更大的监管权。"]},{"index":7,"en":"But Ashe and others argued that the “threatened” tag gave the federal government flexibility to try out new, potentially less confrontational conservation approaches.","correct":"但阿什等人认为，“受威胁”这一标签使联邦政府能够灵活尝试新的、可能较少对抗性的保护方式。","distractors":["但阿什等人反驳说，“受威胁”标签让联邦政府更难尝试新的保护方式。","然而阿什认为，“濒危”标签赋予联邦政府灵活性，使其可以采取更具对抗性的保护措施。","但阿什等人主张，“受威胁”标签使地方政府有权尝试新的、更加强硬的保护手段。"]},{"index":8,"en":"In particular, they called for forging closer collaborations with western state governments, which are often uneasy with federal action, and with the private landowners who control an estimated 95% of the prairie chicken’s habitat.","correct":"他们尤其呼吁与西部州政府以及私人土地所有者建立更紧密的合作；前者往往对联邦行动心存不安，后者控制着约95%的草原松鸡栖息地。","distractors":["他们特别呼吁与东部州政府合作，因为这些州政府通常支持联邦行动，而私人土地所有者仅拥有约5%的栖息地。","他们尤其要求与西部州政府和私人土地所有者加强合作，尽管后者只控制约59%的栖息地。","他们反对与对联邦行动不满的西部州政府合作，主张由联邦政府直接管理私人土地。"]},{"index":9,"en":"Under the plan, for example, the agency said it would not prosecute landowners or businesses that unintentionally kill, harm, or disturb the bird, as long as they had signed a range-wide management plan to restore prairie chicken habitat.","correct":"例如，该机构表示，根据这项计划，只要土地所有者或企业签署覆盖整个分布区的管理计划、承诺恢复草原松鸡栖息地，就不会因非故意杀死、伤害或干扰这种鸟而被起诉。","distractors":["例如，该机构表示，根据该计划，土地所有者或企业即使故意杀死、伤害这种鸟，只要签署管理计划就不会被起诉。","根据该计划，该机构不会起诉任何伤害这种鸟的土地所有者，即使他们没有签署恢复栖息地的管理计划。","根据该计划，该机构将起诉那些无意中伤害这种鸟但已签署管理计划的土地所有者。"]},{"index":10,"en":"Negotiated by USFWS and the states, the plan requires individuals and businesses that damage habitat as part of their operations to pay into a fund to replace every acre destroyed with 2 new acres of suitable habitat.","correct":"该计划由美国鱼类及野生动物管理局与各州协商制定，要求因经营而破坏栖息地的个人和企业向基金缴款，以每破坏一英亩就补上两英亩适宜栖息地的方式作出补偿。","distractors":["该计划由联邦机构单方面制定，要求破坏栖息地的个人和企业每毁掉两英亩就补种一英亩。","该计划由USFWS与各州协商，要求个人和企业向基金缴款，以每破坏一英亩补偿一英亩的方式恢复栖息地。","该计划要求个人和企业自行恢复被破坏的栖息地，无需向基金缴款。"]},{"index":11,"en":"The fund will also be used to compensate landowners who set aside habitat.","correct":"该基金还将用于补偿那些留出栖息地的土地所有者。","distractors":["该基金主要用于补偿那些开发栖息地的土地所有者。","该基金不会用于补偿保留栖息地的土地所有者。","该基金将用于向土地所有者购买被破坏的栖息地。"]},{"index":12,"en":"USFWS also set an interim goal of restoring prairie chicken populations to an annual average of 67,000 birds over the next 10 years.","correct":"USFWS还设定了一个阶段性目标：在未来十年内使草原松鸡的年均数量恢复到6.7万只。","distractors":["USFWS设定的最终目标是未来十年内使草原松鸡年均数量恢复到67万只。","USFWS设定目标，在未来十年内把草原松鸡数量减少到年均6.7万只。","USFWS计划在未来六年内使草原松鸡年均数量恢复到6.7万只。"]},{"index":13,"en":"And it gives the Western Association of Fish and Wildlife Agencies (WAFWA), a coalition of state agencies, the job of monitoring progress.","correct":"该计划还将监督进展的工作交给西部鱼类与野生动物机构协会（WAFWA）——一个由各州机构组成的联盟。","distractors":["该计划把监督进展的职责交给了由联邦机构组成的西部鱼类与野生动物机构协会。","该计划拒绝让西部鱼类与野生动物机构协会参与任何监督工作。","该计划将监测进展的任务交给一个私营环保组织联盟。"]},{"index":14,"en":"Overall, the idea is to let “states remain in the driver’s seat for managing the species,” Ashe said.","correct":"阿什说，总体而言，这一构想就是要让“各州继续在物种管理上处于主导地位”。","distractors":["阿什说，总体思路是让联邦政府重新掌握物种管理的主动权。","阿什表示，总的来说，该构想意在让各州退出该物种的管理工作。","阿什说，总体而言，这一想法是让各州在管理该物种时只扮演辅助角色。"]},{"index":15,"en":"Not everyone buys the win-win rhetoric.","correct":"并非所有人都买这套“双赢”说辞的账。","distractors":["所有人都认同这套“双赢”的说辞。","没有人相信所谓“双赢”的说法。","多数人对这套“双输”的言论持怀疑态度。"]},{"index":16,"en":"Some Congress members are trying to block the plan, and at least a dozen industry groups, four states, and three environmental groups are challenging it in federal court.","correct":"一些国会议员正试图阻挠该计划，至少十二个行业团体、四个州和三个环保组织也在联邦法院对其提出质疑。","distractors":["一些国会议员支持该计划，而至少十二个行业团体和四个州在联邦法院为其辩护。","国会全体议员都试图阻挠该计划，众多行业团体和州政府则在州法院提出质疑。","一些国会议员正试图推动该计划，但三个环保组织在联邦法院表示支持。"]},{"index":17,"en":"Not surprisingly, industry groups and states generally argue it goes too far; environmentalists say it doesn't go far enough.","correct":"不出所料，行业团体和各州普遍认为该计划走得太远，而环保人士则认为它做得还不够。","distractors":["出人意料的是，行业团体和各州认为该计划还不够，环保人士却认为它走得太远。","不出所料，行业团体和各州认为该计划恰到好处，环保人士也表示满意。","行业团体和各州普遍认为该计划太激进，环保人士也认同这一看法。"]},{"index":18,"en":"“The federal government is giving responsibility for managing the bird to the same industries that are pushing it to extinction,” says biologist Jay Lininger.","correct":"生物学家杰伊·利宁格说：“联邦政府把管理这种鸟的责任交给了那些正把它推向灭绝的行业。”","distractors":["生物学家杰伊·利宁格说：“联邦政府正从那些导致鸟类灭绝的行业手中收回管理权。”","利宁格表示：“联邦政府将管理这种鸟的责任交给了环保组织，而这些组织正把它推向灭绝。”","生物学家杰伊·利宁格认为：“正是联邦政府把这种鸟推向了灭绝，却又让相关行业来管理它。”"]}]},{"id":"ky2-2016-t3","year":2016,"textNum":3,"sentences":[{"index":1,"en":"That everyone’s too busy these days is a cliché.","correct":"如今人人都太忙，这种说法已是老生常谈。","distractors":["如今人人都很清闲，这倒是个新鲜说法。","说现在大家都很忙，这完全是事实，而非套话。","大家都觉得这些天过于忙碌，这是少数人的看法。"]},{"index":2,"en":"But one specific complaint is made especially mournfully: There’s never any time to read.","correct":"但有一种具体的抱怨格外哀怨：永远没有时间读书。","distractors":["但有一项特别的抱怨带着几分欣慰：终于有时间读书了。","不过最常见的抱怨是：现在读书的时间实在太多了。","但有一种具体的抱怨尤其无奈：总也找不到想读的书。"]},{"index":3,"en":"What makes the problem thornier is that the usual time-management techniques don’t seem sufficient.","correct":"让问题更加棘手的是，通常的时间管理技巧似乎并不足以解决问题。","distractors":["让问题变得简单的是，常规的时间管理技巧似乎已经足够。","问题之所以棘手，是因为普通的时间管理方法完全无效。","更麻烦的是，常用的时间管理技巧似乎只对少数人有效。"]},{"index":4,"en":"The web’s full of articles offering tips on making time to read: “Give up TV” or “Carry a book with you at all times.” But in my experience, using such methods to free up the odd 30 minutes doesn't work.","correct":"网上到处都是教你挤出时间读书的文章：“放弃看电视”或“随身带本书”。但以我的经验，用这类方法挤出零碎的30分钟并不奏效。","distractors":["网上有不少文章建议：放弃看电视、随身带书。但据我观察，这些方法能有效挤出零散的30分钟。","网络上充斥着劝人少读书的文章，比如放弃电视或随身带书；不过这些方法对我很有效。","网上文章建议放弃看电视、随身带书，但我的经验是，只有整天读书才能挤出时间。"]},{"index":5,"en":"Sit down to read and the flywheel of work-related thoughts keeps spinning – or else you’re so exhausted that a challenging book’s the last thing you need.","correct":"坐下来读书时，与工作有关的念头像飞轮一样转个不停——要么就是你已经累得不行，一本有难度的书绝对不是你此刻想要的。","distractors":["坐下读书时，工作念头会彻底消失；或者你精力充沛，正需要一本有挑战的书。","坐下来阅读时，工作思绪仍在飞转；不然就是太累，只想读一本有挑战的书。","读书时，工作上的念头会慢慢平息，你也不觉得累，只要书够有挑战性。"]},{"index":6,"en":"The modern mind, Tim Parks, a novelist and critic, writes, “is overwhelmingly inclined toward communication...","correct":"小说家兼评论家蒂姆·帕克斯写道，现代人的心智“压倒性地倾向于交流……”","distractors":["小说家蒂姆·帕克斯认为，现代心智“几乎排斥一切交流……”","评论家帕克斯指出，现代人“越来越不倾向于沟通……”","蒂姆·帕克斯写道，现代人的思想“总体上倾向于独处而非交流……”"]},{"index":7,"en":"It is not simply that one is interrupted; it is that one is actually inclined to interruption.” Deep reading requires not just time, but a special kind of time which can’t be obtained merely by becoming more efficient.","correct":"这不仅仅是被打断的问题，而是人本身就倾向于被打断。”深度阅读不仅需要时间，还需要一种特殊的时间，而这种时间并非单纯提高效率就能获得。","distractors":["问题只在于外界的打断，人本身并不想被打断。”深度阅读只需足够时间，提高效率即可获得。","人之所以被打断，完全是因为自己渴望中断。”深度阅读所需要的特殊时间，正可以通过提高效率获得。","被打断并非问题，人也不会主动寻求中断。”深度阅读需要的时间比普通时间更少，效率越高越好。"]},{"index":8,"en":"In fact, “becoming more efficient” is part of the problem.","correct":"事实上，“变得更高效”本身就是问题的一部分。","distractors":["实际上，“提高效率”正是解决问题的关键。","不过，“变得更高效”与这个问题毫无关系。","事实上，“变得更高效”恰恰是问题的全部根源。"]},{"index":9,"en":"Thinking of time as a resource to be maximised means you approach it instrumentally, judging any given moment as well spent only in so far as it advances progress toward some goal.","correct":"把时间看作一种应当被最大化的资源，意味着你会以工具化的态度对待它：只有当某个时刻推动你朝某个目标前进时，你才会认为它过得有价值。","distractors":["把时间视为需要最大化的资源，意味着你会感性地对待时间，只要某一刻让你感到快乐，就认为它没有浪费。","把时间看作应被最大化的资源，意味着你以工具理性对待它：只要某一刻在朝任何目标推进，它就被视为浪费。","把时间当作无法增加的资源，意味着你不再以目标来衡量每一刻是否值得。"]},{"index":10,"en":"Immersive reading, by contrast, depends on being willing to risk inefficiency, goallessness, even time-wasting.","correct":"相比之下，沉浸式阅读取决于你是否愿意承担低效、没有目标甚至浪费时间的风险。","distractors":["相比之下，沉浸式阅读要求人们必须提高效率、紧盯目标、杜绝浪费时间。","与之相反，沉浸式阅读依赖于避免低效、无目标和浪费时间。","相比之下，沉浸式阅读只需避免低效和无目标，偶尔浪费时间也无妨。"]},{"index":11,"en":"Try to slot it in as a to-do list item and you’ll manage only goal-focused reading – useful, sometimes, but not the most fulfilling kind.","correct":"如果你试着把阅读塞进待办清单，你只能得到以目标为导向的阅读——有时有用，却不是最令人满足的那种。","distractors":["如果把阅读列为待办事项，你就能获得最令人满足、最有目标的阅读。","试着把阅读当作待办事项，你只会得到没有目标的阅读，虽然无用却很满足。","只有把阅读塞进待办清单，你才能实现最有价值的阅读。"]},{"index":12,"en":"“The future comes at us like empty bottles along an unstoppable and nearly infinite conveyor belt,” writes Gary Eberle in his book Sacred Time, and “we feel a pressure to fill these different-sized bottles (days, hours, minutes) as they pass, for if they get by without being filled, we will have wasted them.” No mind-set could be worse for losing yourself in a book.","correct":"加里·埃伯利在《神圣时间》一书中写道：“未来像一只只空瓶子，沿着一条无法阻挡、近乎无限的传送带朝我们涌来”，而且“看着这些大小不一的瓶子（日、时、分）经过，我们感到一种必须把它们填满的压力，因为如果它们空着过去，我们就浪费了它们。”对于沉浸在书中而言，再没有比这更糟的心态了。","distractors":["埃伯利在《神圣时间》中写道，未来像传送带上的空瓶子，我们并无填满它们的压力，因为空着过去也无妨；这种心态最适合沉浸读书。","埃伯利写道，未来像一条无法阻挡的传送带，我们感到压力要清空这些瓶子；这种心态对读书最为有利。","加里·埃伯利在书中说，未来像传送带上的瓶子，我们必须填满它们，否则就会浪费；这种心态有助于我们在书中迷失自我。"]},{"index":13,"en":"So what does work?","correct":"那么，什么方法才有效呢？","distractors":["那么，为什么这种方法没有效果呢？","所以，到底什么方法都行不通吗？","那么，哪些工作才是真正有效的？"]},{"index":14,"en":"Perhaps surprisingly, scheduling regular times for reading.","correct":"答案或许出人意料：为阅读安排固定的时间段。","distractors":["不出所料，方法是取消固定的阅读时间。","令人惊讶的是，解决方法是把阅读安排到周末集中进行。","也许令人意外的是，最好的办法是减少固定的阅读时间。"]},{"index":15,"en":"You’d think this might fuel the efficiency mind-set, but in fact, Eberle notes, such ritualistic behaviour helps us “step outside time’s flow” into “soul time.” You could limit distractions by reading only physical books, or on single-purpose e-readers.","correct":"你可能会以为这会助长效率至上的心态，但埃伯利指出，这种仪式化的行为实际上帮助我们“走出时间之流”，进入“灵魂时间”。你可以只读纸质书或使用单一用途的电子阅读器来减少干扰。","distractors":["你也许会认为这会抑制效率心态，但埃伯利说，仪式化行为反而让我们困在时间之流中，难以进入灵魂时间；而且只有多任务电子设备才能减少干扰。","你会觉得这会助长效率心态，埃伯利也证实如此；这种仪式让我们进入灵魂时间，而阅读纸质书会增加干扰。","你可能以为这会助长效率心态，但事实上埃伯利认为这种仪式只会浪费时间；要减少干扰，应尽量用多功能设备阅读。"]},{"index":16,"en":"“Carry a book with you at all times” can actually work, too – providing you dip in often enough, so that reading becomes the default state from which you temporarily surface to take care of business, before dropping back down.","correct":"“随身带本书”其实也能奏效——前提是你频繁地翻上几页，让阅读成为默认状态，你只是偶尔浮出水面处理事务，然后重新沉回书中。","distractors":["“随身带本书”其实并不可行——除非你很少翻看，让阅读成为偶尔为之的消遣，处理事务才是常态。","“随时带书”也能起作用，只要你读得足够久，让阅读成为短暂状态，而处理事务成为默认状态。","“随身带本书”行不通，因为你必须一直读书，直到把事务全部搁置。"]},{"index":17,"en":"On a really good day, it no longer feels as if you’re “making time to read,” but just reading, and making time for everything else.","correct":"在状态特别好的一天，你不再觉得自己是在“挤时间读书”，而只是读书，并为其他事情挤时间。","distractors":["在特别顺利的一天，你依然觉得自己是在“挤时间读书”，而不是为其他事情挤时间。","在状态极佳的日子里，你不再读书，而是把全部时间用来处理其他事务。","哪怕在状态最好的一天，你也会觉得读书是在浪费时间，必须为别的事情挤出时间。"]}]},{"id":"ky2-2016-t4","year":2016,"textNum":4,"sentences":[{"index":1,"en":"Against a backdrop of drastic changes in economy and population structure, younger Americans are drawing a new 21st-century road map to success, the latest poll has found.","correct":"最新民调发现，在经济与人口结构剧变的背景下，美国年轻人正在绘制一幅21世纪通往成功的新路线图。","distractors":["最新调查显示，在经济和人口结构稳定的背景下，美国年轻人正沿用20世纪的成功路线。","最新民调发现，在经济与人口结构剧变的背景下，美国年长者正在重新规划自己的成功之路。","最新民调表明，美国年轻人正因经济与人口剧变而放弃追求成功。"]},{"index":2,"en":"Across generational lines, Americans continue to prize many of the same traditional milestones of a successful life, including getting married, having children, owning a home, and retiring in their sixties.","correct":"跨越代际，美国人依然看重成功人生中许多相同的传统里程碑，包括结婚、生子、拥有住房以及在六十多岁时退休。","distractors":["不同代际的美国人对成功人生的标准已截然不同，包括晚婚、不育、租房和提前退休。","无论哪一代美国人，都越来越不看重结婚、生子、买房和六十多岁退休这些传统目标。","美国人各代都看重同样的传统里程碑：结婚、生子、买房，以及在五十多岁时退休。"]},{"index":3,"en":"But while young and old mostly agree on what constitutes the finish line of a fulfilling life, they offer strikingly different paths for reaching it.","correct":"但尽管年轻人和年长者对于什么才算充实人生的终点大体上看法一致，他们给出的到达终点的路径却截然不同。","distractors":["年轻人和年长者对充实人生终点的定义分歧很大，但通往终点的路径却惊人地相似。","虽然新老两代对终点看法一致，但他们都不愿为到达终点选择任何路径。","年轻人和年长者对人生终点的看法大体一致，但年长者认为年轻一代根本走不到终点。"]},{"index":4,"en":"Young people who are still getting started in life were more likely than older adults to prioritize personal fulfillment in their work, to believe they will advance their careers most by regularly changing jobs, to favor communities with more public services and a faster pace of life, to agree that couples should be financially secure before getting married or having children, and to maintain that children are best served by two parents working outside the home, the survey found.","correct":"调查发现，与年长者相比，事业刚起步的年轻人更可能优先考虑工作中的个人成就感，更相信经常跳槽最能推动职业发展，更喜欢公共服务更多、生活节奏更快的社区，更认同夫妻应在结婚或生育前先实现经济稳定，也更坚持认为父母双方都外出工作对孩子最有利。","distractors":["调查发现，年长者比年轻人更可能看重工作中的个人成就感，并认为频繁跳槽不利于职业发展，也更认同夫妻应先结婚生子再考虑经济稳定。","调查显示，刚起步的年轻人更看重稳定工作、较少跳槽，偏爱公共服务少、节奏慢的社区，并认为父母一方在家照顾孩子最有利。","调查发现，年轻人比年长者更重视工作成就感，认为跳槽会阻碍晋升，并赞成夫妻在生育后由一方全职顾家。"]},{"index":5,"en":"From career to community and family, these contrasts suggest that in the aftermath of the searing Great Recession, those just starting out in life are defining priorities and expectations that will increasingly spread through virtually all aspects of American life, from consumer preferences to housing patterns to politics.","correct":"从职业到社区再到家庭，这些反差表明：在灼痛人心的大衰退之后，刚踏入人生的人们正在重新界定优先事项与期待，而这些观念将日益渗透到美国人生活的几乎所有方面——从消费偏好到居住模式，再到政治。","distractors":["从职业到家庭，这些相似之处表明：大衰退结束后，刚起步的年轻人仍在沿用上一代的优先事项，其影响只限于消费和住房领域。","这些反差说明，在经济复苏之后，年长者正在重新定义优先事项，其影响将波及美国生活的方方面面。","从职业到政治，这些差异表明大衰退之前年轻人就已确立优先事项，且其影响不会超出家庭领域。"]},{"index":6,"en":"Young and old converge on one key point: Overwhelming majorities of both groups said they believe it is harder for young people today to get started in life than it was for earlier generations.","correct":"新老两代在一个关键点上看法一致：两代人的绝大多数都表示，他们认为如今的年轻人开始人生比前几代人更难。","distractors":["新老两代在一个关键问题上分歧明显：多数人都认为今天的年轻人比前几代更容易起步。","两代人在一点上达成共识：多数人认为如今的年轻人起步比前几代轻松得多。","新老两代一致认为：如今只有少数年轻人觉得起步比前几代更难。"]},{"index":7,"en":"While younger people are somewhat more optimistic than their elders about the prospects for those starting out today, big majorities in both groups believe those “just getting started in life” face a tougher climb than earlier generations in reaching such signpost achievements as securing a good-paying job, starting a family, managing debt, and finding affordable housing.","correct":"虽然年轻人对今天起步者的前景比年长者略为乐观，但两代人的大多数都认为，这些“刚刚开始人生”的人在实现高薪工作、组建家庭、管理债务和找到负担得起的住房等标志性成就方面，比前几代人面临更艰难的攀登。","distractors":["年轻人对今天起步者的前景比年长者更为悲观，但两代多数人认为这些人比前几代更容易实现高薪工作、成家、还债和买房。","年长者对前景比年轻人更乐观，两代多数人认为今天起步者面临的攀登与前几代相当。","尽管年轻人略微更乐观，但两代多数人认为今天起步者只需应对买房这一项困难。"]},{"index":8,"en":"Pete Schneider considers the climb tougher today.","correct":"皮特·施奈德认为如今的攀登更加艰难。","distractors":["皮特·施奈德认为如今的攀登比过去容易。","皮特·施奈德不认为如今的攀登有多难。","皮特·施奈德认为，攀登虽艰难，但比过去轻松得多。"]},{"index":9,"en":"Schneider, a 27-year-old auto technician from the Chicago suburbs, says he struggled to find a job after graduating from college.","correct":"施奈德是芝加哥郊区一名27岁的汽车技师，他说自己大学毕业后费尽周折才找到工作。","distractors":["施奈德是芝加哥市区一名27岁的汽车技师，他说自己大学毕业后很快找到了理想工作。","施奈德是一位来自芝加哥郊区的72岁汽车技师，他说自己毕业后一直没能找到工作。","施奈德是27岁的芝加哥郊区汽车销售员，他说自己大学毕业后换了多份工作。"]},{"index":10,"en":"Even now that he is working steadily, he said, “I can’t afford to pay my monthly mortgage payments on my own, so I have to rent rooms out to people to make that happen.” Looking back, he is struck that his parents could provide a comfortable life for their children even though neither had completed college when he was young.","correct":"他说，即使现在工作稳定，他也“无力独自偿还每月的房贷，所以不得不把房间出租给别人才能付得起”。回顾过去，他感到震惊：尽管他小时候父母都没有读完大学，他们却能给子女提供舒适的生活。","distractors":["他说，如今工作稳定，他完全能独自偿还房贷，无需出租房间；回想往事，他惊讶于父母都没上过大学却能过上舒适生活。","他说，即使工作稳定，他也无力独自还房贷，只能租房子住；他感叹父母当年都大学毕业，却没能给孩子舒适生活。","他说自己工作不稳定，无法偿还房贷，只能把房子卖掉；他惊讶地发现父母没读完大学却生活舒适。"]},{"index":11,"en":"“I still grew up in an upper middle-class home with parents who didn't have college degrees,” Schneider said.","correct":"施奈德说：“我仍然是在一个中上阶层的家庭里长大的，父母并没有大学学位。”","distractors":["施奈德说：“我在一个贫困家庭长大，父母都有大学学位。”","施奈德说：“我成长于中上阶层家庭，父母也都是大学毕业生。”","施奈德表示：“我小时候家里属于中下阶层，父母没有上过学。”"]},{"index":12,"en":"“I don’t think people are capable of that anymore.”","correct":"“我认为如今人们已经做不到这一点了。”","distractors":["“我认为人们现在依然有能力做到这一点。”","“我不认为人们过去能做到这一点。”","“我觉得现在的人比过去更有能力做到这一点。”"]}]},{"id":"ky2-2017-t1","year":2017,"textNum":1,"sentences":[{"index":1,"en":"Every Saturday morning, at 9 am, more than 50,000 runners set off to run 5km around their local park.","correct":"每周六早上9点，超过5万名跑者出发，绕着当地公园跑5公里。","distractors":["每周六上午9点，五千多名跑者绕着当地公园跑50公里。","每个周日傍晚，超过5万名跑者聚集在当地公园参加5公里比赛。","每周六早上9点，超过5万名观众到公园观看5公里跑步活动。"]},{"index":2,"en":"The Parkrun phenomenon began with a dozen friends and has inspired 400 events in the UK and more abroad.","correct":"Parkrun这一现象始于十几个朋友，如今已在英国催生400场活动，海外还有更多。","distractors":["Parkrun始于400名朋友，如今在英国已发展出十几场活动，海外更多。","Parkrun现象始于十几个朋友，目前只在英国催生了400场活动，海外尚无类似活动。","Parkrun由一家公司创办，现已在英国举办400场收费活动，并扩展到海外。"]},{"index":3,"en":"Events are free, staffed by thousands of volunteers.","correct":"这些活动免费参加，由数以千计的志愿者提供服务。","distractors":["这些活动需要收费，由几千名志愿者运营。","活动免费，但需要数千名专业员工维持秩序。","这些活动由数千名志愿者组织，参与者需缴纳少量费用。"]},{"index":4,"en":"Runners range from four years old to grandparents; their times range from Andrew Baddeley’s world record 13 minutes 48 seconds up to an hour.","correct":"跑者从四岁孩童到祖父母辈都有；成绩从安德鲁·巴德利的13分48秒世界纪录到一小时不等。","distractors":["跑者都是四岁到十几岁的孩子；成绩从13分48秒到一小时不等。","跑者年龄从四岁到祖父母辈，成绩最快为13分48秒，最慢则不足半小时。","跑者从四岁到老年，成绩从巴德利的13分48秒世界纪录到超过两小时。"]},{"index":5,"en":"Parkrun is succeeding where London’s Olympic “legacy” is failing.","correct":"Parkrun在伦敦奥运“遗产”失败的地方取得了成功。","distractors":["Parkrun在伦敦奥运“遗产”成功之处却失败了。","Parkrun之所以成功，是因为伦敦奥运“遗产”同样取得了成功。","伦敦奥运“遗产”取得了成功，而Parkrun却在失败。"]},{"index":6,"en":"Ten years ago on Monday, it was announced that the Games of the 30th Olympiad would be in London.","correct":"十年前的周一，官方宣布第三十届奥运会将在伦敦举行。","distractors":["十年前的今天，官方宣布第三十届奥运会将在巴黎举行。","二十年前的周一，官方宣布第三十一届奥运会将在伦敦举行。","十年前的周一，人们猜测第三十届奥运会或许不会在伦敦举办。"]},{"index":7,"en":"Planning documents pledged that the great legacy of the Games would be to lever a nation of sport lovers away from their couches.","correct":"规划文件承诺，奥运会的伟大遗产将是把全国热爱运动的人从沙发上拉起来。","distractors":["规划文件承认，奥运会的遗产是让更多运动爱好者回到沙发上。","规划文件承诺，奥运遗产将促使一批精英运动员离开沙发去参赛。","规划文件誓言，奥运的伟大遗产将是为体育爱好者提供更多沙发和休息场所。"]},{"index":8,"en":"The population would be fitter, healthier and produce more winners.","correct":"国民将更强健、更健康，并涌现出更多冠军。","distractors":["国民将更肥胖、更不健康，冠军数量也会减少。","人口将更年轻、更健康，但不会产生更多冠军。","国民将更强健，但健康水平不升反降，冠军数量也保持不变。"]},{"index":9,"en":"It has not happened.","correct":"但这一切并未发生。","distractors":["然而这一切早已实现。","不过，这种情况只出现在部分城市。","这一切尚未发生，但即将实现。"]},{"index":10,"en":"The number of adults doing weekly sport did rise, by nearly 2 million in the run-up to 2012 – but the general population was growing faster.","correct":"在2012年之前的一段时间里，每周参加运动的成年人数的确增加了近200万——但总人口增长得更快。","distractors":["每周参加运动的成年人数在2012年前减少了近200万，而总人口却在增长。","2012年前每周运动的成年人增加了近200万，增速超过总人口增长。","2012年之后每周运动的成年人增加了近200万，但总人口增长更快。"]},{"index":11,"en":"Worse, the numbers are now falling at an accelerating rate.","correct":"更糟的是，如今这些人数正以越来越快的速度下降。","distractors":["更好的是，如今这些人数正以越来越快的速度上升。","更糟的是，如今人数下降的速度正在逐渐放缓。","更糟的是，如今人数正以稳定的速度下降。"]},{"index":12,"en":"The opposition claims primary school pupils doing at least two hours of sport a week have nearly halved.","correct":"反对派声称，每周至少运动两小时的小学生人数几乎减少了一半。","distractors":["反对派声称，每周至少运动两小时的小学生人数几乎翻了一番。","反对派承认，每周运动不足两小时的小学生人数几乎没有变化。","政府声称，每周至少运动两小时的小学生人数减少了近一半。"]},{"index":13,"en":"Obesity has risen among adults and children.","correct":"成年人和儿童中的肥胖率都有所上升。","distractors":["成年人和儿童的肥胖率都有所下降。","儿童肥胖率上升，而成年人肥胖率下降。","肥胖问题只出现在成年人中，儿童未受影响。"]},{"index":14,"en":"Official retrospections continue as to why London 2012 failed to “inspire a generation.” The success of Parkrun offers answers.","correct":"官方仍在反思2012年伦敦奥运会为何未能“激励一代人”。Parkrun的成功提供了答案。","distractors":["官方已停止反思2012年伦敦奥运会为何未能激励一代人；Parkrun的成功也回答不了什么。","官方持续回顾2012年伦敦奥运会如何成功“激励一代人”，Parkrun的成功正是其功劳。","官方仍在追问2012年伦敦奥运会为何未能激励一代人，而Parkrun对此毫无借鉴意义。"]},{"index":15,"en":"Parkun is not a race but a time trial: Your only competitor is the clock.","correct":"Parkrun不是竞速比赛，而是一场计时挑战：你唯一的对手就是时钟。","distractors":["Parkrun不是计时赛，而是一场竞速比赛：你的对手是其他跑者。","Parkrun既是竞速赛也是计时赛：你唯一的对手是其他跑者。","Parkrun不是比赛，而是自由散步：你无需关注时间。"]},{"index":16,"en":"The ethos welcomes anybody.","correct":"这种精神欢迎任何人。","distractors":["这种理念只欢迎专业跑者。","这种氛围排斥任何新手。","这种理念欢迎任何人，不过只接受成年人。"]},{"index":17,"en":"There is as much joy over a puffed-out first-timer being clapped over the line as there is about top talent shining.","correct":"人们为气喘吁吁的初次跑者被掌声迎过终点而欢呼，其喜悦程度不亚于为顶尖高手大放异彩而喝彩。","distractors":["人们只为顶尖高手的精彩表现欢呼，对初次跑者的狼狈模样则无人理会。","初次跑者跑过终点时获得的掌声远多于顶尖高手。","人们为初次跑者越过终点而鼓掌，也认为顶尖高手的光芒更值得欢呼。"]},{"index":18,"en":"The Olympic bidders, by contrast, wanted to get more people doing sport and to produce more elite athletes.","correct":"相比之下，申奥方想要让更多人参与运动，并培养出更多精英运动员。","distractors":["相比之下，申奥方只想培养精英运动员，而不关心大众参与。","与之相反，申奥方希望减少参与运动的人数，以集中培养精英运动员。","同样，申奥方既想增加运动人口，又想多拿奖牌，这与Parkrun完全一致。"]},{"index":19,"en":"The dual aim was mixed up: The stress on success over taking part was intimidating for newcomers.","correct":"这双重目标被混淆了：强调成功胜过参与，这会令新手望而生畏。","distractors":["这双重目标协调得很好：强调参与胜过成功，令新手倍受鼓舞。","双重目标被混淆：强调成功比参与更重要，不过这对新手并无影响。","这两个目标被颠倒了：强调参与胜过成功，使新手望而却步。"]},{"index":20,"en":"Indeed, there is something a little absurd in the state getting involved in the planning of such a fundamentally “grassroots” concept as community sports associations.","correct":"事实上，国家介入规划社区体育协会这种本质上属于“草根”层面的概念，多少有些荒诞。","distractors":["事实上，国家介入规划社区体育协会这种草根概念，是完全合理且必要的。","事实上，社区体育协会这种草根组织不该出现，更不该由国家规划。","国家之所以介入规划社区体育协会，是因为这种概念根本不属于草根层面。"]},{"index":21,"en":"If there is a role for government, it should really be getting involved in providing common goods – making sure there is space for playing fields and the money to pave tennis and netball courts, and encouraging the provision of all these activities in schools.","correct":"如果政府要发挥作用，那它真正该做的是提供公共产品——确保有运动场地，有铺设网球场和无板篮球场的资金，并鼓励学校开展这些活动。","distractors":["如果政府要发挥作用，就应把重点放在举办精英赛事上，而不是提供场地和资金。","政府的作用应是减少公共产品供给，把运动场地和资金交给私人。","如果政府要参与，就应该直接组织社区体育活动，而不是提供场地、资金或鼓励学校开展。"]},{"index":22,"en":"But successive governments have presided over selling green spaces, squeezing money from local authorities and declining attention on sport in education.","correct":"但历届政府却主导了出售绿地、压缩地方政府资金以及在教育中减少对体育关注的做法。","distractors":["不过历届政府都保住了绿地，增加了地方拨款，并更加重视学校体育。","但历届政府只是旁观了绿地被出售、地方资金被压缩和学校体育被忽视。","然而历届政府出售绿地、削减地方资金，却在教育领域加大了对体育的投入。"]},{"index":23,"en":"Instead of wordy, worthy strategies, future governments need to do more to provide the conditions for sport to thrive.","correct":"未来的政府不应再提出冗长而冠冕堂皇的战略，而需要做更多实事，为体育蓬勃发展创造条件。","distractors":["未来的政府应提出更多冗长而宏大的战略，而不是为体育发展创造条件。","未来的政府只需制定详尽战略，无需为体育发展提供条件。","未来政府应当减少条件保障，转而依赖长篇战略来振兴体育。"]},{"index":24,"en":"Or at least not make them worse.","correct":"或者至少不要把情况弄得更糟。","distractors":["或者至少要努力让情况变得更好。","并且无论如何都要让情况变得更糟。","或者至少不要让它变得更好。"]}]},{"id":"ky2-2017-t2","year":2017,"textNum":2,"sentences":[{"index":1,"en":"With so much focus on children’s use of screens, it’s easy for parents to forget about their own screen use.","correct":"人们如此关注孩子使用屏幕的问题，以至于父母很容易忘记自己也在使用屏幕。","distractors":["人们很少关注孩子使用屏幕，因此父母更容易忽视自己的屏幕使用。","由于关注孩子使用屏幕，父母更能意识到自己也该少用屏幕。","尽管人们关注孩子使用屏幕，父母却绝不会忽视自己的屏幕使用。"]},{"index":2,"en":"“Tech is designed to really suck you in,” says Jenny Radesky in her study of digital play, “and digital products are there to promote maximal engagement.","correct":"珍妮·拉德斯基在其关于数字游戏的研究中说：“科技的设计目的就是真正把你吸进去，而数字产品的存在就是为了促进最大程度的参与。”","distractors":["拉德斯基说：“科技被设计成让人远离诱惑，数字产品则致力于降低用户参与度。”","拉德斯基认为：“科技本身并无吸引力，数字产品只是为了提供信息。”","珍妮·拉德斯基说：“科技旨在吸引你，而数字产品的作用恰恰是让人抽身。”"]},{"index":3,"en":"It makes it hard to disengage, and leads to a lot of bleed-over into the family routine.” Radesky has studied the use of mobile phones and tablets at mealtimes by giving mother-child pairs a food-testing exercise.","correct":"这让人很难抽身，并大量渗入家庭日常。”拉德斯基通过让母子配对完成一项食物测试练习，研究了用餐时使用手机和平板电脑的情况。","distractors":["这让人容易抽身，也不会影响家庭日常。”拉德斯基通过让母子各自进食，研究了儿童用餐时使用手机的情况。","它难以摆脱，并会大量渗入家庭日常。”拉德斯基研究了母亲在做饭时使用手机和平板电脑的情况。","这使人沉迷其中，却很少影响家庭日常。”拉德斯基让母子配对进行食物测试，以研究孩子用餐时的屏幕使用。"]},{"index":4,"en":"She found that mothers who used devices during the exercise started 20 per cent fewer verbal and 39 per cent fewer nonverbal interactions with their children.","correct":"她发现，在测试中使用电子设备的母亲与孩子的语言互动减少了20%，非语言互动减少了39%。","distractors":["她发现，使用电子设备的母亲与孩子的语言互动增加了20%，非语言互动增加了39%。","她发现，使用设备的母亲语言互动减少39%，非语言互动减少20%。","她发现，使用设备的母亲与孩子的互动几乎未受影响，仅语言互动减少2%。"]},{"index":5,"en":"During a separate observation, she saw that phones became a source of tension in the family.","correct":"在另一项观察中，她发现手机成了家庭中紧张的来源。","distractors":["在另一项观察中，她发现手机缓解了家庭中的紧张气氛。","在同一项观察中，她发现手机成了家庭冲突的唯一原因。","通过另一项调查，她发现家人很少因手机产生矛盾。"]},{"index":6,"en":"Parents would be looking at their emails while the children would be making excited bids for their attention.","correct":"父母在看邮件，而孩子们则兴奋地设法引起他们的注意。","distractors":["父母在陪孩子玩耍，而孩子们兴奋地展示自己。","孩子们在看邮件，父母则兴奋地试图引起孩子注意。","父母一边看邮件，一边呵斥兴奋的孩子不要打扰自己。"]},{"index":7,"en":"Infants are wired to look at parents’ faces to try to understand their world, and if those faces are blank and unresponsive – as they often are when absorbed in a device – it can be extremely disconcerting for the children.","correct":"婴儿天生会看父母的脸来试着理解自己的世界；如果这些脸毫无表情、毫无回应——当父母沉浸在电子设备中时常常如此——孩子会感到极度不安。","distractors":["婴儿天生会看父母的脸来理解世界；即使父母面无表情、毫无回应，孩子也不会在意。","婴儿并不看父母的脸，而是通过声音理解世界；若父母表情呆板，孩子会极度不安。","婴儿会通过父母的脸来理解世界；当父母表情丰富时，孩子会感到极度不安。"]},{"index":8,"en":"Radesky cites the “still face experiment” devised by developmental psychologist Ed Tronick in the 1970s.","correct":"拉德斯基援引了发展心理学家埃德·特罗尼克在20世纪70年代设计的“静止脸实验”。","distractors":["拉德斯基援引了埃德·特罗尼克在20世纪90年代设计的“动态脸实验”。","特罗尼克援引了拉德斯基在20世纪70年代设计的“静止脸实验”。","拉德斯基批评了发展心理学家特罗尼克在20世纪70年代进行的“静止脸实验”。"]},{"index":9,"en":"In it, a mother is asked to interact with her child in a normal way before putting on a blank expression and not giving them any visual social feedback: The child becomes increasingly distressed as she tries to capture her mother’s attention.","correct":"实验中，母亲先以正常方式与孩子互动，随后换上空白表情、不再给予任何视觉社交反馈：孩子会越来越痛苦，同时仍努力想赢得母亲的注意。","distractors":["实验中，母亲一开始就面无表情、不给孩子任何反馈，孩子反而越来越平静。","实验中，母亲先以正常方式互动，再对孩子微笑鼓励：孩子越来越痛苦，想引起母亲注意。","实验中，孩子先与母亲正常互动，随后母亲突然离开，孩子因想念而哭泣。"]},{"index":10,"en":"“Parents don’t have to be exquisitely present at all times, but there needs to be a balance and parents need to be responsive and sensitive to a child’s verbal or nonverbal expressions of an emotional need,” says Radesky.","correct":"拉德斯基说：“父母不必每时每刻都无微不至，但需要保持平衡，并且要对孩子表达情感需求的语言或非语言方式作出回应、保持敏感。”","distractors":["拉德斯基说：“父母必须每时每刻都保持高度专注，无需平衡，只要满足孩子所有要求即可。”","拉德斯基说：“父母不必随时在场，但应当以权威压制孩子的情感表达。”","拉德斯基表示：“父母应当在任何时候都无微不至；只要情感平衡，就不必回应孩子的需求。”"]},{"index":11,"en":"On the other hand, Tronick himself is concerned that the worries about kids’ use of screens are born out of an “oppressive ideology that demands that parents should always be interacting” with their children: “It’s based on a somewhat fantasised, very white, very upper-middle-class ideology that says if you’re failing to expose your child to 30,000 words you are neglecting them.” Tronick believes that just because a child isn't learning from the screen doesn't mean there’s no value to it – particularly if it gives parents time to have a shower, do housework or simply have a break from their child.","correct":"另一方面，特罗尼克本人担心，对儿童使用屏幕的担忧源自一种“压迫性意识形态，它要求父母必须始终与孩子互动”：它基于某种幻想化的、白人且中上阶层的观念——如果你没能让孩子接触3万个词，你就是在忽视他们。特罗尼克认为，孩子没有从屏幕中学到东西，并不意味着屏幕没有价值——尤其是当它能让父母有时间洗澡、做家务，或仅仅是从孩子身边稍作休息时。","distractors":["另一方面，特罗尼克认为对屏幕的担忧完全合理，这种担忧基于一种要求父母时刻互动的进步观念；他认为屏幕毫无价值，除非孩子能从中学习。","特罗尼克担心，这种担忧来自一种要求父母始终互动的压迫性意识形态，因为孩子没从屏幕中学到东西，所以屏幕毫无价值，即使父母需要休息。","特罗尼克相信，只要孩子从屏幕中学到东西，屏幕就有价值；如果父母借机休息，则说明他们在忽视孩子。"]},{"index":12,"en":"Parents, he says, can get a lot out of using their devices to speak to a friend or get some work out of the way.","correct":"他说，父母用电子设备与朋友交谈或处理掉一些工作，能从中获益良多。","distractors":["他说，父母用电子设备与朋友闲聊或处理工作，会带来很大坏处。","他说，孩子们可以用电子设备与朋友交谈，从而让父母省心。","他认为，父母若能放下设备陪朋友聊天、暂时不做工作，获益更多。"]},{"index":13,"en":"This can make them feel happier, which lets them be more available to their child the rest of the time.","correct":"这会让他们更快乐，从而在其余时间里能更好地陪伴孩子。","distractors":["这会让他们更快乐，却会在其余时间更加疏远孩子。","这会让他们更焦虑，从而更愿意时刻守着孩子。","这会让他们更快乐，因此会减少其余时间对孩子的陪伴。"]}]},{"id":"ky2-2017-t3","year":2017,"textNum":3,"sentences":[{"index":1,"en":"Today, widespread social pressure to immediately go to college in conjunction with increasingly high expectations in a fast-moving world often causes students to completely overlook the possibility of taking a gap year.","correct":"如今，社会上普遍要求高中毕业立即上大学的压力，加上快速变化的世界中越来越高的期望，常常使学生完全忽略间隔年的可能。","distractors":["如今，社会鼓励学生推迟上大学，加上世界的期望不断降低，学生越来越重视间隔年。","如今，社会压力使更多人无法上大学，学生因此不得不选择间隔年。","如今，上大学的社会压力逐渐消失，学生开始认真考虑间隔年。"]},{"index":2,"en":"After all, if everyone you know is going to college in the fall, it seems silly to stay back a year, doesn't it?","correct":"毕竟，如果你认识的人秋天都要上大学，你一个人晚一年，看起来岂不是很傻？","distractors":["毕竟，如果你认识的人都在秋天上大学，晚一年似乎很明智，不是吗？","毕竟，如果你认识的人都不上大学，你晚一年也没什么意义。","毕竟，如果你认识的人都在秋天上大学，你晚一年也不会显得奇怪，不是吗？"]},{"index":3,"en":"And after going to school for 12 years, it doesn't feel natural to spend a year doing something that isn't academic.","correct":"而且上了12年学后，花一年时间做与学业无关的事，总让人觉得不太自然。","distractors":["上了12年学后，花一年做非学术的事，反而让人觉得非常自然。","上了12年学后，花一年时间补习功课，才是自然的选择。","即便只上了几年学，花一年做非学术的事也会让人觉得自然。"]},{"index":4,"en":"But while this may be true, it’s not a good enough reason to condemn gap years.","correct":"然而，尽管情况或许如此，但这不是足以谴责间隔年的理由。","distractors":["然而，尽管情况如此，这已足够成为谴责间隔年的理由。","不过，这既非事实，也非谴责间隔年的理由。","但是，正因如此，我们更有理由否定间隔年。"]},{"index":5,"en":"There’s always a constant fear of falling behind everyone else on the socially perpetuated “race to the finish line,” whether that be toward graduate school, medical school or a lucrative career.","correct":"人们总是担心在这场由社会延续的“通往终点的竞赛”中落后于人，无论目标是读研、读医学院还是获得一份高薪职业。","distractors":["人们从不担心在“通往终点的竞赛”中落后，无论目标是读研、医学院还是高薪职业。","人们总担心在“通往终点的竞赛”中领先太多，无论目标是读研、医学院还是高薪职业。","这种担心只存在于追求高薪职业的人身上，与读研、读医学院无关。"]},{"index":6,"en":"But despite common misconceptions, a gap year does not hinder the success of academic pursuits – in fact, it probably enhances it.","correct":"尽管存在常见误解，但间隔年并不会妨碍学业上的成功——事实上，它很可能还会促进学业成功。","distractors":["正如常见误解所说，间隔年确实会妨碍学业成功——甚至会显著削弱它。","与误解相反，间隔年不会妨碍学业，但也绝不会促进学业。","尽管有误解，间隔年可能妨碍学业成功，却一定能提升生活幸福感。"]},{"index":7,"en":"Studies from the United States and Australia show that students who take a gap year are generally better prepared for and perform better in college than those who do not.","correct":"来自美国和澳大利亚的研究表明，经历间隔年的学生通常比没有间隔年的学生准备得更充分，大学表现也更好。","distractors":["研究表明，经历间隔年的学生准备更差，大学表现也不如其他学生。","研究表明，没有间隔年的学生准备更充分、表现更好。","美国的研究显示，间隔年学生的大学表现更好，但澳大利亚的研究得出相反结论。"]},{"index":8,"en":"Rather than pulling students back, a gap year pushes them ahead by preparing them for independence, new responsibilities and environmental changes – all things that first-year students often struggle with the most.","correct":"间隔年不是把学生往回拉，而是推他们向前：让他们为独立、新的责任和环境变化做好准备——这些恰恰是一年级学生最常感到吃力的方面。","distractors":["间隔年会把学生往回拉，使他们更难适应独立、责任和环境变化。","间隔年并非推学生向前，而是让他们暂时逃避一年级最吃力的方面。","间隔年能帮学生适应环境变化，却无助于培养独立性和责任感。"]},{"index":9,"en":"Gap year experiences can lessen the blow when it comes to adjusting to college and being thrown into a brand new environment, making it easier to focus on academics and activities rather than acclimation blunders.","correct":"在适应大学、被投入全新环境时，间隔年的经历能减轻冲击，让人更容易专注于学业和活动，而不是在适应过程中犯错。","distractors":["间隔年经历会加重适应大学新环境的冲击，使人更难专注学业。","间隔年经历能减轻冲击，但也使人更容易在适应过程中出错。","间隔年经历与适应大学无关，学业和活动仍会因环境陌生而受影响。"]},{"index":10,"en":"If you’re not convinced of the inherent value in taking a year off to explore interests, then consider its financial impact on future academic choices.","correct":"如果你不相信休学一年去探索兴趣有其内在价值，那就想想它对未来学业选择的经济影响。","distractors":["如果你相信休学一年探索兴趣有价值，就无需考虑其对未来学业的经济影响。","如果你不相信休学一年有价值，那就该忽略它对未来学业选择的经济影响。","休学一年探索兴趣的价值毋庸置疑，它对未来学业的经济影响也无需考虑。"]},{"index":11,"en":"According to the National Center for Education Statistics, nearly 80 percent of college students end up changing their majors at least once.","correct":"根据美国国家教育统计中心的数据，近80%的大学生在毕业前至少换过一次专业。","distractors":["根据统计，近80%的大学生从未换过专业。","根据该中心数据，近18%的大学生至少换过一次专业。","统计显示，近80%的大学生在入学前就已确定专业且不再更换。"]},{"index":12,"en":"This isn't surprising, considering the basic mandatory high school curriculum leaves students with a poor understanding of the vast academic possibilities that await them in college.","correct":"这并不令人意外，因为高中基础必修课程让学生对大学里等待他们的广阔学术可能性了解甚少。","distractors":["这令人意外，因为高中课程已让学生充分了解大学的学术可能性。","这并不意外，因为高中必修课让学生对大学专业选择一无所知，甚至产生误解。","这不足为奇，因为大学课程让学生对高中所学内容缺乏了解。"]},{"index":13,"en":"Many students find themselves listing one major on their college applications, but switching to another after taking college classes.","correct":"许多学生在大学申请中填了一个专业，但在上了大学课程后又转到了另一个专业。","distractors":["许多学生在申请时填了一个专业，之后便一直读到毕业。","许多学生在申请时填了两个专业，入学后却都放弃了。","少数学生在申请时没填专业，入学后随便选了一个。"]},{"index":14,"en":"It’s not necessarily a bad thing, but depending on the school, it can be costly to make up credits after switching too late in the game.","correct":"这未必是坏事，但取决于学校，如果太晚转专业，补学分可能会代价高昂。","distractors":["这一定是坏事，而且无论哪所学校，晚转专业补学分都很便宜。","这未必是坏事，但转专业越早，补学分的代价就越大。","这是件好事，因为晚转专业可以免费补修学分。"]},{"index":15,"en":"At Boston College, for example, you would have to complete an extra year were you to switch to the nursing school from another department.","correct":"例如，在波士顿学院，如果你从其他院系转到护理学院，就必须多读一年。","distractors":["例如，在波士顿学院，从护理学院转到其他院系必须多读一年。","例如，在波士顿学院，跨院系转专业可以免修一年课程。","例如，在波士顿学院，转到护理学院只需多修一个学期。"]},{"index":16,"en":"Taking a gap year to figure things out initially can help prevent stress and save money later on.","correct":"先休学一年把问题想清楚，有助于在日后避免压力、节省开支。","distractors":["休学一年会推迟规划，从而在日后增加压力、花费更多。","先休学一年想清楚问题，会让日后的压力更大，但能省下不少钱。","先休学一年把问题想清楚，日后既会更有压力，也更费钱。"]}]},{"id":"ky2-2017-t4","year":2017,"textNum":4,"sentences":[{"index":1,"en":"Though often viewed as a problem for western states, the growing frequency of wildfires is a national concern because of its impact on federal tax dollars, says Professor Max Moritz, a specialist in fire ecology and management.","correct":"火灾生态与管理专家马克斯·莫里茨教授说，虽然野火日益频繁常被视为西部各州的问题，但由于它影响联邦税款的使用，已成为全国性的关切。","distractors":["莫里茨教授说，野火常被视为西部问题，但由于它只影响私人财产，因此并非全国性关切。","莫里茨教授认为，野火频率下降是西部各州的问题，对联邦税款没有影响。","火灾管理专家莫里茨说，野火频发主要影响东部各州，因此联邦政府无需关心。"]},{"index":2,"en":"In 2015, the US Forest Service for the first time spent more than half of its $5.5 billion annual budget fighting fires – nearly double the percentage it spent on such efforts 20 years ago.","correct":"2015年，美国林务局首次将55亿美元年度预算的一半以上用于扑救火灾——这一比例几乎是20年前用于此类工作的两倍。","distractors":["2015年，美国林务局首次将不到一半的年度预算用于灭火，这一比例仅为20年前的一半。","2015年，林务局把55亿美元中的一小部分用于防火，比例比20年前翻了一番。","2015年，林务局首次把一半以上预算用于植树造林，比例是20年前的两倍。"]},{"index":3,"en":"In effect, fewer federal funds today are going towards the agency’s other work – such as forest conservation, watershed and cultural resources management, and infrastructure upkeep – that affect the lives of all Americans.","correct":"实际上，如今用于该机构其他工作的联邦资金减少了——比如森林保护、流域与文化资源管理以及基础设施维护——而这些工作影响着所有美国人的生活。","distractors":["实际上，如今用于森林保护、流域管理等工作的联邦资金增加了，这些工作只影响少数美国人。","结果，该机构其他工作的联邦资金减少了，但这类工作与普通美国人的生活无关。","实际上，如今更多联邦资金流向该机构的其他工作，而用于灭火的资金减少了。"]},{"index":4,"en":"Another nationwide concern is whether public funds from other agencies are going into construction in fire-prone districts.","correct":"另一个全国性关切是，来自其他机构的公共资金是否被投入到火灾高风险地区的建设之中。","distractors":["另一个全国性关切是，来自其他机构的公共资金是否被投入到火灾低风险地区的建设中。","一个地方性担忧是，其他机构的资金是否被用于火灾高风险地区的森林保护。","人们还关心，联邦资金是否已停止向火灾高风险地区投入。"]},{"index":5,"en":"As Moritz puts it, how often are federal dollars building homes that are likely to be lost to a wildfire?","correct":"正如莫里茨所说，联邦资金有多少次是在建造很可能被野火吞没的房屋？","distractors":["正如莫里茨所说，联邦资金建造的房屋很少会被野火摧毁。","莫里茨质疑，联邦资金为何总是修建不可能被野火烧毁的房屋。","莫里茨认为，联邦资金应更多用于在火灾高风险区建房子。"]},{"index":6,"en":"“It’s already a huge problem from a public expenditure perspective for the whole country,” he says.","correct":"他说：“从全国公共开支的角度看，这已经是个大问题。”","distractors":["他说：“从全国公共开支的角度看，这根本不算问题。”","他说：“对西部各州来说，公共开支问题尚不严重。”","他说：“从私人投资角度看，这已经是个巨大的机会。”"]},{"index":7,"en":"“We need to take a magnifying glass to that.","correct":"“我们需要用放大镜仔细审视这个问题。","distractors":["“我们需要对这个问题视而不见。","“我们需要用显微镜淡化这一问题。","“我们需要先放下这个问题，再作打算。"]},{"index":8,"en":"Like, ‘Wait a minute, is this OK?’ Do we want instead to redirect those funds to concentrate on lower-hazard parts of the landscape?” Such a view would require a corresponding shift in the way US society today views fire, researchers say.","correct":"比如，‘等等，这样真的没问题吗？’我们是否反而应该把这些资金转向景观中风险较低的区域？”研究人员说，这种观点将要求当今美国社会相应地转变看待火灾的方式。","distractors":["比如，‘等等，这样真的不行吗？’我们是否应该把资金集中在高风险区域？”研究人员认为，这种观点无需改变社会看待火灾的方式。","比如，‘等等，这没问题吧？’我们是否应该削减对这些资金的监管？”研究者说，社会已完全接受这一观点。","比如，‘等等，这样行吗？’难道我们要把资金转移到风险最高的地区吗？”研究人员称，社会看待火灾的方式无需改变。"]},{"index":9,"en":"For one thing, conversations about wildfires need to be more inclusive.","correct":"首先，关于野火的讨论需要更具包容性。","distractors":["首先，关于野火的讨论应当更加排他。","首先，关于野火的讨论已经足够包容，无需改变。","其次，野火讨论应只由专家参与。"]},{"index":10,"en":"Over the past decade, the focus has been on climate change – how the warming of the Earth from greenhouse gases is leading to conditions that worsen fires.","correct":"过去十年间，关注点一直放在气候变化上——温室气体导致的地球变暖如何形成使火灾恶化的条件。","distractors":["过去十年间，人们只关注气候变化如何减少火灾发生。","过去十年间，关注点一直放在人口增长上——它如何改善火灾条件。","过去十年，焦点是气候变化，但人们认为变暖与火灾无关。"]},{"index":11,"en":"While climate is a key element, Moritz says, it shouldn't come at the expense of the rest of the equation.","correct":"莫里茨说，虽然气候是关键因素，但不该以牺牲问题的其他方面为代价。","distractors":["莫里茨说，气候并非关键因素，而应成为唯一考虑的内容。","莫里茨说，气候是关键因素，因此其他因素都可以忽略。","莫里茨认为，气候因素可以忽略，应优先考虑其他方面。"]},{"index":12,"en":"“The human systems and the landscapes we live on are linked, and the interactions go both ways,” he says.","correct":"他说：“人类系统与我们赖以生存的景观相互关联，而且这种互动是双向的。”","distractors":["他说：“人类系统与景观毫无关联，互动只是单向的。”","他说：“人类系统与景观相互关联，但影响只从景观指向人类。”","他说：“人类系统与景观相互独立，互动时好时坏。”"]},{"index":13,"en":"Failing to recognize that, he notes, leads to “an overly simplified view of what the solutions might be.","correct":"他指出，认识不到这一点，就会导致“对可能的解决方案形成过于简化的看法”。","distractors":["他指出，认识到这一点，才会得到“对解决方案过于简化的看法”。","他指出，忽视这一点恰恰能让人更全面地理解解决方案。","他提醒说，认清人类与景观的联动，会限制我们对解决办法的想象。"]},{"index":14,"en":"Our perception of the problem and of what the solution is becomes very limited.” At the same time, people continue to treat fire as an event that needs to be wholly controlled and unleashed only out of necessity, says Professor Balch at the University of Colorado.","correct":"我们对问题以及解决方案的认知会变得非常有限。”科罗拉多大学的巴尔奇教授说，与此同时，人们仍把火视为一种需要被完全控制、只在必要时才释放的事件。","distractors":["我们对问题的认知会变得非常有限。”巴尔奇教授表示，如今人们已不再试图控制火，而是任其燃烧。","我们对问题的认知将变得更全面。”科罗拉多大学的巴尔奇教授说，人们应随时释放火，无需控制。","我们对问题与解决办法的认知会非常有限。”巴尔奇教授说，人们认为火无需被控制，也不该在必要时使用。"]},{"index":15,"en":"But acknowledging fire’s inevitable presence in human life is an attitude crucial to developing the laws, policies, and practices that make it as safe as possible, she says.","correct":"她说，承认火在人类生活中不可避免，这种态度对于制定尽可能安全的法律、政策和做法至关重要。","distractors":["她说，否认火在人类生活中的存在，才是制定安全法律法规的关键。","她说，承认火的不可避免，与会制定法律政策无关，重要的是让火彻底消失。","她说，承认火的存在会妨碍制定尽可能安全的法律与政策。"]},{"index":16,"en":"“We’ve disconnected ourselves from living with fire,” Balch says.","correct":"巴尔奇说：“我们已经切断了与火共生的联系。”","distractors":["巴尔奇说：“我们已经学会了与火共存。”","巴尔奇说：“我们从未与火建立任何联系。”","巴尔奇说：“我们已经完全掌控了火。”"]},{"index":17,"en":"“It is really important to understand and try and tease out what is the human connection with fire today.”","correct":"“理解并设法梳理出当今人类与火的联系，这一点非常重要。”","distractors":["“弄清当今人类与火有无联系并不重要。”","“重要的是让人类与火彻底隔绝。”","“真正重要的是研究古代人类如何用火，而非今天。”"]}]},{"id":"ky2-2018-t1","year":2018,"textNum":1,"sentences":[{"index":1,"en":"It is curious that Stephen Koziatek feels almost as though he has to justify his efforts to give his students a better future.","correct":"奇怪的是，斯蒂芬·科齐亚泰克几乎觉得自己不得不为自己给学生更好未来的努力作出辩解。","distractors":["有趣的是，斯蒂芬·科齐亚泰克觉得自己无需为学生争取更好的未来。","令人费解的是，科齐亚泰克认为自己的努力已经足以给学生更好的未来。","奇怪的是，科齐亚泰克觉得必须为学生们争取更差的未来。"]},{"index":2,"en":"Mr. Koziatek is part of something pioneering.","correct":"科齐亚泰克先生参与了一项开创性的事业。","distractors":["科齐亚泰克先生与这项开创性事业毫无关系。","科齐亚泰克先生参与的是一项早已过时的事业。","科齐亚泰克先生是这项开创性事业的唯一反对者。"]},{"index":3,"en":"He is a teacher at a New Hampshire high school where learning is not something of books and tests and mechanical memorization, but practical.","correct":"他是新罕布什尔州一所高中的教师，在这所学校里，学习不是啃书本、应付考试和机械记忆，而是注重实践。","distractors":["他是新罕布什尔州一所高中的教师，这所学校的学习主要靠书本、考试和机械记忆。","他是新罕布什尔州一所小学的教师，这所学校强调书本与考试而非实践。","他是新罕布什尔州一所高中的学生，认为学习就是应付考试和机械记忆。"]},{"index":4,"en":"When did it become accepted wisdom that students should be able to name the 13th president of the United States but be utterly overwhelmed by a broken bike chain?","correct":"从什么时候起，学生们能说出美国第十三任总统的名字，却对一条坏掉的自行车链条束手无策，竟成了一种公认的明智？","distractors":["从什么时候起，学生们既说不出第十三任总统，也修不好自行车链条，这竟成了公认的事实？","人们普遍认为，学生应当能说出第十三任总统的名字，也应当能修好自行车链条。","从什么时候起，能说出美国第十三任总统名字的学生，就一定修不好自行车链条？"]},{"index":5,"en":"As Koziatek knows, there is learning in just about everything.","correct":"正如科齐亚泰克所知，几乎万事万物中都蕴含着学习。","distractors":["正如科齐亚泰克所知，几乎没有什么事情值得学习。","科齐亚泰克认为，只有课堂里才有真正的学习。","科齐亚泰克知道，并非所有事物都能带来学习。"]},{"index":6,"en":"Nothing is necessarily gained by forcing students to learn geometry at a graffitied desk stuck with generations of discarded chewing gum.","correct":"强迫学生在布满涂鸦、粘着几代人口香糖残渣的课桌上学习几何，未必能有什么收获。","distractors":["强迫学生在涂鸦课桌上学习几何，一定能大有收获。","学生只有坐在粘满口香糖的旧课桌上，才能真正学好几何。","让学生在干净整洁的课桌上学习几何毫无意义。"]},{"index":7,"en":"They can also learn geometry by assembling a bicycle.","correct":"他们也可以通过组装自行车来学习几何。","distractors":["他们只能通过组装自行车来学习几何。","他们通过组装自行车无法学到任何几何知识。","他们学习几何时不必动手组装自行车。"]},{"index":8,"en":"But he’s also found a kind of insidious prejudice.","correct":"但他也发现了一种暗中作祟的偏见。","distractors":["不过他还没有发现任何偏见。","但他发现这种偏见其实无伤大雅。","他同时也发现了一种值得赞美的偏见。"]},{"index":9,"en":"Working with your hands is seen as almost a mark of inferiority.","correct":"动手劳作几乎被视为一种低人一等的标志。","distractors":["动手劳作几乎被视为一种优越的象征。","用脑工作被认为是低人一等的标志。","动手劳作被视为完全中性的行为，无关高低。"]},{"index":10,"en":"Schools in the family of vocational education “have that stereotype...that it’s for kids who can’t make it academically,” he says.","correct":"他说，职业教育类学校“带有这样一种刻板印象……即那是给学业上不成器的孩子准备的”。","distractors":["他说，职业教育类学校“摆脱了那种刻板印象，即只有学业优秀的孩子才去”。","他说，普通高中“带有一种刻板印象……认为那是给学业上不成器的孩子准备的”。","他说，职业教育学校“被人认为只适合学业最优秀的孩子”。"]},{"index":11,"en":"On one hand, that viewpoint is a logical product of America’s evolution.","correct":"一方面，这种观点是美国发展演变的一个合乎逻辑的产物。","distractors":["一方面，这种观点违背了美国的发展逻辑。","另一方面，这种观点是美国发展演变合乎逻辑的产物。","一方面，这种观点与美国的发展演变毫无关系。"]},{"index":12,"en":"Manufacturing is not the economic engine that it once was.","correct":"制造业已不再是昔日的经济引擎。","distractors":["制造业仍然是昔日的经济引擎。","制造业如今是比过去更强劲的经济引擎。","制造业从来都不是经济引擎。"]},{"index":13,"en":"The job security that the US economy once offered to high school graduates has largely evaporated.","correct":"美国经济曾经为高中毕业生提供的职业保障已基本消失殆尽。","distractors":["美国经济如今为高中毕业生提供了更多的职业保障。","美国经济曾为大学毕业生提供的职业保障已基本消失。","美国经济提供给高中毕业生的职业保障只是略有减少。"]},{"index":14,"en":"More education is the new principle.","correct":"接受更多教育成了新的准则。","distractors":["减少教育投入成了新的准则。","接受更多教育已不再是人们遵循的准则。","教育程度与新的准则毫无关系。"]},{"index":15,"en":"We want more for our kids, and rightfully so.","correct":"我们想让孩子得到更多，这理所当然。","distractors":["我们想让孩子得到更少，这理所当然。","我们希望孩子得到更多，但这并不合理。","我们不该对孩子有更多期待，这是不争的事实。"]},{"index":16,"en":"But the headlong push into bachelor’s degrees for all – and the subtle devaluing of anything less – misses an important point: That’s not the only thing the American economy needs.","correct":"但一味推动所有人攻读学士学位——并暗中贬低其他学历——忽略了一个要点：这并非美国经济唯一需要的东西。","distractors":["但推动所有人读学士学位、并暗中贬低其他学历，恰恰抓住了美国经济的唯一需要。","但人们不再追捧学士学位，反而贬低高学历，这忽略了一个要点：美国经济只需要高等教育。","不过，大力推动全民本科学历并抬高其他学历的价值，说明美国经济只需要这一种人才。"]},{"index":17,"en":"Yes, a bachelor’s degree opens more doors.","correct":"诚然，学士学位能打开更多扇门。","distractors":["诚然，学士学位会关上更多扇门。","不，学士学位并不能打开任何门。","诚然，学士学位打开的门比过去更少。"]},{"index":18,"en":"But even now, 54 percent of the jobs in the country are middle-skill jobs, such as construction and high-skill manufacturing.","correct":"但即便现在，全国54%的工作岗位仍是中等技能岗位，比如建筑和高技能制造业。","distractors":["但即便现在，全国只有45%的岗位是中等技能岗位，如建筑和制造业。","然而现在，全国54%的岗位是高技能岗位，如金融与法律。","如今全国54%的岗位是低技能岗位，如建筑和搬运。"]},{"index":19,"en":"But only 44 percent of workers are adequately trained.","correct":"但只有44%的劳动者接受了充分的培训。","distractors":["但有44%的劳动者尚未接受培训。","并且有近一半的劳动者接受了充分培训。","而且所有劳动者都接受了足够的培训。"]},{"index":20,"en":"In other words, at a time when the working class has turned the country on its political head, frustrated that the opportunity that once defined America is vanishing, one obvious solution is staring us in the face.","correct":"换句话说，在工人阶级因曾经定义美国的机会正在消失而感到沮丧、并把国家的政治格局彻底搅动的当下，一个显而易见的解决方案就摆在我们面前。","distractors":["换句话说，当工人阶级感到机会越来越多、国家政治更加稳定时，一个复杂的解决方案正离我们远去。","换言之，工人阶级因机会消失而把国家政治颠倒过来，而答案恰恰离我们很远。","换句话说，当工人阶级对政治漠不关心时，一个明显的解决方案正盯着我们。"]},{"index":21,"en":"There is a gap in working-class jobs, but the workers who need those jobs most aren't equipped to do them.","correct":"工人阶级的岗位存在缺口，但最需要这些岗位的工人却不具备胜任的能力。","distractors":["工人阶级岗位没有缺口，而最需要这些岗位的工人完全能胜任。","岗位缺口主要出现在白领阶层，而工人没有能力填补。","工人阶级岗位存在缺口，最需要岗位的工人也已具备充分技能。"]},{"index":22,"en":"Koziatek’s Manchester School of Technology High School is trying to fill that gap.","correct":"科齐亚泰克所在的曼彻斯特技术高中正试图填补这一缺口。","distractors":["科齐亚泰克的曼彻斯特技术高中拒绝填补这一缺口。","曼彻斯特大学正试图填补这一缺口。","科齐亚泰克的高中正试图扩大这一缺口。"]},{"index":23,"en":"Koziatek’s school is a wake-up call.","correct":"科齐亚泰克的学校敲响了一记警钟。","distractors":["科齐亚泰克的学校是一声庆祝的号角。","科齐亚泰克的学校敲响了一记丧钟，宣告自身失败。","科齐亚泰克的学校对此无动于衷。"]},{"index":24,"en":"When education becomes one-size-fits-all, it risks overlooking a nation’s diversity of gifts.","correct":"当教育变得一刀切时，就有可能忽视一个国家天赋的多样性。","distractors":["当教育变得多样化时，就能照顾到一个国家天赋的差异。","当教育一刀切时，反而能更好地发掘每个孩子的天赋。","教育若只面向部分人，就会忽视国家在财富上的差异。"]}]},{"id":"ky2-2018-t2","year":2018,"textNum":2,"sentences":[{"index":1,"en":"While fossil fuels – coal, oil, gas – still generate roughly 85 percent of the world’s energy supply, it’s clearer than ever that the future belongs to renewable sources such as wind and solar.","correct":"尽管化石燃料——煤、石油、天然气——仍提供全球约85%的能源供应，但如今比以往任何时候都更清楚的是，未来属于风能、太阳能等可再生能源。","distractors":["尽管化石燃料仅提供全球15%的能源，但未来显然仍属于煤炭和石油。","因为化石燃料仍提供全球85%的能源，所以未来属于可再生能源，这一点已不再清楚。","虽然可再生能源已提供全球85%的能源，但未来仍属于化石燃料。"]},{"index":2,"en":"The move to renewables is picking up momentum around the world: They now account for more than half of new power sources going on line.","correct":"向可再生能源转型的势头在全球不断增强：在新增并网的电力来源中，可再生能源如今已占一半以上。","distractors":["向可再生能源转型的势头在全球减弱：新增电力中可再生能源不足一半。","全球向化石能源回归的势头增强：它们占新增电力来源的一半以上。","可再生能源在全球已占据新增电力来源的全部。"]},{"index":3,"en":"Some growth stems from a commitment by governments and farsighted businesses to fund cleaner energy sources.","correct":"部分增长源于政府和有远见的企业对资助更清洁能源的承诺。","distractors":["部分增长源于政府对化石能源的补贴。","所有增长都源于短视企业减少了对清洁能源的投资。","增长与政府和企业的资金支持毫无关系。"]},{"index":4,"en":"But increasingly the story is about the plummeting prices of renewables, especially wind and solar.","correct":"但越来越多的原因在于可再生能源价格暴跌，尤其是风能和太阳能。","distractors":["但故事的主角正日益变成可再生能源价格的飙升，尤其是煤炭和石油。","不过，可再生能源价格暴跌主要发生在水电领域。","然而，可再生能源的价格一直保持稳定，尤其是风能和太阳能。"]},{"index":5,"en":"The cost of solar panels has dropped by 80 percent and the cost of wind turbines by close to one-third in the past eight years.","correct":"过去八年，太阳能电池板的成本下降了80%，风力涡轮机的成本下降了近三分之一。","distractors":["过去八年，太阳能电池板成本下降近三分之一，风力涡轮机成本下降80%。","过去十八年，太阳能电池板和风力涡轮机的成本分别下降80%和三分之一。","过去八年，太阳能电池板成本上涨80%，风力涡轮机成本上涨近三分之一。"]},{"index":6,"en":"In many parts of the world renewable energy is already a principal energy source.","correct":"在世界许多地方，可再生能源已经成为主要能源。","distractors":["在世界多数地方，可再生能源仍是辅助能源。","在少数地区，可再生能源尚未成为能源来源。","在世界许多地方，化石能源仍是唯一的主要能源。"]},{"index":7,"en":"In Scotland, for example, wind turbines provide enough electricity to power 95 percent of homes.","correct":"例如在苏格兰，风力涡轮机提供的电力足以满足95%家庭的用电需求。","distractors":["例如在苏格兰，风力涡轮机提供的电力仅够5%的家庭使用。","例如在英格兰，风力涡轮机供电可满足95%家庭的用电。","例如在苏格兰，风力涡轮机提供的电力足以满足95%的工厂用电，而非家庭。"]},{"index":8,"en":"While the rest of the world takes the lead, notably China and Europe, the United States is also seeing a remarkable shift.","correct":"在世界其他地区——尤其是中国和欧洲——一马当先的同时，美国也在经历一场显著转变。","distractors":["美国一马当先，中国和欧洲则停滞不前，美国看不到任何转变。","世界其他地区停滞不前，只有中国和欧洲出现显著转变。","与世界其他地区不同，美国的能源结构毫无变化。"]},{"index":9,"en":"In March, for the first time, wind and solar power accounted for more than 10 percent of the power generated in the US, reported the US Energy Information Administration.","correct":"美国能源信息局报告称，今年3月，风能和太阳能发电量首次占美国总发电量的10%以上。","distractors":["美国能源信息局报告称，今年3月，风能和太阳能发电量首次占美国总发电量的不到10%。","报告称，风能和太阳能发电量占比首次超过50%。","美国能源部称，3月份煤炭发电量首次超过10%。"]},{"index":10,"en":"President Trump has underlined fossil fuels – especially coal – as the path to economic growth.","correct":"特朗普总统强调，化石燃料——尤其是煤炭——是实现经济增长的途径。","distractors":["特朗普总统强调，可再生能源——尤其是风能——是实现经济增长的途径。","特朗普总统否定了以化石燃料拉动经济增长的路径。","特朗普总统认为，经济增长与任何能源都无关。"]},{"index":11,"en":"In a recent speech in Iowa, he dismissed wind power as an unreliable energy source.","correct":"在艾奥瓦州最近的一次演讲中，他把风能斥为不可靠的能源。","distractors":["在艾奥瓦州最近的一次演讲中，他称赞风能是最可靠的能源。","在得克萨斯州的一次演讲中，他称风能是不可靠的能源。","在最近的一次演讲中，他承认风力发电完全可靠。"]},{"index":12,"en":"But that message did not play well with many in Iowa, where wind turbines dot the fields and provide 36 percent of the state’s electricity generation – and where tech giants like Microsoft are being attracted by the availability of clean energy to power their data centers.","correct":"但这一说法在艾奥瓦州并未得到许多人的认同——当地田野上遍布风力涡轮机，风力发电占全州发电量的36%，而且微软等科技巨头正被当地清洁能源的充足供应吸引，来为数据中心供电。","distractors":["这一说法在艾奥瓦州广受欢迎，当地风力发电占比达63%，科技巨头纷纷撤离。","但这一说法在艾奥瓦州无人回应，当地风力发电占比仅3.6%。","然而，这一说法在艾奥瓦州被普遍接受，因为当地没有风力涡轮机。"]},{"index":13,"en":"The question “what happens when the wind doesn't blow or the sun doesn't shine?” has provided a quick put-down for skeptics.","correct":"“没有风、没有太阳的时候怎么办？”这个问题，为持怀疑态度的人提供了一句现成的驳词。","distractors":["“没有风、没有太阳的时候怎么办？”这个问题让怀疑者无言以对，转而支持风能。","“风一直吹、太阳一直照会怎样？”这一问题为怀疑者提供了有力论据。","怀疑者从不提出“没有风、没有太阳时怎么办”的问题。"]},{"index":14,"en":"But a boost in the storage capacity of batteries is making their ability to keep power flowing around the clock more likely.","correct":"但电池储能容量的提升，使它们全天候持续供电的可能性增大了。","distractors":["然而，电池储能容量下降，使其全天候供电更加困难。","不过，电池储能的提升使可再生能源只能在白天供电。","电池储能的提升使全天候供电的可能性进一步降低。"]},{"index":15,"en":"The advance is driven in part by vehicle manufacturers, who are placing big bets on battery-powered electric vehicles.","correct":"这一进步部分得益于汽车制造商，它们正大力押注电池驱动的电动汽车。","distractors":["这一进步完全与汽车制造商无关，他们只生产燃油车。","这一进步部分得益于石油公司，它们正大力押注燃油汽车。","这一进步由电池制造商推动，汽车制造商则抵制电动车。"]},{"index":16,"en":"Although electric cars are still a rarity on roads now, this massive investment could change the picture rapidly in coming years.","correct":"尽管电动车目前在道路上仍属罕见，但这项巨额投资可能在未来几年迅速改变局面。","distractors":["尽管电动车如今在道路上已很普遍，但这项投资将在未来几年迅速改变局面。","虽然电动车仍很罕见，但这笔巨额投资在短期内难有影响。","尽管电动车罕见，但投资规模很小，局面不会改变。"]},{"index":17,"en":"While there’s a long way to go, the trend lines for renewables are spiking.","correct":"尽管还有很长的路要走，但可再生能源的走势曲线正急剧上扬。","distractors":["尽管还有很长的路要走，但可再生能源的走势曲线正急剧下滑。","由于路途漫长，可再生能源的趋势线已经停滞。","可再生能源的走势已接近顶部，增长空间不大。"]},{"index":18,"en":"The pace of change in energy sources appears to be speeding up – perhaps just in time to have a meaningful effect in slowing climate change.","correct":"能源结构变化的步伐似乎在加快——或许恰好及时，能对减缓气候变化产生实质性影响。","distractors":["能源结构变化的步伐似乎在放缓——或许为时已晚，难以减缓气候变化。","能源变化的节奏正在加快，但这对气候变化毫无影响。","能源转型的速度已慢到无法及时阻止气候变化。"]},{"index":19,"en":"What Washington does – or doesn't do – to promote alternative energy may mean less and less at a time of a global shift in thought.","correct":"在全球思想转变之际，华盛顿为推广替代能源所做的——或者没做的——可能越来越无关紧要。","distractors":["在全球思想转变之际，华盛顿的作为对推广替代能源越来越重要。","在全球范围，华盛顿推动替代能源的政策始终起着决定性作用。","华盛顿的政策只影响本国，与全球思想转变无关。"]}]},{"id":"ky2-2018-t3","year":2018,"textNum":3,"sentences":[{"index":1,"en":"The power and ambition of the giants of the digital economy are astonishing—Amazon has just announced the purchase of the upmarket grocery chain Whole Foods for ＄ 13.5bn, but two years ago Facebook paid even more than that to acquire the WhatsApp messaging service, which doesn't have any physical product at all.","correct":"数字经济巨头的实力与野心令人震惊——亚马逊刚刚宣布以135亿美元收购高端连锁超市全食，而两年前脸书为收购即时通讯服务WhatsApp支付的金额甚至更高，尽管WhatsApp根本没有任何实体产品。","distractors":["数字经济巨头实力有限——亚马逊宣布以135亿美元收购WhatsApp，而脸书两年前以更高价格买下全食超市。","数字经济巨头的野心令人震惊——亚马逊以13.5亿美元收购全食，而脸书收购WhatsApp的价格更低。","数字经济巨头的实力毋庸置疑——亚马逊收购全食，而WhatsApp拥有大量实体产品，因而更值钱。"]},{"index":2,"en":"What WhatsApp offered Facebook was an intricate and finely detailed web of its users’ friendships and social lives.","correct":"WhatsApp给脸书带来的，是一张错综复杂、细致入微的用户友谊与社交生活之网。","distractors":["WhatsApp给脸书带来的，只是简单的用户通讯录。","WhatsApp向脸书提供的是用户购买商品的详细记录。","WhatsApp给脸书带来的，是一张尚未成形的用户社交网络。"]},{"index":3,"en":"Facebook promised the European commission then that it would not link phone numbers to Facebook identities, but it broke the promise almost as soon as the deal went through.","correct":"脸书当时向欧盟委员会承诺，不会把电话号码与脸书身份关联起来，但交易刚完成，它几乎马上违背了承诺。","distractors":["脸书向欧盟委员会承诺将电话号码与脸书身份关联，交易完成后也照做了。","脸书当时向欧盟委员会承诺不关联数据，直到多年后才违背承诺。","脸书从未向欧盟委员会作出任何承诺，因此不存在违背承诺。"]},{"index":4,"en":"Even without knowing what was in the messages, the knowledge of who sent them and to whom was enormously revealing and still could be.","correct":"即使不知道消息内容，仅凭谁发给谁这一信息，就已经极具揭示性，而且至今仍可能如此。","distractors":["若不知道消息内容，仅凭发送者与接收者的信息就毫无揭示性。","只有知道消息内容，才能理解谁发给谁的意义；如今这些信息已不再有价值。","知道谁发给谁，其揭示性远不如消息本身，而且已经过时。"]},{"index":5,"en":"What political journalist, what party whip, would not want to know the makeup of the WhatsApp groups in which Theresa May’s enemies are currently plotting?","correct":"哪个政治记者、哪个党鞭不想知道特蕾莎·梅的敌人们正在其中谋划的那些WhatsApp群组的构成呢？","distractors":["政治记者和党鞭都不想知道特蕾莎·梅的敌人所在群组的构成。","哪个政治家不想知道特蕾莎·梅的支持者在WhatsApp群里如何谋划？","党鞭们对特蕾莎·梅的敌人在社交媒体上的活动毫无兴趣。"]},{"index":6,"en":"It may be that the value of Whole Foods to Amazon is not so much the 460 shops it owns, but the records of which customers have purchased what.","correct":"对亚马逊而言，全食的价值或许主要不在于它拥有的460家门店，而在于记录下哪位顾客买了什么的数据。","distractors":["对亚马逊而言，全食的价值就是它的460家门店，而非顾客购买记录。","亚马逊看中的是全食的购物卡系统，而非门店数量。","全食对亚马逊几乎没有价值，它的460家门店也无关紧要。"]},{"index":7,"en":"Competition law appears to be the only way to address these imbalances of power.","correct":"竞争法似乎是解决这些权力失衡的唯一途径。","distractors":["竞争法似乎无法解决这些权力失衡。","行业自律被认为是解决权力失衡的唯一途径。","竞争法只是解决权力失衡的众多途径之一。"]},{"index":8,"en":"But it is clumsy.","correct":"但它笨拙而迟缓。","distractors":["但它高效而灵活。","但它优雅而精准。","但它几乎无所不能。"]},{"index":9,"en":"For one thing, it is very slow compared to the pace of change within the digital economy.","correct":"一方面，与数字经济内部的变革速度相比，它非常缓慢。","distractors":["一方面，与数字经济内部的变革速度相比，它快得惊人。","另一方面，它比数字经济的变革速度慢很多。","它比数字经济的变革速度更快，因此难以适应。"]},{"index":10,"en":"By the time a problem has been addressed and remedied it may have vanished in the marketplace, to be replaced by new abuses of power.","correct":"等到某个问题被处理和补救时，它可能已在市场中消失，取而代之的是新的权力滥用。","distractors":["问题在被处理之前就会消失，因此不会出现新的权力滥用。","等问题得到补救时，市场中的权力滥用已经彻底绝迹。","一旦问题被处理，市场就会永久保持健康，不再有权力滥用。"]},{"index":11,"en":"But there is a deeper conceptual problem, too.","correct":"但还存在一个更深层的概念问题。","distractors":["此外不存在更深层的问题。","但还有一个更表面的技术问题。","然而，概念上的问题已经彻底解决。"]},{"index":12,"en":"Competition law as presently interpreted deals with financial disadvantage to consumers and this is not obvious when the users of these services don’t pay for them.","correct":"按目前解释，竞争法处理的是消费者在经济上受到的损害，而如果这些服务的用户并不付费，这种损害就不那么明显。","distractors":["竞争法处理的是消费者在情感上受到的伤害，即使服务免费也一目了然。","竞争法处理的是企业之间的财务纠纷，与消费者无关。","按目前的解释，竞争法并不处理消费者的经济损害。"]},{"index":13,"en":"The users of their services are not their customers.","correct":"这些服务的使用者并不是它们的客户。","distractors":["这些服务的使用者正是它们的客户。","这些服务的客户就是使用它们的人。","这些服务的使用者与客户完全重合。"]},{"index":14,"en":"That would be the people who buy advertising from them – and Facebook and Google, the two virtual giants, dominate digital advertising to the disadvantage of all other media and entertainment companies.","correct":"客户应是那些向它们购买广告的人——而脸书和谷歌这两大虚拟巨头主导着数字广告，使所有其他媒体和娱乐公司处于不利地位。","distractors":["客户是那些使用免费服务的人——而脸书和谷歌使其他媒体公司受益。","客户是购买其产品的广告商——而脸书和谷歌在数字广告领域处于劣势。","那些向它们购买广告的人才是用户——而两家巨头让所有媒体公司都更有利可图。"]},{"index":15,"en":"The product they’re selling is data, and we, the users, convert our lives to data for the benefit of the digital giants.","correct":"它们出售的产品是数据，而我们这些用户把自己的生活转化为数据，为数字巨头谋利。","distractors":["它们出售的产品是广告，而我们用户通过付费让数字巨头获益。","它们出售的产品是数据，但数据只用于改善我们自己的生活。","它们并不出售数据，而是免费为用户提供服务。"]},{"index":16,"en":"Just as some ants farm the bugs called aphids for the honeydew they produce when they feed, so Google farms us for the data that our digital lives yield.","correct":"正如有些蚂蚁饲养蚜虫以获取它们进食时分泌的蜜露，谷歌也在“饲养”我们，以获取我们数字生活所产生的数据。","distractors":["正如蚂蚁被蚜虫饲养，谷歌也被我们这些用户的数据所支配。","就像蚂蚁为蚜虫提供蜜露，谷歌为用户提供数据。","与蚂蚁饲养蚜虫不同，谷歌从不收集用户数据。"]},{"index":17,"en":"Ants keep predatory insects away from where their aphids feed; Gmail keeps the spammers out of our inboxes.","correct":"蚂蚁会把捕食性昆虫挡在蚜虫觅食地之外；Gmail则把垃圾邮件发送者挡在我们的收件箱之外。","distractors":["蚂蚁会把蚜虫赶到捕食性昆虫面前；Gmail则让垃圾邮件涌入收件箱。","蚂蚁赶走蚜虫以保护捕食性昆虫；Gmail把我们的邮件交给垃圾邮件发送者。","蚂蚁从不保护蚜虫，Gmail也不会过滤垃圾邮件。"]},{"index":18,"en":"It doesn't feel like a human or democratic relationship, even if both sides benefit.","correct":"即便双方都能获益，这种关系也让人感觉不到人性或民主。","distractors":["因为双方都能获益，所以这是一种人性化且民主的关系。","即便只有一方获益，这种关系也充满人性与民主。","这种关系没有人性可言，而且双方都未获益。"]}]},{"id":"ky2-2018-t4","year":2018,"textNum":4,"sentences":[{"index":1,"en":"To combat the trap of putting a premium on being busy, Cal Newport, author of Deep Work: Rules for Focused Success in a Distracted World, recommends building a habit of “deep work” – the ability to focus without distraction.","correct":"为了对抗看重忙碌这一陷阱，《深度工作：在分心的世界中专注成功的法则》一书作者卡尔·纽波特建议养成“深度工作”的习惯——即不受干扰地专注的能力。","distractors":["为了鼓励人们看重忙碌，《深度工作》的作者纽波特建议养成随时分心的习惯。","《深度工作》作者卡尔·纽波特建议，通过延长工作时间来对抗忙碌陷阱。","纽波特认为，忙碌本身就是对抗分心的最佳方式。"]},{"index":2,"en":"There are a number of approaches to mastering the art of deep work – be it lengthy retreats dedicated to a specific task; developing a daily ritual; or taking a “journalistic” approach to seizing moments of deep work when you can throughout the day.","correct":"掌握深度工作这门艺术有多种方法——无论是为某项具体任务进行长时间闭关；培养日常仪式；还是采取“记者式”做法，抓住一天中任何可以做深度工作的时刻。","distractors":["掌握深度工作只有一种方法：为某项任务进行长时间闭关。","练习深度工作的方法包括缩短专注时段、随时打断自己，或放弃日常仪式。","要掌握深度工作，必须从事记者职业，否则无计可施。"]},{"index":3,"en":"Whichever approach, the key is to determine your length of focus time and stick to it.","correct":"无论采用哪种方法，关键在于确定自己的专注时长并坚持执行。","distractors":["无论采用哪种方法，关键在于不断改变自己的专注时长。","不同的方法不需要确定专注时长，也不必坚持。","唯一重要的是尽量延长专注时间，越长越好。"]},{"index":4,"en":"Newport also recommends “deep scheduling” to combat constant interruptions and get more done in less time.","correct":"纽波特还建议采用“深度排程”来对抗持续不断的干扰，并在更短时间内完成更多工作。","distractors":["纽波特还建议采用“深度排程”来增加干扰，从而延长工作时间。","纽波特建议减少排程，以应对持续干扰。","纽波特认为，持续干扰无法通过排程解决。"]},{"index":5,"en":"“At any given point, I should have deep work scheduled for roughly the next month.","correct":"“无论何时，我都应该大致安排好未来一个月的深度工作。","distractors":["“无论何时，我都不会安排未来一个月的深度工作。","“在某些时候，我只安排下一天的深度工作。","“我应把未来一个月的深度工作全部取消。"]},{"index":6,"en":"Once on the calendar, I protect this time like I would a doctor’s appointment or important meeting”, he writes.","correct":"一旦列入日程，我就会像保护医生预约或重要会议那样保护这段时间”，他写道。","distractors":["一旦列入日程，我就会随意取消这段时间，就像取消普通聚会一样”，他写道。","他写道，日程上的时间可以随时挪作他用，不必像对待会议那样重视。","他写道，只有医生预约和重要会议才需要保护，深度工作除外。"]},{"index":7,"en":"Another approach to getting more done in less time is to rethink how you prioritise your day – in particular how we craft our to-do lists.","correct":"另一种在更短时间内完成更多工作的方法，是重新思考如何安排一天的轻重缓急——尤其是如何制定待办清单。","distractors":["另一种方法是完全抛弃优先级，尤其是放弃制定待办清单。","要在更短时间内完成更多工作，就应把待办清单越列越长。","提高效率的关键是把每天的任务平均分配，无需考虑优先级。"]},{"index":8,"en":"Tim Harford, author of Messy: The Power of Disorder to Transform Our Lives, points to a study in the early 1980s that divided undergraduates into two groups: some were advised to set out monthly goals and study activities; others were told to plan activities and goals in much more detail, day by day.","correct":"《混乱：无序改变我们生活的力量》一书作者蒂姆·哈福德提到20世纪80年代初的一项研究：研究把本科生分成两组，一组被建议制定月度目标和学习活动，另一组则被要求把活动和目标规划得详细得多，具体到每一天。","distractors":["《混乱》作者哈福德提到2010年代的一项研究：两组学生分别被要求制定年度计划和每小时计划。","哈福德指出，研究把本科生分成两组，两组都被要求制定同样详细的每日计划。","哈福德的研究把研究生分为两组：一组制定月计划，另一组完全不制定计划。"]},{"index":9,"en":"While the researchers assumed that the well-structured daily plans would be most effective when it came to the execution of tasks, they were wrong: the detailed daily plans demotivated students.","correct":"研究人员原本以为，结构良好的每日计划在执行任务时最有效，但他们错了：详细的每日计划反而打击了学生的积极性。","distractors":["研究人员原本以为每日计划无效，结果却发现它最能激励学生。","研究人员证实，结构良好的每日计划在执行任务时确实最有效。","研究人员发现，粗略的月度计划反而最能打击学生积极性。"]},{"index":10,"en":"Harford argues that inevitable distractions often render the daily to-do list ineffective, while leaving room for improvisation in such a list can reap the best results.","correct":"哈福德认为，不可避免的干扰往往使每日待办清单失效，而在清单中留出即兴发挥的空间则能取得最佳效果。","distractors":["哈福德认为，干扰不会影响每日清单的效果，而清单越死板效果越好。","哈福德指出，每日待办清单从不失效，因此无需留出灵活空间。","哈福德主张，应取消每日清单，完全依靠即兴安排。"]},{"index":11,"en":"In order to make the most of our focus and energy, we also need to embrace downtime, or as Newport suggests, “be lazy”.","correct":"为了充分利用专注力和精力，我们还需要接纳休息时间，或者像纽波特建议的那样，“偷个懒”。","distractors":["为了充分利用专注力和精力，我们必须拒绝任何休息，时刻保持忙碌。","纽波特建议，要最大限度地利用精力，就应彻底放弃休息。","为了节省精力，我们应当把休息时间全部用于工作。"]},{"index":12,"en":"“Idleness is not just a vacation, an indulgence or a vice; it is as indispensable to the brain as vitamin D is to the body…[idleness] is, paradoxically, necessary to getting any work done,” he argues.","correct":"他主张：“闲散不只是休假、放纵或恶习；它对大脑而言不可或缺，正如维生素D对身体一样……矛盾的是，闲散恰恰是完成任何工作所必需的。”","distractors":["他主张：“闲散只是一种休假、放纵或恶习；它对大脑而言可有可无，正如维生素D对身体并非必需。”","他认为：“闲散对完成工作毫无必要，因此应尽量避免。”","他辩称：“闲散是恶习，却又是完成工作的唯一途径，这并不矛盾。”"]},{"index":13,"en":"Srini Pillay, an assistant professor of psychiatry at Harvard Medical School, believes this counterintuitive link between downtime and productivity may be due to the way our brains operate.","correct":"哈佛医学院精神病学助理教授斯里尼·皮莱认为，休息时间与工作效率之间这种违反直觉的联系，可能源于我们大脑的运作方式。","distractors":["皮莱教授认为，休息与效率之间这种显而易见的联系与大脑运作无关。","哈佛医学院教授皮莱认为，休息越多效率越低，这与大脑运作方式有关。","皮莱认为，休息与效率毫无关系，只是心理错觉。"]},{"index":14,"en":"When our brains switch between being focused and unfocused on a task, they tend to be more efficient.","correct":"当大脑在专注于某项任务和走神之间切换时，往往会更高效。","distractors":["当大脑始终专注于一项任务、从不走神时，往往更高效。","当大脑在专注与走神之间切换时，效率往往会降低。","大脑一旦走神，就再也无法恢复效率。"]},{"index":15,"en":"“What people don’t realise is that in order to complete these tasks they need to use both the focus and unfocus circuits in their brain,” says Pillay.","correct":"皮莱说：“人们没有意识到的是，为了完成这些任务，他们需要同时动用大脑中的专注回路和走神回路。”","distractors":["皮莱说：“人们已经意识到，完成任务只需动用大脑的专注回路。”","皮莱说：“人们没有意识到，要完成任务，就必须关闭大脑的走神回路。”","皮莱说：“人们没意识到，专注回路和走神回路不能同时使用，也无需一起使用。”"]}]}]}
+{
+ "range": "2016-2018",
+ "passages": [
+  {
+   "id": "ky2-2016-t1",
+   "year": 2016,
+   "textNum": 1,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "It’s true that high-school coding classes aren't essential for learning computer science in college.",
+     "correct": "诚然，高中编程课并非在大学学习计算机科学的必要条件。",
+     "distractors": [
+      "毫无疑问，高中编程课是大学计算机科学学习中不可或缺的一环。",
+      "高中编程课确实无助于大学阶段的计算机科学学习。",
+      "大学开始学计算机科学之后，高中编程课就不再重要了。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Students without experience can catch up after a few introductory courses, said Tom Cortina, the assistant dean at Carnegie Mellon’s School of Computer Science.",
+     "correct": "卡内基梅隆大学计算机科学学院副院长汤姆·科尔蒂纳表示，没有基础的学生在上了几门入门课程后就能追赶上来。",
+     "distractors": [
+      "汤姆·科尔蒂纳说，缺乏经验的学生即使上了几门入门课也难以跟上进度。",
+      "卡内基梅隆大学计算机科学学院院长汤姆·科尔蒂纳指出，没有经验的学生入学前就要补修几门课程。",
+      "科尔蒂纳表示，有经验的学生在几门入门课后会领先更多。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "However, Cortina said, early exposure is beneficial.",
+     "correct": "不过，科尔蒂纳表示，早期接触是有益的。",
+     "distractors": [
+      "然而科尔蒂纳认为，过早接触收效甚微。",
+      "科尔蒂纳补充说，早期接触只对少数孩子有益。",
+      "不过，科尔蒂纳表示，早期接触并无必要。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "When younger kids learn computer science, they learn that it’s not just a confusing, endless string of letters and numbers – but a tool to build apps, or create artwork, or test hypotheses.",
+     "correct": "年幼的孩子学习计算机科学时会认识到，它不只是令人困惑、没完没了的字母和数字串，而是可以用来开发应用、创作艺术作品或验证假设的工具。",
+     "distractors": [
+      "当孩子学习计算机科学时，他们会发现它不过是令人困惑的无尽字母数字，而非实用的工具。",
+      "年龄较小的孩子学计算机科学，只是为了记住一串字母和数字，用于开发应用或创作艺术。",
+      "孩子学习计算机科学后会明白，它只是开发应用和创作艺术的工具，与逻辑思维无关。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "It’s not as hard for them to transform their thought processes as it is for older students.",
+     "correct": "对他们来说，转变思维方式并不像对年龄较大的学生那样困难。",
+     "distractors": [
+      "对他们而言，转变思维方式的难度与年长学生不相上下。",
+      "年长学生转变思维过程比年幼孩子容易得多。",
+      "他们很难像年长学生那样改变自己的思维过程。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Breaking down problems into bite-sized chunks and using code to solve them becomes normal.",
+     "correct": "把问题拆解成小块的片段、再用代码去解决，这成为一件平常的事。",
+     "distractors": [
+      "把问题拆成小块再用代码解决，对他们来说变得很困难。",
+      "将问题拼成大块并用代码解决，已成为常规做法。",
+      "只有把问题拆成小块并背下代码，学习才算正常。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Giving more children this training could increase the number of people interested in the field and help fill the jobs gap, Cortina said.",
+     "correct": "科尔蒂纳表示，让更多孩子接受这种训练，可能会增加对该领域感兴趣的人数，并有助于填补岗位缺口。",
+     "distractors": [
+      "科尔蒂纳说，让更多孩子接受训练会减少对该领域感兴趣的人数，但能填补岗位缺口。",
+      "科尔蒂纳认为，只有让更多孩子受训，才能缩小行业人才缺口，尽管这会降低人们的兴趣。",
+      "科尔蒂纳表示，给更多孩子提供培训可能会扩大岗位缺口，但能提高人们的兴趣。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Students also benefit from learning something about coding before they get to college, where introductory computer-science classes are packed to the brim, which can drive the less-experienced or -determined students away.",
+     "correct": "学生在进入大学前学一点编程同样有好处：大学里的计算机入门课往往座无虚席，这会把经验不足或决心不够的学生挡在门外。",
+     "distractors": [
+      "学生在进大学前学编程好处不大，因为入门课人数众多，反而会筛掉基础薄弱的学生。",
+      "学生进入大学后才开始学编程更有优势，毕竟入门课程资源紧张，会劝退缺乏经验的学生。",
+      "学生在入校前接触编程有益处，因为入门课程名额充足，能让缺乏经验或决心不足的学生坚持下来。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "The Flatiron School, where people pay to learn programming, started as one of the many coding bootcamps that have become popular for adults looking for a career change.",
+     "correct": "弗拉蒂伦学院是一家付费学习编程的机构，它最初只是众多编程集训营之一，这类集训营在寻求转行的成年人中很受欢迎。",
+     "distractors": [
+      "弗拉蒂伦学院免学费教人编程，是专为在职成年人开设的众多编程训练营之一。",
+      "弗拉蒂伦学院最初是一所面向转行成年人的热门编程学校，后来才变成付费的编程集训营。",
+      "弗拉蒂伦学院是众多面向大学生的免费编程训练营之一，如今已发展成付费学习编程的学校。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "The high-schoolers get the same curriculum, but “we try to gear lessons toward things they’re interested in,” said Victoria Friedman, an instructor.",
+     "correct": "高中生学习的课程内容相同，但“我们尽量让课程贴近他们感兴趣的东西，”讲师维多利亚·弗里德曼说。",
+     "distractors": [
+      "高中生的课程与别人不同，讲师弗里德曼说，我们尽量按他们感兴趣的内容来教。",
+      "高中生和大学生课程一致，但弗里德曼说，我们会让学生按既定教学计划学习。",
+      "高中生拿到同样的课表，教师维多利亚·弗里德曼表示，我们要求他们关注自己完全不感兴趣的内容。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "For instance, one of the apps the students are developing suggests movies based on your mood.",
+     "correct": "例如，学生们正在开发的一款应用会根据你的心情推荐电影。",
+     "distractors": [
+      "比如，学生们开发的应用会依据电影类型来推测你的心情。",
+      "例如，学生开发的一款应用会根据你的年龄推荐电影。",
+      "比如，学生们正在开发一款只能记录心情的应用，与电影推荐无关。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "The students in the Flatiron class probably won’t drop out of high school and build the next Facebook.",
+     "correct": "弗拉蒂伦班上的学生大概不会从高中辍学，然后去打造下一个脸书。",
+     "distractors": [
+      "弗拉蒂伦班上的学生很可能中途退学，去创建下一个脸书。",
+      "这些学生大概不会高中毕业，更不会做出下一个脸书。",
+      "弗拉蒂伦班上的学生或许不会辍学，但多数人会成为下一个脸书的创始人。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Programming languages have a quick turnover, so the “Ruby on Rails” language they learned may not even be relevant by the time they enter the job market.",
+     "correct": "编程语言更新换代很快，因此他们所学“Ruby on Rails”语言等到进入职场时可能已经派不上用场。",
+     "distractors": [
+      "编程语言更替很慢，所以他们学的“Ruby on Rails”到就业时依然很有用。",
+      "编程语言更新很快，因此他们学的“Ruby on Rails”在找工作时反而更吃香。",
+      "编程语言的流行变化不大，所以他们入职后不必再学新的语言。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "But the skills they learn – how to think logically through a problem and organize the results – apply to any coding language, said Deborah Seehorn, an education consultant for the state of North Carolina.",
+     "correct": "但北卡罗来纳州的教育顾问黛博拉·西霍恩说，他们学到的技能——如何逻辑地思考问题并整理结果——适用于任何编程语言。",
+     "distractors": [
+      "北卡罗来纳州教育顾问黛博拉·西霍恩表示，他们学到的技能只适用于自己正在使用的编程语言。",
+      "但黛博拉·西霍恩指出，如何逻辑思考、整理结果这类能力只对编程有用，不能迁移到其他语言。",
+      "北卡罗来纳州教育顾问西霍恩说，他们学的技能——如何背诵问题并组织结果——只适用于特定语言。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "Indeed, the Flatiron students might not go into IT at all.",
+     "correct": "事实上，弗拉蒂伦的学生也许根本不会进入信息技术行业。",
+     "distractors": [
+      "确实，弗拉蒂伦的学生将来一定会从事信息技术工作。",
+      "事实上，弗拉蒂伦的学生可能只会进入信息技术行业，别无选择。",
+      "不过，弗拉蒂伦的学生或许都不具备学习信息技术的能力。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "But creating a future army of coders is not the sole purpose of the classes.",
+     "correct": "但培养一支未来的程序员大军并不是这些课程的唯一目的。",
+     "distractors": [
+      "但培养未来的程序员正是这些课程的唯一目的。",
+      "然而，这些课程的根本目的就是让所有学生成为程序员。",
+      "不过，这些课程并不打算培养任何程序员。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "These kids are going to be surrounded by computers – in their pockets, in their offices, in their homes – for the rest of their lives.",
+     "correct": "这些孩子在余生中将一直被计算机包围——口袋里的、办公室里的、家里的。",
+     "distractors": [
+      "这些孩子在今后一段时间里会经常接触计算机，但主要是在学校和实验室。",
+      "这些孩子余生都不会再接触计算机，无论是在家里还是办公室。",
+      "这些孩子一辈子只在办公室里使用计算机。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "The younger they learn how computers think, how to coax the machine into producing what they want – the earlier they learn that they have the power to do that – the better.",
+     "correct": "他们越早了解计算机如何思考、如何引导机器产出自己想要的东西——越早明白自己拥有这种能力——就越好。",
+     "distractors": [
+      "他们越晚了解计算机的思维方式、越晚学会让机器为自己所用，反而越好。",
+      "他们越早学会如何让机器产生自己想要的结果，但越早明白这种力量就越危险。",
+      "他们越早了解计算机如何思考，就越难掌握让机器听从自己意愿的能力。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2016-t2",
+   "year": 2016,
+   "textNum": 2,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Biologists estimate that as many as 2 million lesser prairie chickens – a kind of bird living on stretching grasslands – once lent red to the often grey landscape of the midwestern and southwestern United States.",
+     "correct": "生物学家估计，曾有多达200万只小草原松鸡——一种生活在辽阔草原上的鸟——为中西部和西南部常显灰暗的景观添上一抹红色。",
+     "distractors": [
+      "生物学家估计，目前仍有约200万只小草原松鸡生活在中西部和西南部辽阔的草原上。",
+      "生物学家认为，多达200万只小草原松鸡曾使美国东部地区灰暗的景色变得鲜艳。",
+      "生物学家估计，这种生活在草原上的鸟曾多达200万只，使中西部和西南部灰色的景观变得更加单调。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "But just some 22,000 birds remain today, occupying about 16% of the species’ historic range.",
+     "correct": "但如今仅存约2.2万只，分布范围约占该物种历史栖息地的16%。",
+     "distractors": [
+      "但如今约有22万只鸟，占该物种历史栖息地的60%。",
+      "然而今天仅存约2.2万只，却占据该物种历史栖息地的近60%。",
+      "如今这种鸟已几乎消失，仅留下16%的历史栖息地。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "The crash was a major reason the U.S. Fish and Wildlife Service (USFWS) decided to formally list the bird as threatened.",
+     "correct": "数量骤降是美国鱼类及野生动物管理局（USFWS）决定正式将这种鸟列为“受威胁”物种的主要原因。",
+     "distractors": [
+      "数量骤降是美国鱼类及野生动物管理局决定将该鸟列为濒危物种的唯一原因。",
+      "数量回升是美国鱼类及野生动物管理局决定正式将这种鸟从名单中移除的主要原因。",
+      "这种鸟的灭绝是美国鱼类及野生动物管理局决定正式将其列为受威胁物种的主要原因。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "“The lesser prairie chicken is in a desperate situation,” said USFWS Director Daniel Ashe.",
+     "correct": "美国鱼类及野生动物管理局局长丹尼尔·阿什说：“小草原松鸡正处于绝境。”",
+     "distractors": [
+      "美国鱼类及野生动物管理局局长丹尼尔·阿什说：“小草原松鸡的处境令人放心。”",
+      "USFWS发言人丹尼尔·阿什表示：“小草原松鸡的数量正在迅速回升。”",
+      "局长阿什说：“小草原松鸡虽身处困境，但前景乐观。”"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "Some environmentalists, however, were disappointed.",
+     "correct": "然而，一些环保人士对此感到失望。",
+     "distractors": [
+      "不过，大多数环保人士对此感到满意。",
+      "然而，环保人士对此非常愤怒，并拒绝表态。",
+      "不过，少数环保人士感到失望，但多数人表示支持。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "They had pushed the agency to designate the bird as “endangered,” a status that gives federal officials greater regulatory power to crack down on threats.",
+     "correct": "他们曾敦促该机构将这种鸟列为“濒危”物种，这一身份赋予联邦官员更大的监管权力来打击各种威胁。",
+     "distractors": [
+      "他们曾要求该机构将这种鸟列为“受威胁”物种，这一身份会削弱联邦官员的监管权力。",
+      "他们曾敦促州政府将该鸟列为“濒危”物种，以便联邦官员减少对威胁的干预。",
+      "他们曾建议该机构放弃给这种鸟定级，以免联邦官员获得更大的监管权。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "But Ashe and others argued that the “threatened” tag gave the federal government flexibility to try out new, potentially less confrontational conservation approaches.",
+     "correct": "但阿什等人认为，“受威胁”这一标签使联邦政府能够灵活尝试新的、可能较少对抗性的保护方式。",
+     "distractors": [
+      "但阿什等人反驳说，“受威胁”标签让联邦政府更难尝试新的保护方式。",
+      "然而阿什认为，“濒危”标签赋予联邦政府灵活性，使其可以采取更具对抗性的保护措施。",
+      "但阿什等人主张，“受威胁”标签使地方政府有权尝试新的、更加强硬的保护手段。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "In particular, they called for forging closer collaborations with western state governments, which are often uneasy with federal action, and with the private landowners who control an estimated 95% of the prairie chicken’s habitat.",
+     "correct": "他们尤其呼吁与西部州政府以及私人土地所有者建立更紧密的合作；前者往往对联邦行动心存不安，后者控制着约95%的草原松鸡栖息地。",
+     "distractors": [
+      "他们特别呼吁与东部州政府合作，因为这些州政府通常支持联邦行动，而私人土地所有者仅拥有约5%的栖息地。",
+      "他们尤其要求与西部州政府和私人土地所有者加强合作，尽管后者只控制约59%的栖息地。",
+      "他们反对与对联邦行动不满的西部州政府合作，主张由联邦政府直接管理私人土地。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Under the plan, for example, the agency said it would not prosecute landowners or businesses that unintentionally kill, harm, or disturb the bird, as long as they had signed a range-wide management plan to restore prairie chicken habitat.",
+     "correct": "例如，该机构表示，根据这项计划，只要土地所有者或企业签署覆盖整个分布区的管理计划、承诺恢复草原松鸡栖息地，就不会因非故意杀死、伤害或干扰这种鸟而被起诉。",
+     "distractors": [
+      "例如，该机构表示，根据该计划，土地所有者或企业即使故意杀死、伤害这种鸟，只要签署管理计划就不会被起诉。",
+      "根据该计划，该机构不会起诉任何伤害这种鸟的土地所有者，即使他们没有签署恢复栖息地的管理计划。",
+      "根据该计划，该机构将起诉那些无意中伤害这种鸟但已签署管理计划的土地所有者。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Negotiated by USFWS and the states, the plan requires individuals and businesses that damage habitat as part of their operations to pay into a fund to replace every acre destroyed with 2 new acres of suitable habitat.",
+     "correct": "该计划由美国鱼类及野生动物管理局与各州协商制定，要求因经营而破坏栖息地的个人和企业向基金缴款，以每破坏一英亩就补上两英亩适宜栖息地的方式作出补偿。",
+     "distractors": [
+      "该计划由联邦机构单方面制定，要求破坏栖息地的个人和企业每毁掉两英亩就补种一英亩。",
+      "该计划由USFWS与各州协商，要求个人和企业向基金缴款，以每破坏一英亩补偿一英亩的方式恢复栖息地。",
+      "该计划要求个人和企业自行恢复被破坏的栖息地，无需向基金缴款。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "The fund will also be used to compensate landowners who set aside habitat.",
+     "correct": "该基金还将用于补偿那些留出栖息地的土地所有者。",
+     "distractors": [
+      "该基金主要用于补偿那些开发栖息地的土地所有者。",
+      "该基金不会用于补偿保留栖息地的土地所有者。",
+      "该基金将用于向土地所有者购买被破坏的栖息地。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "USFWS also set an interim goal of restoring prairie chicken populations to an annual average of 67,000 birds over the next 10 years.",
+     "correct": "USFWS还设定了一个阶段性目标：在未来十年内使草原松鸡的年均数量恢复到6.7万只。",
+     "distractors": [
+      "USFWS设定的最终目标是未来十年内使草原松鸡年均数量恢复到67万只。",
+      "USFWS设定目标，在未来十年内把草原松鸡数量减少到年均6.7万只。",
+      "USFWS计划在未来六年内使草原松鸡年均数量恢复到6.7万只。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "And it gives the Western Association of Fish and Wildlife Agencies (WAFWA), a coalition of state agencies, the job of monitoring progress.",
+     "correct": "该计划还将监督进展的工作交给西部鱼类与野生动物机构协会（WAFWA）——一个由各州机构组成的联盟。",
+     "distractors": [
+      "该计划把监督进展的职责交给了由联邦机构组成的西部鱼类与野生动物机构协会。",
+      "该计划拒绝让西部鱼类与野生动物机构协会参与任何监督工作。",
+      "该计划将监测进展的任务交给一个私营环保组织联盟。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Overall, the idea is to let “states remain in the driver’s seat for managing the species,” Ashe said.",
+     "correct": "阿什说，总体而言，这一构想就是要让“各州继续在物种管理上处于主导地位”。",
+     "distractors": [
+      "阿什说，总体思路是让联邦政府重新掌握物种管理的主动权。",
+      "阿什表示，总的来说，该构想意在让各州退出该物种的管理工作。",
+      "阿什说，总体而言，这一想法是让各州在管理该物种时只扮演辅助角色。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "Not everyone buys the win-win rhetoric.",
+     "correct": "并非所有人都买这套“双赢”说辞的账。",
+     "distractors": [
+      "所有人都认同这套“双赢”的说辞。",
+      "没有人相信所谓“双赢”的说法。",
+      "多数人对这套“双输”的言论持怀疑态度。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Some Congress members are trying to block the plan, and at least a dozen industry groups, four states, and three environmental groups are challenging it in federal court.",
+     "correct": "一些国会议员正试图阻挠该计划，至少十二个行业团体、四个州和三个环保组织也在联邦法院对其提出质疑。",
+     "distractors": [
+      "一些国会议员支持该计划，而至少十二个行业团体和四个州在联邦法院为其辩护。",
+      "国会全体议员都试图阻挠该计划，众多行业团体和州政府则在州法院提出质疑。",
+      "一些国会议员正试图推动该计划，但三个环保组织在联邦法院表示支持。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "Not surprisingly, industry groups and states generally argue it goes too far; environmentalists say it doesn't go far enough.",
+     "correct": "不出所料，行业团体和各州普遍认为该计划走得太远，而环保人士则认为它做得还不够。",
+     "distractors": [
+      "出人意料的是，行业团体和各州认为该计划还不够，环保人士却认为它走得太远。",
+      "不出所料，行业团体和各州认为该计划恰到好处，环保人士也表示满意。",
+      "行业团体和各州普遍认为该计划太激进，环保人士也认同这一看法。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "“The federal government is giving responsibility for managing the bird to the same industries that are pushing it to extinction,” says biologist Jay Lininger.",
+     "correct": "生物学家杰伊·利宁格说：“联邦政府把管理这种鸟的责任交给了那些正把它推向灭绝的行业。”",
+     "distractors": [
+      "生物学家杰伊·利宁格说：“联邦政府正从那些导致鸟类灭绝的行业手中收回管理权。”",
+      "利宁格表示：“联邦政府将管理这种鸟的责任交给了环保组织，而这些组织正把它推向灭绝。”",
+      "生物学家杰伊·利宁格认为：“正是联邦政府把这种鸟推向了灭绝，却又让相关行业来管理它。”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2016-t3",
+   "year": 2016,
+   "textNum": 3,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "That everyone’s too busy these days is a cliché.",
+     "correct": "如今人人都太忙，这种说法已是老生常谈。",
+     "distractors": [
+      "如今人人都很清闲，这倒是个新鲜说法。",
+      "说现在大家都很忙，这完全是事实，而非套话。",
+      "大家都觉得这些天过于忙碌，这是少数人的看法。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "But one specific complaint is made especially mournfully: There’s never any time to read.",
+     "correct": "但有一种具体的抱怨格外哀怨：永远没有时间读书。",
+     "distractors": [
+      "但有一项特别的抱怨带着几分欣慰：终于有时间读书了。",
+      "不过最常见的抱怨是：现在读书的时间实在太多了。",
+      "但有一种具体的抱怨尤其无奈：总也找不到想读的书。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "What makes the problem thornier is that the usual time-management techniques don’t seem sufficient.",
+     "correct": "让问题更加棘手的是，通常的时间管理技巧似乎并不足以解决问题。",
+     "distractors": [
+      "让问题变得简单的是，常规的时间管理技巧似乎已经足够。",
+      "问题之所以棘手，是因为普通的时间管理方法完全无效。",
+      "更麻烦的是，常用的时间管理技巧似乎只对少数人有效。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "The web’s full of articles offering tips on making time to read: “Give up TV” or “Carry a book with you at all times.”",
+     "correct": "网上到处都是教你挤出时间读书的文章：“放弃看电视”或“随身带本书”。",
+     "distractors": [
+      "网上少有文章介绍挤出时间读书的技巧，比如“放弃看电视”或“随身带本书”。",
+      "网上文章建议人们放弃看电视、随身带本书，这些建议来自我自己的经验。",
+      "网上充斥着教人如何打发时间的文章，比如“放弃看电视”或“随身带本书”。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "But in my experience, using such methods to free up the odd 30 minutes doesn't work.",
+     "correct": "但以我的经验，用这类方法挤出零碎的30分钟并不奏效。",
+     "distractors": [
+      "但据我观察，这些方法确实能挤出零散的30分钟。",
+      "但我的经验是，只有放弃这类方法才能腾出30分钟。",
+      "不过，用这类方法挤出整天的时间倒是很有效。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Sit down to read and the flywheel of work-related thoughts keeps spinning – or else you’re so exhausted that a challenging book’s the last thing you need.",
+     "correct": "坐下来读书时，与工作有关的念头像飞轮一样转个不停——要么就是你已经累得不行，一本有难度的书绝对不是你此刻想要的。",
+     "distractors": [
+      "坐下读书时，工作念头会彻底消失；或者你精力充沛，正需要一本有挑战的书。",
+      "坐下来阅读时，工作思绪仍在飞转；不然就是太累，只想读一本有挑战的书。",
+      "读书时，工作上的念头会慢慢平息，你也不觉得累，只要书够有挑战性。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "The modern mind, Tim Parks, a novelist and critic, writes, “is overwhelmingly inclined toward communication...",
+     "correct": "小说家兼评论家蒂姆·帕克斯写道，现代人的心智“压倒性地倾向于交流……”",
+     "distractors": [
+      "小说家蒂姆·帕克斯认为，现代心智“几乎排斥一切交流……”",
+      "评论家帕克斯指出，现代人“越来越不倾向于沟通……”",
+      "蒂姆·帕克斯写道，现代人的思想“总体上倾向于独处而非交流……”"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "It is not simply that one is interrupted; it is that one is actually inclined to interruption.”",
+     "correct": "这不仅仅是被打断的问题；而是人本身就倾向于被打断。”",
+     "distractors": [
+      "问题只在于外界的打断，人本身并不想被打断。”",
+      "这既不是被打断的问题，也不是人倾向于被打断。”",
+      "人之所以被打断，完全是因为自己渴望长时间中断。”"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Deep reading requires not just time, but a special kind of time which can’t be obtained merely by becoming more efficient.",
+     "correct": "深度阅读不仅需要时间，还需要一种特殊的时间，而这种时间并非单纯提高效率就能获得。",
+     "distractors": [
+      "深度阅读只需足够时间，提高效率即可获得。",
+      "深度阅读所需要的时间比普通时间更少，效率越高越好。",
+      "深度阅读不需要时间，只需要提高效率。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "In fact, “becoming more efficient” is part of the problem.",
+     "correct": "事实上，“变得更高效”本身就是问题的一部分。",
+     "distractors": [
+      "实际上，“提高效率”正是解决问题的关键。",
+      "不过，“变得更高效”与这个问题毫无关系。",
+      "事实上，“变得更高效”恰恰是问题的全部根源。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "Thinking of time as a resource to be maximised means you approach it instrumentally, judging any given moment as well spent only in so far as it advances progress toward some goal.",
+     "correct": "把时间看作一种应当被最大化的资源，意味着你会以工具化的态度对待它：只有当某个时刻推动你朝某个目标前进时，你才会认为它过得有价值。",
+     "distractors": [
+      "把时间视为需要最大化的资源，意味着你会感性地对待时间，只要某一刻让你感到快乐，就认为它没有浪费。",
+      "把时间看作应被最大化的资源，意味着你以工具理性对待它：只要某一刻在朝任何目标推进，它就被视为浪费。",
+      "把时间当作无法增加的资源，意味着你不再以目标来衡量每一刻是否值得。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Immersive reading, by contrast, depends on being willing to risk inefficiency, goallessness, even time-wasting.",
+     "correct": "相比之下，沉浸式阅读取决于你是否愿意承担低效、没有目标甚至浪费时间的风险。",
+     "distractors": [
+      "相比之下，沉浸式阅读要求人们必须提高效率、紧盯目标、杜绝浪费时间。",
+      "与之相反，沉浸式阅读依赖于避免低效、无目标和浪费时间。",
+      "相比之下，沉浸式阅读只需避免低效和无目标，偶尔浪费时间也无妨。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Try to slot it in as a to-do list item and you’ll manage only goal-focused reading – useful, sometimes, but not the most fulfilling kind.",
+     "correct": "如果你试着把阅读塞进待办清单，你只能得到以目标为导向的阅读——有时有用，却不是最令人满足的那种。",
+     "distractors": [
+      "如果把阅读列为待办事项，你就能获得最令人满足、最有目标的阅读。",
+      "试着把阅读当作待办事项，你只会得到没有目标的阅读，虽然无用却很满足。",
+      "只有把阅读塞进待办清单，你才能实现最有价值的阅读。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "“The future comes at us like empty bottles along an unstoppable and nearly infinite conveyor belt,” writes Gary Eberle in his book Sacred Time, and “we feel a pressure to fill these different-sized bottles (days, hours, minutes) as they pass, for if they get by without being filled, we will have wasted them.”",
+     "correct": "加里·埃伯利在《神圣时间》一书中写道：“未来像一只只空瓶子，沿着一条无法阻挡、近乎无限的传送带朝我们涌来”，而且“看着这些大小不一的瓶子（日、时、分）经过，我们感到一种必须把它们填满的压力，因为如果它们空着过去，我们就浪费了它们。”",
+     "distractors": [
+      "埃伯利在《神圣时间》中写道，未来像传送带上的空瓶子，我们并无填满它们的压力，因为空着过去也无妨。",
+      "埃伯利写道，未来像一条无法阻挡的传送带，我们感到压力要清空这些瓶子。",
+      "加里·埃伯利在书中说，未来像传送带上的瓶子，我们必须填满它们，否则就会浪费，而这些瓶子的大小完全相同。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "No mind-set could be worse for losing yourself in a book.",
+     "correct": "对于沉浸在书中而言，再没有比这更糟的心态了。",
+     "distractors": [
+      "这种心态最适合在书中迷失自我。",
+      "对于读书而言，没有比这更好的心态了。",
+      "这种心态对读书毫无影响。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "So what does work?",
+     "correct": "那么，什么方法才有效呢？",
+     "distractors": [
+      "那么，为什么这种方法没有效果呢？",
+      "所以，到底什么方法都行不通吗？",
+      "那么，哪些工作才是真正有效的？"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "Perhaps surprisingly, scheduling regular times for reading.",
+     "correct": "答案或许出人意料：为阅读安排固定的时间段。",
+     "distractors": [
+      "不出所料，方法是取消固定的阅读时间。",
+      "令人惊讶的是，解决方法是把阅读安排到周末集中进行。",
+      "也许令人意外的是，最好的办法是减少固定的阅读时间。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "You’d think this might fuel the efficiency mind-set, but in fact, Eberle notes, such ritualistic behaviour helps us “step outside time’s flow” into “soul time.”",
+     "correct": "你可能会以为这会助长效率至上的心态，但埃伯利指出，这种仪式化的行为实际上帮助我们“走出时间之流”，进入“灵魂时间”。",
+     "distractors": [
+      "你也许会认为这会抑制效率心态，但埃伯利说，仪式化行为反而让我们困在时间之流中，难以进入灵魂时间。",
+      "你会觉得这会助长效率心态，埃伯利也证实如此；这种仪式让我们进入灵魂时间，但会降低效率。",
+      "你可能以为这会助长效率心态，但事实上埃伯利认为这种仪式只会浪费时间，无法进入灵魂时间。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "You could limit distractions by reading only physical books, or on single-purpose e-readers.",
+     "correct": "你可以只读纸质书或使用单一用途的电子阅读器来减少干扰。",
+     "distractors": [
+      "你可以通过读电子书或多功能设备来增加干扰。",
+      "只有读纸质书才能完全消除干扰，电子阅读器只会带来干扰。",
+      "你可以用单一用途的电子阅读器来增加干扰，而不必读纸质书。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "“Carry a book with you at all times” can actually work, too – providing you dip in often enough, so that reading becomes the default state from which you temporarily surface to take care of business, before dropping back down.",
+     "correct": "“随身带本书”其实也能奏效——前提是你频繁地翻上几页，让阅读成为默认状态，你只是偶尔浮出水面处理事务，然后重新沉回书中。",
+     "distractors": [
+      "“随身带本书”其实并不可行——除非你很少翻看，让阅读成为偶尔为之的消遣，处理事务才是常态。",
+      "“随时带书”也能起作用，只要你读得足够久，让阅读成为短暂状态，而处理事务成为默认状态。",
+      "“随身带本书”行不通，因为你必须一直读书，直到把事务全部搁置。"
+     ]
+    },
+    {
+     "index": 21,
+     "en": "On a really good day, it no longer feels as if you’re “making time to read,” but just reading, and making time for everything else.",
+     "correct": "在状态特别好的一天，你不再觉得自己是在“挤时间读书”，而只是读书，并为其他事情挤时间。",
+     "distractors": [
+      "在特别顺利的一天，你依然觉得自己是在“挤时间读书”，而不是为其他事情挤时间。",
+      "在状态极佳的日子里，你不再读书，而是把全部时间用来处理其他事务。",
+      "哪怕在状态最好的一天，你也会觉得读书是在浪费时间，必须为别的事情挤出时间。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2016-t4",
+   "year": 2016,
+   "textNum": 4,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Against a backdrop of drastic changes in economy and population structure, younger Americans are drawing a new 21st-century road map to success, the latest poll has found.",
+     "correct": "最新民调发现，在经济与人口结构剧变的背景下，美国年轻人正在绘制一幅21世纪通往成功的新路线图。",
+     "distractors": [
+      "最新调查显示，在经济和人口结构稳定的背景下，美国年轻人正沿用20世纪的成功路线。",
+      "最新民调发现，在经济与人口结构剧变的背景下，美国年长者正在重新规划自己的成功之路。",
+      "最新民调表明，美国年轻人正因经济与人口剧变而放弃追求成功。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Across generational lines, Americans continue to prize many of the same traditional milestones of a successful life, including getting married, having children, owning a home, and retiring in their sixties.",
+     "correct": "跨越代际，美国人依然看重成功人生中许多相同的传统里程碑，包括结婚、生子、拥有住房以及在六十多岁时退休。",
+     "distractors": [
+      "不同代际的美国人对成功人生的标准已截然不同，包括晚婚、不育、租房和提前退休。",
+      "无论哪一代美国人，都越来越不看重结婚、生子、买房和六十多岁退休这些传统目标。",
+      "美国人各代都看重同样的传统里程碑：结婚、生子、买房，以及在五十多岁时退休。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "But while young and old mostly agree on what constitutes the finish line of a fulfilling life, they offer strikingly different paths for reaching it.",
+     "correct": "但尽管年轻人和年长者对于什么才算充实人生的终点大体上看法一致，他们给出的到达终点的路径却截然不同。",
+     "distractors": [
+      "年轻人和年长者对充实人生终点的定义分歧很大，但通往终点的路径却惊人地相似。",
+      "虽然新老两代对终点看法一致，但他们都不愿为到达终点选择任何路径。",
+      "年轻人和年长者对人生终点的看法大体一致，但年长者认为年轻一代根本走不到终点。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Young people who are still getting started in life were more likely than older adults to prioritize personal fulfillment in their work, to believe they will advance their careers most by regularly changing jobs, to favor communities with more public services and a faster pace of life, to agree that couples should be financially secure before getting married or having children, and to maintain that children are best served by two parents working outside the home, the survey found.",
+     "correct": "调查发现，与年长者相比，事业刚起步的年轻人更可能优先考虑工作中的个人成就感，更相信经常跳槽最能推动职业发展，更喜欢公共服务更多、生活节奏更快的社区，更认同夫妻应在结婚或生育前先实现经济稳定，也更坚持认为父母双方都外出工作对孩子最有利。",
+     "distractors": [
+      "调查发现，年长者比年轻人更可能看重工作中的个人成就感，并认为频繁跳槽不利于职业发展，也更认同夫妻应先结婚生子再考虑经济稳定。",
+      "调查显示，刚起步的年轻人更看重稳定工作、较少跳槽，偏爱公共服务少、节奏慢的社区，并认为父母一方在家照顾孩子最有利。",
+      "调查发现，年轻人比年长者更重视工作成就感，认为跳槽会阻碍晋升，并赞成夫妻在生育后由一方全职顾家。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "From career to community and family, these contrasts suggest that in the aftermath of the searing Great Recession, those just starting out in life are defining priorities and expectations that will increasingly spread through virtually all aspects of American life, from consumer preferences to housing patterns to politics.",
+     "correct": "从职业到社区再到家庭，这些反差表明：在灼痛人心的大衰退之后，刚踏入人生的人们正在重新界定优先事项与期待，而这些观念将日益渗透到美国人生活的几乎所有方面——从消费偏好到居住模式，再到政治。",
+     "distractors": [
+      "从职业到家庭，这些相似之处表明：大衰退结束后，刚起步的年轻人仍在沿用上一代的优先事项，其影响只限于消费和住房领域。",
+      "这些反差说明，在经济复苏之后，年长者正在重新定义优先事项，其影响将波及美国生活的方方面面。",
+      "从职业到政治，这些差异表明大衰退之前年轻人就已确立优先事项，且其影响不会超出家庭领域。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Young and old converge on one key point: Overwhelming majorities of both groups said they believe it is harder for young people today to get started in life than it was for earlier generations.",
+     "correct": "新老两代在一个关键点上看法一致：两代人的绝大多数都表示，他们认为如今的年轻人开始人生比前几代人更难。",
+     "distractors": [
+      "新老两代在一个关键问题上分歧明显：多数人都认为今天的年轻人比前几代更容易起步。",
+      "两代人在一点上达成共识：多数人认为如今的年轻人起步比前几代轻松得多。",
+      "新老两代一致认为：如今只有少数年轻人觉得起步比前几代更难。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "While younger people are somewhat more optimistic than their elders about the prospects for those starting out today, big majorities in both groups believe those “just getting started in life” face a tougher climb than earlier generations in reaching such signpost achievements as securing a good-paying job, starting a family, managing debt, and finding affordable housing.",
+     "correct": "虽然年轻人对今天起步者的前景比年长者略为乐观，但两代人的大多数都认为，这些“刚刚开始人生”的人在实现高薪工作、组建家庭、管理债务和找到负担得起的住房等标志性成就方面，比前几代人面临更艰难的攀登。",
+     "distractors": [
+      "年轻人对今天起步者的前景比年长者更为悲观，但两代多数人认为这些人比前几代更容易实现高薪工作、成家、还债和买房。",
+      "年长者对前景比年轻人更乐观，两代多数人认为今天起步者面临的攀登与前几代相当。",
+      "尽管年轻人略微更乐观，但两代多数人认为今天起步者只需应对买房这一项困难。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Pete Schneider considers the climb tougher today.",
+     "correct": "皮特·施奈德认为如今的攀登更加艰难。",
+     "distractors": [
+      "皮特·施奈德认为如今的攀登比过去容易。",
+      "皮特·施奈德不认为如今的攀登有多难。",
+      "皮特·施奈德认为，攀登虽艰难，但比过去轻松得多。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Schneider, a 27-year-old auto technician from the Chicago suburbs, says he struggled to find a job after graduating from college.",
+     "correct": "施奈德是芝加哥郊区一名27岁的汽车技师，他说自己大学毕业后费尽周折才找到工作。",
+     "distractors": [
+      "施奈德是芝加哥市区一名27岁的汽车技师，他说自己大学毕业后很快找到了理想工作。",
+      "施奈德是一位来自芝加哥郊区的72岁汽车技师，他说自己毕业后一直没能找到工作。",
+      "施奈德是27岁的芝加哥郊区汽车销售员，他说自己大学毕业后换了多份工作。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Even now that he is working steadily, he said, “I can’t afford to pay my monthly mortgage payments on my own, so I have to rent rooms out to people to make that happen.”",
+     "correct": "他说，即使现在工作稳定，他也“无力独自偿还每月的房贷，所以不得不把房间出租给别人才能付得起”。",
+     "distractors": [
+      "他说，如今工作稳定，他完全能独自偿还房贷，无需出租房间。",
+      "他说，即使工作稳定，他也无力独自还房贷，只能租房子住。",
+      "他说自己工作不稳定，无法偿还房贷，只能把房子卖掉。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "Looking back, he is struck that his parents could provide a comfortable life for their children even though neither had completed college when he was young.",
+     "correct": "回顾过去，他感到震惊：尽管他小时候父母都没有读完大学，他们却能给子女提供舒适的生活。",
+     "distractors": [
+      "回想往事，他惊讶于父母都没上过大学却能过上舒适生活，而不是给子女提供舒适生活。",
+      "回顾过去，他感叹父母当年都大学毕业，却没能给孩子舒适生活。",
+      "他回顾说，父母没读完大学，所以没能给孩子提供舒适的生活。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "“I still grew up in an upper middle-class home with parents who didn't have college degrees,” Schneider said.",
+     "correct": "施奈德说：“我仍然是在一个中上阶层的家庭里长大的，父母并没有大学学位。”",
+     "distractors": [
+      "施奈德说：“我在一个贫困家庭长大，父母都有大学学位。”",
+      "施奈德说：“我成长于中上阶层家庭，父母也都是大学毕业生。”",
+      "施奈德表示：“我小时候家里属于中下阶层，父母没有上过学。”"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "“I don’t think people are capable of that anymore.”",
+     "correct": "“我认为如今人们已经做不到这一点了。”",
+     "distractors": [
+      "“我认为人们现在依然有能力做到这一点。”",
+      "“我不认为人们过去能做到这一点。”",
+      "“我觉得现在的人比过去更有能力做到这一点。”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2017-t1",
+   "year": 2017,
+   "textNum": 1,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Every Saturday morning, at 9 am, more than 50,000 runners set off to run 5km around their local park.",
+     "correct": "每周六早上9点，超过5万名跑者出发，绕着当地公园跑5公里。",
+     "distractors": [
+      "每周六上午9点，五千多名跑者绕着当地公园跑50公里。",
+      "每个周日傍晚，超过5万名跑者聚集在当地公园参加5公里比赛。",
+      "每周六早上9点，超过5万名观众到公园观看5公里跑步活动。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "The Parkrun phenomenon began with a dozen friends and has inspired 400 events in the UK and more abroad.",
+     "correct": "Parkrun这一现象始于十几个朋友，如今已在英国催生400场活动，海外还有更多。",
+     "distractors": [
+      "Parkrun始于400名朋友，如今在英国已发展出十几场活动，海外更多。",
+      "Parkrun现象始于十几个朋友，目前只在英国催生了400场活动，海外尚无类似活动。",
+      "Parkrun由一家公司创办，现已在英国举办400场收费活动，并扩展到海外。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Events are free, staffed by thousands of volunteers.",
+     "correct": "这些活动免费参加，由数以千计的志愿者提供服务。",
+     "distractors": [
+      "这些活动需要收费，由几千名志愿者运营。",
+      "活动免费，但需要数千名专业员工维持秩序。",
+      "这些活动由数千名志愿者组织，参与者需缴纳少量费用。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Runners range from four years old to grandparents; their times range from Andrew Baddeley’s world record 13 minutes 48 seconds up to an hour.",
+     "correct": "跑者从四岁孩童到祖父母辈都有；成绩从安德鲁·巴德利的13分48秒世界纪录到一小时不等。",
+     "distractors": [
+      "跑者都是四岁到十几岁的孩子；成绩从13分48秒到一小时不等。",
+      "跑者年龄从四岁到祖父母辈，成绩最快为13分48秒，最慢则不足半小时。",
+      "跑者从四岁到老年，成绩从巴德利的13分48秒世界纪录到超过两小时。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "Parkrun is succeeding where London’s Olympic “legacy” is failing.",
+     "correct": "Parkrun在伦敦奥运“遗产”失败的地方取得了成功。",
+     "distractors": [
+      "Parkrun在伦敦奥运“遗产”成功之处却失败了。",
+      "Parkrun之所以成功，是因为伦敦奥运“遗产”同样取得了成功。",
+      "伦敦奥运“遗产”取得了成功，而Parkrun却在失败。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Ten years ago on Monday, it was announced that the Games of the 30th Olympiad would be in London.",
+     "correct": "十年前的周一，官方宣布第三十届奥运会将在伦敦举行。",
+     "distractors": [
+      "十年前的今天，官方宣布第三十届奥运会将在巴黎举行。",
+      "二十年前的周一，官方宣布第三十一届奥运会将在伦敦举行。",
+      "十年前的周一，人们猜测第三十届奥运会或许不会在伦敦举办。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Planning documents pledged that the great legacy of the Games would be to lever a nation of sport lovers away from their couches.",
+     "correct": "规划文件承诺，奥运会的伟大遗产将是把全国热爱运动的人从沙发上拉起来。",
+     "distractors": [
+      "规划文件承认，奥运会的遗产是让更多运动爱好者回到沙发上。",
+      "规划文件承诺，奥运遗产将促使一批精英运动员离开沙发去参赛。",
+      "规划文件誓言，奥运的伟大遗产将是为体育爱好者提供更多沙发和休息场所。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "The population would be fitter, healthier and produce more winners.",
+     "correct": "国民将更强健、更健康，并涌现出更多冠军。",
+     "distractors": [
+      "国民将更肥胖、更不健康，冠军数量也会减少。",
+      "人口将更年轻、更健康，但不会产生更多冠军。",
+      "国民将更强健，但健康水平不升反降，冠军数量也保持不变。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "It has not happened.",
+     "correct": "但这一切并未发生。",
+     "distractors": [
+      "然而这一切早已实现。",
+      "不过，这种情况只出现在部分城市。",
+      "这一切尚未发生，但即将实现。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "The number of adults doing weekly sport did rise, by nearly 2 million in the run-up to 2012 – but the general population was growing faster.",
+     "correct": "在2012年之前的一段时间里，每周参加运动的成年人数的确增加了近200万——但总人口增长得更快。",
+     "distractors": [
+      "每周参加运动的成年人数在2012年前减少了近200万，而总人口却在增长。",
+      "2012年前每周运动的成年人增加了近200万，增速超过总人口增长。",
+      "2012年之后每周运动的成年人增加了近200万，但总人口增长更快。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "Worse, the numbers are now falling at an accelerating rate.",
+     "correct": "更糟的是，如今这些人数正以越来越快的速度下降。",
+     "distractors": [
+      "更好的是，如今这些人数正以越来越快的速度上升。",
+      "更糟的是，如今人数下降的速度正在逐渐放缓。",
+      "更糟的是，如今人数正以稳定的速度下降。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "The opposition claims primary school pupils doing at least two hours of sport a week have nearly halved.",
+     "correct": "反对派声称，每周至少运动两小时的小学生人数几乎减少了一半。",
+     "distractors": [
+      "反对派声称，每周至少运动两小时的小学生人数几乎翻了一番。",
+      "反对派承认，每周运动不足两小时的小学生人数几乎没有变化。",
+      "政府声称，每周至少运动两小时的小学生人数减少了近一半。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Obesity has risen among adults and children.",
+     "correct": "成年人和儿童中的肥胖率都有所上升。",
+     "distractors": [
+      "成年人和儿童的肥胖率都有所下降。",
+      "儿童肥胖率上升，而成年人肥胖率下降。",
+      "肥胖问题只出现在成年人中，儿童未受影响。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Official retrospections continue as to why London 2012 failed to “inspire a generation.”",
+     "correct": "官方仍在反思2012年伦敦奥运会为何未能“激励一代人”。",
+     "distractors": [
+      "官方已停止反思2012年伦敦奥运会为何未能激励一代人。",
+      "官方持续回顾2012年伦敦奥运会如何成功“激励一代人”。",
+      "官方仍在追问2012年伦敦奥运会为何能够“激励一代人”。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "The success of Parkrun offers answers.",
+     "correct": "Parkrun的成功提供了答案。",
+     "distractors": [
+      "Parkrun的成功回答不了这些问题。",
+      "Parkrun的失败提供了答案。",
+      "Parkrun的成功提出了新的问题。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Parkun is not a race but a time trial: Your only competitor is the clock.",
+     "correct": "Parkrun不是竞速比赛，而是一场计时挑战：你唯一的对手就是时钟。",
+     "distractors": [
+      "Parkrun不是计时赛，而是一场竞速比赛：你的对手是其他跑者。",
+      "Parkrun既是竞速赛也是计时赛：你唯一的对手是其他跑者。",
+      "Parkrun不是比赛，而是自由散步：你无需关注时间。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "The ethos welcomes anybody.",
+     "correct": "这种精神欢迎任何人。",
+     "distractors": [
+      "这种理念只欢迎专业跑者。",
+      "这种氛围排斥任何新手。",
+      "这种理念欢迎任何人，不过只接受成年人。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "There is as much joy over a puffed-out first-timer being clapped over the line as there is about top talent shining.",
+     "correct": "人们为气喘吁吁的初次跑者被掌声迎过终点而欢呼，其喜悦程度不亚于为顶尖高手大放异彩而喝彩。",
+     "distractors": [
+      "人们只为顶尖高手的精彩表现欢呼，对初次跑者的狼狈模样则无人理会。",
+      "初次跑者跑过终点时获得的掌声远多于顶尖高手。",
+      "人们为初次跑者越过终点而鼓掌，也认为顶尖高手的光芒更值得欢呼。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "The Olympic bidders, by contrast, wanted to get more people doing sport and to produce more elite athletes.",
+     "correct": "相比之下，申奥方想要让更多人参与运动，并培养出更多精英运动员。",
+     "distractors": [
+      "相比之下，申奥方只想培养精英运动员，而不关心大众参与。",
+      "与之相反，申奥方希望减少参与运动的人数，以集中培养精英运动员。",
+      "同样，申奥方既想增加运动人口，又想多拿奖牌，这与Parkrun完全一致。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "The dual aim was mixed up: The stress on success over taking part was intimidating for newcomers.",
+     "correct": "这双重目标被混淆了：强调成功胜过参与，这会令新手望而生畏。",
+     "distractors": [
+      "这双重目标协调得很好：强调参与胜过成功，令新手倍受鼓舞。",
+      "双重目标被混淆：强调成功比参与更重要，不过这对新手并无影响。",
+      "这两个目标被颠倒了：强调参与胜过成功，使新手望而却步。"
+     ]
+    },
+    {
+     "index": 21,
+     "en": "Indeed, there is something a little absurd in the state getting involved in the planning of such a fundamentally “grassroots” concept as community sports associations.",
+     "correct": "事实上，国家介入规划社区体育协会这种本质上属于“草根”层面的概念，多少有些荒诞。",
+     "distractors": [
+      "事实上，国家介入规划社区体育协会这种草根概念，是完全合理且必要的。",
+      "事实上，社区体育协会这种草根组织不该出现，更不该由国家规划。",
+      "国家之所以介入规划社区体育协会，是因为这种概念根本不属于草根层面。"
+     ]
+    },
+    {
+     "index": 22,
+     "en": "If there is a role for government, it should really be getting involved in providing common goods – making sure there is space for playing fields and the money to pave tennis and netball courts, and encouraging the provision of all these activities in schools.",
+     "correct": "如果政府要发挥作用，那它真正该做的是提供公共产品——确保有运动场地，有铺设网球场和无板篮球场的资金，并鼓励学校开展这些活动。",
+     "distractors": [
+      "如果政府要发挥作用，就应把重点放在举办精英赛事上，而不是提供场地和资金。",
+      "政府的作用应是减少公共产品供给，把运动场地和资金交给私人。",
+      "如果政府要参与，就应该直接组织社区体育活动，而不是提供场地、资金或鼓励学校开展。"
+     ]
+    },
+    {
+     "index": 23,
+     "en": "But successive governments have presided over selling green spaces, squeezing money from local authorities and declining attention on sport in education.",
+     "correct": "但历届政府却主导了出售绿地、压缩地方政府资金以及在教育中减少对体育关注的做法。",
+     "distractors": [
+      "不过历届政府都保住了绿地，增加了地方拨款，并更加重视学校体育。",
+      "但历届政府只是旁观了绿地被出售、地方资金被压缩和学校体育被忽视。",
+      "然而历届政府出售绿地、削减地方资金，却在教育领域加大了对体育的投入。"
+     ]
+    },
+    {
+     "index": 24,
+     "en": "Instead of wordy, worthy strategies, future governments need to do more to provide the conditions for sport to thrive.",
+     "correct": "未来的政府不应再提出冗长而冠冕堂皇的战略，而需要做更多实事，为体育蓬勃发展创造条件。",
+     "distractors": [
+      "未来的政府应提出更多冗长而宏大的战略，而不是为体育发展创造条件。",
+      "未来的政府只需制定详尽战略，无需为体育发展提供条件。",
+      "未来政府应当减少条件保障，转而依赖长篇战略来振兴体育。"
+     ]
+    },
+    {
+     "index": 25,
+     "en": "Or at least not make them worse.",
+     "correct": "或者至少不要把情况弄得更糟。",
+     "distractors": [
+      "或者至少要努力让情况变得更好。",
+      "并且无论如何都要让情况变得更糟。",
+      "或者至少不要让它变得更好。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2017-t2",
+   "year": 2017,
+   "textNum": 2,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "With so much focus on children’s use of screens, it’s easy for parents to forget about their own screen use.",
+     "correct": "人们如此关注孩子使用屏幕的问题，以至于父母很容易忘记自己也在使用屏幕。",
+     "distractors": [
+      "人们很少关注孩子使用屏幕，因此父母更容易忽视自己的屏幕使用。",
+      "由于关注孩子使用屏幕，父母更能意识到自己也该少用屏幕。",
+      "尽管人们关注孩子使用屏幕，父母却绝不会忽视自己的屏幕使用。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "“Tech is designed to really suck you in,” says Jenny Radesky in her study of digital play, “and digital products are there to promote maximal engagement.",
+     "correct": "珍妮·拉德斯基在其关于数字游戏的研究中说：“科技的设计目的就是真正把你吸进去，而数字产品的存在就是为了促进最大程度的参与。”",
+     "distractors": [
+      "拉德斯基说：“科技被设计成让人远离诱惑，数字产品则致力于降低用户参与度。”",
+      "拉德斯基认为：“科技本身并无吸引力，数字产品只是为了提供信息。”",
+      "珍妮·拉德斯基说：“科技旨在吸引你，而数字产品的作用恰恰是让人抽身。”"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "It makes it hard to disengage, and leads to a lot of bleed-over into the family routine.”",
+     "correct": "这让人很难抽身，并大量渗入家庭日常。”",
+     "distractors": [
+      "这让人容易抽身，也不会影响家庭日常。”",
+      "它难以摆脱，却很少影响家庭日常。”",
+      "这使人沉迷其中，因此完全不会进入家庭日常。”"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Radesky has studied the use of mobile phones and tablets at mealtimes by giving mother-child pairs a food-testing exercise.",
+     "correct": "拉德斯基通过让母子配对完成一项食物测试练习，研究了用餐时使用手机和平板电脑的情况。",
+     "distractors": [
+      "拉德斯基通过让母子各自进食，研究了儿童用餐时使用手机的情况。",
+      "拉德斯基研究了母亲在做饭时使用手机和平板电脑的情况。",
+      "拉德斯基让母子配对进行食物测试，以研究孩子用餐时的屏幕使用。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "She found that mothers who used devices during the exercise started 20 per cent fewer verbal and 39 per cent fewer nonverbal interactions with their children.",
+     "correct": "她发现，在测试中使用电子设备的母亲与孩子的语言互动减少了20%，非语言互动减少了39%。",
+     "distractors": [
+      "她发现，使用电子设备的母亲与孩子的语言互动增加了20%，非语言互动增加了39%。",
+      "她发现，使用设备的母亲语言互动减少39%，非语言互动减少20%。",
+      "她发现，使用设备的母亲与孩子的互动几乎未受影响，仅语言互动减少2%。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "During a separate observation, she saw that phones became a source of tension in the family.",
+     "correct": "在另一项观察中，她发现手机成了家庭中紧张的来源。",
+     "distractors": [
+      "在另一项观察中，她发现手机缓解了家庭中的紧张气氛。",
+      "在同一项观察中，她发现手机成了家庭冲突的唯一原因。",
+      "通过另一项调查，她发现家人很少因手机产生矛盾。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Parents would be looking at their emails while the children would be making excited bids for their attention.",
+     "correct": "父母在看邮件，而孩子们则兴奋地设法引起他们的注意。",
+     "distractors": [
+      "父母在陪孩子玩耍，而孩子们兴奋地展示自己。",
+      "孩子们在看邮件，父母则兴奋地试图引起孩子注意。",
+      "父母一边看邮件，一边呵斥兴奋的孩子不要打扰自己。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Infants are wired to look at parents’ faces to try to understand their world, and if those faces are blank and unresponsive – as they often are when absorbed in a device – it can be extremely disconcerting for the children.",
+     "correct": "婴儿天生会看父母的脸来试着理解自己的世界；如果这些脸毫无表情、毫无回应——当父母沉浸在电子设备中时常常如此——孩子会感到极度不安。",
+     "distractors": [
+      "婴儿天生会看父母的脸来理解世界；即使父母面无表情、毫无回应，孩子也不会在意。",
+      "婴儿并不看父母的脸，而是通过声音理解世界；若父母表情呆板，孩子会极度不安。",
+      "婴儿会通过父母的脸来理解世界；当父母表情丰富时，孩子会感到极度不安。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Radesky cites the “still face experiment” devised by developmental psychologist Ed Tronick in the 1970s.",
+     "correct": "拉德斯基援引了发展心理学家埃德·特罗尼克在20世纪70年代设计的“静止脸实验”。",
+     "distractors": [
+      "拉德斯基援引了埃德·特罗尼克在20世纪90年代设计的“动态脸实验”。",
+      "特罗尼克援引了拉德斯基在20世纪70年代设计的“静止脸实验”。",
+      "拉德斯基批评了发展心理学家特罗尼克在20世纪70年代进行的“静止脸实验”。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "In it, a mother is asked to interact with her child in a normal way before putting on a blank expression and not giving them any visual social feedback: The child becomes increasingly distressed as she tries to capture her mother’s attention.",
+     "correct": "实验中，母亲先以正常方式与孩子互动，随后换上空白表情、不再给予任何视觉社交反馈：孩子会越来越痛苦，同时仍努力想赢得母亲的注意。",
+     "distractors": [
+      "实验中，母亲一开始就面无表情、不给孩子任何反馈，孩子反而越来越平静。",
+      "实验中，母亲先以正常方式互动，再对孩子微笑鼓励：孩子越来越痛苦，想引起母亲注意。",
+      "实验中，孩子先与母亲正常互动，随后母亲突然离开，孩子因想念而哭泣。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "“Parents don’t have to be exquisitely present at all times, but there needs to be a balance and parents need to be responsive and sensitive to a child’s verbal or nonverbal expressions of an emotional need,” says Radesky.",
+     "correct": "拉德斯基说：“父母不必每时每刻都无微不至，但需要保持平衡，并且要对孩子表达情感需求的语言或非语言方式作出回应、保持敏感。”",
+     "distractors": [
+      "拉德斯基说：“父母必须每时每刻都保持高度专注，无需平衡，只要满足孩子所有要求即可。”",
+      "拉德斯基说：“父母不必随时在场，但应当以权威压制孩子的情感表达。”",
+      "拉德斯基表示：“父母应当在任何时候都无微不至；只要情感平衡，就不必回应孩子的需求。”"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "On the other hand, Tronick himself is concerned that the worries about kids’ use of screens are born out of an “oppressive ideology that demands that parents should always be interacting” with their children: “It’s based on a somewhat fantasised, very white, very upper-middle-class ideology that says if you’re failing to expose your child to 30,000 words you are neglecting them.”",
+     "correct": "另一方面，特罗尼克本人担心，对儿童使用屏幕的担忧源自一种“压迫性意识形态，它要求父母必须始终与孩子互动”：它基于某种幻想化的、白人且中上阶层的观念——如果你没能让孩子接触3万个词，你就是在忽视他们。",
+     "distractors": [
+      "另一方面，特罗尼克认为对屏幕的担忧完全合理，这种担忧基于一种要求父母时刻互动的进步观念。",
+      "特罗尼克担心，这种担忧来自一种要求父母放任孩子的压迫性意识形态，因为它幻想白人中上阶层都在忽视孩子。",
+      "特罗尼克认为，对屏幕的担忧源于一种要求父母始终互动的压迫性意识形态，但它与阶层和种族观念无关。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Tronick believes that just because a child isn't learning from the screen doesn't mean there’s no value to it – particularly if it gives parents time to have a shower, do housework or simply have a break from their child.",
+     "correct": "特罗尼克认为，孩子没有从屏幕中学到东西，并不意味着屏幕没有价值——尤其是当它能让父母有时间洗澡、做家务，或仅仅是从孩子身边稍作休息时。",
+     "distractors": [
+      "特罗尼克认为，孩子没从屏幕学到东西，就说明屏幕毫无价值，即使父母需要休息。",
+      "特罗尼克相信，只要孩子从屏幕学到东西，屏幕才有价值；父母借机休息就是在忽视孩子。",
+      "特罗尼克认为屏幕的价值只在于让孩子学习，与父母能否休息无关。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Parents, he says, can get a lot out of using their devices to speak to a friend or get some work out of the way.",
+     "correct": "他说，父母用电子设备与朋友交谈或处理掉一些工作，能从中获益良多。",
+     "distractors": [
+      "他说，父母用电子设备与朋友闲聊或处理工作，会带来很大坏处。",
+      "他说，孩子们可以用电子设备与朋友交谈，从而让父母省心。",
+      "他认为，父母若能放下设备陪朋友聊天、暂时不做工作，获益更多。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "This can make them feel happier, which lets them be more available to their child the rest of the time.",
+     "correct": "这会让他们更快乐，从而在其余时间里能更好地陪伴孩子。",
+     "distractors": [
+      "这会让他们更快乐，却会在其余时间更加疏远孩子。",
+      "这会让他们更焦虑，从而更愿意时刻守着孩子。",
+      "这会让他们更快乐，因此会减少其余时间对孩子的陪伴。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2017-t3",
+   "year": 2017,
+   "textNum": 3,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Today, widespread social pressure to immediately go to college in conjunction with increasingly high expectations in a fast-moving world often causes students to completely overlook the possibility of taking a gap year.",
+     "correct": "如今，社会上普遍要求高中毕业立即上大学的压力，加上快速变化的世界中越来越高的期望，常常使学生完全忽略间隔年的可能。",
+     "distractors": [
+      "如今，社会鼓励学生推迟上大学，加上世界的期望不断降低，学生越来越重视间隔年。",
+      "如今，社会压力使更多人无法上大学，学生因此不得不选择间隔年。",
+      "如今，上大学的社会压力逐渐消失，学生开始认真考虑间隔年。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "After all, if everyone you know is going to college in the fall, it seems silly to stay back a year, doesn't it?",
+     "correct": "毕竟，如果你认识的人秋天都要上大学，你一个人晚一年，看起来岂不是很傻？",
+     "distractors": [
+      "毕竟，如果你认识的人都在秋天上大学，晚一年似乎很明智，不是吗？",
+      "毕竟，如果你认识的人都不上大学，你晚一年也没什么意义。",
+      "毕竟，如果你认识的人都在秋天上大学，你晚一年也不会显得奇怪，不是吗？"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "And after going to school for 12 years, it doesn't feel natural to spend a year doing something that isn't academic.",
+     "correct": "而且上了12年学后，花一年时间做与学业无关的事，总让人觉得不太自然。",
+     "distractors": [
+      "上了12年学后，花一年做非学术的事，反而让人觉得非常自然。",
+      "上了12年学后，花一年时间补习功课，才是自然的选择。",
+      "即便只上了几年学，花一年做非学术的事也会让人觉得自然。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "But while this may be true, it’s not a good enough reason to condemn gap years.",
+     "correct": "然而，尽管情况或许如此，但这不是足以谴责间隔年的理由。",
+     "distractors": [
+      "然而，尽管情况如此，这已足够成为谴责间隔年的理由。",
+      "不过，这既非事实，也非谴责间隔年的理由。",
+      "但是，正因如此，我们更有理由否定间隔年。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "There’s always a constant fear of falling behind everyone else on the socially perpetuated “race to the finish line,” whether that be toward graduate school, medical school or a lucrative career.",
+     "correct": "人们总是担心在这场由社会延续的“通往终点的竞赛”中落后于人，无论目标是读研、读医学院还是获得一份高薪职业。",
+     "distractors": [
+      "人们从不担心在“通往终点的竞赛”中落后，无论目标是读研、医学院还是高薪职业。",
+      "人们总担心在“通往终点的竞赛”中领先太多，无论目标是读研、医学院还是高薪职业。",
+      "这种担心只存在于追求高薪职业的人身上，与读研、读医学院无关。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "But despite common misconceptions, a gap year does not hinder the success of academic pursuits – in fact, it probably enhances it.",
+     "correct": "尽管存在常见误解，但间隔年并不会妨碍学业上的成功——事实上，它很可能还会促进学业成功。",
+     "distractors": [
+      "正如常见误解所说，间隔年确实会妨碍学业成功——甚至会显著削弱它。",
+      "与误解相反，间隔年不会妨碍学业，但也绝不会促进学业。",
+      "尽管有误解，间隔年可能妨碍学业成功，却一定能提升生活幸福感。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Studies from the United States and Australia show that students who take a gap year are generally better prepared for and perform better in college than those who do not.",
+     "correct": "来自美国和澳大利亚的研究表明，经历间隔年的学生通常比没有间隔年的学生准备得更充分，大学表现也更好。",
+     "distractors": [
+      "研究表明，经历间隔年的学生准备更差，大学表现也不如其他学生。",
+      "研究表明，没有间隔年的学生准备更充分、表现更好。",
+      "美国的研究显示，间隔年学生的大学表现更好，但澳大利亚的研究得出相反结论。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Rather than pulling students back, a gap year pushes them ahead by preparing them for independence, new responsibilities and environmental changes – all things that first-year students often struggle with the most.",
+     "correct": "间隔年不是把学生往回拉，而是推他们向前：让他们为独立、新的责任和环境变化做好准备——这些恰恰是一年级学生最常感到吃力的方面。",
+     "distractors": [
+      "间隔年会把学生往回拉，使他们更难适应独立、责任和环境变化。",
+      "间隔年并非推学生向前，而是让他们暂时逃避一年级最吃力的方面。",
+      "间隔年能帮学生适应环境变化，却无助于培养独立性和责任感。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Gap year experiences can lessen the blow when it comes to adjusting to college and being thrown into a brand new environment, making it easier to focus on academics and activities rather than acclimation blunders.",
+     "correct": "在适应大学、被投入全新环境时，间隔年的经历能减轻冲击，让人更容易专注于学业和活动，而不是在适应过程中犯错。",
+     "distractors": [
+      "间隔年经历会加重适应大学新环境的冲击，使人更难专注学业。",
+      "间隔年经历能减轻冲击，但也使人更容易在适应过程中出错。",
+      "间隔年经历与适应大学无关，学业和活动仍会因环境陌生而受影响。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "If you’re not convinced of the inherent value in taking a year off to explore interests, then consider its financial impact on future academic choices.",
+     "correct": "如果你不相信休学一年去探索兴趣有其内在价值，那就想想它对未来学业选择的经济影响。",
+     "distractors": [
+      "如果你相信休学一年探索兴趣有价值，就无需考虑其对未来学业的经济影响。",
+      "如果你不相信休学一年有价值，那就该忽略它对未来学业选择的经济影响。",
+      "休学一年探索兴趣的价值毋庸置疑，它对未来学业的经济影响也无需考虑。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "According to the National Center for Education Statistics, nearly 80 percent of college students end up changing their majors at least once.",
+     "correct": "根据美国国家教育统计中心的数据，近80%的大学生在毕业前至少换过一次专业。",
+     "distractors": [
+      "根据统计，近80%的大学生从未换过专业。",
+      "根据该中心数据，近18%的大学生至少换过一次专业。",
+      "统计显示，近80%的大学生在入学前就已确定专业且不再更换。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "This isn't surprising, considering the basic mandatory high school curriculum leaves students with a poor understanding of the vast academic possibilities that await them in college.",
+     "correct": "这并不令人意外，因为高中基础必修课程让学生对大学里等待他们的广阔学术可能性了解甚少。",
+     "distractors": [
+      "这令人意外，因为高中课程已让学生充分了解大学的学术可能性。",
+      "这并不意外，因为高中必修课让学生对大学专业选择一无所知，甚至产生误解。",
+      "这不足为奇，因为大学课程让学生对高中所学内容缺乏了解。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Many students find themselves listing one major on their college applications, but switching to another after taking college classes.",
+     "correct": "许多学生在大学申请中填了一个专业，但在上了大学课程后又转到了另一个专业。",
+     "distractors": [
+      "许多学生在申请时填了一个专业，之后便一直读到毕业。",
+      "许多学生在申请时填了两个专业，入学后却都放弃了。",
+      "少数学生在申请时没填专业，入学后随便选了一个。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "It’s not necessarily a bad thing, but depending on the school, it can be costly to make up credits after switching too late in the game.",
+     "correct": "这未必是坏事，但取决于学校，如果太晚转专业，补学分可能会代价高昂。",
+     "distractors": [
+      "这一定是坏事，而且无论哪所学校，晚转专业补学分都很便宜。",
+      "这未必是坏事，但转专业越早，补学分的代价就越大。",
+      "这是件好事，因为晚转专业可以免费补修学分。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "At Boston College, for example, you would have to complete an extra year were you to switch to the nursing school from another department.",
+     "correct": "例如，在波士顿学院，如果你从其他院系转到护理学院，就必须多读一年。",
+     "distractors": [
+      "例如，在波士顿学院，从护理学院转到其他院系必须多读一年。",
+      "例如，在波士顿学院，跨院系转专业可以免修一年课程。",
+      "例如，在波士顿学院，转到护理学院只需多修一个学期。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Taking a gap year to figure things out initially can help prevent stress and save money later on.",
+     "correct": "先休学一年把问题想清楚，有助于在日后避免压力、节省开支。",
+     "distractors": [
+      "休学一年会推迟规划，从而在日后增加压力、花费更多。",
+      "先休学一年想清楚问题，会让日后的压力更大，但能省下不少钱。",
+      "先休学一年把问题想清楚，日后既会更有压力，也更费钱。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2017-t4",
+   "year": 2017,
+   "textNum": 4,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Though often viewed as a problem for western states, the growing frequency of wildfires is a national concern because of its impact on federal tax dollars, says Professor Max Moritz, a specialist in fire ecology and management.",
+     "correct": "火灾生态与管理专家马克斯·莫里茨教授说，虽然野火日益频繁常被视为西部各州的问题，但由于它影响联邦税款的使用，已成为全国性的关切。",
+     "distractors": [
+      "莫里茨教授说，野火常被视为西部问题，但由于它只影响私人财产，因此并非全国性关切。",
+      "莫里茨教授认为，野火频率下降是西部各州的问题，对联邦税款没有影响。",
+      "火灾管理专家莫里茨说，野火频发主要影响东部各州，因此联邦政府无需关心。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "In 2015, the US Forest Service for the first time spent more than half of its $5.5 billion annual budget fighting fires – nearly double the percentage it spent on such efforts 20 years ago.",
+     "correct": "2015年，美国林务局首次将55亿美元年度预算的一半以上用于扑救火灾——这一比例几乎是20年前用于此类工作的两倍。",
+     "distractors": [
+      "2015年，美国林务局首次将不到一半的年度预算用于灭火，这一比例仅为20年前的一半。",
+      "2015年，林务局把55亿美元中的一小部分用于防火，比例比20年前翻了一番。",
+      "2015年，林务局首次把一半以上预算用于植树造林，比例是20年前的两倍。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "In effect, fewer federal funds today are going towards the agency’s other work – such as forest conservation, watershed and cultural resources management, and infrastructure upkeep – that affect the lives of all Americans.",
+     "correct": "实际上，如今用于该机构其他工作的联邦资金减少了——比如森林保护、流域与文化资源管理以及基础设施维护——而这些工作影响着所有美国人的生活。",
+     "distractors": [
+      "实际上，如今用于森林保护、流域管理等工作的联邦资金增加了，这些工作只影响少数美国人。",
+      "结果，该机构其他工作的联邦资金减少了，但这类工作与普通美国人的生活无关。",
+      "实际上，如今更多联邦资金流向该机构的其他工作，而用于灭火的资金减少了。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Another nationwide concern is whether public funds from other agencies are going into construction in fire-prone districts.",
+     "correct": "另一个全国性关切是，来自其他机构的公共资金是否被投入到火灾高风险地区的建设之中。",
+     "distractors": [
+      "另一个全国性关切是，来自其他机构的公共资金是否被投入到火灾低风险地区的建设中。",
+      "一个地方性担忧是，其他机构的资金是否被用于火灾高风险地区的森林保护。",
+      "人们还关心，联邦资金是否已停止向火灾高风险地区投入。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "As Moritz puts it, how often are federal dollars building homes that are likely to be lost to a wildfire?",
+     "correct": "正如莫里茨所说，联邦资金有多少次是在建造很可能被野火吞没的房屋？",
+     "distractors": [
+      "正如莫里茨所说，联邦资金建造的房屋很少会被野火摧毁。",
+      "莫里茨质疑，联邦资金为何总是修建不可能被野火烧毁的房屋。",
+      "莫里茨认为，联邦资金应更多用于在火灾高风险区建房子。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "“It’s already a huge problem from a public expenditure perspective for the whole country,” he says.",
+     "correct": "他说：“从全国公共开支的角度看，这已经是个大问题。”",
+     "distractors": [
+      "他说：“从全国公共开支的角度看，这根本不算问题。”",
+      "他说：“对西部各州来说，公共开支问题尚不严重。”",
+      "他说：“从私人投资角度看，这已经是个巨大的机会。”"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "“We need to take a magnifying glass to that.",
+     "correct": "“我们需要用放大镜仔细审视这个问题。",
+     "distractors": [
+      "“我们需要对这个问题视而不见。",
+      "“我们需要用显微镜淡化这一问题。",
+      "“我们需要先放下这个问题，再作打算。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Like, ‘Wait a minute, is this OK?’",
+     "correct": "比如，‘等等，这样真的没问题吗？’",
+     "distractors": [
+      "比如，‘等等，这样真的不行吗？’",
+      "比如，‘快看，这样也可以吗？’",
+      "比如，‘等等，这难道不危险吗？’"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Do we want instead to redirect those funds to concentrate on lower-hazard parts of the landscape?”",
+     "correct": "我们是否反而应该把这些资金转向景观中风险较低的区域？”",
+     "distractors": [
+      "我们是否应该把资金转移到风险最高的地区？”",
+      "我们是否反而应该削减这些资金，不再关注低风险区域？”",
+      "我们是否应该把这些资金集中用于高风险景观的保护？”"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Such a view would require a corresponding shift in the way US society today views fire, researchers say.",
+     "correct": "研究人员说，这种观点将要求当今美国社会相应地转变看待火灾的方式。",
+     "distractors": [
+      "研究人员认为，这种观点无需改变社会看待火灾的方式。",
+      "研究者说，社会已完全接受这一观点，看待火灾的方式无需转变。",
+      "研究人员称，这一观点只会让美国社会更加固守原有的火灾观念。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "For one thing, conversations about wildfires need to be more inclusive.",
+     "correct": "首先，关于野火的讨论需要更具包容性。",
+     "distractors": [
+      "首先，关于野火的讨论应当更加排他。",
+      "首先，关于野火的讨论已经足够包容，无需改变。",
+      "其次，野火讨论应只由专家参与。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Over the past decade, the focus has been on climate change – how the warming of the Earth from greenhouse gases is leading to conditions that worsen fires.",
+     "correct": "过去十年间，关注点一直放在气候变化上——温室气体导致的地球变暖如何形成使火灾恶化的条件。",
+     "distractors": [
+      "过去十年间，人们只关注气候变化如何减少火灾发生。",
+      "过去十年间，关注点一直放在人口增长上——它如何改善火灾条件。",
+      "过去十年，焦点是气候变化，但人们认为变暖与火灾无关。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "While climate is a key element, Moritz says, it shouldn't come at the expense of the rest of the equation.",
+     "correct": "莫里茨说，虽然气候是关键因素，但不该以牺牲问题的其他方面为代价。",
+     "distractors": [
+      "莫里茨说，气候并非关键因素，而应成为唯一考虑的内容。",
+      "莫里茨说，气候是关键因素，因此其他因素都可以忽略。",
+      "莫里茨认为，气候因素可以忽略，应优先考虑其他方面。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "“The human systems and the landscapes we live on are linked, and the interactions go both ways,” he says.",
+     "correct": "他说：“人类系统与我们赖以生存的景观相互关联，而且这种互动是双向的。”",
+     "distractors": [
+      "他说：“人类系统与景观毫无关联，互动只是单向的。”",
+      "他说：“人类系统与景观相互关联，但影响只从景观指向人类。”",
+      "他说：“人类系统与景观相互独立，互动时好时坏。”"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "Failing to recognize that, he notes, leads to “an overly simplified view of what the solutions might be.",
+     "correct": "他指出，认识不到这一点，就会导致“对可能的解决方案形成过于简化的看法”。",
+     "distractors": [
+      "他指出，认识到这一点，才会得到“对解决方案过于简化的看法”。",
+      "他指出，忽视这一点恰恰能让人更全面地理解解决方案。",
+      "他提醒说，认清人类与景观的联动，会限制我们对解决办法的想象。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Our perception of the problem and of what the solution is becomes very limited.”",
+     "correct": "我们对问题以及解决方案的认知会变得非常有限。”",
+     "distractors": [
+      "我们对问题的认知会变得非常有限。”",
+      "我们对问题的认知将变得更全面。”",
+      "我们对问题与解决办法的认知会非常有限，但这对行动毫无影响。”"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "At the same time, people continue to treat fire as an event that needs to be wholly controlled and unleashed only out of necessity, says Professor Balch at the University of Colorado.",
+     "correct": "科罗拉多大学的巴尔奇教授说，与此同时，人们仍把火视为一种需要被完全控制、只在必要时才释放的事件。",
+     "distractors": [
+      "巴尔奇教授表示，如今人们已不再试图控制火，而是任其燃烧。",
+      "科罗拉多大学的巴尔奇教授说，人们应随时释放火，无需控制。",
+      "巴尔奇教授说，人们认为火无需被控制，也不该在必要时使用。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "But acknowledging fire’s inevitable presence in human life is an attitude crucial to developing the laws, policies, and practices that make it as safe as possible, she says.",
+     "correct": "她说，承认火在人类生活中不可避免，这种态度对于制定尽可能安全的法律、政策和做法至关重要。",
+     "distractors": [
+      "她说，否认火在人类生活中的存在，才是制定安全法律法规的关键。",
+      "她说，承认火的不可避免，与会制定法律政策无关，重要的是让火彻底消失。",
+      "她说，承认火的存在会妨碍制定尽可能安全的法律与政策。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "“We’ve disconnected ourselves from living with fire,” Balch says.",
+     "correct": "巴尔奇说：“我们已经切断了与火共生的联系。”",
+     "distractors": [
+      "巴尔奇说：“我们已经学会了与火共存。”",
+      "巴尔奇说：“我们从未与火建立任何联系。”",
+      "巴尔奇说：“我们已经完全掌控了火。”"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "“It is really important to understand and try and tease out what is the human connection with fire today.”",
+     "correct": "“理解并设法梳理出当今人类与火的联系，这一点非常重要。”",
+     "distractors": [
+      "“弄清当今人类与火有无联系并不重要。”",
+      "“重要的是让人类与火彻底隔绝。”",
+      "“真正重要的是研究古代人类如何用火，而非今天。”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2018-t1",
+   "year": 2018,
+   "textNum": 1,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "It is curious that Stephen Koziatek feels almost as though he has to justify his efforts to give his students a better future.",
+     "correct": "奇怪的是，斯蒂芬·科齐亚泰克几乎觉得自己不得不为自己给学生更好未来的努力作出辩解。",
+     "distractors": [
+      "有趣的是，斯蒂芬·科齐亚泰克觉得自己无需为学生争取更好的未来。",
+      "令人费解的是，科齐亚泰克认为自己的努力已经足以给学生更好的未来。",
+      "奇怪的是，科齐亚泰克觉得必须为学生们争取更差的未来。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Mr. Koziatek is part of something pioneering.",
+     "correct": "科齐亚泰克先生参与了一项开创性的事业。",
+     "distractors": [
+      "科齐亚泰克先生与这项开创性事业毫无关系。",
+      "科齐亚泰克先生参与的是一项早已过时的事业。",
+      "科齐亚泰克先生是这项开创性事业的唯一反对者。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "He is a teacher at a New Hampshire high school where learning is not something of books and tests and mechanical memorization, but practical.",
+     "correct": "他是新罕布什尔州一所高中的教师，在这所学校里，学习不是啃书本、应付考试和机械记忆，而是注重实践。",
+     "distractors": [
+      "他是新罕布什尔州一所高中的教师，这所学校的学习主要靠书本、考试和机械记忆。",
+      "他是新罕布什尔州一所小学的教师，这所学校强调书本与考试而非实践。",
+      "他是新罕布什尔州一所高中的学生，认为学习就是应付考试和机械记忆。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "When did it become accepted wisdom that students should be able to name the 13th president of the United States but be utterly overwhelmed by a broken bike chain?",
+     "correct": "从什么时候起，学生们能说出美国第十三任总统的名字，却对一条坏掉的自行车链条束手无策，竟成了一种公认的明智？",
+     "distractors": [
+      "从什么时候起，学生们既说不出第十三任总统，也修不好自行车链条，这竟成了公认的事实？",
+      "人们普遍认为，学生应当能说出第十三任总统的名字，也应当能修好自行车链条。",
+      "从什么时候起，能说出美国第十三任总统名字的学生，就一定修不好自行车链条？"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "As Koziatek knows, there is learning in just about everything.",
+     "correct": "正如科齐亚泰克所知，几乎万事万物中都蕴含着学习。",
+     "distractors": [
+      "正如科齐亚泰克所知，几乎没有什么事情值得学习。",
+      "科齐亚泰克认为，只有课堂里才有真正的学习。",
+      "科齐亚泰克知道，并非所有事物都能带来学习。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Nothing is necessarily gained by forcing students to learn geometry at a graffitied desk stuck with generations of discarded chewing gum.",
+     "correct": "强迫学生在布满涂鸦、粘着几代人口香糖残渣的课桌上学习几何，未必能有什么收获。",
+     "distractors": [
+      "强迫学生在涂鸦课桌上学习几何，一定能大有收获。",
+      "学生只有坐在粘满口香糖的旧课桌上，才能真正学好几何。",
+      "让学生在干净整洁的课桌上学习几何毫无意义。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "They can also learn geometry by assembling a bicycle.",
+     "correct": "他们也可以通过组装自行车来学习几何。",
+     "distractors": [
+      "他们只能通过组装自行车来学习几何。",
+      "他们通过组装自行车无法学到任何几何知识。",
+      "他们学习几何时不必动手组装自行车。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "But he’s also found a kind of insidious prejudice.",
+     "correct": "但他也发现了一种暗中作祟的偏见。",
+     "distractors": [
+      "不过他还没有发现任何偏见。",
+      "但他发现这种偏见其实无伤大雅。",
+      "他同时也发现了一种值得赞美的偏见。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Working with your hands is seen as almost a mark of inferiority.",
+     "correct": "动手劳作几乎被视为一种低人一等的标志。",
+     "distractors": [
+      "动手劳作几乎被视为一种优越的象征。",
+      "用脑工作被认为是低人一等的标志。",
+      "动手劳作被视为完全中性的行为，无关高低。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Schools in the family of vocational education “have that stereotype...that it’s for kids who can’t make it academically,” he says.",
+     "correct": "他说，职业教育类学校“带有这样一种刻板印象……即那是给学业上不成器的孩子准备的”。",
+     "distractors": [
+      "他说，职业教育类学校“摆脱了那种刻板印象，即只有学业优秀的孩子才去”。",
+      "他说，普通高中“带有一种刻板印象……认为那是给学业上不成器的孩子准备的”。",
+      "他说，职业教育学校“被人认为只适合学业最优秀的孩子”。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "On one hand, that viewpoint is a logical product of America’s evolution.",
+     "correct": "一方面，这种观点是美国发展演变的一个合乎逻辑的产物。",
+     "distractors": [
+      "一方面，这种观点违背了美国的发展逻辑。",
+      "另一方面，这种观点是美国发展演变合乎逻辑的产物。",
+      "一方面，这种观点与美国的发展演变毫无关系。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Manufacturing is not the economic engine that it once was.",
+     "correct": "制造业已不再是昔日的经济引擎。",
+     "distractors": [
+      "制造业仍然是昔日的经济引擎。",
+      "制造业如今是比过去更强劲的经济引擎。",
+      "制造业从来都不是经济引擎。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "The job security that the US economy once offered to high school graduates has largely evaporated.",
+     "correct": "美国经济曾经为高中毕业生提供的职业保障已基本消失殆尽。",
+     "distractors": [
+      "美国经济如今为高中毕业生提供了更多的职业保障。",
+      "美国经济曾为大学毕业生提供的职业保障已基本消失。",
+      "美国经济提供给高中毕业生的职业保障只是略有减少。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "More education is the new principle.",
+     "correct": "接受更多教育成了新的准则。",
+     "distractors": [
+      "减少教育投入成了新的准则。",
+      "接受更多教育已不再是人们遵循的准则。",
+      "教育程度与新的准则毫无关系。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "We want more for our kids, and rightfully so.",
+     "correct": "我们想让孩子得到更多，这理所当然。",
+     "distractors": [
+      "我们想让孩子得到更少，这理所当然。",
+      "我们希望孩子得到更多，但这并不合理。",
+      "我们不该对孩子有更多期待，这是不争的事实。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "But the headlong push into bachelor’s degrees for all – and the subtle devaluing of anything less – misses an important point: That’s not the only thing the American economy needs.",
+     "correct": "但一味推动所有人攻读学士学位——并暗中贬低其他学历——忽略了一个要点：这并非美国经济唯一需要的东西。",
+     "distractors": [
+      "但推动所有人读学士学位、并暗中贬低其他学历，恰恰抓住了美国经济的唯一需要。",
+      "但人们不再追捧学士学位，反而贬低高学历，这忽略了一个要点：美国经济只需要高等教育。",
+      "不过，大力推动全民本科学历并抬高其他学历的价值，说明美国经济只需要这一种人才。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "Yes, a bachelor’s degree opens more doors.",
+     "correct": "诚然，学士学位能打开更多扇门。",
+     "distractors": [
+      "诚然，学士学位会关上更多扇门。",
+      "不，学士学位并不能打开任何门。",
+      "诚然，学士学位打开的门比过去更少。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "But even now, 54 percent of the jobs in the country are middle-skill jobs, such as construction and high-skill manufacturing.",
+     "correct": "但即便现在，全国54%的工作岗位仍是中等技能岗位，比如建筑和高技能制造业。",
+     "distractors": [
+      "但即便现在，全国只有45%的岗位是中等技能岗位，如建筑和制造业。",
+      "然而现在，全国54%的岗位是高技能岗位，如金融与法律。",
+      "如今全国54%的岗位是低技能岗位，如建筑和搬运。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "But only 44 percent of workers are adequately trained.",
+     "correct": "但只有44%的劳动者接受了充分的培训。",
+     "distractors": [
+      "但有44%的劳动者尚未接受培训。",
+      "并且有近一半的劳动者接受了充分培训。",
+      "而且所有劳动者都接受了足够的培训。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "In other words, at a time when the working class has turned the country on its political head, frustrated that the opportunity that once defined America is vanishing, one obvious solution is staring us in the face.",
+     "correct": "换句话说，在工人阶级因曾经定义美国的机会正在消失而感到沮丧、并把国家的政治格局彻底搅动的当下，一个显而易见的解决方案就摆在我们面前。",
+     "distractors": [
+      "换句话说，当工人阶级感到机会越来越多、国家政治更加稳定时，一个复杂的解决方案正离我们远去。",
+      "换言之，工人阶级因机会消失而把国家政治颠倒过来，而答案恰恰离我们很远。",
+      "换句话说，当工人阶级对政治漠不关心时，一个明显的解决方案正盯着我们。"
+     ]
+    },
+    {
+     "index": 21,
+     "en": "There is a gap in working-class jobs, but the workers who need those jobs most aren't equipped to do them.",
+     "correct": "工人阶级的岗位存在缺口，但最需要这些岗位的工人却不具备胜任的能力。",
+     "distractors": [
+      "工人阶级岗位没有缺口，而最需要这些岗位的工人完全能胜任。",
+      "岗位缺口主要出现在白领阶层，而工人没有能力填补。",
+      "工人阶级岗位存在缺口，最需要岗位的工人也已具备充分技能。"
+     ]
+    },
+    {
+     "index": 22,
+     "en": "Koziatek’s Manchester School of Technology High School is trying to fill that gap.",
+     "correct": "科齐亚泰克所在的曼彻斯特技术高中正试图填补这一缺口。",
+     "distractors": [
+      "科齐亚泰克的曼彻斯特技术高中拒绝填补这一缺口。",
+      "曼彻斯特大学正试图填补这一缺口。",
+      "科齐亚泰克的高中正试图扩大这一缺口。"
+     ]
+    },
+    {
+     "index": 23,
+     "en": "Koziatek’s school is a wake-up call.",
+     "correct": "科齐亚泰克的学校敲响了一记警钟。",
+     "distractors": [
+      "科齐亚泰克的学校是一声庆祝的号角。",
+      "科齐亚泰克的学校敲响了一记丧钟，宣告自身失败。",
+      "科齐亚泰克的学校对此无动于衷。"
+     ]
+    },
+    {
+     "index": 24,
+     "en": "When education becomes one-size-fits-all, it risks overlooking a nation’s diversity of gifts.",
+     "correct": "当教育变得一刀切时，就有可能忽视一个国家天赋的多样性。",
+     "distractors": [
+      "当教育变得多样化时，就能照顾到一个国家天赋的差异。",
+      "当教育一刀切时，反而能更好地发掘每个孩子的天赋。",
+      "教育若只面向部分人，就会忽视国家在财富上的差异。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2018-t2",
+   "year": 2018,
+   "textNum": 2,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "While fossil fuels – coal, oil, gas – still generate roughly 85 percent of the world’s energy supply, it’s clearer than ever that the future belongs to renewable sources such as wind and solar.",
+     "correct": "尽管化石燃料——煤、石油、天然气——仍提供全球约85%的能源供应，但如今比以往任何时候都更清楚的是，未来属于风能、太阳能等可再生能源。",
+     "distractors": [
+      "尽管化石燃料仅提供全球15%的能源，但未来显然仍属于煤炭和石油。",
+      "因为化石燃料仍提供全球85%的能源，所以未来属于可再生能源，这一点已不再清楚。",
+      "虽然可再生能源已提供全球85%的能源，但未来仍属于化石燃料。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "The move to renewables is picking up momentum around the world: They now account for more than half of new power sources going on line.",
+     "correct": "向可再生能源转型的势头在全球不断增强：在新增并网的电力来源中，可再生能源如今已占一半以上。",
+     "distractors": [
+      "向可再生能源转型的势头在全球减弱：新增电力中可再生能源不足一半。",
+      "全球向化石能源回归的势头增强：它们占新增电力来源的一半以上。",
+      "可再生能源在全球已占据新增电力来源的全部。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Some growth stems from a commitment by governments and farsighted businesses to fund cleaner energy sources.",
+     "correct": "部分增长源于政府和有远见的企业对资助更清洁能源的承诺。",
+     "distractors": [
+      "部分增长源于政府对化石能源的补贴。",
+      "所有增长都源于短视企业减少了对清洁能源的投资。",
+      "增长与政府和企业的资金支持毫无关系。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "But increasingly the story is about the plummeting prices of renewables, especially wind and solar.",
+     "correct": "但越来越多的原因在于可再生能源价格暴跌，尤其是风能和太阳能。",
+     "distractors": [
+      "但故事的主角正日益变成可再生能源价格的飙升，尤其是煤炭和石油。",
+      "不过，可再生能源价格暴跌主要发生在水电领域。",
+      "然而，可再生能源的价格一直保持稳定，尤其是风能和太阳能。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "The cost of solar panels has dropped by 80 percent and the cost of wind turbines by close to one-third in the past eight years.",
+     "correct": "过去八年，太阳能电池板的成本下降了80%，风力涡轮机的成本下降了近三分之一。",
+     "distractors": [
+      "过去八年，太阳能电池板成本下降近三分之一，风力涡轮机成本下降80%。",
+      "过去十八年，太阳能电池板和风力涡轮机的成本分别下降80%和三分之一。",
+      "过去八年，太阳能电池板成本上涨80%，风力涡轮机成本上涨近三分之一。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "In many parts of the world renewable energy is already a principal energy source.",
+     "correct": "在世界许多地方，可再生能源已经成为主要能源。",
+     "distractors": [
+      "在世界多数地方，可再生能源仍是辅助能源。",
+      "在少数地区，可再生能源尚未成为能源来源。",
+      "在世界许多地方，化石能源仍是唯一的主要能源。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "In Scotland, for example, wind turbines provide enough electricity to power 95 percent of homes.",
+     "correct": "例如在苏格兰，风力涡轮机提供的电力足以满足95%家庭的用电需求。",
+     "distractors": [
+      "例如在苏格兰，风力涡轮机提供的电力仅够5%的家庭使用。",
+      "例如在英格兰，风力涡轮机供电可满足95%家庭的用电。",
+      "例如在苏格兰，风力涡轮机提供的电力足以满足95%的工厂用电，而非家庭。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "While the rest of the world takes the lead, notably China and Europe, the United States is also seeing a remarkable shift.",
+     "correct": "在世界其他地区——尤其是中国和欧洲——一马当先的同时，美国也在经历一场显著转变。",
+     "distractors": [
+      "美国一马当先，中国和欧洲则停滞不前，美国看不到任何转变。",
+      "世界其他地区停滞不前，只有中国和欧洲出现显著转变。",
+      "与世界其他地区不同，美国的能源结构毫无变化。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "In March, for the first time, wind and solar power accounted for more than 10 percent of the power generated in the US, reported the US Energy Information Administration.",
+     "correct": "美国能源信息局报告称，今年3月，风能和太阳能发电量首次占美国总发电量的10%以上。",
+     "distractors": [
+      "美国能源信息局报告称，今年3月，风能和太阳能发电量首次占美国总发电量的不到10%。",
+      "报告称，风能和太阳能发电量占比首次超过50%。",
+      "美国能源部称，3月份煤炭发电量首次超过10%。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "President Trump has underlined fossil fuels – especially coal – as the path to economic growth.",
+     "correct": "特朗普总统强调，化石燃料——尤其是煤炭——是实现经济增长的途径。",
+     "distractors": [
+      "特朗普总统强调，可再生能源——尤其是风能——是实现经济增长的途径。",
+      "特朗普总统否定了以化石燃料拉动经济增长的路径。",
+      "特朗普总统认为，经济增长与任何能源都无关。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "In a recent speech in Iowa, he dismissed wind power as an unreliable energy source.",
+     "correct": "在艾奥瓦州最近的一次演讲中，他把风能斥为不可靠的能源。",
+     "distractors": [
+      "在艾奥瓦州最近的一次演讲中，他称赞风能是最可靠的能源。",
+      "在得克萨斯州的一次演讲中，他称风能是不可靠的能源。",
+      "在最近的一次演讲中，他承认风力发电完全可靠。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "But that message did not play well with many in Iowa, where wind turbines dot the fields and provide 36 percent of the state’s electricity generation – and where tech giants like Microsoft are being attracted by the availability of clean energy to power their data centers.",
+     "correct": "但这一说法在艾奥瓦州并未得到许多人的认同——当地田野上遍布风力涡轮机，风力发电占全州发电量的36%，而且微软等科技巨头正被当地清洁能源的充足供应吸引，来为数据中心供电。",
+     "distractors": [
+      "这一说法在艾奥瓦州广受欢迎，当地风力发电占比达63%，科技巨头纷纷撤离。",
+      "但这一说法在艾奥瓦州无人回应，当地风力发电占比仅3.6%。",
+      "然而，这一说法在艾奥瓦州被普遍接受，因为当地没有风力涡轮机。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "The question “what happens when the wind doesn't blow or the sun doesn't shine?” has provided a quick put-down for skeptics.",
+     "correct": "“没有风、没有太阳的时候怎么办？”这个问题，为持怀疑态度的人提供了一句现成的驳词。",
+     "distractors": [
+      "“没有风、没有太阳的时候怎么办？”这个问题让怀疑者无言以对，转而支持风能。",
+      "“风一直吹、太阳一直照会怎样？”这一问题为怀疑者提供了有力论据。",
+      "怀疑者从不提出“没有风、没有太阳时怎么办”的问题。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "But a boost in the storage capacity of batteries is making their ability to keep power flowing around the clock more likely.",
+     "correct": "但电池储能容量的提升，使它们全天候持续供电的可能性增大了。",
+     "distractors": [
+      "然而，电池储能容量下降，使其全天候供电更加困难。",
+      "不过，电池储能的提升使可再生能源只能在白天供电。",
+      "电池储能的提升使全天候供电的可能性进一步降低。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "The advance is driven in part by vehicle manufacturers, who are placing big bets on battery-powered electric vehicles.",
+     "correct": "这一进步部分得益于汽车制造商，它们正大力押注电池驱动的电动汽车。",
+     "distractors": [
+      "这一进步完全与汽车制造商无关，他们只生产燃油车。",
+      "这一进步部分得益于石油公司，它们正大力押注燃油汽车。",
+      "这一进步由电池制造商推动，汽车制造商则抵制电动车。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Although electric cars are still a rarity on roads now, this massive investment could change the picture rapidly in coming years.",
+     "correct": "尽管电动车目前在道路上仍属罕见，但这项巨额投资可能在未来几年迅速改变局面。",
+     "distractors": [
+      "尽管电动车如今在道路上已很普遍，但这项投资将在未来几年迅速改变局面。",
+      "虽然电动车仍很罕见，但这笔巨额投资在短期内难有影响。",
+      "尽管电动车罕见，但投资规模很小，局面不会改变。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "While there’s a long way to go, the trend lines for renewables are spiking.",
+     "correct": "尽管还有很长的路要走，但可再生能源的走势曲线正急剧上扬。",
+     "distractors": [
+      "尽管还有很长的路要走，但可再生能源的走势曲线正急剧下滑。",
+      "由于路途漫长，可再生能源的趋势线已经停滞。",
+      "可再生能源的走势已接近顶部，增长空间不大。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "The pace of change in energy sources appears to be speeding up – perhaps just in time to have a meaningful effect in slowing climate change.",
+     "correct": "能源结构变化的步伐似乎在加快——或许恰好及时，能对减缓气候变化产生实质性影响。",
+     "distractors": [
+      "能源结构变化的步伐似乎在放缓——或许为时已晚，难以减缓气候变化。",
+      "能源变化的节奏正在加快，但这对气候变化毫无影响。",
+      "能源转型的速度已慢到无法及时阻止气候变化。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "What Washington does – or doesn't do – to promote alternative energy may mean less and less at a time of a global shift in thought.",
+     "correct": "在全球思想转变之际，华盛顿为推广替代能源所做的——或者没做的——可能越来越无关紧要。",
+     "distractors": [
+      "在全球思想转变之际，华盛顿的作为对推广替代能源越来越重要。",
+      "在全球范围，华盛顿推动替代能源的政策始终起着决定性作用。",
+      "华盛顿的政策只影响本国，与全球思想转变无关。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2018-t3",
+   "year": 2018,
+   "textNum": 3,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "The power and ambition of the giants of the digital economy are astonishing—Amazon has just announced the purchase of the upmarket grocery chain Whole Foods for ＄ 13.5bn, but two years ago Facebook paid even more than that to acquire the WhatsApp messaging service, which doesn't have any physical product at all.",
+     "correct": "数字经济巨头的实力与野心令人震惊——亚马逊刚刚宣布以135亿美元收购高端连锁超市全食，而两年前脸书为收购即时通讯服务WhatsApp支付的金额甚至更高，尽管WhatsApp根本没有任何实体产品。",
+     "distractors": [
+      "数字经济巨头实力有限——亚马逊宣布以135亿美元收购WhatsApp，而脸书两年前以更高价格买下全食超市。",
+      "数字经济巨头的野心令人震惊——亚马逊以13.5亿美元收购全食，而脸书收购WhatsApp的价格更低。",
+      "数字经济巨头的实力毋庸置疑——亚马逊收购全食，而WhatsApp拥有大量实体产品，因而更值钱。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "What WhatsApp offered Facebook was an intricate and finely detailed web of its users’ friendships and social lives.",
+     "correct": "WhatsApp给脸书带来的，是一张错综复杂、细致入微的用户友谊与社交生活之网。",
+     "distractors": [
+      "WhatsApp给脸书带来的，只是简单的用户通讯录。",
+      "WhatsApp向脸书提供的是用户购买商品的详细记录。",
+      "WhatsApp给脸书带来的，是一张尚未成形的用户社交网络。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Facebook promised the European commission then that it would not link phone numbers to Facebook identities, but it broke the promise almost as soon as the deal went through.",
+     "correct": "脸书当时向欧盟委员会承诺，不会把电话号码与脸书身份关联起来，但交易刚完成，它几乎马上违背了承诺。",
+     "distractors": [
+      "脸书向欧盟委员会承诺将电话号码与脸书身份关联，交易完成后也照做了。",
+      "脸书当时向欧盟委员会承诺不关联数据，直到多年后才违背承诺。",
+      "脸书从未向欧盟委员会作出任何承诺，因此不存在违背承诺。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Even without knowing what was in the messages, the knowledge of who sent them and to whom was enormously revealing and still could be.",
+     "correct": "即使不知道消息内容，仅凭谁发给谁这一信息，就已经极具揭示性，而且至今仍可能如此。",
+     "distractors": [
+      "若不知道消息内容，仅凭发送者与接收者的信息就毫无揭示性。",
+      "只有知道消息内容，才能理解谁发给谁的意义；如今这些信息已不再有价值。",
+      "知道谁发给谁，其揭示性远不如消息本身，而且已经过时。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "What political journalist, what party whip, would not want to know the makeup of the WhatsApp groups in which Theresa May’s enemies are currently plotting?",
+     "correct": "哪个政治记者、哪个党鞭不想知道特蕾莎·梅的敌人们正在其中谋划的那些WhatsApp群组的构成呢？",
+     "distractors": [
+      "政治记者和党鞭都不想知道特蕾莎·梅的敌人所在群组的构成。",
+      "哪个政治家不想知道特蕾莎·梅的支持者在WhatsApp群里如何谋划？",
+      "党鞭们对特蕾莎·梅的敌人在社交媒体上的活动毫无兴趣。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "It may be that the value of Whole Foods to Amazon is not so much the 460 shops it owns, but the records of which customers have purchased what.",
+     "correct": "对亚马逊而言，全食的价值或许主要不在于它拥有的460家门店，而在于记录下哪位顾客买了什么的数据。",
+     "distractors": [
+      "对亚马逊而言，全食的价值就是它的460家门店，而非顾客购买记录。",
+      "亚马逊看中的是全食的购物卡系统，而非门店数量。",
+      "全食对亚马逊几乎没有价值，它的460家门店也无关紧要。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Competition law appears to be the only way to address these imbalances of power.",
+     "correct": "竞争法似乎是解决这些权力失衡的唯一途径。",
+     "distractors": [
+      "竞争法似乎无法解决这些权力失衡。",
+      "行业自律被认为是解决权力失衡的唯一途径。",
+      "竞争法只是解决权力失衡的众多途径之一。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "But it is clumsy.",
+     "correct": "但它笨拙而迟缓。",
+     "distractors": [
+      "但它高效而灵活。",
+      "但它优雅而精准。",
+      "但它几乎无所不能。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "For one thing, it is very slow compared to the pace of change within the digital economy.",
+     "correct": "一方面，与数字经济内部的变革速度相比，它非常缓慢。",
+     "distractors": [
+      "一方面，与数字经济内部的变革速度相比，它快得惊人。",
+      "另一方面，它比数字经济的变革速度慢很多。",
+      "它比数字经济的变革速度更快，因此难以适应。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "By the time a problem has been addressed and remedied it may have vanished in the marketplace, to be replaced by new abuses of power.",
+     "correct": "等到某个问题被处理和补救时，它可能已在市场中消失，取而代之的是新的权力滥用。",
+     "distractors": [
+      "问题在被处理之前就会消失，因此不会出现新的权力滥用。",
+      "等问题得到补救时，市场中的权力滥用已经彻底绝迹。",
+      "一旦问题被处理，市场就会永久保持健康，不再有权力滥用。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "But there is a deeper conceptual problem, too.",
+     "correct": "但还存在一个更深层的概念问题。",
+     "distractors": [
+      "此外不存在更深层的问题。",
+      "但还有一个更表面的技术问题。",
+      "然而，概念上的问题已经彻底解决。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Competition law as presently interpreted deals with financial disadvantage to consumers and this is not obvious when the users of these services don’t pay for them.",
+     "correct": "按目前解释，竞争法处理的是消费者在经济上受到的损害，而如果这些服务的用户并不付费，这种损害就不那么明显。",
+     "distractors": [
+      "竞争法处理的是消费者在情感上受到的伤害，即使服务免费也一目了然。",
+      "竞争法处理的是企业之间的财务纠纷，与消费者无关。",
+      "按目前的解释，竞争法并不处理消费者的经济损害。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "The users of their services are not their customers.",
+     "correct": "这些服务的使用者并不是它们的客户。",
+     "distractors": [
+      "这些服务的使用者正是它们的客户。",
+      "这些服务的客户就是使用它们的人。",
+      "这些服务的使用者与客户完全重合。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "That would be the people who buy advertising from them – and Facebook and Google, the two virtual giants, dominate digital advertising to the disadvantage of all other media and entertainment companies.",
+     "correct": "客户应是那些向它们购买广告的人——而脸书和谷歌这两大虚拟巨头主导着数字广告，使所有其他媒体和娱乐公司处于不利地位。",
+     "distractors": [
+      "客户是那些使用免费服务的人——而脸书和谷歌使其他媒体公司受益。",
+      "客户是购买其产品的广告商——而脸书和谷歌在数字广告领域处于劣势。",
+      "那些向它们购买广告的人才是用户——而两家巨头让所有媒体公司都更有利可图。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "The product they’re selling is data, and we, the users, convert our lives to data for the benefit of the digital giants.",
+     "correct": "它们出售的产品是数据，而我们这些用户把自己的生活转化为数据，为数字巨头谋利。",
+     "distractors": [
+      "它们出售的产品是广告，而我们用户通过付费让数字巨头获益。",
+      "它们出售的产品是数据，但数据只用于改善我们自己的生活。",
+      "它们并不出售数据，而是免费为用户提供服务。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Just as some ants farm the bugs called aphids for the honeydew they produce when they feed, so Google farms us for the data that our digital lives yield.",
+     "correct": "正如有些蚂蚁饲养蚜虫以获取它们进食时分泌的蜜露，谷歌也在“饲养”我们，以获取我们数字生活所产生的数据。",
+     "distractors": [
+      "正如蚂蚁被蚜虫饲养，谷歌也被我们这些用户的数据所支配。",
+      "就像蚂蚁为蚜虫提供蜜露，谷歌为用户提供数据。",
+      "与蚂蚁饲养蚜虫不同，谷歌从不收集用户数据。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "Ants keep predatory insects away from where their aphids feed; Gmail keeps the spammers out of our inboxes.",
+     "correct": "蚂蚁会把捕食性昆虫挡在蚜虫觅食地之外；Gmail则把垃圾邮件发送者挡在我们的收件箱之外。",
+     "distractors": [
+      "蚂蚁会把蚜虫赶到捕食性昆虫面前；Gmail则让垃圾邮件涌入收件箱。",
+      "蚂蚁赶走蚜虫以保护捕食性昆虫；Gmail把我们的邮件交给垃圾邮件发送者。",
+      "蚂蚁从不保护蚜虫，Gmail也不会过滤垃圾邮件。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "It doesn't feel like a human or democratic relationship, even if both sides benefit.",
+     "correct": "即便双方都能获益，这种关系也让人感觉不到人性或民主。",
+     "distractors": [
+      "因为双方都能获益，所以这是一种人性化且民主的关系。",
+      "即便只有一方获益，这种关系也充满人性与民主。",
+      "这种关系没有人性可言，而且双方都未获益。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2018-t4",
+   "year": 2018,
+   "textNum": 4,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "To combat the trap of putting a premium on being busy, Cal Newport, author of Deep Work: Rules for Focused Success in a Distracted World, recommends building a habit of “deep work” – the ability to focus without distraction.",
+     "correct": "为了对抗看重忙碌这一陷阱，《深度工作：在分心的世界中专注成功的法则》一书作者卡尔·纽波特建议养成“深度工作”的习惯——即不受干扰地专注的能力。",
+     "distractors": [
+      "为了鼓励人们看重忙碌，《深度工作》的作者纽波特建议养成随时分心的习惯。",
+      "《深度工作》作者卡尔·纽波特建议，通过延长工作时间来对抗忙碌陷阱。",
+      "纽波特认为，忙碌本身就是对抗分心的最佳方式。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "There are a number of approaches to mastering the art of deep work – be it lengthy retreats dedicated to a specific task; developing a daily ritual; or taking a “journalistic” approach to seizing moments of deep work when you can throughout the day.",
+     "correct": "掌握深度工作这门艺术有多种方法——无论是为某项具体任务进行长时间闭关；培养日常仪式；还是采取“记者式”做法，抓住一天中任何可以做深度工作的时刻。",
+     "distractors": [
+      "掌握深度工作只有一种方法：为某项任务进行长时间闭关。",
+      "练习深度工作的方法包括缩短专注时段、随时打断自己，或放弃日常仪式。",
+      "要掌握深度工作，必须从事记者职业，否则无计可施。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Whichever approach, the key is to determine your length of focus time and stick to it.",
+     "correct": "无论采用哪种方法，关键在于确定自己的专注时长并坚持执行。",
+     "distractors": [
+      "无论采用哪种方法，关键在于不断改变自己的专注时长。",
+      "不同的方法不需要确定专注时长，也不必坚持。",
+      "唯一重要的是尽量延长专注时间，越长越好。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Newport also recommends “deep scheduling” to combat constant interruptions and get more done in less time.",
+     "correct": "纽波特还建议采用“深度排程”来对抗持续不断的干扰，并在更短时间内完成更多工作。",
+     "distractors": [
+      "纽波特还建议采用“深度排程”来增加干扰，从而延长工作时间。",
+      "纽波特建议减少排程，以应对持续干扰。",
+      "纽波特认为，持续干扰无法通过排程解决。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "“At any given point, I should have deep work scheduled for roughly the next month.",
+     "correct": "“无论何时，我都应该大致安排好未来一个月的深度工作。",
+     "distractors": [
+      "“无论何时，我都不会安排未来一个月的深度工作。",
+      "“在某些时候，我只安排下一天的深度工作。",
+      "“我应把未来一个月的深度工作全部取消。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Once on the calendar, I protect this time like I would a doctor’s appointment or important meeting”, he writes.",
+     "correct": "一旦列入日程，我就会像保护医生预约或重要会议那样保护这段时间”，他写道。",
+     "distractors": [
+      "一旦列入日程，我就会随意取消这段时间，就像取消普通聚会一样”，他写道。",
+      "他写道，日程上的时间可以随时挪作他用，不必像对待会议那样重视。",
+      "他写道，只有医生预约和重要会议才需要保护，深度工作除外。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Another approach to getting more done in less time is to rethink how you prioritise your day – in particular how we craft our to-do lists.",
+     "correct": "另一种在更短时间内完成更多工作的方法，是重新思考如何安排一天的轻重缓急——尤其是如何制定待办清单。",
+     "distractors": [
+      "另一种方法是完全抛弃优先级，尤其是放弃制定待办清单。",
+      "要在更短时间内完成更多工作，就应把待办清单越列越长。",
+      "提高效率的关键是把每天的任务平均分配，无需考虑优先级。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Tim Harford, author of Messy: The Power of Disorder to Transform Our Lives, points to a study in the early 1980s that divided undergraduates into two groups: some were advised to set out monthly goals and study activities; others were told to plan activities and goals in much more detail, day by day.",
+     "correct": "《混乱：无序改变我们生活的力量》一书作者蒂姆·哈福德提到20世纪80年代初的一项研究：研究把本科生分成两组，一组被建议制定月度目标和学习活动，另一组则被要求把活动和目标规划得详细得多，具体到每一天。",
+     "distractors": [
+      "《混乱》作者哈福德提到2010年代的一项研究：两组学生分别被要求制定年度计划和每小时计划。",
+      "哈福德指出，研究把本科生分成两组，两组都被要求制定同样详细的每日计划。",
+      "哈福德的研究把研究生分为两组：一组制定月计划，另一组完全不制定计划。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "While the researchers assumed that the well-structured daily plans would be most effective when it came to the execution of tasks, they were wrong: the detailed daily plans demotivated students.",
+     "correct": "研究人员原本以为，结构良好的每日计划在执行任务时最有效，但他们错了：详细的每日计划反而打击了学生的积极性。",
+     "distractors": [
+      "研究人员原本以为每日计划无效，结果却发现它最能激励学生。",
+      "研究人员证实，结构良好的每日计划在执行任务时确实最有效。",
+      "研究人员发现，粗略的月度计划反而最能打击学生积极性。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Harford argues that inevitable distractions often render the daily to-do list ineffective, while leaving room for improvisation in such a list can reap the best results.",
+     "correct": "哈福德认为，不可避免的干扰往往使每日待办清单失效，而在清单中留出即兴发挥的空间则能取得最佳效果。",
+     "distractors": [
+      "哈福德认为，干扰不会影响每日清单的效果，而清单越死板效果越好。",
+      "哈福德指出，每日待办清单从不失效，因此无需留出灵活空间。",
+      "哈福德主张，应取消每日清单，完全依靠即兴安排。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "In order to make the most of our focus and energy, we also need to embrace downtime, or as Newport suggests, “be lazy”.",
+     "correct": "为了充分利用专注力和精力，我们还需要接纳休息时间，或者像纽波特建议的那样，“偷个懒”。",
+     "distractors": [
+      "为了充分利用专注力和精力，我们必须拒绝任何休息，时刻保持忙碌。",
+      "纽波特建议，要最大限度地利用精力，就应彻底放弃休息。",
+      "为了节省精力，我们应当把休息时间全部用于工作。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "“Idleness is not just a vacation, an indulgence or a vice; it is as indispensable to the brain as vitamin D is to the body…[idleness] is, paradoxically, necessary to getting any work done,” he argues.",
+     "correct": "他主张：“闲散不只是休假、放纵或恶习；它对大脑而言不可或缺，正如维生素D对身体一样……矛盾的是，闲散恰恰是完成任何工作所必需的。”",
+     "distractors": [
+      "他主张：“闲散只是一种休假、放纵或恶习；它对大脑而言可有可无，正如维生素D对身体并非必需。”",
+      "他认为：“闲散对完成工作毫无必要，因此应尽量避免。”",
+      "他辩称：“闲散是恶习，却又是完成工作的唯一途径，这并不矛盾。”"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Srini Pillay, an assistant professor of psychiatry at Harvard Medical School, believes this counterintuitive link between downtime and productivity may be due to the way our brains operate.",
+     "correct": "哈佛医学院精神病学助理教授斯里尼·皮莱认为，休息时间与工作效率之间这种违反直觉的联系，可能源于我们大脑的运作方式。",
+     "distractors": [
+      "皮莱教授认为，休息与效率之间这种显而易见的联系与大脑运作无关。",
+      "哈佛医学院教授皮莱认为，休息越多效率越低，这与大脑运作方式有关。",
+      "皮莱认为，休息与效率毫无关系，只是心理错觉。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "When our brains switch between being focused and unfocused on a task, they tend to be more efficient.",
+     "correct": "当大脑在专注于某项任务和走神之间切换时，往往会更高效。",
+     "distractors": [
+      "当大脑始终专注于一项任务、从不走神时，往往更高效。",
+      "当大脑在专注与走神之间切换时，效率往往会降低。",
+      "大脑一旦走神，就再也无法恢复效率。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "“What people don’t realise is that in order to complete these tasks they need to use both the focus and unfocus circuits in their brain,” says Pillay.",
+     "correct": "皮莱说：“人们没有意识到的是，为了完成这些任务，他们需要同时动用大脑中的专注回路和走神回路。”",
+     "distractors": [
+      "皮莱说：“人们已经意识到，完成任务只需动用大脑的专注回路。”",
+      "皮莱说：“人们没有意识到，要完成任务，就必须关闭大脑的走神回路。”",
+      "皮莱说：“人们没意识到，专注回路和走神回路不能同时使用，也无需一起使用。”"
+     ]
+    }
+   ]
+  }
+ ]
+}

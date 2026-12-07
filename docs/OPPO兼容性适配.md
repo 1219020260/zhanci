@@ -1,7 +1,7 @@
 # OPPO / ColorOS 兼容性与上架适配调研（核心离线 + 可选联网的背单词 App「词芽」）
 
 - 调研时间：2026-12-07；调研对象：OPPO 开放平台文档中心 https://open.oppomobile.com/documentation/page/center
-- App 现状（v1.9.2，本地构建，待 QA/发布，尚未发布；v1.9.1 已于 2026-12-08 发布为历史版本，v1.9.0 为上一历史版本）：原生 Java，包名 com.zhanci.app，应用名「词芽 WordSprout」，minSdk 23 / targetSdk 35，纯 Java、无第三方 SDK、无 WebView；**核心学习离线 + 可选联网**（有道真人发音 / 真题在线释义 / GitHub 检查更新；真人发音默认关闭）；权限为 6 项常规权限（POST_NOTIFICATIONS / RECEIVE_BOOT_COMPLETED / VIBRATE / INTERNET / ACCESS_NETWORK_STATE / REQUEST_INSTALL_PACKAGES；其中通知为运行时权限、可选，见 2.15）；含首页词汇森林 / 选词 / 拼写（系统英文键盘）/ 考研翻译 / 考研英语二真题 / 复习（SRS）/ 统计；v1.9.0 增加每次更新强制安全与隐私确认、拼写提示防作弊、网络明文禁用、备份导入 2MB 上限、更新链接白名单、点击劫持过滤、访客联网收敛与 ITGSA 公平运行内存落盘适配；v1.9.1 增加应用内下载 APK 并调起系统安装器（SHA-256 / 包名 / versionCode / 签名校验、未知来源授权、可取消）与全部弹窗不透明背景；v1.9.2 将考研英语二改为 68 篇 / 1,263 句逐句翻译四选一、词汇森林视觉重绘，隐私政策改为正式书面版（与 App 内 `privacy_body` 一致）、精简检查更新说明，并修复 Android 6 下载大小读取兼容。
+- App 现状（v1.9.2，本地构建，待 QA/发布，尚未发布；v1.9.1 已于 2026-12-08 发布为历史版本，v1.9.0 为上一历史版本）：原生 Java，包名 com.zhanci.app，应用名「词芽 WordSprout」，minSdk 23 / targetSdk 35，纯 Java、无第三方 SDK、无 WebView；**核心学习离线 + 可选联网**（有道真人发音 / 真题在线释义 / GitHub 检查更新；真人发音默认关闭）；权限为 6 项常规权限（POST_NOTIFICATIONS / RECEIVE_BOOT_COMPLETED / VIBRATE / INTERNET / ACCESS_NETWORK_STATE / REQUEST_INSTALL_PACKAGES；其中通知为运行时权限、可选，见 2.15）；含首页词汇森林 / 选词 / 拼写（系统英文键盘）/ 考研翻译 / 考研英语二真题 / 复习（SRS）/ 统计；v1.9.0 增加每次更新强制安全与隐私确认、拼写提示防作弊、网络明文禁用、备份导入 2MB 上限、更新链接白名单、点击劫持过滤、访客联网收敛与 ITGSA 公平运行内存落盘适配；v1.9.1 增加应用内下载 APK 并调起系统安装器（SHA-256 / 包名 / versionCode / 签名校验、未知来源授权、可取消）与全部弹窗不透明背景；v1.9.2 将考研英语二改为 68 篇 / 1,284 句逐句翻译四选一、词汇森林视觉重绘，隐私政策改为正式书面版（与 App 内 `privacy_body` 一致）、精简检查更新说明，并修复 Android 6 下载大小读取兼容。
 - 取数方式（该站是 Vue SPA，直接抓 HTML 只有空壳）：① 无头 Chrome 渲染真实页面取正文；② 站内 JSON 接口取目录 / 检索结果：/wiki/new-doc/index.json、/wiki/new-doc/room-list.json?doc_id=...、/newsearch/wiki/index.json?keyword=...；③ 必要时用 web 搜索交叉验证 Android 侧行为（Google/OPPO 双源）。
 - 可信度标注：★=关键项；【原文】=逐字读到文档正文；【推断】=基于文档/平台机制的合理推断，OPPO 文档未逐字说明。
 
@@ -464,14 +464,14 @@
 
 ### 18.4 考研英语二逐句翻译与森林视觉重绘
 
-- 考研英语二：v1.9.2 起由「整篇阅读 + 理解题」改为 68 篇阅读按句切分、合计 **1,263 句**的逐句中文翻译四选一；每句 4 个选项，选择后即时判对错并标出正确项，显示「第 n/N 句」与本篇得分，支持下一句 / 查看本篇结果 / 下一篇；句中点击英文单词可查释义与发音（本地词书优先，未收录走有道在线释义）。
-- 数据：新增只读资源 `assets/exam_sentences.json`（68 篇 / 1,263 句，871,701 字节），不写 SharedPreferences；原 `exam2.json` 保留为历史资源。
+- 考研英语二：v1.9.2 起由「整篇阅读 + 理解题」改为 68 篇阅读按句切分、合计 **1,284 句**的逐句中文翻译四选一；每句 4 个选项，选择后即时判对错并标出正确项，显示「第 n/N 句」与本篇得分，支持下一句 / 查看本篇结果 / 下一篇；句中点击英文单词可查释义与发音（本地词书优先，未收录走有道在线释义）；修复切分问题，避免句子被截断或两句合并（1,284 句）。
+- 数据：新增只读资源 `assets/exam_sentences.json`（68 篇 / 1,284 句，878,120 字节），不写 SharedPreferences；原 `exam2.json` 保留为历史资源。
 - 森林：首页词汇森林视觉重绘（分层山丘、晨雾、太阳/月光、远/中/近三层森林、主树、小径、花、萤火；深色模式夜空；幼苗态放大展示；已做深色/多树状态截图验证）；静态风景烘焙 Bitmap，仅主树冠/草叶/光点动态。
 - 截图说明：`dist/screenshots/13-exam.png` 仍为 v1.9.1 阅读界面，v1.9.2 逐句翻译界面待补商店截图。
 
 ### 18.5 构建与数据
 
-- 本构建：`dist/ciya-1.9.2.apk`，926,554 字节，versionCode 13 / versionName 1.9.2，签名 v1+v2+v3；SHA-256 `A92D1A318710AAE8569E8151E11C222A66869FBD19836D7D9EBA1FB50ACEDA56`；**本地构建，待 QA/发布，尚未发布**。
+- 本构建：`dist/ciya-1.9.2.apk`，926,554 字节，versionCode 13 / versionName 1.9.2，签名 v1+v2+v3；SHA-256 `2E49DD3731EF514BD71F0A761490EAE619757E23B968736FE47D9501B2841707`；**本地构建，待 QA/发布，尚未发布**。
 - 未改权限列表（仍 6 项）、SharedPreferences 结构与词库/词书；新增只读资源 `assets/exam_sentences.json`；v1.9.1 → v1.9.2 覆盖安装应保留学习数据（待 QA）。
 - 待真机：Android 6.0 应用内更新下载/安装、ColorOS 更新弹窗与正式书面隐私页显示。
 - 待商店确认：正式书面隐私政策链接、自更新政策与权限说明。
