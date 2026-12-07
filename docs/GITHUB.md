@@ -112,12 +112,13 @@ gh run view -R 1219020260/zhanci --log
 
 ## 四、Release 与 Tag 规则
 
-> 当前状态（2026-12-08）：**v1.9.2 为本地构建，待 QA/发布，尚未发布**（tag/Release 未创建）；**v1.9.1 为最新已发布版本**（tag `v1.9.1` / Release Latest）；v1.9.0 为上一版本；v1.8.0 为内部构建、未单独发版。
+> 当前状态（2026-12-08）：**v1.9.3 为本地构建，待 QA/发布，尚未发布**（tag/Release 未创建）；**v1.9.2 为最新已发布版本**（tag `v1.9.2` / Release Latest）；v1.9.1、v1.9.0 为历史版本；v1.8.0 为内部构建、未单独发版。
 
 | 版本 | tag | GitHub Release | 说明 |
 | --- | --- | --- | --- |
-| v1.9.2 | ⏳ 待打 tag | ⏳ 待创建 | 考研英语二改为 68 篇 / 1,284 句逐句翻译四选一（修复切分，避免句子被截断或两句合并）、词汇森林视觉重绘、正式书面隐私政策（与 App 内页一致）、更新弹窗精简、Android 6 下载兼容（`getContentLength`）；APK 本地构建（大小/SHA-256 见 README），待 QA/发布；**Release 必须上传 `.apk` 资产且 GitHub API 能返回 digest（sha256）**，App 内更新依赖该字段 |
-| v1.9.1 | ✅ [`v1.9.1`](https://github.com/1219020260/zhanci/releases/tag/v1.9.1) | ✅（Latest） | 应用内下载 APK 并调起系统安装器（SHA-256 / 包名 / versionCode / 签名校验、未知来源授权、可取消）、全部弹窗改为不透明背景；APK 656,063 字节（SHA-256 见 CHANGELOG v1.9.1）+ source zip |
+| v1.9.3 | ⏳ 待打 tag | ⏳ 待创建 | 修复 2019 区间切分/截断，逐句翻译最终 68 篇 / 1,281 句（v1.9.2 首版 1,284 句）；APK 本地构建（大小/SHA-256 见 README），待 QA/发布；**Release 必须上传 `.apk` 资产且 GitHub API 能返回 digest（sha256）**，App 内更新依赖该字段 |
+| v1.9.2 | ✅ [`v1.9.2`](https://github.com/1219020260/zhanci/releases/tag/v1.9.2) | ✅（Latest） | 逐句翻译改版（68 篇 / 1,284 句）、森林视觉重绘、正式书面隐私政策、更新弹窗精简、Android 6 下载兼容；APK 926,554 字节（SHA-256 见 CHANGELOG v1.9.2）+ source zip |
+| v1.9.1 | ✅ [`v1.9.1`](https://github.com/1219020260/zhanci/releases/tag/v1.9.1) | ✅ | 应用内下载 APK 并调起系统安装器（SHA-256 / 包名 / versionCode / 签名校验、未知来源授权、可取消）、全部弹窗改为不透明背景；APK 656,063 字节（SHA-256 见 CHANGELOG v1.9.1）+ source zip |
 | v1.9.0 | ✅ [`v1.9.0`](https://github.com/1219020260/zhanci/releases/tag/v1.9.0) | ✅ | 每次更新强制安全与隐私确认、拼写提示防作弊、考研英语二真题（2010–2026 · 68 篇 / 340 题、点词查义）、安全加固，合并 v1.8 森林/每日目标；APK（647,788 字节，大小/SHA-256 见 README）+ source zip |
 | v1.8.0 | ❌ 未打 tag | ❌ 未创建 | **内部构建，未单独发版**；词汇森林、每日目标自定义（>0 无上限）已并入 v1.9.0 |
 | v1.7.0 | ✅ `v1.7.0` | ✅ | 可选联网真人发音/检查更新、弹窗模糊、ColorOS 17 流体；APK + source zip |
@@ -129,17 +130,17 @@ gh run view -R 1219020260/zhanci --log
 | v1.1.0 | ✅ `v1.1.0` | ✅ | APK + source zip |
 | v1.0.0 | ❌ | ❌ | 早期可安装版本，README/CHANGELOG 保留记录 |
 
-**发布新版本（仅维护者；以下为 v1.9.2 发布流程，v1.9.1 已按此流程成功执行）**：
+**发布新版本（仅维护者；以下为 v1.9.3 发布流程，v1.9.2 已按此流程成功执行）**：
 
-1. 在 `build.ps1` 中递增 `--version-code` 与 `--version-name`（v1.9.2 = versionCode 13）；**继续使用同一把签名密钥**。
+1. 在 `build.ps1` 中递增 `--version-code` 与 `--version-name`（v1.9.3 = versionCode 14）；**继续使用同一把签名密钥**。
 2. 把 [CHANGELOG.md](../CHANGELOG.md) 对应版本状态改为「已发布（日期）」，确认版本对比链接有效。
 3. `apksigner verify --verbose` 通过；用旧版本 **`adb install -r`** 覆盖安装，确认学习数据保留、更新确认与应用内下载安装流程正常；QA 通过后发版。
-4. 确认 `.gitignore` 已加入 `!dist/ciya-1.9.2.apk`（仓库保留各历史版本 APK），提交 APK 与文档。
-5. 打 tag 并推送：`git tag -a v1.9.2 -m "词芽 v1.9.2" && git push origin v1.9.2`。
-6. 生成源码包：`python work/tools/make_source_zip.py` → `dist/ciya-1.9.2-source.zip`（先确认脚本输出路径已改为 1.9.2；不入公开仓库的工作目录会被排除）。
-7. 先写好发版说明 `work/release-notes/v1.9.2.md`（该目录不入公开仓库），再创建 Release 并上传 APK 与源码包：
-   `gh release create v1.9.2 dist/ciya-1.9.2.apk dist/ciya-1.9.2-source.zip --title "词芽 v1.9.2" --notes-file work/release-notes/v1.9.2.md`
-8. **App 内更新依赖 GitHub Release 资产元数据**：确认 Release 里 `ciya-1.9.2.apk` asset 名以 `.apk` 结尾、大小 ≤100MB，且 GitHub API `assets[].digest` 返回 `sha256:<64位>`（GitHub 对上传资产自动计算）；缺失 digest 时 App 会拒绝下载，只能跳 Release 页手动安装。
+4. 确认 `.gitignore` 已加入 `!dist/ciya-1.9.3.apk`（仓库保留各历史版本 APK），提交 APK 与文档。
+5. 打 tag 并推送：`git tag -a v1.9.3 -m "词芽 v1.9.3" && git push origin v1.9.3`。
+6. 生成源码包：`python work/tools/make_source_zip.py` → `dist/ciya-1.9.3-source.zip`（先确认脚本输出路径已改为 1.9.3；不入公开仓库的工作目录会被排除）。
+7. 先写好发版说明 `work/release-notes/v1.9.3.md`（该目录不入公开仓库），再创建 Release 并上传 APK 与源码包：
+   `gh release create v1.9.3 dist/ciya-1.9.3.apk dist/ciya-1.9.3-source.zip --title "词芽 v1.9.3" --notes-file work/release-notes/v1.9.3.md`
+8. **App 内更新依赖 GitHub Release 资产元数据**：确认 Release 里 `ciya-1.9.3.apk` asset 名以 `.apk` 结尾、大小 ≤100MB，且 GitHub API `assets[].digest` 返回 `sha256:<64位>`（GitHub 对上传资产自动计算）；缺失 digest 时 App 会拒绝下载，只能跳 Release 页手动安装。
 9. 回归检查：Release 资产可下载、README/CHANGELOG/大小/SHA-256、Pages 隐私 URL；在旧版 App 内「检查更新 → 下载并安装」走通一遍（含 Android 6 下载兼容、未知来源授权与签名校验）。
 
 **禁止**：删除或重打已发布 tag、对 `main` 强推、修改历史版本资产、更换正式签名密钥（更换会导致老用户无法覆盖升级）。
@@ -159,7 +160,8 @@ gh run view -R 1219020260/zhanci --log
 
 - 被跟踪文件 221 个（v1.9.0 发版提交前）；v1.9.0 提交新增 `Exam*`、`ForestView`、`UpdateNoticeDialog`、`exam2.json`、`network_security_config.xml`、`13-exam.png`、`ciya-1.9.0.apk` 等，数量以 `git ls-files` 实测为准。
 - v1.9.1 已发布（tag `v1.9.1` / Release Latest，APK 656,063 字节、SHA-256 488551DB… 见 CHANGELOG v1.9.1）；v1.9.0 为上一版本；v1.8.0 为内部构建产物、未单独发版。
-- v1.9.2 待提交内容：逐句翻译代码与数据（`ExamSentence*`、`activity_exam_sentence.xml`、`exam_sentences.json`）、`ForestView` 视觉重绘、正式书面 `docs/privacy-policy.html`、`strings.xml` 隐私政策/更新弹窗文案、`MainActivity` 更新说明精简、`UpdateDownloader` Android 6 `getContentLength` 兼容、`ciya-1.9.2.apk` 等。
+- v1.9.2 已发布（tag `v1.9.2` / Release Latest，926,554 字节、SHA-256 见 CHANGELOG v1.9.2）；v1.9.1、v1.9.0 为历史版本。
+- v1.9.3 待提交内容：2019 区间切分/截断修复后的 `content/exam/exam_sentences.json`、`app/src/main/assets/exam_sentences.json`（68 篇 / 1,281 句）、`ciya-1.9.3.apk` 等；其余功能继承 v1.9.2。
 - 现有 git 历史中**未发现**任何 `.jks` / `.keystore` / 私钥 / 手写原图路径；图片均为启动图标、小组件预览与商店截图。
 - 仓库中签名字样只出现在文档/构建脚本的说明里（不含真实密钥）。
 - `.gitignore` 已覆盖 `.toolchain/`、`keystore/`、`*.jks`、`*.keystore`、`单词/`、`work/`，覆盖到位。
