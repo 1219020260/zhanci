@@ -2,16 +2,28 @@
 <resources>
     <string name="app_name">词芽</string>
     <string name="app_slogan">每天，长出一个新词</string>
-    <string name="app_version">1.9.0</string>
+    <string name="app_version">1.9.2</string>
     <string name="update_notice_title">安全与隐私更新</string>
     <string name="update_notice_sub">词芽 v%1$s · 请阅读后继续</string>
     <string name="update_notice_update_title">本次更新</string>
-    <string name="update_notice_update_body">· 考研英语二：2010–2026 真题 68 篇 / 340 题，文章内点词查释义\n· 词汇森林：每 10 个学过的词长成一棵树，掌握的词结金色果实\n· 每日目标：支持自定义、无上限\n· ColorOS 17 流体视觉与动效\n· 修复「连续点提示字母可直接拼完」的问题</string>
+    <string name="update_notice_update_body">· 隐私政策改为正式书面版本，逐项说明本地数据、联网功能、权限与第三方服务\n· 应用内直接下载并安装更新，自动校验 SHA-256 与安装包签名\n· 全部弹窗改为不透明背景，阅读更清晰\n· 考研英语二 68 篇阅读改为逐句中文翻译四选一，句中点词可查释义\n· 词汇森林、每日目标自定义（无上限）、拼写提示防作弊与安全加固</string>
     <string name="update_notice_privacy_title">安全与隐私</string>
-    <string name="update_notice_privacy_body">· 学习记录、昵称与设置只保存在本机；无广告、无统计 SDK。\n· 联网只用于三项可选功能：在线真人发音、真题未收录单词在线释义、检查更新；不上传学习记录、昵称或设备标识。\n· 在线真人发音默认关闭；访客模式不联网。\n· 权限仅有：通知（可选）、开机广播、震动、INTERNET / ACCESS_NETWORK_STATE；无存储、定位、通讯录、麦克风权限。\n· 本次安全加固：仅 HTTPS、更新链接白名单、备份导入 2MB 限制、防界面遮挡点击、内存查杀前落盘、移除调试日志。</string>
+    <string name="update_notice_privacy_body">· 本应用遵循本地优先、最小必要原则：学习记录与设置仅保存在本机，不收集设备标识、位置、通讯录、相册、麦克风、剪贴板或账号信息。\n· 联网仅在您主动操作时触发：在线真人发音、真题未收录单词释义、检查更新与应用内更新；不上传学习记录。\n· 权限仅有：通知（可选）、开机广播、震动、INTERNET / ACCESS_NETWORK_STATE、REQUEST_INSTALL_PACKAGES（仅用于调起系统安装器）；无存储、定位、通讯录、麦克风权限。\n· 应用内更新会校验安装包 SHA-256、包名、版本与签名，安装由系统安装器完成，不会静默安装。\n· 本次安全加固：仅 HTTPS、更新链接白名单、备份导入 2MB 限制、防界面遮挡点击、内存查杀前落盘、移除调试日志。</string>
     <string name="update_notice_policy">查看完整隐私政策  ›</string>
     <string name="update_notice_decline">退出</string>
     <string name="update_notice_agree">同意并继续</string>
+    <string name="update_download_title">正在下载 %1$s</string>
+    <string name="update_download_preparing">准备下载并校验安装包…</string>
+    <string name="update_download_progress">%1$d%% · 仅从词芽 GitHub Release 下载</string>
+    <string name="update_download_verifying">校验 SHA-256 与签名…</string>
+    <string name="update_download_cancel">取消下载</string>
+    <string name="update_go_download">下载并安装</string>
+    <string name="update_download_failed">下载失败</string>
+    <string name="update_download_failed_msg">%1$s\n\n可前往 Release 手动下载。</string>
+    <string name="update_open_release">打开 Release</string>
+    <string name="update_install_failed">安装未完成</string>
+    <string name="update_cancelled">已取消下载</string>
+    <string name="update_security_tip">下载后会校验文件 SHA-256 与安装包签名，只安装同包名、同签名、更高版本的应用。</string>
 
     <string name="tab_home">首页</string>
     <string name="tab_books">词书</string>
@@ -193,9 +205,9 @@
     <string name="word_status_new">未学</string>
 
     <string name="privacy_title">隐私政策</string>
-    <string name="privacy_updated">更新日期：2026 年 12 月 7 日</string>
+    <string name="privacy_updated">更新日期：2026 年 12 月 8 日</string>
     <string name="about_title">关于词芽</string>
-    <string name="about_text">词芽 v%1$s\n\n一个核心离线的背单词应用（可选联网真人发音、检查更新、真题查词）。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换\n· 复习：基于间隔重复安排复习\n\n核心词库与学习记录不联网；在线真人发音、更新检查、真题在线释义需联网，且不发送学习记录。无广告、无第三方广告 SDK。所有学习记录仅保存在本机。\n\n兼容 Android 6.0 及以上，已针对 OPPO/ColorOS 及 Android 15 做适配。</string>
+    <string name="about_text">词芽 v%1$s\n\n一个核心离线的背单词应用（可选联网真人发音、检查更新、真题查词、应用内更新）。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换；考研英语二逐句翻译\n· 复习：基于间隔重复安排复习\n\n核心词库与学习记录不联网；在线真人发音、更新检查、应用内更新、真题在线释义需联网，且不发送学习记录。无广告、无第三方广告 SDK。所有学习记录仅保存在本机。\n\n小米澎湃OS（HyperOS）大屏版：已针对小米/Redmi/POCO 平板、折叠屏、外接键鼠、画中画与播控做适配；默认英文界面（中文系统显示中文）。兼容 Android 6.0 及以上。</string>
 
     <string name="name_hint">输入昵称</string>
     <string name="goal_dialog_title">每日目标</string>
@@ -213,8 +225,22 @@
     <string name="practice_choice">选词练习</string>
     <string name="practice_spell">拼写挑战</string>
     <string name="practice_translate">翻译选择</string>
-    <string name="practice_exam">考研英语二真题</string>
-    <string name="practice_exam_sub">2010–2026 · 68 篇阅读</string>
+    <string name="practice_exam">考研英语二逐句翻译</string>
+    <string name="practice_exam_sub">2010–2026 · 68 篇 · 逐句四选一</string>
+    <string name="exam_sentence_title">考研英语二逐句翻译</string>
+    <string name="exam_sentence_meta">%1$d 年 · Text %2$d · 第 %3$d / %4$d 句</string>
+    <string name="exam_sentence_hint">轻点句中的英文单词，查看词义与发音</string>
+    <string name="exam_sentence_source">练习文本整理自公开考研英语二真题；译文为练习参考。</string>
+    <string name="exam_sentence_next">下一句</string>
+    <string name="exam_sentence_finish">查看本篇结果</string>
+    <string name="exam_sentence_score">已答 %1$d / %2$d 句 · 答对 %3$d 句</string>
+    <string name="exam_sentence_correct">回答正确</string>
+    <string name="exam_sentence_wrong">回答错误，正确选项已标出</string>
+    <string name="exam_sentence_summary">本篇共 %1$d 句，答对 %2$d 句。</string>
+    <string name="exam_sentence_select_first">请先选择一个答案</string>
+    <string name="exam_sentence_empty">逐句翻译数据加载失败，请稍后再试</string>
+    <string name="exam_sentence_restart">留在本篇</string>
+    <string name="exam_sentence_next_passage">下一篇</string>
     <string name="exam_title">考研英语二真题</string>
     <string name="exam_pick">%1$d 年 · Text %2$d  ▾</string>
     <string name="exam_meta">%1$d 年 · Text %2$d · %3$s · %4$s</string>
@@ -243,7 +269,7 @@
     <string name="translation_counter">%1$d / %2$d</string>
     <string name="translation_correct">答对啦</string>
     <string name="translation_wrong">再辨析一次</string>
-    <string name="privacy_body">词芽（以下简称“本应用”）是一个核心离线的背单词工具。核心词库、学习记录和复习算法都在本机运行；联网功能是可选的。\n\n一、信息收集\n本应用不收集、不上传设备信息、位置、通讯录、相册、麦克风、剪贴板或账号信息。没有广告，没有第三方统计/推送/广告 SDK。\n\n二、数据存储\n学习进度、单词状态、打卡记录、昵称与设置仅保存在本机应用的私有存储（SharedPreferences）中。我们不提供云同步，也关闭了系统自动备份。卸载或清除应用数据后记录会删除；可手动「导出学习数据」，文件由系统选择器保存，不经过网络。\n\n三、联网与权限\n1. INTERNET / ACCESS_NETWORK_STATE：仅用于可选的「在线真人发音」和「检查更新」；核心学习功能不需要网络。\n2. 在线真人发音（默认关闭）：开启后，单字发音会把当前英文单词发送给 有道词典发音服务 dict.youdao.com 获取真人音频；不发送学习记录、昵称或设备信息。失败/断网时自动回退系统 TTS。\n3. 检查更新（手动触发）：向 api.github.com 查询公开 Release 版本信息；不上传任何学习数据。\n4. 真题查词（用户主动点击）：在考研英语二文章中点击单词时，先查本地词书；未收录时把该单词发送给有道词典查询中文释义，不发送学习记录。\n5. 考研英语二真题内容来自公开练习数据整理，App 内注明来源；如权利人提出异议会下架相关内容。\n6. 通知权限（可选）：仅用于每日学习提醒，内容只包含本机学习进度。\n7. 开机广播：重启后恢复提醒计划。\n8. 拼写练习使用手机系统输入法的英文键盘；本应用只接收输入字母用于本地判分，不收集、不上传输入内容。\n9. 发音功能优先调用本机 TTS；启用在线真人发音时才访问上述词典服务。系统 TTS/输入法的数据处理取决于对应提供方的隐私政策。\n\n四、未成年人保护\n本应用不面向未成年人收集任何个人信息。建议在监护人指导下使用。\n\n五、政策更新\n若联网功能或个人信息处理方式发生变化，会更新本政策并在应用内提示。\n\n六、联系我们\n可通过应用商店开发者联系方式或 GitHub 仓库反馈。\n\n生效日期：2026 年 12 月 7 日</string>
+    <string name="privacy_body">词芽（WordSprout，以下简称“本应用”）由本应用开发者（以下简称“我们”）提供。我们重视个人信息与数据安全，并依照《中华人民共和国个人信息保护法》等法律法规及平台规则，遵循合法、正当、必要和诚信原则处理相关信息。本政策说明本应用如何处理信息、申请权限及使用第三方服务。请您在使用前仔细阅读；如不同意本政策，请停止使用本应用。\n\n一、适用范围\n本政策适用于本应用 Android 客户端，包括词书学习、拼写练习、翻译练习、考研英语二真题、桌面小组件、学习提醒、版本更新及可选的联网功能。\n\n二、处理原则\n1. 本地优先：词库、学习记录、复习状态、昵称及设置仅保存在本机应用私有目录，不向我们的服务器上传。\n2. 最小必要：本应用不收集设备标识、位置、通讯录、相册、麦克风、剪贴板或账号信息。\n3. 明示同意：联网功能仅在您主动操作时触发；版本更新须经您确认；访客模式下不进行联网请求。\n4. 目的限定：所处理的信息仅用于实现本政策所述功能，不用于广告、画像或其他目的。\n\n三、本地保存的信息\n1. 学习数据：单词状态、间隔复习计划、每日目标、打卡记录、学习时长、昵称、词书选择及提醒设置，保存在本机 SharedPreferences。\n2. 备份文件：仅在您主动导出时生成 JSON 文件，由系统文件选择器保存，是否分享由您决定。\n3. 更新缓存：您主动下载的更新安装包仅保存在应用私有缓存目录，用于调起系统安装器，不用于其他用途。\n\n四、联网功能与第三方服务\n1. 在线真人发音（默认关闭）：您开启后，本应用将当前英文单词发送至有道词典发音服务（dict.youdao.com）以获取真人音频，不发送学习记录、昵称或设备信息；失败时回退系统 TTS。\n2. 真题在线释义：非访客模式下，您在考研英语二文章中点击未被本地词书收录的单词时，本应用将该单词发送至有道词典查询服务（dict.youdao.com）以获取中文释义，不发送学习记录。\n3. 检查更新与应用内更新：本应用访问 GitHub API 及 GitHub Releases（api.github.com、github.com）获取公开版本信息并下载安装包；不上传学习记录。安装前校验文件 SHA-256、包名、版本号及签名证书；安装由系统安装器完成。\n4. 本应用使用 HTTPS 传输，未接入广告、统计或推送 SDK。上述第三方服务的信息处理行为受其隐私政策约束。\n\n五、权限说明\n1. INTERNET、ACCESS_NETWORK_STATE：用于上述可选的联网功能。\n2. POST_NOTIFICATIONS：用于您开启的每日学习提醒，可随时关闭。\n3. RECEIVE_BOOT_COMPLETED：设备重启后恢复已设置的提醒。\n4. VIBRATE：用于按键与答题反馈，可在设置中关闭。\n5. REQUEST_INSTALL_PACKAGES：仅用于您主动下载更新后调起系统安装器，本应用不会静默安装。\n本应用不申请存储、定位、通讯录、麦克风、相机等权限。\n\n六、数据安全\n本应用采取 HTTPS 传输、更新包摘要与签名校验、备份导入大小限制、界面遮挡点击防护、内存查杀前数据落盘、移除含单词/URL 的调试日志等措施。上述措施旨在降低风险，但任何技术手段均不能保证绝对安全，请您妥善保管设备与备份文件。\n\n七、保存期限与删除\n本地学习数据保存至您主动删除、清除应用数据或卸载本应用时；已导出的备份文件由您自行保管，卸载不会删除。我们未设置服务器端数据副本，无法代为删除本地数据；您可通过应用内“清除全部学习记录”或系统“应用信息—存储—清除数据”删除，亦可直接卸载本应用。\n\n八、未成年人保护\n本应用不面向未满十四周岁的儿童收集个人信息。未成年人应在监护人同意和指导下使用本应用；如监护人发现未成年人未经同意使用，可通过下方联系方式与我们联系。\n\n九、政策更新\n当功能、权限或第三方服务发生变化时，我们会更新本政策。每次版本更新将以弹窗展示更新内容及安全与隐私说明，您同意后方可继续使用；如您不同意，可退出本应用。\n\n十、联系我们\n您可通过 GitHub 仓库 https://github.com/1219020260/zhanci 的 Issues 或仓库公开联系方式与我们联系。我们将在合理期限内予以答复。\n\n更新日期：2026 年 12 月 8 日\n生效日期：2026 年 12 月 8 日\n版本：1.9.2</string>
 
     <string name="widget_name">词芽 · 今日计划</string>
     <string name="widget_desc">在桌面查看今天的学习进度，一键开始学习或复习</string>

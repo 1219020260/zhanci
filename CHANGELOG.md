@@ -6,49 +6,84 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
-> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 延续该口径并新增真题在线释义。
+> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，并修复 Android 6 下载兼容。
 
-## [1.9.0-hyperos] · 小米澎湃OS 大屏适配分支 - 2026-12-08（预览，未发布）
+## [1.9.2-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.2 - 2026-12-08（本地构建，未发布）
 
-> 分支：`feature/hyperos-large-screen`（独立 worktree，不改 `main` 工作区）。
->
-> **版本号刻意保持 1.9.0 / versionCode 11**：本分支基线早于主线的 v1.9.1（code 12）与 v1.9.2（code 13），不抢主线的版本号；合入 `main` 时以 `main` 当时的版本为准，并用原签名密钥重新构建。预览包 `dist/ciya-1.9.0-hyperos-preview.apk` 使用临时密钥，仅供验收，不能覆盖已安装的正式版，也不能用于发布。
+> 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。分支 `feature/hyperos-large-screen` 合并 main `0a0f583`（v1.9.2）后的首个可覆盖安装的小米版构建，临时产物在 `work/github/ciya-1.9.2-hyperos.apk`（1,000,897 字节，versionCode 13，versionName 1.9.2-hyperos），正式 keystore 签名，证书 SHA-256 `064bab40...`，与 OPPO 版 `ciya-1.9.2.apk` 相同。
 
-### 新增
+### 合并接入（来自 main v1.9.2）
 
-- **断点自适应（600 / 840dp）**：按当前窗口宽度（WindowMetrics）而非屏幕尺寸判定；≥840dp 显示侧边导航 rail 取代底部导航，内容限宽居中（Medium 720dp / Expanded 880dp）
-- **大屏首页双列**：Expanded 断点切换到 `panel_home_wide`，左列问候/今日主卡/统计、右列复习/拼写/词汇森林/每日一句，两列独立滚动；跨断点只切换一次、不重播整页
-- **折叠悬停监听（无 AndroidX）**：`FoldPosture` 监听 `Settings.Global.display_features`，识别 flat / half-opened、TableTop / Book 与折痕区域；主界面内容与导航分置折痕两侧，学习页在折痕另一侧生成「操作区」dock 镜像当前操作
-- **键鼠与焦点体验**：悬停/聚焦反馈、非触屏模式初始焦点、`Ctrl/Alt + 1–4` 切换 tab、学习页 `1–4` 选选项 / `Enter` 主操作
-- **画中画单词浮窗（Level 1）**：`WordPipActivity`，16:9 画中画轮播待复习单词，8 秒换词
-- **系统媒体播控（Level 1）**：`PronounceSession` 标准 MediaSession + MediaStyle 通知，播控中心/耳机可播放、暂停、上一词、下一词
-- **桌面小部件多尺寸**：2×2 / 4×2 / 4×4 三种形态，按 `AppWidgetOptions` 选择布局，拖拽改尺寸立即重建
-- **桌面图标与快捷方式**：自适应图标补 monochrome 单色层；长按图标 3 个静态快捷方式（开始学习 / 复习 / 模拟考试）
-- **英文文案**：`values-en/strings.xml` 全量 256 条对应，新增文案同步英文
+- 考研英语二逐句翻译：`ExamSentence*`、`ExamSentenceRepository`、`ExamSentenceActivity`、`activity_exam_sentence.xml`、`assets/exam_sentences.json`（68 篇 / 1,263 句）与首页入口（原「考研英语二真题」按钮 → 逐句翻译）
+- 词汇森林视觉重绘（main 版 `ForestView`）
+- 应用内下载并安装更新（`UpdateDownloader` / `UpdateInstaller` / `UpdateDownloadDialog` / `UpdateFileProvider` / `dialog_update_download.xml` / `REQUEST_INSTALL_PACKAGES`）
+- 正式书面隐私政策与更新确认文案（v1.9.2，6 项权限）、更新弹窗精简、Android 6 下载兼容
+
+### 保留的 HyperOS 大屏能力
+
+600/840dp 断点、侧边导航与内容限宽、双列首页、折叠/悬停、键鼠与快捷键、画中画单词浮窗、媒体播控、多尺寸小部件、快捷方式、英文默认（中文 `values-zh`）、深色/字号/无障碍适配。
+
+### 版别与更新安全
+
+- 新增 `util/Edition` 与 `res/values/edition.xml`（`edition_name=HyperOS`）
+- `UpdateChecker` 改为查询 `/releases?per_page=30`，只接受 tag 以 `-hyperos` 结尾、资产名以 `-hyperos.apk` 结尾的 Release；OPPO 版与小米版互不串版
+- 下载/安装校验沿用 main：SHA-256、固定域名白名单、≤100MB、包名 `com.zhanci.app`、versionCode 更高、同签名证书
+
+### 数据
+
+- 包名 `com.zhanci.app`、签名不变，versionCode 13 与 OPPO v1.9.2 同号 → **两版可互相覆盖安装、学习数据保留**（未启动模拟器/真机验证，需 QA 在真机确认）
+- versionName 由 1.9.2 变为 1.9.2-hyperos，首次启动会再确认一次「安全与隐私更新」（`notice_version` 机制不变）
+
+---
+
+## [1.9.2] · 逐句翻译改版 + 森林重绘 + 正式书面隐私政策 - 2026-12-08（待 QA/发布）
+
+> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.2.apk` 926,554 字节，versionCode 13，SHA-256 `A92D1A318710AAE8569E8151E11C222A66869FBD19836D7D9EBA1FB50ACEDA56`；v1.9.1 为最新已发布版本（tag `v1.9.1`），tag/Release 待 QA 通过后创建。
 
 ### 变更
 
-- 移除全部 Activity 的 `screenOrientation="portrait"`，改为动态方向策略（窄长屏锁竖屏、大屏不锁）
-- `configChanges` 补齐 `density|keyboard|navigation`，投屏改密度、外接键鼠插拔不再重建
-- `application` 增加 `resizeableActivity`、`LandscapeForPad`、`android.supports_size_changes`、`miui.supportAppContinuity`
-- 弹窗/底部 Sheet/时间选择器按窗口限宽（480/520dp）与限高（78%），旋转、分屏、小窗下重算；关闭与确认按钮始终可达
-- 通知：补 `setShowBadge`、锁屏可见性，修复「通知异常导致每日提醒链中断」的隐患
-- 音频：朗读申请瞬态音频焦点（可 duck），失去焦点即停；不修改系统音量/静音状态
-- 触觉：改用 `VibrationEffect` 预置效果/短波形，尊重系统触觉开关
-- 对比度：品牌绿加深（`brand #00796B`）、主按钮与 hero 渐变同步调整，白字达 WCAG AA；品牌底文字改用 `on_brand`
-- 固定高度容器（导航、设置行、时间步进按钮）改为 `wrap_content + minHeight`，系统字号 200% 不裁切
+- 考研英语二由「阅读 + 理解题」改为**逐句中文翻译四选一**：68 篇阅读按句切分共 **1,263 句**；每句四选一，选择后即时判对错并标出正确项，显示本句进度（第 n/N 句）与本篇得分，可下一句 / 查看本篇结果 / 下一篇；句中点击单词仍可查释义与发音
+- 词汇森林视觉重绘：分层山丘、晨雾、太阳/月光、远中近三层森林、主树、小径、花与萤火，深色模式为夜空；幼苗态放大展示，深色/多树截图验证通过；静态风景烘焙位图，仅主树冠/草叶/光点动态
+- 隐私政策改为正式书面版本：应用内隐私页与 GitHub Pages 隐私政策统一结构（引言 / 适用范围 / 处理原则 / 本地保存 / 联网与第三方 / 权限 / 数据安全 / 保存与删除 / 未成年人 / 政策更新 / 联系方式 / 生效日期），版本 1.9.2、日期 2026-12-08，内容与 App `privacy_body` 一致
+- 更新弹窗精简：检查更新弹窗的 Release 说明去除 Markdown 标记（`#` / `*` / 反引号）、合并多余空行并限制为 180 字符，避免超长弹窗
 
-### 状态保存
+### 修复
 
-- 主界面保存当前 tab；学习页保存队列与标记、序号、答题统计、开始时间、题型与已输入拼写，重建后继续同一题
+- Android 6 下载兼容：更新包下载读取大小由 `getContentLengthLong()` 改为 API 23 可用的 `getContentLength()`，避免 Android 6.0 上异常；SHA-256 / 100MB / 重定向白名单校验不变
 
-### 文档
+### 数据
 
-- `docs/HyperOS大屏兼容性适配.md`（实现对照）、`docs/HyperOS大屏验收清单.md`（真机矩阵）、`docs/小米通知与状态栏适配.md`、`docs/小米功能适配-音频与触觉.md`、`docs/小米字体与暗色适配.md`、`docs/小米桌面适配.md`
+- 包名/签名不变，versionCode 13；**未改 SharedPreferences 结构、权限列表与词库/词书**（仍为 6 项权限、含 `REQUEST_INSTALL_PACKAGES`）；新增只读资源 `assets/exam_sentences.json`（68 篇 / 1,263 句，871,701 字节），原 `exam2.json` 保留为历史资源；v1.9.1 → v1.9.2 覆盖安装保留学习数据（待 QA 最终确认）
 
-## [1.9.0] · 考研英语二真题 + 安全加固 - 2026-12-07（待发布）
+## [1.9.1] · 应用内更新 + 不透明弹窗 - 2026-12-08
 
-> 状态：**待 QA 最终确认（待发布）**。`dist/ciya-1.9.0.apk` 647,788 字节，versionCode 11，SHA-256 见 README；本地构建已完成，GitHub tag/Release 尚未创建；QA 通过并正式发版后补。**尚未发布。**
+> 状态：**已发布（2026-12-08）**。`dist/ciya-1.9.1.apk` 656,063 字节，versionCode 12，SHA-256 `488551DBB79331F5D6A86B37D940DE509767515707C9F97CE3894C9353265662`；GitHub Release：[v1.9.1](https://github.com/1219020260/zhanci/releases/tag/v1.9.1)。
+
+### 新增
+
+- 应用内更新：检查更新发现新版本后可直接下载 APK 并调起系统安装器；下载进度为不透明弹窗、可取消
+- 下载前校验：仅接受 GitHub Release 的 `.apk` asset（`github.com` 固定域名、重定向仅 `*.githubusercontent.com`、总大小 ≤100MB），并校验 GitHub API 提供的 `sha256`
+- 安装前校验：包名 `com.zhanci.app`、versionCode 必须更高、与当前安装包相同签名证书，任一失败即阻止；需用户允许「安装未知应用」
+- 所有弹窗 / 底部 Sheet / 时间选择 / 更新确认 / 下载进度改为不透明背景
+
+### 变更
+
+- 检查更新弹窗按钮改为「下载并安装」，并提示「下载后会校验 SHA-256 与安装包签名」；下载失败可跳转 Release 手动下载
+- 弹窗视觉统一：`dialog_surface` 不透明底（浅色 `#FFFFFF` / 深色 `#FF182A30`），不再透出页面内容
+
+### 权限
+
+- 新增 `REQUEST_INSTALL_PACKAGES`（普通权限）：仅用于应用内下载更新后调起系统安装器；用户还需在系统设置允许「安装未知应用」
+- 新增只读 `FileProvider`（authority `com.zhanci.app.updates`，`exported=false`，`grantUriPermissions=true`），只向系统安装器暴露缓存中的更新 APK
+
+### 数据
+
+- 包名/签名不变，versionCode 12；**未改 SharedPreferences 结构与词库**；v1.9.0 → v1.9.1 覆盖安装保留学习数据（已随 v1.9.1 发布）
+- 新的更新提示版本会触发一次「安全与隐私更新」确认（`notice_version` 机制不变）
+
+## [1.9.0] · 考研英语二真题 + 安全加固 - 2026-12-07
+
+> 状态：**已发布（2026-12-07）**。`dist/ciya-1.9.0.apk` 647,788 字节，versionCode 11，SHA-256 `63283293E2DF1824CDB9BADD253ADEDC9ED78238D94B063BD9938DF81A8460DD`；GitHub Release：[v1.9.0](https://github.com/1219020260/zhanci/releases/tag/v1.9.0)。QA 通过：更新确认弹窗、覆盖安装数据保留、森林/每日目标、拼写防作弊、真题答题与查词、联网与访客拦截、无 FATAL。
 
 ### 新增
 
@@ -219,9 +254,11 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-> v1.8.0 未单独发版、无 tag；v1.9.0 的 tag/Release 待安全审计修复后的最终构建 + QA 确认与发版后创建，届时下方对比链接生效。
+> v1.9.1 已于 2026-12-08 发布：[tag v1.9.1](https://github.com/1219020260/zhanci/releases/tag/v1.9.1)；v1.9.0 已于 2026-12-07 发布；v1.9.2 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.8.0 未单独发版、无 tag。
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.7.0...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.1...HEAD
+- [1.9.2]: https://github.com/1219020260/zhanci/compare/v1.9.1...v1.9.2
+- [1.9.1]: https://github.com/1219020260/zhanci/compare/v1.9.0...v1.9.1
 - [1.9.0]: https://github.com/1219020260/zhanci/compare/v1.7.0...v1.9.0
 - [1.7.0]: https://github.com/1219020260/zhanci/compare/v1.6.0...v1.7.0
 - [1.6.0]: https://github.com/1219020260/zhanci/compare/v1.5.0...v1.6.0

@@ -2,6 +2,7 @@
 <resources>
     <color name="bg">#FFF2FBFB</color>
     <color name="surface">#FFFFFFFF</color>
+    <color name="dialog_surface">#FFFFFFFF</color>
     <color name="surface_alt">#FFEAF8F7</color>
     <color name="text_primary">#FF13201D</color>
     <!-- WCAG 2.1 AA：正文字号 4.5:1（透明层已按真实背景合成后计算，最差背景为 #F1EEFE）。

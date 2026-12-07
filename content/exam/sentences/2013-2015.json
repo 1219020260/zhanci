@@ -1,0 +1,2349 @@
+{
+  "range": "2013-2015",
+  "passages": [
+    {
+      "id": "ky2-2013-t1",
+      "year": 2013,
+      "textNum": 1,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "In an essay entitled “Making It in America,” the author Adam Davidson relates a joke from cotton country about just how much a modern textile mill has been automated: The average mill has only two employees today, “a man and a dog.",
+          "correct": "在一篇题为《在美国成功》的文章中，作者亚当·戴维森讲了一个来自棉花产区的笑话，说明现代纺织厂已经自动化到了何种程度：如今一家普通纺织厂只有两名员工——“一个人和一条狗”。",
+          "distractors": [
+            "在一篇题为《在美国制造》的文章中，作者亚当·戴维森讲了一个棉花产区的笑话，说现代纺织厂的自动化程度被严重夸大：如今普通纺织厂除了两名员工，还专门养了一条狗。",
+            "在一篇题为《在美国成功》的文章中，作者亚当·戴维森从棉花产区的一个笑话谈起，指出如今普通纺织厂平均只有一名员工和一条狗。",
+            "在一篇题为《在美国成功》的文章中，作者亚当·戴维森讲了一个来自棉花产区的笑话，强调现代纺织厂已实现全面自动化：如今普通纺织厂只需一个人照看机器，狗则被裁掉了。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "The man is there to feed the dog, and the dog is there to keep the man away from the machines.”",
+          "correct": "这个人的职责是喂狗，而狗的职责是让这个人远离机器。",
+          "distractors": [
+            "狗在那里负责喂那个人，而那个人则负责让狗远离机器。",
+            "那个人的职责是喂狗，而狗则负责看守机器、不让外人靠近。",
+            "那个人留在厂里是为了照看狗，而狗留下来是为了看住那个人。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Davidson’s article is one of a number of pieces that have recently appeared making the point that the reason we have such stubbornly high unemployment and declining middle-class incomes today is largely because of the big drop in demand because of the Great Recession, but it is also because of the advances in both globalization and the information technology revolution, which are more rapidly than ever replacing labor with machines or foreign workers.",
+          "correct": "戴维森的这篇文章是近来出现的众多文章之一，这些文章都指出：如今失业率居高不下、中产阶级收入不断下降，很大程度上是因为大衰退导致需求大幅萎缩，但同时也是因为全球化和信息技术革命的进步——它们正以前所未有的速度用机器或外国工人取代劳动力。",
+          "distractors": [
+            "戴维森的这篇文章是近来众多文章之一，它们指出：如今失业率居高不下、中产阶级收入下降，主要是因为全球化和信息技术革命用机器与外国工人取代劳动力，而大衰退造成的需求萎缩只是次要原因。",
+            "戴维森的这篇文章是近来众多文章之一，它们认为：如今失业率居高不下、中产阶级收入下降，完全是因为大衰退造成的需求大幅萎缩。",
+            "戴维森的这篇文章是近来众多文章之一，它们指出：如今失业率居高不下、中产阶级收入却在上升，主要原因是需求下降和进步放缓。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "In the past, workers with average skills, doing an average job, could earn an average lifestyle.",
+          "correct": "过去，技能平平、做着普通工作的工人，也能过上中等水平的生活。",
+          "distractors": [
+            "过去，只有技能出众、做着重要工作的工人，才能过上体面的生活。",
+            "过去，技能平平、做着普通工作的工人，也只能勉强维持最低生活水平。",
+            "如今，技能平平、做着普通工作的工人，仍然可以过上中等水平的生活。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "But, today, average is officially over.",
+          "correct": "但如今，“平庸”已被正式宣告终结。",
+          "distractors": [
+            "但如今，官方已经正式取消了对“平均水平”的统计。",
+            "但如今，平庸的人已经被正式淘汰出局。",
+            "但如今，“平均主义”在官方层面已经终结。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Being average just won’t earn you what it used to.",
+          "correct": "仅仅做到平庸，已经无法再为你换来过去那样的回报。",
+          "distractors": [
+            "做到中等水平，并不能让你获得过去没有的东西。",
+            "表现平庸的人，如今反而能比过去挣得更多。",
+            "仅仅是平均水平，就足以让你获得和过去一样的收入。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "It can’t when so many more employers have so much more access to so much more above average cheap foreign labor, cheap robotics, cheap software, cheap automation and cheap genius.",
+          "correct": "当越来越多的雇主能以越来越低的成本获得越来越多高于平均水平的廉价外国劳动力、廉价机器人、廉价软件、廉价自动化设备和廉价天才时，它自然做不到。",
+          "distractors": [
+            "它之所以做不到，是因为多数雇主只能接触到低于平均水平的外国劳动力、机器人、软件、自动化和人才。",
+            "它当然做不到，毕竟如今雇主们能获得的廉价外国劳动力、机器人、软件、自动化和人才比以往少得多。",
+            "但它其实可以做到，因为更多雇主如今能获得更多高于平均水平的廉价外国劳动力、机器人、软件、自动化设备和人才。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Therefore, everyone needs to find their extra – their unique value contribution that makes them stand out in whatever is their field of employment.",
+          "correct": "因此，每个人都需要找到自己的“额外价值”——那种能让自己在任何工作领域中脱颖而出的独特贡献。",
+          "distractors": [
+            "因此，每个人都需要找到一份额外收入，也就是能在任何就业领域里让自己与众不同的独特价值。",
+            "因此，每个人都必须在自己的就业领域之外寻找独特价值，以便脱颖而出。",
+            "因此，每个人都不必再寻找什么额外价值，只要在自己的就业领域里保持平均水平即可。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Yes, new technology has been eating jobs forever, and always will.",
+          "correct": "的确，新技术一直在吞噬工作岗位，而且将来也永远如此。",
+          "distractors": [
+            "诚然，新技术过去曾吞噬工作岗位，但今后不会了。",
+            "不，新技术并未一直吞噬工作岗位，将来也不会。",
+            "是的，新技术已经永远消灭了所有工作岗位，今后仍会如此。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "But there’s been an acceleration.",
+          "correct": "但这一过程已经加速。",
+          "distractors": [
+            "但这一趋势已经放缓。",
+            "但并没有出现任何加速。",
+            "但加速只是暂时的。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "As Davidson notes, “In the 10 years ending in 2009, [U.S.] factories shed workers so fast that they erased almost all the gains of the previous 70 years; roughly one out of every three manufacturing jobs – about 6 million in total – disappeared.”",
+          "correct": "正如戴维森所指出的：“在截至2009年的十年间，美国工厂裁减工人的速度如此之快，以至于几乎抹去了此前70年的全部增长；大约每三个制造业岗位中就有一个——总共约600万个——消失了。”",
+          "distractors": [
+            "正如戴维森所指出的：“在截至2009年的十年间，美国工厂裁减工人的规模几乎抵消了此前70年的全部增长；大约三分之一的制造业岗位，也就是约600万个，得以保留。”",
+            "正如戴维森所指出的：“在2009年之前的十年里，美国工厂招聘工人的速度极快，新增岗位几乎追平了此前70年的总和；约三分之一的制造业岗位，共约600万个，被创造出来。”",
+            "正如戴维森所指出的：“在截至2009年的十年间，美国工厂裁减工人的速度超过了此前70年，约每三个制造业岗位中就有一个——共约600万个——并未消失。”"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "There will always be change – new jobs, new products, new services.",
+          "correct": "变化永远存在——新的工作、新的产品、新的服务。",
+          "distractors": [
+            "变化不会永远存在——新的工作、新的产品、新的服务终将难以为继。",
+            "变化终将停止，新工作、新产品和新服务都只是暂时的现象。",
+            "变化总是存在的——不过只是旧工作、旧产品和旧服务的延续。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "But the one thing we know for sure is that with each advance in globalization and the I. T. revolution, the best jobs will require workers to have more and better education to make themselves above average.",
+          "correct": "但我们唯一可以肯定的是：随着全球化和信息技术革命的每一次推进，最好的工作岗位都将要求劳动者接受更多、更好的教育，以使自己高于平均水平。",
+          "distractors": [
+            "但我们唯一可以肯定的是：随着全球化和信息技术革命不断推进，最好的工作岗位将不再要求劳动者接受更多、更好的教育，就能让他们高于平均水平。",
+            "但我们唯一可以肯定的是：尽管全球化和信息技术革命不断推进，最好的工作岗位对教育的要求却会越来越低。",
+            "但我们唯一可以肯定的是：只要全球化和信息技术革命继续推进，普通的工作岗位就会要求劳动者接受更多、更好的教育。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "In a world where average is officially over, there are many things we need to do to support employment, but nothing would be more important than passing some kind of G. I. Bill for the 21st century that ensures that every American has access to post-high school education.",
+          "correct": "在一个“平庸”已被正式宣告终结的世界里，我们需要做很多事情来支持就业，但其中最重要的莫过于通过某种21世纪版的《退伍军人权利法案》，以确保每个美国人都能接受高中后教育。",
+          "distractors": [
+            "在一个“平庸”已被正式宣告终结的世界里，我们需要做很多事情来支持就业，但没有哪件事比通过一项21世纪的法案更重要，该法案要确保每个美国人都能接受高中后教育之外的职业培训。",
+            "在一个“平庸”已被正式宣告终结的世界里，支持就业的许多措施中，最重要的是通过21世纪版的《退伍军人权利法案》，以确保每个美国人都不必接受高中后教育。",
+            "在一个“平庸”已被正式宣告终结的世界里，我们固然需要支持就业，但最重要的莫过于通过21世纪版的《退伍军人权利法案》，以保障每个美国人都能读完高中。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2013-t2",
+      "year": 2013,
+      "textNum": 2,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "A century ago, the immigrants from across the Atlantic included settlers and sojourners.",
+          "correct": "一个世纪以前，横渡大西洋而来的移民中既有定居者，也有旅居者。",
+          "distractors": [
+            "一个世纪以前，从大西洋彼岸来的移民只有定居者，没有旅居者。",
+            "一个世纪以前，横渡大西洋的移民大多是短期游客。",
+            "两个世纪以前，横渡大西洋而来的移民中既有定居者，也有旅居者。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Along with the many folks looking to make a permanent home in the United States came those who had no intention to stay, and who would make some money and then go home.",
+          "correct": "与那些希望在美国永久安家的许多人一同到来的，还有那些无意久留、只想挣些钱便回家的人。",
+          "distractors": [
+            "与那些希望在美国永久安家的许多人一同到来的，还有那些无意久留、打算挣些钱后再也不回国的人。",
+            "那些希望在美国永久安家的许多人，本来无意久留，只想挣些钱便回家。",
+            "除了那些想在美国长期安家的人之外，还有不少人打算留下工作并最终入籍。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Between 1908 and 1915, about 7 million people arrived while about 2 million departed.",
+          "correct": "1908 年至 1915 年间，约有 700 万人抵达，同时约有 200 万人离开。",
+          "distractors": [
+            "1908 年至 1915 年间，约有 200 万人抵达，同时约有 700 万人离开。",
+            "1908 年至 1915 年间，共有约 700 万人抵达，其中约 200 万人后来离开。",
+            "1908 年至 1915 年间，约有 900 万人抵达，其中 200 万人离开。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "About a quarter of all Italian immigrants, for example, eventually returned to Italy for good.",
+          "correct": "例如，在所有意大利移民中，约四分之一最终永久回到了意大利。",
+          "distractors": [
+            "例如，所有意大利移民中约有四分之一最终永久留在了美国。",
+            "例如，意大利移民中约有一半最终永久回到了意大利。",
+            "例如，四分之一的意大利移民最终只是暂时回到意大利。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "They even had an affectionate nickname, “uccelli di passaggio,” birds of passage.",
+          "correct": "他们甚至有一个亲切的绰号——“uccelli di passaggio”，即“候鸟”。",
+          "distractors": [
+            "他们甚至有一个带贬义的名称——“uccelli di passaggio”，即“过境者”。",
+            "他们甚至有一个亲切的绰号——意大利语里叫“候鸟”，意思是“一去不返的人”。",
+            "这些定居者甚至被亲切地称为“uccelli di passaggio”，即“留鸟”。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Today, we are much more rigid about immigrants.",
+          "correct": "而今天，我们对移民的态度要僵化得多。",
+          "distractors": [
+            "而今天，我们对移民的态度要宽容得多。",
+            "而今天，移民对我们的要求要苛刻得多。",
+            "而今天，我们对移民已经不再那么僵化了。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "We divide newcomers into two categories: legal or illegal, good or bad.",
+          "correct": "我们把新来者分成两类：合法或非法，好人或坏人。",
+          "distractors": [
+            "我们把新来者分成三类：合法、非法以及好坏难辨。",
+            "我们把新来者只分成合法与非法两类，不再区分好坏。",
+            "我们把新来者分为两类：守法者与违法者，且不做道德评判。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "We hail them as Americans in the making, or brand them as aliens to be kicked out.",
+          "correct": "我们要么称赞他们是正在成长中的美国人，要么把他们打上应被驱逐的外来者烙印。",
+          "distractors": [
+            "我们要么把他们当作未来的美国人加以欢迎，要么把他们视作应当留下的外国人。",
+            "我们要么把他们称作正在形成的美国人，要么把他们标为应当被驱逐的敌人。",
+            "我们既称赞他们是地道的美国人，又把他们标为应被赶走的外来者。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "That framework has contributed mightily to our broken immigration system and the long political paralysis over how to fix it.",
+          "correct": "这种二元框架在很大程度上造成了我们支离破碎的移民制度，也造成了关于如何修补它的长期政治僵局。",
+          "distractors": [
+            "这种框架在很大程度上缓解了我们支离破碎的移民制度，以及围绕如何修补它的长期政治僵局。",
+            "这种框架对修复我们破碎的移民制度贡献巨大，也结束了围绕如何修补它的长期政治僵局。",
+            "这种框架对我们支离破碎的移民制度几乎毫无影响，只是造成了关于如何修补它的长期政治僵局。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "We don’t need more categories, but we need to change the way we think about categories.",
+          "correct": "我们需要的不是更多的类别，而是改变我们看待类别的方式。",
+          "distractors": [
+            "我们不仅需要更多类别，还需要改变我们看待类别的方式。",
+            "我们不需要改变我们看待类别的方式，只需要增加更多类别。",
+            "我们需要的不是改变看待类别的方式，而是减少类别的数量。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "We need to look beyond strict definitions of legal and illegal.",
+          "correct": "我们需要超越对合法与非法的严格界定来看问题。",
+          "distractors": [
+            "我们需要严格地界定合法与非法。",
+            "我们只需要关注合法与非法之间的严格定义。",
+            "我们无需再考虑合法与非法的界定。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "To start, we can recognize the new birds of passage, those living and thriving in the gray areas.",
+          "correct": "首先，我们可以承认这些新的“候鸟”——那些在灰色地带生活和兴旺的人。",
+          "distractors": [
+            "首先，我们可以识别出新的“候鸟”，也就是那些生活在灰色地带、处境艰难的人。",
+            "首先，我们可以把这批新的“候鸟”拒之门外，因为他们生活在灰色地带。",
+            "首先，我们可以只承认那些已经离开灰色地带的“候鸟”。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "We might then begin to solve our immigration challenges.",
+          "correct": "然后，我们或许就能着手解决我们的移民难题。",
+          "distractors": [
+            "然后，我们也许就能开始回避我们的移民难题。",
+            "然后，我们或许仍然无法着手解决我们的移民难题。",
+            "只有如此，我们才能立即彻底解决我们的移民难题。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Crop pickers, violinists, construction workers, entrepreneurs, engineers, home health-care aides and physicists are among today’s birds of passage.",
+          "correct": "今天的“候鸟”当中，有农作物采摘工、小提琴手、建筑工人、企业家、工程师、家庭医疗护理员和物理学家。",
+          "distractors": [
+            "今天的“候鸟”只包括农作物采摘工、建筑工人和家庭护理员，不包括小提琴手、企业家、工程师和物理学家。",
+            "农作物采摘工、小提琴手、建筑工人、企业家、工程师、家庭护理员和物理学家，都不属于今天的“候鸟”。",
+            "今天的“候鸟”主要是指小提琴手、企业家、工程师和物理学家等从事高端职业的人。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "They are energetic participants in a global economy driven by the flow of work, money and ideas.",
+          "correct": "他们是由工作、资金和思想流动所驱动的全球经济中充满活力的参与者。",
+          "distractors": [
+            "他们是被工作、资金和理念的流动所驱动的全球经济中消极被动的参与者。",
+            "他们几乎不参与由工作、资金和思想流动所驱动的全球经济。",
+            "他们是受工作、资金和思想流动支配的全球经济中的旁观者。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "They prefer to come and go as opportunity calls them.",
+          "correct": "他们更愿意随着机会的召唤而来来去去。",
+          "distractors": [
+            "他们更喜欢等到机会主动找上门来时再离开。",
+            "他们宁愿固守一处，也不愿随着机会的召唤来来去去。",
+            "他们更愿意在机会召唤时留下来不走。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "They can manage to have a job in one place and a family in another.",
+          "correct": "他们能够做到在一个地方工作，而在另一个地方安家。",
+          "distractors": [
+            "他们能够做到在同一个地方工作和安家。",
+            "他们很难在异地工作的同时兼顾家庭。",
+            "他们只能在一个地方工作，家庭却被迫留在另一个地方，难以兼顾。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "With or without permission, they straddle laws, jurisdictions and identities with ease.",
+          "correct": "无论有没有许可，他们都能轻松跨越法律、司法辖区和身份的界限。",
+          "distractors": [
+            "无论有没有许可，他们都很难跨越法律、司法辖区和身份的界限。",
+            "只有获得许可，他们才能轻松跨越法律、司法辖区和身份的界限。",
+            "无论有没有许可，他们都会轻易触犯法律、越出辖区并改变身份。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "We need them to imagine the United States as a place where they can be productive for a while without committing themselves to staying forever.",
+          "correct": "我们需要让他们把美国想象成这样一个地方：他们可以在那里富有成效地工作一段时间，而不必承诺永远留下。",
+          "distractors": [
+            "我们需要让他们把美国想象成这样一个地方：他们必须在那里工作一段时间，并承诺永远留下。",
+            "我们需要他们把美国当作一个可以永久定居、不必工作的国家。",
+            "我们需要他们不要把美国看作可以短暂工作、无需永久定居的地方。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "We need them to feel that home can be both here and there and that they can belong to two nations honorably.",
+          "correct": "我们需要让他们感到，家既可以在这里，也可以在那里；他们可以体面地同时属于两个国家。",
+          "distractors": [
+            "我们需要让他们感到，家只能在这里或那里，他们无法体面地属于两个国家。",
+            "我们需要让他们感到，家在这里而非那里，他们只能属于一个国家。",
+            "我们需要让他们感到，家既在这里也在那里，他们必须放弃其中一个国家的归属。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "Accommodating this new world of people in motion will require new attitudes on both sides of the immigration battle.",
+          "correct": "要接纳这个人流不断移动的新世界，移民之争的双方都需要拿出新的态度。",
+          "distractors": [
+            "要接纳这个人口不断流动的新世界，只需移民之争的一方拿出新的态度。",
+            "要阻止这个人口流动的新世界，移民之争的双方都需要保持旧有的态度。",
+            "要适应这个静止不动的人群构成的新世界，移民之争的双方都需要改变立场。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "Looking beyond the culture war logic of right or wrong means opening up the middle ground and understanding that managing immigration today requires multiple paths and multiple outcomes, including some that are not easy to accomplish legally in the existing system.",
+          "correct": "超越“对与错”的文化战争逻辑，意味着开辟中间地带，并理解今天的移民管理需要多种路径和多种结果，其中有些在现有制度下难以合法实现。",
+          "distractors": [
+            "纠缠于“对与错”的文化战争逻辑，意味着固守中间地带，并理解今天的移民管理只需要一种路径和结果。",
+            "超越“对与错”的文化战争逻辑，意味着开辟中间地带，并理解今天的移民管理需要多种路径和多种结果——只不过这些结果在现有制度下都能轻易合法实现。",
+            "超越“对与错”的文化战争逻辑，意味着放弃中间地带，并理解今天的移民管理只能依靠合法途径。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2013-t3",
+      "year": 2013,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Scientists have found that although we are prone to snap overreactions, if we take a moment and think about how we are likely to react, we can reduce or even eliminate the negative effects of our quick, hard-wired responses.",
+          "correct": "科学家发现，尽管我们容易做出瞬间的过度反应，但如果我们稍停片刻，想一想自己可能会如何反应，就能减轻甚至消除这种快速、天生的反应带来的负面影响。",
+          "distractors": [
+            "科学家发现，因为我们容易做出瞬间的过度反应，所以只要稍停片刻想一想自己可能会如何反应，也无法减轻甚至消除这种快速、天生反应带来的负面影响。",
+            "科学家发现，尽管我们容易做出瞬间的过度反应，但如果我们不假思索地立即行动，就能减轻甚至消除这种快速、天生的反应带来的负面影响。",
+            "科学家发现，如果我们容易做出瞬间的过度反应，那么即使我们稍停片刻并思考如何反应，也只能加剧这种快速、天生反应的负面影响。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Snap decisions can be important defense mechanisms; if we are judging whether someone is dangerous, our brains and bodies are hard-wired to react very quickly, within milliseconds.",
+          "correct": "瞬间决策可以是重要的防御机制；当我们判断某人是否有危险时，我们的大脑和身体天生就会在几毫秒内迅速作出反应。",
+          "distractors": [
+            "瞬间决策不可能是重要的防御机制；当我们判断某人是否危险时，大脑和身体天生需要数秒才能作出反应。",
+            "瞬间决策可以是重要的防御机制；但当我们判断某人是否危险时，大脑和身体会刻意放慢反应速度。",
+            "经过深思熟虑的决策才是重要的防御机制；当我们判断某人是否有危险时，大脑和身体天生就会在毫秒内作出反应。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "But we need more time to assess other factors.",
+          "correct": "但我们需要更多时间来评估其他因素。",
+          "distractors": [
+            "但我们需要更少时间来评估其他因素。",
+            "但我们并不需要额外的时间来评估其他因素。",
+            "但我们需要更多时间来回避其他因素。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "To accurately tell whether someone is sociable, studies show, we need at least a minute, preferably five.",
+          "correct": "研究表明，要准确判断一个人是否善于交际，我们至少需要一分钟，最好是五分钟。",
+          "distractors": [
+            "研究表明，要准确判断一个人是否善于交际，我们最多只需要一分钟，五分钟则毫无必要。",
+            "研究表明，要准确判断一个人是否善于交际，我们至少需要五分钟，最好是一分钟。",
+            "研究表明，要准确判断一个人是否危险，我们至少需要一分钟，最好是五分钟。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "It takes a while to judge complex aspects of personality, like neuroticism or open -mindedness.",
+          "correct": "判断性格中复杂的方面——比如神经质或开放性——需要花一些时间。",
+          "distractors": [
+            "判断性格中复杂的方面——比如神经质或开放性——只需一瞬间。",
+            "判断性格中简单的方面——比如神经质或开放性——需要花一些时间。",
+            "判断性格中复杂的方面——比如智力或记忆力——需要花一些时间。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "But snap decisions in reaction to rapid stimuli aren't exclusive to the interpersonal realm.",
+          "correct": "但针对快速刺激作出的瞬间决策并非只存在于人际交往领域。",
+          "distractors": [
+            "但针对快速刺激作出的瞬间决策只存在于人际交往领域。",
+            "针对缓慢刺激作出的瞬间决策同样并不局限于人际交往领域。",
+            "但针对快速刺激作出的深思熟虑并不限于人际交往领域。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Psychologists at the University of Toronto found that viewing a fast-food logo for just a few milliseconds primes us to read 20 percent faster, even though reading has little to do with eating.",
+          "correct": "多伦多大学的心理学家发现，仅需看几毫秒快餐标志，就能让我们阅读速度提高 20%，尽管阅读与进食几乎没有关系。",
+          "distractors": [
+            "多伦多大学的心理学家发现，仅需看几毫秒快餐标志，就能让我们阅读速度降低 20%，尽管阅读与进食关系密切。",
+            "多伦多大学的心理学家发现，长时间注视快餐标志会让我们阅读速度提高 20%，因为阅读与进食密切相关。",
+            "多伦多大学的心理学家发现，仅需看几毫秒快餐标志，就能让我们进食速度提高 20%，尽管阅读与进食几乎没有关系。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "We unconsciously associate fast food with speed and impatience and carry those impulses into whatever else we’re doing, Subjects exposed to fast-food flashes also tend to think a musical piece lasts too long.",
+          "correct": "我们会无意识地把快餐与速度和急躁联系起来，并把这种冲动带入我们所做的其他事情中；接触过快餐标志闪现的受试者也倾向于认为一段音乐持续得太久。",
+          "distractors": [
+            "我们有意识地把快餐与速度和急躁联系起来，却不会把这种冲动带入其他事情中；接触过快餐标志闪现的受试者倾向于认为一段音乐持续得不够久。",
+            "我们无意识地把快餐与速度和耐心联系起来，并把这种冲动带入其他事情中；受试者还倾向于认为一段音乐持续得太短。",
+            "我们会无意识地把快餐与速度和急躁联系起来，并把这种冲动带入其他事情中；未接触过快餐标志的受试者倾向于认为一段音乐持续得太久。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Yet we can reverse such influences.",
+          "correct": "然而，我们能够扭转这类影响。",
+          "distractors": [
+            "然而，我们无法扭转这类影响。",
+            "然而，我们能够利用这类影响。",
+            "因此，我们应当避免受到这类影响。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "If we know we will overreact to consumer products or housing options when we see a happy face (one reason good sales representatives and real estate agents are always smiling), we can take a moment before buying.",
+          "correct": "如果我们知道自己看到笑脸时会对消费品或住房选择反应过度（这也是优秀销售代表和房地产经纪人总是面带微笑的原因之一），我们就可以在购买前稍等片刻。",
+          "distractors": [
+            "如果我们知道自己看到笑脸时会对消费品或住房选择反应过度（这也是优秀销售代表和房地产经纪人从不微笑的原因之一），我们仍会立刻购买。",
+            "如果我们知道自己看到笑脸时对消费品或住房选择毫无反应（这也是优秀销售代表和房地产经纪人总是微笑的原因之一），我们就可以在购买前稍等片刻。",
+            "如果我们知道自己看到笑脸时会对消费品或住房选择反应过度（这也是优秀销售代表和房地产经纪人总是微笑的唯一原因），我们在购买时就应当立即出手。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "If we know female job screeners are more likely to reject attractive female applicants, we can help screeners understand their biases – or hire outside screeners.",
+          "correct": "如果我们知道女性招聘筛选者更有可能拒绝有魅力的女性求职者，我们就可以帮助筛选者认识自己的偏见——或者聘请外部筛选人员。",
+          "distractors": [
+            "如果我们知道女性招聘筛选者更不可能拒绝有魅力的女性求职者，我们就可以帮助筛选者认识自己的偏见——或者聘请外部筛选人员。",
+            "如果我们知道女性招聘筛选者更有可能录用有魅力的女性求职者，我们就应当帮助筛选者强化自己的偏见——或者只依靠内部筛选人员。",
+            "如果我们知道女性求职者更有可能拒绝招聘筛选者，我们就可以帮助筛选者认识自己的偏见——或者聘请外部筛选人员。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "John Gottman, the marriage expert, explains that we quickly “thin slice” information reliably only after we ground such snap reactions in “thick sliced” long-term study.",
+          "correct": "婚姻专家约翰·戈特曼解释说，只有将这种瞬间反应建立在“厚片式”的长期研究之上，我们才能可靠地快速“薄片”提取信息。",
+          "distractors": [
+            "婚姻专家约翰·戈特曼解释说，即使不把瞬间反应建立在长期研究之上，我们也能可靠地快速“薄片”提取信息。",
+            "婚姻专家约翰·戈特曼解释说，只有将这种瞬间反应建立在“厚片式”的长期研究之上，我们才能可靠地缓慢“薄片”提取信息。",
+            "婚姻专家约翰·戈特曼解释说，瞬间反应与长期研究无关，我们凭直觉就能可靠地快速“薄片”提取信息。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "When Dr. Gottman really wants to assess whether a couple will stay together, he invites them to his island retreat for a much longer evaluation: two days, not two seconds.",
+          "correct": "当戈特曼博士真正想要评估一对夫妻是否会在一起时，他会邀请他们到自己的岛上静修处进行时间长得多的评估：两天，而不是两秒钟。",
+          "distractors": [
+            "当戈特曼博士真正想评估一对夫妻能否长久在一起时，他会邀请他们去自己的岛上静修处进行更短暂的评估：两秒，而不是两天。",
+            "当戈特曼博士不想评估一对夫妻能否长久在一起时，他会拒绝邀请他们去岛上，只做两秒钟的评估。",
+            "当戈特曼博士真正想评估一对夫妻能否长久在一起时，他只需在诊所用两秒钟作出判断，而无需邀请他们去岛上。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Our ability to mute our hard-wired reactions by pausing is what differentiates us from animals: dogs can think about the future only intermittently or for a few minutes.",
+          "correct": "我们能够通过暂停来抑制天生的反应，正是这一点使我们有别于动物：狗只能间歇性地、或只能持续几分钟地思考未来。",
+          "distractors": [
+            "我们能够通过暂停来抑制天生的反应，这一点与动物并无不同：狗也能长时间地思考未来。",
+            "我们无法通过暂停来抑制天生的反应，这正是我们与动物的共同点：狗只能间歇性地思考未来。",
+            "我们能够通过暂停来强化天生的反应，正是这一点使我们有别于动物：狗完全不能思考未来。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "But historically we have spent about 12 percent of our days contemplating the longer term.",
+          "correct": "但从历史上看，我们每天大约有 12% 的时间在思考更长远的事情。",
+          "distractors": [
+            "但从历史上看，我们每天只有不到 12% 的时间在思考眼前的事情。",
+            "但从历史上看，我们每天大约有 12% 的时间在回避更长远的事情。",
+            "与历史相比，我们如今每天大约有 21% 的时间在思考更长远的事情。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "Although technology might change the way we react, it hasn't changed our nature.",
+          "correct": "尽管技术可能改变我们反应的方式，却没有改变我们的本性。",
+          "distractors": [
+            "尽管技术可能改变我们反应的方式，也改变了我们的本性。",
+            "因为技术改变了我们反应的方式，所以没有改变我们的本性。",
+            "技术既没有改变我们反应的方式，也没有改变我们的本性。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "We still have the imaginative capacity to rise above temptation and reverse the high-speed trend.",
+          "correct": "我们仍然拥有超越诱惑、扭转这种高速趋势的想象力。",
+          "distractors": [
+            "我们已经失去超越诱惑、扭转这种高速趋势的想象力。",
+            "我们仍然拥有超越诱惑的能力，却无法扭转这种高速趋势。",
+            "我们仍然拥有沉溺于诱惑、顺应这种高速趋势的想象力。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2013-t4",
+      "year": 2013,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Europe is not a gender-equality heaven.",
+          "correct": "欧洲并非性别平等的天堂。",
+          "distractors": [
+            "欧洲是性别平等的天堂。",
+            "欧洲并非性别歧视最严重的地方。",
+            "美国并非性别平等的天堂。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "In particular, the corporate workplace will never be completely family-friendly until women are part of senior management decisions, and Europe’s top corporate-governance positions remain overwhelmingly male.",
+          "correct": "尤其是，在女性参与高层管理决策之前，企业职场永远不可能完全做到兼顾家庭；而欧洲最高层的公司治理职位仍以男性占绝对多数。",
+          "distractors": [
+            "尤其是，只要女性参与高层管理决策，企业职场就能完全做到兼顾家庭；而且欧洲最高层的公司治理职位仍以男性占绝对多数。",
+            "尤其是，在女性参与高层管理决策之前，企业职场永远不可能完全做到兼顾家庭；不过欧洲最高层的公司治理职位已基本由女性担任。",
+            "尤其是，企业职场永远不会完全做到兼顾家庭，除非女性退出高层管理决策；而欧洲最高层的公司治理职位仍以男性占绝对多数。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Indeed, women hold only 14 per cent of positions on European corporate boards.",
+          "correct": "事实上，在欧洲公司董事会中，女性仅占 14% 的职位。",
+          "distractors": [
+            "事实上，在欧洲公司董事会中，女性占据了 41% 的职位。",
+            "事实上，在欧洲公司董事会中，女性占据了 14% 的席位，而男性则被排除在外。",
+            "事实上，在欧洲公司董事会中，男性仅占 14% 的职位。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "The European Union is now considering legislation to compel corporate boards to maintain a certain proportion of women – up to 60 per cent.",
+          "correct": "欧盟目前正在考虑立法，强制公司董事会保留一定比例的女性——最高可达 60%。",
+          "distractors": [
+            "欧盟目前正在考虑立法，强制公司董事会保留一定比例的男性——最高可达 60%。",
+            "欧盟目前正在考虑立法，鼓励公司董事会自愿将女性比例提高到 60% 以上。",
+            "欧盟目前正在考虑立法，强制公司董事会将女性比例降低到 60% 以下。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "This proposed mandate was born of frustration.",
+          "correct": "这项拟议中的强制规定源于无奈。",
+          "distractors": [
+            "这项拟议中的强制规定源于愤怒。",
+            "这项拟议中的强制规定并未源于任何挫败感。",
+            "这项拟议中的自愿措施源于长期的挫败感。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Last year, European Commission Vice President Viviane Reding issued a call to voluntary action.",
+          "correct": "去年，欧盟委员会副主席维维安·雷丁发出了一项自愿行动的号召。",
+          "distractors": [
+            "去年，欧盟委员会主席维维安·雷丁发出了一项强制性行动的号召。",
+            "去年，欧盟委员会副主席维维安·雷丁拒绝发出任何自愿行动的号召。",
+            "去年，欧盟委员会副主席维维安·雷丁发出了一项针对企业裁员的号召。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Reding invited corporations to sign up for gender balance goals of 40 per cent female board membership.",
+          "correct": "雷丁邀请各公司报名参与性别平衡目标，即董事会中女性成员占 40%。",
+          "distractors": [
+            "雷丁邀请各公司报名参与性别平衡目标，即董事会中男性成员占 40%。",
+            "雷丁要求各公司必须完成性别平衡目标，即董事会中女性成员占 40%。",
+            "雷丁拒绝让各公司报名参与性别平衡目标，即董事会中女性成员占 40%。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "But her appeal was considered a failure: only 24 companies took it up.",
+          "correct": "但她的呼吁被认为是失败的：只有 24 家公司响应。",
+          "distractors": [
+            "但她的呼吁被认为是成功的：有 24 家公司响应。",
+            "但她的呼吁被认为是失败的：多达 240 家公司响应。",
+            "但她的呼吁被认为是失败的：只有 24 家公司拒绝了这一倡议。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Do we need quotas to ensure that women can continue to climb the corporate ladder fairly as they balance work and family?",
+          "correct": "我们需要配额来确保女性在平衡工作与家庭的同时，能够继续公平地攀登企业晋升阶梯吗？",
+          "distractors": [
+            "我们需要配额来确保男性在平衡工作与家庭的同时，能够继续公平地攀登企业晋升阶梯吗？",
+            "我们不需要配额，因为女性已经能够在平衡工作与家庭的同时公平地攀登企业晋升阶梯。",
+            "我们需要配额来阻止女性在平衡工作与家庭的同时继续攀登企业晋升阶梯吗？"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "“Personally, I don’t like quotas,” Reding said recently.",
+          "correct": "“就个人而言，我不喜欢配额，”雷丁最近说。",
+          "distractors": [
+            "“就个人而言，我非常喜欢配额，”雷丁最近说。",
+            "“就个人而言，我不喜欢配额，”雷丁多年前说。",
+            "“就个人而言，我不喜欢配额，”一位批评者最近说。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "“But I like what the quotas do.”",
+          "correct": "“但我喜欢配额所起的作用。”",
+          "distractors": [
+            "“但我不喜欢配额所起的作用。”",
+            "“但我怀疑配额能起什么作用。”",
+            "“但我喜欢的是配额本身，而不是它的作用。”"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Quotas get action: they “open the way to equality and they break through the glass ceiling,” according to Reding, a result seen in France and other countries with legally binding provisions on placing women in top business positions.",
+          "correct": "配额能带来行动：据雷丁说，它们“为平等开辟道路，并打破玻璃天花板”，这一结果在法国等国家已经显现，这些国家都有把女性推上企业高层职位的具有法律约束力的规定。",
+          "distractors": [
+            "配额能带来行动：据雷丁说，它们“为平等开辟道路，并打破玻璃天花板”，这一结果在法国等国家已经显现，这些国家只是鼓励而不强制把女性推上企业高层职位。",
+            "配额收效甚微：据雷丁说，它们“阻碍平等，并强化玻璃天花板”，法国等国已出现这样的结果，这些国家都有把女性推上企业高层职位的法律规定。",
+            "配额能带来行动：据雷丁说，它们“为平等开辟道路，并打破玻璃天花板”，这一结果在法国等国家已经显现，这些国家都有把男性推上企业高层职位的法律规定。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "I understand Reding’s reluctance – and her frustration.",
+          "correct": "我理解雷丁的犹豫——也理解她的无奈。",
+          "distractors": [
+            "我不理解雷丁的犹豫——也不理解她的无奈。",
+            "我理解雷丁的犹豫——但不理解她的无奈。",
+            "我理解雷丁的果断——也理解她的愤怒。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "I don’t like quotas either; they run counter to my belief in meritocracy, governance by the capable.",
+          "correct": "我也不喜欢配额；它们与我信奉的精英管理理念——由有能力者治理——背道而驰。",
+          "distractors": [
+            "我也喜欢配额；它们与我的精英管理理念——由有能力者治理——完全一致。",
+            "我也不喜欢配额；它们与我的精英管理理念——由有能力者治理——并无冲突。",
+            "我也不喜欢配额；它们与我的平等主义理念——由多数人治理——背道而驰。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "But, when one considers the obstacles to achieving the meritocratic ideal, it does look as if a fairer world must be temporarily ordered.",
+          "correct": "但是，当人们考虑到实现精英管理理想的种种障碍时，确实会感到一个更公平的世界必须暂时被强制安排。",
+          "distractors": [
+            "但是，当人们考虑到实现精英管理理想的种种障碍时，确实会感到一个更公平的世界不必被强制安排。",
+            "但是，当人们忽略实现精英管理理想的种种障碍时，确实会感到一个更公平的世界必须暂时被强制安排。",
+            "但是，当人们考虑到实现精英管理理想的种种有利条件时，确实会感到一个更公平的世界必须暂时被强制安排。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "After all, four decades of evidence has now shown that corporations in Europe as well as the US are evading the meritocratic hiring and promotion of women to top positions – no matter how much “soft pressure” is put upon them.",
+          "correct": "毕竟，四十年的证据表明，无论施加多少“软压力”，欧美两地的公司都在回避按精英管理原则聘用女性并将她们提拔到高层职位。",
+          "distractors": [
+            "毕竟，四十年的证据表明，只要施加足够的“软压力”，欧美两地的公司就会按精英管理原则聘用女性并将她们提拔到高层职位。",
+            "毕竟，四十年的证据表明，无论施加多少“软压力”，欧美两地的公司都在积极按精英管理原则聘用女性并将她们提拔到高层职位。",
+            "毕竟，四十年的证据表明，无论施加多少“硬性规定”，欧美两地的公司都在回避按精英管理原则聘用女性并将她们提拔到高层职位。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "When women do break through to the summit of corporate power – as, for example, Sheryl Sandberg recently did at Facebook – they attract massive attention precisely because they remain the exception to the rule.",
+          "correct": "当女性确实突破重重阻碍登上企业权力顶峰时——例如谢丽尔·桑德伯格最近在脸书做到的那样——她们会引起巨大关注，恰恰是因为她们仍是规则之外的例外。",
+          "distractors": [
+            "当女性确实突破重重阻碍登上企业权力顶峰时——例如谢丽尔·桑德伯格最近在脸书做到的那样——她们不会引起任何关注，因为她们已不再是例外。",
+            "当女性无法突破重重阻碍登上企业权力顶峰时——例如谢丽尔·桑德伯格最近在脸书做到的那样——她们会引起巨大关注，因为她们是规则之外的例外。",
+            "当女性确实突破重重阻碍登上企业权力顶峰时——例如谢丽尔·桑德伯格最近在脸书做到的那样——她们引起巨大关注，是因为她们已经成为普遍现象。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "If appropriate public policies were in place to help all women – whether CEOs or their children’s caregivers – and all families, Sandberg would be no more newsworthy than any other highly capable person living in a more just society.",
+          "correct": "如果有适当的公共政策来帮助所有女性——无论是首席执行官还是她们孩子的看护者——并帮助所有家庭，那么桑德伯格就不会比生活在一个更公正社会中的任何其他高能力者更值得报道。",
+          "distractors": [
+            "如果有适当的公共政策来帮助所有女性——无论是首席执行官还是她们孩子的看护者——并帮助所有家庭，那么桑德伯格就会比任何其他高能力者更值得报道。",
+            "如果缺乏适当的公共政策来帮助所有女性及其家庭，桑德伯格就不会比任何其他高能力者更值得报道。",
+            "如果有适当的公共政策只帮助首席执行官及其家庭，桑德伯格就不会比任何其他高能力者更值得报道。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2014-t1",
+      "year": 2014,
+      "textNum": 1,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "What would you do with $590m?",
+          "correct": "如果你有 5.9 亿美元，你会怎么花？",
+          "distractors": [
+            "你会拿 590 万美元做什么？",
+            "如果你有 5.9 亿美元，你会怎么存起来？",
+            "你会怎么处理 5.9 亿美元的债务？"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "This is now a question for Gloria MacKenzie, an 84-year-old widow who recently emerged from her small, tin-roofed house in Florida to collect the biggest undivided lottery jackpot in history.",
+          "correct": "如今，这个问题摆在了格洛丽亚·麦肯齐面前：这位 84 岁的寡妇最近从佛罗里达州一栋铁皮屋顶的小房子里走出来，领取了历史上最大的未分割彩票头奖。",
+          "distractors": [
+            "如今，这个问题摆在了格洛丽亚·麦肯齐面前：这位 48 岁的寡妇最近从佛罗里达州一栋铁皮屋顶的小房子里走出来，领取了历史上最大的未分割彩票头奖。",
+            "如今，这个问题摆在了格洛丽亚·麦肯齐面前：这位 84 岁的寡妇最近从佛罗里达州一栋豪宅中走出来，领取了历史上第二大的彩票头奖。",
+            "如今，这个问题摆在了格洛丽亚·麦肯齐面前：这位 84 岁的寡妇最近搬到佛罗里达州一栋铁皮屋顶的小房子里，放弃了历史上最大的彩票头奖。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "If she hopes her new-found fortune will yield lasting feelings of fulfilment, she could do worse than read Happy Money by Elizabeth Dunn and Michael Norton.",
+          "correct": "如果她希望这笔新得的财富能带给她持久的满足感，那么她不妨读一读伊丽莎白·邓恩和迈克尔·诺顿合著的《快乐金钱》。",
+          "distractors": [
+            "如果她希望这笔新得的财富能带给她短暂的满足感，那么她最好别读伊丽莎白·邓恩和迈克尔·诺顿合著的《快乐金钱》。",
+            "如果她不希望这笔新得的财富带来持久的满足感，那么她不妨读一读伊丽莎白·邓恩和迈克尔·诺顿合著的《快乐金钱》。",
+            "如果她希望这笔新得的财富能带给她持久的满足感，那么她就应该把伊丽莎白·邓恩和迈克尔·诺顿合著的《快乐金钱》束之高阁。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "These two academics use an array of behavioral research to show that the most rewarding ways to spend money can be counterintuitive.",
+          "correct": "这两位学者借助一系列行为学研究说明，最划算的花钱方式可能违反直觉。",
+          "distractors": [
+            "这两位学者借助一系列行为学研究说明，最划算的花钱方式往往符合直觉。",
+            "这两位学者借助一系列行为学研究说明，最不划算的花钱方式可能违反直觉。",
+            "这两位学者借助一项行为学研究说明，最划算的花钱方式可能违反直觉。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Fantasies of great wealth often involve visions of fancy cars and extravagant homes.",
+          "correct": "对巨额财富的幻想，往往伴随着豪车与豪宅的想象。",
+          "distractors": [
+            "对巨额财富的幻想，往往与豪车和豪宅毫无关系。",
+            "对巨额财富的幻想，往往伴随着豪车与简朴小屋的想象。",
+            "对中等财富的幻想，往往伴随着豪车与豪宅的想象。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Yet satisfaction with these material purchases wears off fairly quickly.",
+          "correct": "然而，对这些物质消费的满足感消退得相当快。",
+          "distractors": [
+            "然而，对这些物质消费的满足感持续得相当久。",
+            "然而，对这些物质消费的满足感从未消退。",
+            "然而，对这些精神消费的满足感消退得相当快。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "What was once exciting and new becomes old-hat; regret creeps in.",
+          "correct": "曾经令人兴奋的新鲜事物变得老套；后悔悄然袭来。",
+          "distractors": [
+            "曾经令人兴奋的新鲜事物变得老套；满足感悄然袭来。",
+            "曾经令人厌倦的旧事物变得令人兴奋；后悔悄然袭来。",
+            "曾经令人兴奋的新鲜事物依旧新鲜；悔意从未出现。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "It is far better to spend money on experiences, say Ms Dunn and Mr Norton, like interesting trips, unique meals or even going to the cinema.",
+          "correct": "邓恩女士和诺顿先生认为，把钱花在经历上要好得多，比如有趣的旅行、独特的餐食，甚至去看电影。",
+          "distractors": [
+            "邓恩女士和诺顿先生认为，把钱花在物品上要好得多，比如有趣的旅行、独特的餐食，甚至去看电影。",
+            "邓恩女士和诺顿先生认为，把钱花在经历上要差得多，比如有趣的旅行、独特的餐食，甚至去看电影。",
+            "邓恩女士和诺顿先生认为，把钱花在经历上要好得多，比如购买豪车、豪宅或珠宝。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "These purchases often become more valuable with time – as stories or memories – particularly if they involve feeling more connected to others.",
+          "correct": "随着时间推移，这类消费往往会变得更有价值——成为故事或回忆——尤其是当它们让人感到与他人的联系更紧密时。",
+          "distractors": [
+            "随着时间推移，这类消费往往会变得一文不值——成为故事或回忆——尤其是当它们让人感到与他人的联系更紧密时。",
+            "随着时间推移，这类消费往往会变得更有价值——成为故事或回忆——尤其是当它们让人感到与他人更加疏远时。",
+            "这类消费的价值往往一成不变——无论是否成为故事或回忆——尤其是当它们让人感到与他人的联系更紧密时。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "This slim volume is packed with tips to help wage slaves as well as lottery winners get the most “happiness bang for your buck.”",
+          "correct": "这本薄薄的小书满是诀窍，帮助工薪族以及彩票中奖者把每一块钱都花出最大的“幸福回报”。",
+          "distractors": [
+            "这本厚厚的大书满是诀窍，帮助工薪族以及彩票中奖者把每一块钱都花出最大的“幸福回报”。",
+            "这本薄薄的小书满是诀窍，帮助工薪族以及彩票中奖者把每一块钱都花出最小的“幸福回报”。",
+            "这本薄薄的小书满是诀窍，帮助彩票中奖者而不是工薪族把每一块钱都花出最大的“幸福回报”。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "It seems most people would be better off if they could shorten their commutes to work, spend more time with friends and family and less of it watching television (something the average American spends a whopping two months a year doing, and is hardly jollier for it).",
+          "correct": "看来，如果大多数人能够缩短上班通勤时间，多花时间与朋友和家人相处，少花时间看电视（普通美国人每年花在这上面的时间多达两个月，却并没有因此更快乐），他们的境况就会更好。",
+          "distractors": [
+            "看来，如果大多数人延长上班通勤时间，多花时间与朋友和家人相处，少花时间看电视（普通美国人每年花在这上面的时间多达两个月，却并没有因此更快乐），他们的境况就会更好。",
+            "看来，如果大多数人能够缩短上班通勤时间，多花时间与朋友和家人相处，少花时间看电视（普通美国人一年只花两小时看电视，且乐在其中），他们的境况就会更好。",
+            "看来，如果大多数人能够缩短上班通勤时间，多花时间与朋友和家人相处，更多时间看电视（普通美国人每年花在这上面的时间多达两个月，因此更快乐），他们的境况只会更糟。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Buying gifts or giving to charity is often more pleasurable than purchasing things for oneself, and luxuries are most enjoyable when they are consumed sparingly.",
+          "correct": "买礼物或向慈善机构捐款，往往比为自己买东西更让人愉快；而奢侈品只有在少量享用时才最令人愉悦。",
+          "distractors": [
+            "买礼物或向慈善机构捐款，往往不如为自己买东西让人愉快；而奢侈品只有在大量享用时才最令人愉悦。",
+            "买礼物或向慈善机构捐款，往往比为自己买东西更让人愉快；而奢侈品无论怎么享用都同样令人愉悦。",
+            "接受礼物或接受慈善捐助，往往比为自己买东西更让人愉快；而奢侈品只有在少量享用时才最令人愉悦。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "This is apparently the reason McDonald’s restricts the availability of its popular McRib – a marketing trick that has turned the pork sandwich into an object of obsession.",
+          "correct": "这显然就是麦当劳限量供应其热门产品“麦乐肋”的原因——这一营销手段把这款猪肉三明治变成了令人痴迷的对象。",
+          "distractors": [
+            "这显然就是麦当劳扩大供应其热门产品“麦乐肋”的原因——这一营销手段把这款猪肉三明治变成了令人痴迷的对象。",
+            "这显然就是麦当劳限量供应其热门产品“麦乐肋”的原因——这一营销手段使这款猪肉三明治无人问津。",
+            "这显然是麦当劳限量供应其滞销产品“麦乐肋”的原因——这一营销手段把这款猪肉三明治变成了令人痴迷的对象。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Readers of Happy Money are clearly a privileged lot, anxious about fulfilment, not hunger.",
+          "correct": "《快乐金钱》的读者显然是一群享有特权的人，他们担心的是能否获得满足感，而不是会不会挨饿。",
+          "distractors": [
+            "《快乐金钱》的读者显然是一群享有特权的人，他们担心的是会不会挨饿，而不是能否获得满足感。",
+            "《快乐金钱》的读者显然是一群生活拮据的人，他们担心的是能否获得满足感，而不是会不会挨饿。",
+            "《快乐金钱》的读者显然是一群享有特权的人，他们既不担心满足感，也不担心挨饿。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Money may not quite buy happiness, but people in wealthier countries are generally happier than those in poor ones.",
+          "correct": "金钱或许买不到完全的幸福，但富裕国家的人总体上比贫穷国家的人更幸福。",
+          "distractors": [
+            "金钱当然买不到幸福，因此富裕国家的人并不比贫穷国家的人更幸福。",
+            "金钱或许买不到完全的幸福，但贫穷国家的人总体上比富裕国家的人更幸福。",
+            "金钱一定可以买到幸福，富裕国家的人总体上比贫穷国家的人更幸福。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "Yet the link between feeling good and spending money on others can be seen among rich and poor people around the world, and scarcity enhances the pleasure of most things for most people.",
+          "correct": "然而，在世界各地的富人和穷人身上，都能看到“感觉良好”与“把钱花在别人身上”之间的联系；而对大多数人来说，稀缺会提升大多数事物带来的愉悦感。",
+          "distractors": [
+            "然而，这种联系只在世界各地的富人身上才能看到，而且对大多数人来说，稀缺会削弱大多数事物带来的愉悦感。",
+            "然而，在世界各地的富人和穷人身上，都能看到“感觉良好”与“把钱花在别人身上”之间的联系；而对大多数人来说，稀缺会削弱大多数事物带来的愉悦感。",
+            "然而，在世界各地的富人和穷人身上，都能看到“感觉糟糕”与“把钱花在别人身上”之间的联系；而对大多数人来说，稀缺会提升大多数事物带来的愉悦感。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "Not everyone will agree with the authors’ policy ideas, which range from mandating more holiday time to reducing tax incentives for American homebuyers.",
+          "correct": "并非所有人都会赞同作者们的政策主张，这些主张涵盖的范围从强制增加休假时间到减少对美国购房者的税收优惠。",
+          "distractors": [
+            "所有人都会赞同作者们的政策主张，这些主张涵盖的范围从强制增加休假时间到减少对美国购房者的税收优惠。",
+            "并非所有人都会赞同作者们的政策主张，这些主张涵盖的范围从强制减少休假时间到增加对美国购房者的税收优惠。",
+            "并非所有人都会赞同作者们的理念，这些主张仅仅包括减少对美国购房者的税收优惠。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "But most people will come away from this book believing it was money well spent.",
+          "correct": "但大多数人读完这本书后会认为，这笔买书的钱花得值。",
+          "distractors": [
+            "但大多数人读完这本书后会认为，这笔买书的钱花得不值。",
+            "但很少有人读完这本书后会认为，这笔买书的钱花得值。",
+            "但大多数人会从这本书中得出相反结论：书里的钱根本不该花。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2014-t2",
+      "year": 2014,
+      "textNum": 2,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "An article in Scientific American has pointed out that empirical research says that, actually, you think you’re more beautiful than you are.",
+          "correct": "《科学美国人》上的一篇文章指出，实证研究表明：实际上，你总以为自己比实际长相更漂亮。",
+          "distractors": [
+            "《科学美国人》上的一篇文章指出，理论研究表明：实际上，你总以为自己比实际长相更漂亮。",
+            "《科学美国人》上的一篇文章指出，实证研究表明：实际上，你总以为自己比实际长相更普通。",
+            "《大众科学》上的一篇文章指出，实证研究表明：实际上，别人觉得你比实际长相更漂亮。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "We have a deep-seated need to feel good about ourselves and we naturally employ a number of self-enhancing strategies to achieve this.",
+          "correct": "我们内心深处有一种自我感觉良好的需要，自然会采用若干自我提升策略来实现这一点。",
+          "distractors": [
+            "我们内心深处有一种自我感觉良好的需要，但很少采用任何自我提升策略来实现这一点。",
+            "我们内心深处有一种自我感觉糟糕的需要，因此会采用若干自我贬低策略来实现这一点。",
+            "我们偶尔会有自我感觉良好的需要，并被迫采用若干自我提升策略来掩盖这一点。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Social psychologists have amassed oceans of research into what they call the “above average effect”, or “illusory superiority”, and shown that, for example, 70% of us rate ourselves as above average in leadership, 93% in driving and 85% at getting on well with others – all obviously statistical impossibilities.",
+          "correct": "社会心理学家对他们所称的“高于平均水平效应”或“虚幻优越感”积累了海量研究，并表明：例如，我们中有 70% 的人认为自己的领导力高于平均水平，93% 的人认为自己的驾驶技术高于平均水平，85% 的人认为自己与人相处的能力高于平均水平——这些显然在统计上都不可能。",
+          "distractors": [
+            "社会心理学家对他们所称的“低于平均水平效应”或“虚幻优越感”积累了海量研究，并表明：例如，我们中有 70% 的人认为自己的领导力高于平均水平，93% 的人认为自己的驾驶技术高于平均水平，85% 的人认为自己与人相处的能力高于平均水平——这些显然在统计上都不可能。",
+            "社会心理学家对他们所称的“高于平均水平效应”或“虚幻优越感”积累了海量研究，并表明：例如，我们中有 30% 的人认为自己的领导力高于平均水平，7% 的人认为自己的驾驶技术高于平均水平，15% 的人认为自己与人相处的能力高于平均水平——这些显然在统计上都不可能。",
+            "社会心理学家对他们所称的“高于平均水平效应”或“虚幻优越感”积累了少量研究，并表明：例如，我们中有 70% 的人认为自己的领导力高于平均水平，93% 的人认为自己的驾驶技术高于平均水平，85% 的人认为自己与人相处的能力高于平均水平——这些在统计上完全可能。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "We rose-tint our memories and put ourselves into self-affirming situations.",
+          "correct": "我们会美化自己的记忆，并把自己置于自我肯定的情境中。",
+          "distractors": [
+            "我们会丑化自己的记忆，并把自己置于自我否定的情境中。",
+            "我们会美化自己的记忆，并刻意回避自我肯定的情境。",
+            "我们从不美化自己的记忆，却总把自己置于自我肯定的情境中。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "We become defensive when criticised, and apply negative stereotypes to others to boost our own esteem.",
+          "correct": "受到批评时我们会变得防御，并对他人套用负面刻板印象，以抬高自己的自尊。",
+          "distractors": [
+            "受到批评时我们会变得防御，并对他人套用正面刻板印象，以抬高自己的自尊。",
+            "受到批评时我们会变得坦然，并对他人套用负面刻板印象，以抬高自己的自尊。",
+            "受到批评时我们会变得防御，并避免对他人套用负面刻板印象，以降低自己的自尊。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "We stalk around thinking we’re hot stuff.",
+          "correct": "我们昂首阔步，自以为很了不起。",
+          "distractors": [
+            "我们垂头丧气，自以为一无是处。",
+            "我们昂首阔步，自知其实很普通。",
+            "我们四处徘徊，担心自己很了不起。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Psychologist and behavioural scientist Nicholas Epley oversaw a key study into self-enhancement and attractiveness.",
+          "correct": "心理学家兼行为科学家尼古拉斯·埃普利主持了一项关于自我提升与吸引力的关键研究。",
+          "distractors": [
+            "心理学家兼行为科学家尼古拉斯·埃普利忽略了关于自我提升与吸引力的关键研究。",
+            "心理学家兼行为科学家尼古拉斯·埃普利主持了一项关于自我贬低与吸引力的关键研究。",
+            "社会学家兼行为科学家尼古拉斯·埃普利主持了一项关于自我提升与吸引力的初步研究。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Rather than have people simply rate their beauty compared with others, he asked them to identify an original photograph of themselves from a lineup including versions that had been altered to appear more and less attractive.",
+          "correct": "他没有让人们简单地与他人比较来给自己的外貌打分，而是让他们从一组照片中辨认出自己的原照，这些照片中既有被修改得更吸引人的版本，也有被修改得更不吸引人的版本。",
+          "distractors": [
+            "他让人们简单地与他人比较来给自己的外貌打分，并让他们从一组照片中辨认出自己的原照，这些照片中既有被修改得更吸引人的版本，也有被修改得更不吸引人的版本。",
+            "他没有让人们简单地与他人比较来给自己的外貌打分，而是让他们从一组照片中辨认出经过修改的照片，这些照片都被修改得更吸引人。",
+            "他要求人们先给自己的外貌与他人比较打分，然后从一组照片中辨认出自己的原照，这些照片中既有被修改得更吸引人的版本，也有被修改得更不吸引人的版本。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Visual recognition, reads the study, is “an automatic psychological process, occurring rapidly and intuitively with little or no apparent conscious deliberation”.",
+          "correct": "该研究指出，视觉识别是“一种自动的心理过程，发生得迅速且凭借直觉，几乎或完全没有明显的有意识思考”。",
+          "distractors": [
+            "该研究指出，视觉识别是“一种自动的心理过程，发生得缓慢且依靠推理，几乎或完全没有明显的有意识思考”。",
+            "该研究指出，视觉识别是“一种刻意的心理过程，发生得迅速且凭借直觉，需要大量明显的有意识思考”。",
+            "该研究指出，面部识别是“一种自动的心理过程，发生得迅速且凭借直觉，几乎或完全没有明显的有意识思考”。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "If the subjects quickly chose a falsely flattering image – which most did – they genuinely believed it was really how they looked.",
+          "correct": "如果受试者很快选了一张美化自己的假照片——大多数人都是如此——那他们是真的相信那就是自己真实的模样。",
+          "distractors": [
+            "如果受试者很快选了一张美化自己的假照片——大多数人都是如此——那他们其实知道自己并非那副模样。",
+            "如果受试者很快选了一张丑化自己的假照片——只有少数人如此——那他们是真的相信那就是自己真实的模样。",
+            "如果受试者犹豫许久才选了一张美化自己的假照片——大多数人都是如此——那他们并不相信那就是自己真实的模样。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Epley found no significant gender difference in responses.",
+          "correct": "埃普利发现，受试者的反应不存在显著的性别差异。",
+          "distractors": [
+            "埃普利发现，受试者的反应存在显著的性别差异。",
+            "埃普利发现，受试者的反应只存在年龄差异，不存在性别差异。",
+            "埃普利假设，受试者的反应不存在显著的性别差异。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Nor was there any evidence that those who self-enhanced the most (that is, the participants who thought the most positively doctored pictures were real) were doing so to make up for profound insecurities.",
+          "correct": "也没有任何证据表明，自我提升程度最高的人（即那些认为被修得最漂亮的照片才是真人照片的参与者）这样做是为了弥补内心深处的缺乏安全感。",
+          "distractors": [
+            "有充分证据表明，自我提升程度最高的人（即那些认为被修得最漂亮的照片才是真人照片的参与者）这样做是为了弥补内心深处的缺乏安全感。",
+            "也没有任何证据表明，自我提升程度最高的人（即那些认为被修得最漂亮的照片才是真人照片的参与者）这样做并非为了弥补内心深处的缺乏安全感。",
+            "也没有任何证据表明，自我提升程度最低的人（即那些认为被修得最漂亮的照片才是真人照片的参与者）这样做是为了弥补内心深处的缺乏安全感。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "In fact, those who thought that the images higher up the attractiveness scale were real directly corresponded with those who showed other markers for having higher self-esteem.",
+          "correct": "事实上，那些认为吸引力排序更高的照片才是真实照片的人，与那些表现出更高自尊的其他标志的人恰好对应。",
+          "distractors": [
+            "事实上，那些认为吸引力排序更低的照片才是真实照片的人，与那些表现出更高自尊的其他标志的人恰好对应。",
+            "事实上，那些认为吸引力排序更高的照片才是真实照片的人，与那些表现出更高自尊的其他标志的人毫无对应关系。",
+            "事实上，那些认为吸引力排序更高的照片才是真实照片的人，与那些表现出更低自尊的其他标志的人恰好对应。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "“I don’t think the findings that we have are any evidence of personal delusion,” says Epley.",
+          "correct": "“我认为，我们的研究结果并不构成任何个人妄想的证据，”埃普利说。",
+          "distractors": [
+            "“我认为，我们的研究结果正是个人妄想的有力证据，”埃普利说。",
+            "“我不认为我们的研究结果与个人妄想有任何关系，”埃普利说。",
+            "“我并不认为这些发现能证明我们个人产生了妄想，”批评者说。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "“It’s a reflection simply of people generally thinking well of themselves.”",
+          "correct": "“这仅仅反映了人们普遍对自己评价不错。”",
+          "distractors": [
+            "“这仅仅反映了人们普遍对自己评价很差。”",
+            "“这绝不仅仅反映了人们普遍对自己评价不错。”",
+            "“这仅仅反映了作者普遍对他人评价不错。”"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "If you are depressed, you won’t be self-enhancing.",
+          "correct": "如果你情绪低落，你就不会进行自我提升。",
+          "distractors": [
+            "如果你情绪低落，你反而会进行自我提升。",
+            "如果你心情愉快，你就不会进行自我提升。",
+            "如果你情绪低落，你就一定会进行自我提升。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "Knowing the results of Epley’s study, it makes sense that many people hate photographs of themselves viscerally – on one level, they don’t even recognise the person in the picture as themselves.",
+          "correct": "了解了埃普利的研究结果，就很容易理解为什么许多人发自本能地讨厌自己的照片——在某种程度上，他们甚至认不出照片里的那个人就是自己。",
+          "distractors": [
+            "了解了埃普利的研究结果，就很容易理解为什么许多人发自本能地喜欢自己的照片——在某种程度上，他们甚至认不出照片里的那个人就是自己。",
+            "不了解埃普利的研究结果，就很难理解为什么许多人发自本能地讨厌自己的照片——在某种程度上，他们甚至认不出照片里的那个人就是自己。",
+            "了解了埃普利的研究结果，就很容易理解为什么许多人发自本能地讨厌自己的照片——在某种程度上，他们完全认得出照片里的自己。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "Facebook, therefore, is a self-enhancer’s paradise, where people can share only the most flattering photos, the cream of their wit, style, beauty, intellect and lifestyles.",
+          "correct": "因此，脸书是自我提升者的天堂：在那里，人们只会分享最上镜的照片，以及自己智慧、风格、美貌、才智和生活方式中最精华的部分。",
+          "distractors": [
+            "因此，脸书是自我提升者的地狱：在那里，人们只能分享最难看的照片，以及自己智慧、风格、美貌、才智和生活方式中最精华的部分。",
+            "因此，脸书是自我提升者的天堂：在那里，人们会分享所有未经筛选的照片，包括自己智慧、风格、美貌、才智和生活方式中最糟糕的部分。",
+            "因此，脸书是自我贬低者的天堂：在那里，人们只会分享最上镜的照片，以及自己智慧、风格、美貌、才智和生活方式中最精华的部分。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "It’s not that people’s profiles are dishonest, says Catalina Toma of Wisconsin-Madison University, “but they portray an idealised version of themselves.”",
+          "correct": "威斯康星大学麦迪逊分校的卡塔利娜·托马说，这并不是说人们的个人资料不诚实，“而是它们描绘了一个理想化的自己”。",
+          "distractors": [
+            "威斯康星大学麦迪逊分校的卡塔利娜·托马说，这并不是说人们的个人资料诚实，“而是它们描绘了一个理想化的自己”。",
+            "威斯康星大学麦迪逊分校的卡塔利娜·托马说，这正是说人们的个人资料不诚实，“因为描绘了一个理想化的自己”。",
+            "威斯康星大学麦迪逊分校的卡塔利娜·托马说，这并不是说人们的个人资料不诚实，“而是它们暴露了真实的自己”。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2014-t3",
+      "year": 2014,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "The concept of man versus machine is at least as old as the industrial revolution, but this phenomenon tends to be most acutely felt during economic downturns and fragile recoveries.",
+          "correct": "“人与机器之争”这一概念至少和工业革命一样古老，但这一现象往往在经济低迷和脆弱的复苏时期感受最为强烈。",
+          "distractors": [
+            "“人与机器之争”这一概念比工业革命还要晚出现，这一现象往往在经济繁荣和强劲复苏时期感受最为强烈。",
+            "“人与机器之争”这一概念至少和工业革命一样古老，但这一现象往往在经济低迷和脆弱的复苏时期感受最不明显。",
+            "“人与人之争”这一概念至少和工业革命一样古老，但这一现象往往在经济低迷和脆弱的复苏时期感受最为强烈。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "And yet, it would be a mistake to think we are right now simply experiencing the painful side of a boom and bust cycle.",
+          "correct": "然而，如果认为我们现在只是正在经历繁荣与萧条周期的痛苦一面，那就错了。",
+          "distractors": [
+            "然而，如果认为我们现在只是正在经历繁荣与萧条周期的快乐一面，那就错了。",
+            "然而，如果认为我们现在正在经历繁荣与萧条周期的痛苦一面，那完全正确。",
+            "然而，如果认为我们现在只是正在经历经济繁荣带来的痛苦，那就错了。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Certain jobs have gone away for good, outmoded by machines.",
+          "correct": "某些工作已经因机器过时而永久消失。",
+          "distractors": [
+            "某些工作只是暂时消失，并未被机器淘汰。",
+            "某些工作已经因机器过时而重新出现。",
+            "某些工作已经因机器过时而永久消失，但更多工作因此被创造。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "Since technology has such an insatiable appetite for eating up human jobs, this phenomenon will continue to restructure our economy in ways we cannot immediately foresee.",
+          "correct": "由于技术吞噬人类工作岗位的胃口如此之大，这一现象将继续以我们无法立即预见的方式重塑我们的经济。",
+          "distractors": [
+            "由于技术吞噬人类工作岗位的胃口如此之大，这一现象将停止重塑我们的经济。",
+            "由于技术对创造人类工作岗位的渴望如此强烈，这一现象将继续以我们能够立即预见的方式重塑我们的经济。",
+            "尽管技术吞噬人类工作岗位的胃口并不大，这一现象仍将继续以我们无法立即预见的方式重塑我们的经济。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "When there is rapid improvement in the price and performance of technology, jobs that were once thought to be immune from automation suddenly become threatened.",
+          "correct": "当技术的价格和性能迅速改善时，那些曾被认为不受自动化影响的工作会突然受到威胁。",
+          "distractors": [
+            "当技术的价格和性能迅速恶化时，那些曾被认为不受自动化影响的工作会突然受到威胁。",
+            "当技术的价格和性能迅速改善时，那些曾被认为极易被自动化取代的工作会突然受到威胁。",
+            "当技术的价格和性能迅速改善时，那些曾被认为不受自动化影响的工作反而变得更加安全。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "This argument has attracted a lot of attention, via the success of the book Race Against the Machine, by Erik Brynjolfsson and Andrew McAfee, who both hail from MIT’s Center for Digital Business.",
+          "correct": "这一论点因埃里克·布林约尔松和安德鲁·麦卡菲合著的《与机器赛跑》一书的成功而广受关注，这两位作者都来自麻省理工学院数字经济中心。",
+          "distractors": [
+            "这一论点因埃里克·布林约尔松和安德鲁·麦卡菲合著的《与机器赛跑》一书的失败而几乎无人问津，这两位作者都来自麻省理工学院数字经济中心。",
+            "这一论点因埃里克·布林约尔松和安德鲁·麦卡菲合著的《与机器赛跑》一书的成功而广受关注，这两位作者都来自斯坦福大学数字经济中心。",
+            "这一论点因埃里克·布林约尔松和安德鲁·麦卡菲合著的《对抗机器》一书的成功而广受关注，这两位作者都来自麻省理工学院数字经济中心。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "This is a powerful argument, and a scary one.",
+          "correct": "这是一个强有力的论点，也是一个令人恐惧的论点。",
+          "distractors": [
+            "这是一个苍白无力的论点，也是一个令人安心的论点。",
+            "这是一个强有力的论点，也是一个令人安心的论点。",
+            "这不是一个强有力的论点，而是一个令人恐惧的论点。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "And yet, John Hagel, author of The Power of Pull and other books, says Brynjolfsson and McAfee miss the reason why these jobs are so vulnerable to technology in the first place.",
+          "correct": "然而，《拉动力》等书的作者约翰·哈格尔说，布林约尔松和麦卡菲没有抓住这些工作为何从一开始就如此容易受到技术冲击的根本原因。",
+          "distractors": [
+            "然而，《拉动力》等书的作者约翰·哈格尔说，布林约尔松和麦卡菲准确抓住了这些工作为何从一开始就如此容易受到技术冲击的根本原因。",
+            "然而，《拉动力》等书的作者约翰·哈格尔说，布林约尔松和麦卡菲认为这些工作从一开始就与技术的冲击无关。",
+            "然而，《拉动力》等书的作者约翰·哈格尔说，布林约尔松和麦卡菲没有抓住这些工作为何在事后才变得容易受到技术冲击的根本原因。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Hagel says we have designed jobs in the U.S. that tend to be “tightly scripted” and “highly standardized” ones that leave no room for “individual initiative or creativity”.",
+          "correct": "哈格尔说，我们在美国设计的工作往往“脚本严密”“高度标准化”，不给“个人主动性或创造力”留下任何空间。",
+          "distractors": [
+            "哈格尔说，我们在美国设计的工作往往“脚本严密”“高度标准化”，但为“个人主动性或创造力”留出了充足空间。",
+            "哈格尔说，我们在美国设计的工作往往“脚本松散”“高度灵活”，不给“个人主动性或创造力”留下任何空间。",
+            "哈格尔说，我们在美国设计的工作往往“脚本严密”“高度标准化”，不给“集体协作或纪律”留下任何空间。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "In short, these are the types of jobs that machines can perform much better at than human beings.",
+          "correct": "简而言之，这类工作正是机器能比人类做得好得多的工作。",
+          "distractors": [
+            "简而言之，这类工作正是人类能比机器做得好得多的工作。",
+            "简而言之，这类工作正是机器和人类都难以胜任的工作。",
+            "简而言之，这类工作是机器只能勉强完成、人类却擅长的工作。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "That is how we have put a giant target sign on the backs of American workers, Hagel says.",
+          "correct": "哈格尔说，我们就是这样在美国工人背上贴上了一块巨大的靶标。",
+          "distractors": [
+            "哈格尔说，我们就是这样在美国工人背上贴上了一块巨大的护身符。",
+            "哈格尔说，我们从未在美国工人背上贴过什么靶标。",
+            "哈格尔说，我们就是这样在美国工人胸前贴上了一块巨大的靶标。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "It’s time to reinvent the formula for how work is conducted, since we are still relying on a very 20th century notion of work, Hagel says.",
+          "correct": "哈格尔说，是时候重新设计工作方式的公式了，因为我们至今仍在依赖一种非常 20 世纪的工作观念。",
+          "distractors": [
+            "哈格尔说，是时候重新设计工作方式的公式了，因为我们已经摆脱了一种非常 20 世纪的工作观念。",
+            "哈格尔说，现在还不能重新设计工作方式的公式，因为我们仍在依赖一种非常 20 世纪的工作观念。",
+            "哈格尔说，是时候重新设计工作方式的公式了，因为我们正在转向一种非常 21 世纪的工作观念。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "In our rapidly changing economy, we more than ever need people in the workplace who can take initiative and exercise their imagination “to respond to unexpected events”.",
+          "correct": "在这个迅速变化的经济体中，我们比以往任何时候都更需要工作场所中出现能够主动采取行动、发挥想象力“应对突发事件”的人。",
+          "distractors": [
+            "在这个迅速变化的经济体中，我们比以往任何时候都更不需要工作场所中出现能够主动采取行动、发挥想象力“应对突发事件”的人。",
+            "在这个迅速变化的经济体中，我们比以往任何时候都更需要工作场所中出现能够因循守旧、“应对突发事件”的人。",
+            "在这个停滞不前的经济体中，我们比以往任何时候都更需要工作场所中出现能够主动采取行动、发挥想象力“应对突发事件”的人。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "That is not something machines are good at.",
+          "correct": "这可不是机器的强项。",
+          "distractors": [
+            "这正是机器的强项。",
+            "这既是机器的强项，也是人类的弱项。",
+            "这与机器是否擅长无关。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "They are designed to perform very predictable activities.",
+          "correct": "机器被设计用来执行非常可预测的活动。",
+          "distractors": [
+            "机器被设计用来执行难以预测的活动。",
+            "人类被设计用来执行非常可预测的活动。",
+            "机器被设计用来避免执行任何可预测的活动。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "As Hagel notes, Brynjolfsson and McAfee indeed touched on this point in their book.",
+          "correct": "正如哈格尔所指出的，布林约尔松和麦卡菲确实在他们的书中谈到了这一点。",
+          "distractors": [
+            "正如哈格尔所指出的，布林约尔松和麦卡菲在书中并未谈及这一点。",
+            "正如哈格尔所否认的，布林约尔松和麦卡菲确实在书中谈到了这一点。",
+            "正如哈格尔所指出的，布林约尔松和麦卡菲在书中谈到了另一个完全无关的观点。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "We need to reframe race against the machine as race with the machine.",
+          "correct": "我们需要把“与机器赛跑”重新定义为“与机器携手并进”。",
+          "distractors": [
+            "我们需要把“与机器携手并进”重新定义为“与机器赛跑”。",
+            "我们需要继续保持“与机器赛跑”这一框架，而不是“与机器携手并进”。",
+            "我们需要把“与机器赛跑”重新定义为“与机器彻底分离”。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "In other words, we need to look at the ways in which machines can augment human labor rather than replace it.",
+          "correct": "换句话说，我们需要研究机器如何能够增强而非取代人的劳动。",
+          "distractors": [
+            "换句话说，我们需要研究机器如何能够取代而非增强人的劳动。",
+            "换句话说，我们需要研究机器如何能够削弱人的劳动，而不是取代它。",
+            "换句话说，我们无需研究机器如何能够增强人的劳动，只需研究它如何取代人的劳动。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "So then the problem is not really about technology, but rather, “how do we innovate our institutions and our work practices?”",
+          "correct": "因此，问题其实并不在于技术，而在于“我们如何创新我们的制度和我们的工作方式？”",
+          "distractors": [
+            "因此，问题其实并不在于制度和工作方式，而在于技术。",
+            "因此，问题确实在于技术，而不在于“我们如何创新我们的制度和我们的工作方式”。",
+            "因此，问题既不在于技术，也不在于制度和实践；技术本身已经给出了答案。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2014-t4",
+      "year": 2014,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "When the government talks about infrastructure contributing to the economy the focus is usually on roads, railways, broadband and energy.",
+          "correct": "当政府谈论基础设施对经济的贡献时，关注点通常集中在道路、铁路、宽带和能源上。",
+          "distractors": [
+            "当政府谈论基础设施对经济的贡献时，关注点通常集中在住房、教育和医疗上。",
+            "当政府谈论基础设施对经济的贡献时，关注点很少集中在道路、铁路、宽带和能源上。",
+            "当政府谈论基础设施对经济的阻碍时，关注点通常集中在道路、铁路、宽带和能源上。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Housing is seldom mentioned.",
+          "correct": "住房则很少被提及。",
+          "distractors": [
+            "住房则经常被提及。",
+            "住房从未被提及。",
+            "交通则很少被提及。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Why is that?",
+          "correct": "为什么会这样？",
+          "distractors": [
+            "怎么会不这样？",
+            "为什么不是这样？",
+            "那该怎么做？"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "To some extent the housing sector must shoulder the blame.",
+          "correct": "在某种程度上，住房行业必须承担部分责任。",
+          "distractors": [
+            "在很大程度上，住房行业必须承担全部责任。",
+            "在某种程度上，住房行业无需承担任何责任。",
+            "在某种程度上，政府必须为住房行业承担责任。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "We have not been good at communicating the real value that housing can contribute to economic growth.",
+          "correct": "我们一直不善于传达住房能为经济增长带来的真正价值。",
+          "distractors": [
+            "我们一直很善于传达住房能为经济增长带来的真正价值。",
+            "我们一直不善于传达住房能为经济增长带来的虚假价值。",
+            "我们一直不善于掩饰住房能为经济增长带来的真正价值。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Then there is the scale of the typical housing project.",
+          "correct": "其次是典型住房项目的规模问题。",
+          "distractors": [
+            "其次是典型住房项目的质量问题。",
+            "首先是典型住房项目缺乏规模。",
+            "其次是典型住房项目的资金来源问题。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "It is hard to shove for attention among multibillion-pound infrastructure projects, so it is inevitable that the attention is focused elsewhere.",
+          "correct": "在动辄数十亿英镑的基础设施项目中很难争得关注，因此注意力不可避免地会集中在别处。",
+          "distractors": [
+            "在动辄数十亿英镑的基础设施项目中很容易争得关注，因此注意力不可避免地会集中在别处。",
+            "在动辄数十亿英镑的基础设施项目中很难争得关注，因此注意力必然会集中在住房上。",
+            "在动辄数百万英镑的基础设施项目中很难争得关注，因此注意力不可避免地会集中在别处。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "But perhaps the most significant reason is that the issue has always been so politically charged.",
+          "correct": "但或许最重要的原因是，这个问题一直带有浓重的政治色彩。",
+          "distractors": [
+            "但或许最不重要的原因是，这个问题一直带有浓重的政治色彩。",
+            "但或许最重要的原因是，这个问题从未被赋予政治色彩。",
+            "但或许最重要的原因是，这个问题在政治上一直无关紧要。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Nevertheless, the affordable housing situation is desperate.",
+          "correct": "尽管如此，保障性住房的状况依然十分严峻。",
+          "distractors": [
+            "尽管如此，保障性住房的状况依然十分乐观。",
+            "因此，保障性住房的状况依然十分严峻。",
+            "尽管如此，豪华住房的状况依然十分严峻。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Waiting lists increase all the time and we are simply not building enough new homes.",
+          "correct": "等候名单一直在增加，而我们根本没有建造足够的新住房。",
+          "distractors": [
+            "等候名单一直在减少，而我们根本没有建造足够的新住房。",
+            "等候名单一直在增加，而我们已经建造了足够的新住房。",
+            "等候名单偶尔增加，而我们只是没有建造足够的新住房。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "The comprehensive spending review offers an opportunity for the government to help rectify this.",
+          "correct": "全面支出审查为政府提供了帮助纠正这一问题的机会。",
+          "distractors": [
+            "全面支出审查使政府失去了帮助纠正这一问题的机会。",
+            "全面支出审查为政府提供了掩盖这一问题的机会。",
+            "全面收入审查为政府提供了帮助纠正这一问题的机会。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "It needs to put historical prejudices to one side and take some steps to address our urgent housing need.",
+          "correct": "政府需要把历史偏见放在一边，采取一些措施来解决我们迫切的住房需求。",
+          "distractors": [
+            "政府需要把历史经验放在一边，采取一些措施来解决我们迫切的住房需求。",
+            "政府需要把历史偏见放在一边，拒绝采取任何措施来解决我们迫切的住房需求。",
+            "政府需要坚持历史偏见，并采取一些措施来解决我们迫切的住房需求。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "There are some indications that it is preparing to do just that.",
+          "correct": "有一些迹象表明，政府正准备这样做。",
+          "distractors": [
+            "没有任何迹象表明，政府正准备这样做。",
+            "有一些迹象表明，政府准备放弃这样做。",
+            "有一些迹象表明，住房行业正准备这样做。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "The communities minister, Don Foster, has hinted that George Osborne, Chancellor of the Exchequer, may introduce more flexibility to the current cap on the amount that local authorities can borrow against their housing stock debt.",
+          "correct": "社区大臣唐·福斯特暗示，财政大臣乔治·奥斯本可能会对地方政府以其住房存量债务为抵押的借款额度现行上限引入更多灵活性。",
+          "distractors": [
+            "社区大臣唐·福斯特暗示，财政大臣乔治·奥斯本可能会对地方政府以其住房存量债务为抵押的借款额度现行上限施加更严格的限制。",
+            "社区大臣唐·福斯特否认财政大臣乔治·奥斯本会对地方政府以其住房存量债务为抵押的借款额度现行上限引入更多灵活性。",
+            "社区大臣乔治·奥斯本暗示，财政大臣唐·福斯特可能会对地方政府以其住房存量债务为抵押的借款额度现行上限引入更多灵活性。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Evidence shows that 60,000 extra new homes could be built over the next five years if the cap were lifted, increasing GDP by 0.6%.",
+          "correct": "有证据表明，如果取消这一上限，未来五年内可以多建 6 万套新住房，使 GDP 增加 0.6%。",
+          "distractors": [
+            "有证据表明，如果取消这一上限，未来五年内可以多建 6 万套新住房，使 GDP 减少 0.6%。",
+            "有证据表明，如果提高这一上限，未来五年内不能多建任何新住房，GDP 也不会变化。",
+            "有证据表明，如果取消这一上限，未来五年内可以多建 6 千套新住房，使 GDP 增加 0.6%。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "Ministers should also look at creating greater certainty in the rental environment, which would have a significant impact on the ability of registered providers to fund new developments from revenues.",
+          "correct": "部长们还应考虑提高租赁环境中的确定性，这将对注册供应商利用收入为新开发项目融资的能力产生重大影响。",
+          "distractors": [
+            "部长们还应考虑降低租赁环境中的确定性，这将对注册供应商利用收入为新开发项目融资的能力产生重大影响。",
+            "部长们还应考虑提高租赁环境中的确定性，但这不会对注册供应商利用收入为新开发项目融资的能力产生任何影响。",
+            "部长们还应考虑提高租赁环境中的确定性，这将对注册供应商放弃为新开发项目融资的能力产生重大影响。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "But it is not just down to the government.",
+          "correct": "但这并不只是政府的责任。",
+          "distractors": [
+            "但这完全是政府的责任。",
+            "但这并不是政府的责任。",
+            "但这并不只是住房行业的责任。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "While these measures would be welcome in the short term, we must face up to the fact that the existing £ 4.5bn programme of grants to fund new affordable housing, set to expire in 2015, is unlikely to be extended beyond then.",
+          "correct": "尽管这些措施在短期内会受到欢迎，但我们必须正视这样一个事实：现有的 45 亿英镑保障性住房建设拨款计划定于 2015 年到期，不太可能延长到那之后。",
+          "distractors": [
+            "因为这些措施在短期内会受到欢迎，所以我们必须正视这样一个事实：现有的 45 亿英镑保障性住房建设拨款计划定于 2015 年到期，不太可能延长到那之后。",
+            "尽管这些措施在短期内会受到欢迎，但我们必须正视这样一个事实：现有的 45 亿英镑保障性住房建设拨款计划定于 2015 年到期，很可能会延长到那之后。",
+            "尽管这些措施在长期内会受到欢迎，但我们必须正视这样一个事实：现有的 45 亿英镑保障性住房建设拨款计划定于 2015 年到期，不太可能延长到那之后。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "The Labour party has recently announced that it will retain a large part of the coalition’s spending plans if it returns to power.",
+          "correct": "工党最近宣布，如果重新执政，将保留联合政府支出计划中的很大一部分。",
+          "distractors": [
+            "工党最近宣布，如果重新执政，将取消联合政府支出计划中的很大一部分。",
+            "工党最近宣布，即使重新执政，也不会保留联合政府支出计划中的任何部分。",
+            "保守党最近宣布，如果重新执政，将保留联合政府支出计划中的很大一部分。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "The housing sector needs to accept that we are very unlikely to ever return to the era of large-scale public grants.",
+          "correct": "住房行业需要接受这样一个事实：我们很可能再也无法回到大规模公共拨款的时代。",
+          "distractors": [
+            "住房行业需要接受这样一个事实：我们很可能很快回到大规模公共拨款的时代。",
+            "住房行业无需接受这样一个事实：我们很可能再也无法回到大规模公共拨款的时代。",
+            "住房行业需要接受这样一个事实：我们很可能再也无法回到大规模私人投资的时代。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "We need to adjust to this changing climate.",
+          "correct": "我们需要适应这种不断变化的形势。",
+          "distractors": [
+            "我们需要抗拒这种不断变化的形势。",
+            "我们需要适应这种一成不变的形势。",
+            "我们无需适应这种不断变化的形势。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "While the government’s commitment to long-term funding may have changed, the very pressing need for more affordable housing is real and is not going away.",
+          "correct": "尽管政府对长期资金的承诺可能已经改变，但对更多保障性住房的迫切需求是真实存在的，并且不会消失。",
+          "distractors": [
+            "政府对长期资金的承诺并未改变，而对更多保障性住房的迫切需求是真实存在的，并且不会消失。",
+            "尽管政府对长期资金的承诺可能已经改变，但对更多保障性住房的迫切需求只是暂时的，很快就会消失。",
+            "尽管政府对短期资金的承诺可能已经改变，但对更多保障性住房的迫切需求是真实存在的，并且不会消失。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2015-t1",
+      "year": 2015,
+      "textNum": 1,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "A new study suggests that contrary to most surveys, people are actually more stressed at home than at work.",
+          "correct": "一项新研究表明，与大多数调查的结论相反，人们实际上在家比在工作时压力更大。",
+          "distractors": [
+            "一项新研究表明，与大多数调查的结论一致，人们实际上在家比在工作时压力更大。",
+            "一项新研究表明，与大多数调查的结论相反，人们实际上在工作时比在家压力更大。",
+            "一项新研究表明，与大多数调查的结论相反，人们实际上在家和工作时的压力一样大。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Researchers measured people’s cortisol, which is a stress marker, while they were at work and while they were at home and found it higher at what is supposed to be a place of refuge.",
+          "correct": "研究人员测量了作为压力标志物的皮质醇在人们上班时和在家时的水平，结果发现，在本应作为庇护所的家中，皮质醇水平反而更高。",
+          "distractors": [
+            "研究人员测量了作为压力标志物的皮质醇在人们上班时和在家时的水平，结果发现，在本应作为庇护所的家中，皮质醇水平反而更低。",
+            "研究人员测量了作为压力标志物的肾上腺素在人们上班时和在家时的水平，结果发现，在本应作为庇护所的家中，皮质醇水平反而更高。",
+            "研究人员测量了作为压力标志物的皮质醇在人们上班时和在家时的水平，结果发现，在办公室这一庇护所中，皮质醇水平更高。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "“Further contradicting conventional wisdom, we found that women as well as men have lower levels of stress at work than at home,” writes one of the researchers, Sarah Damaske.",
+          "correct": "研究者之一萨拉·达马斯基写道：“我们的发现进一步颠覆了传统观念：无论男女，人们在工作时的压力水平都低于在家时。”",
+          "distractors": [
+            "研究者之一萨拉·达马斯基写道：“我们的发现进一步印证了传统观念：无论男女，人们在工作时的压力水平都低于在家时。”",
+            "研究者之一萨拉·达马斯基写道：“我们的发现进一步颠覆了传统观念：无论男女，人们在家时的压力水平都低于工作时。”",
+            "研究者之一萨拉·达马斯基写道：“我们的发现进一步颠覆了传统观念：只有女性在工作时的压力水平低于在家时，男性则相反。”"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "In fact women even say they feel better at work, she notes.",
+          "correct": "她指出，事实上女性甚至表示她们在工作时感觉更好。",
+          "distractors": [
+            "她指出，事实上女性甚至表示她们在家时感觉更好。",
+            "她指出，事实上女性从未表示她们在工作时感觉更好。",
+            "她指出，事实上男性甚至表示他们在工作时感觉更好。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "“It is men, not women, who report being happier at home than at work.”",
+          "correct": "“报告在家比在工作时更快乐的，是男性，而不是女性。”",
+          "distractors": [
+            "“报告在家比在工作时更快乐的，是女性，而不是男性。”",
+            "“报告在工作时比在家更快乐的，是男性，而不是女性。”",
+            "“报告在家和在工作时同样快乐的，是男性，而不是女性。”"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Another surprise is that the findings hold true for both those with children and without, but more so for nonparents.",
+          "correct": "另一个出人意料之处是，这些发现对有无子女的人都成立，但在没有子女的人身上更为明显。",
+          "distractors": [
+            "另一个出人意料之处是，这些发现只对有子女的人成立，在没有子女的人身上并不明显。",
+            "另一个出人意料之处是，这些发现对有无子女的人都成立，但在有子女的人身上更为明显。",
+            "另一个出人意料之处是，这些发现对有无子女的人都不成立。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "This is why people who work outside the home have better health.",
+          "correct": "这就是为什么在外工作的人健康状况更好。",
+          "distractors": [
+            "这就是为什么在家工作的人健康状况更好。",
+            "这就是为什么在外工作的人健康状况更差。",
+            "这就是为什么在外工作的人心理健康更好，而身体健康更差。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "What the study doesn't measure is whether people are still doing work when they’re at home, whether it is household work or work brought home from the office.",
+          "correct": "这项研究没有测量的是，人们在家时是否仍在工作——无论是家务劳动，还是从办公室带回家的工作。",
+          "distractors": [
+            "这项研究测量了人们在家时是否仍在工作——无论是家务劳动，还是从办公室带回家的工作。",
+            "这项研究没有测量的是，人们在家时是否仍在工作——但仅限于从办公室带回家的工作。",
+            "这项研究没有测量的是，人们在家时是否已经停止工作——无论是家务劳动，还是从办公室带回家的工作。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "For many men, the end of the workday is a time to kick back.",
+          "correct": "对许多男性来说，工作日结束就是放松的时候。",
+          "distractors": [
+            "对许多男性来说，工作日结束就是继续加班的时候。",
+            "对许多女性来说，工作日结束就是放松的时候。",
+            "对许多男性来说，工作日结束就是最紧张的时候。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "For women who stay home, they never get to leave the office.",
+          "correct": "对于留在家里的女性来说，她们永远无法离开“办公室”。",
+          "distractors": [
+            "对于留在家里的男性来说，他们永远无法离开“办公室”。",
+            "对于留在家里的女性来说，她们可以随时离开“办公室”。",
+            "对于在外工作的女性来说，她们永远无法离开“办公室”。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "And for women who work outside the home, they often are playing catch-up-with-household tasks.",
+          "correct": "而对于在外工作的女性来说，她们常常还要赶着补做家务。",
+          "distractors": [
+            "而对于在外工作的男性来说，他们常常还要赶着补做家务。",
+            "而对于在外工作的女性来说，她们常常能够轻松完成家务。",
+            "而对于在家工作的女性来说，她们常常还要赶着补做工作中的任务。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "With the blurring of roles, and the fact that the home front lags well behind the workplace in making adjustments for working women, it’s not surprising that women are more stressed at home.",
+          "correct": "由于角色界限日益模糊，而且家庭在适应职场女性方面远远落后于工作场所，女性在家压力更大并不令人意外。",
+          "distractors": [
+            "由于角色界限日益分明，而且家庭在适应职场女性方面远远落后于工作场所，女性在家压力更大并不令人意外。",
+            "由于角色界限日益模糊，而且家庭在适应职场女性方面远远领先于工作场所，女性在家压力更大并不令人意外。",
+            "由于角色界限日益模糊，而且家庭在适应职场女性方面远远落后于工作场所，女性在家压力更小并不令人意外。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "But it’s not just a gender thing.",
+          "correct": "但这不仅仅是性别问题。",
+          "distractors": [
+            "但这完全是性别问题。",
+            "但这绝不是性别问题。",
+            "但这不仅仅是年龄问题。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "At work, people pretty much know what they’re supposed to be doing: working, making money, doing the tasks they have to do in order to draw an income.",
+          "correct": "在工作中，人们基本清楚自己应该做什么：工作、挣钱、完成那些为了获得收入而不得不做的任务。",
+          "distractors": [
+            "在工作中，人们基本不清楚自己应该做什么：工作、挣钱、完成那些为了获得收入而不得不做的任务。",
+            "在工作中，人们基本清楚自己应该做什么：工作、挣钱、完成那些与收入无关的任务。",
+            "在家中，人们基本清楚自己应该做什么：工作、挣钱、完成那些为了获得收入而不得不做的任务。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "The bargain is very pure: Employee puts in hours of physical or mental labor and employee draws out life-sustaining moola.",
+          "correct": "这笔交易非常纯粹：员工投入数小时的体力或脑力劳动，然后取出维持生计的钞票。",
+          "distractors": [
+            "这笔交易非常复杂：员工投入数小时的体力或脑力劳动，然后取出维持生计的钞票。",
+            "这笔交易非常纯粹：员工投入数小时的时间，却并不领取维持生计的报酬。",
+            "这笔交易非常纯粹：雇主投入数小时的体力或脑力劳动，然后取出维持生计的钞票。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "On the home front, however, people have no such clarity.",
+          "correct": "然而，在家庭这一边，人们的界限却并没有这么清晰。",
+          "distractors": [
+            "然而，在家庭这一边，人们的界限也同样清晰。",
+            "然而，在工作场所，人们的界限却并没有这么清晰。",
+            "因此，在家庭这一边，人们的界限却并没有这么清晰。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "Rare is the household in which the division of labor is so clinically and methodically laid out.",
+          "correct": "很少有家庭会把劳动分工安排得如此井然有序、有条不紊。",
+          "distractors": [
+            "很多家庭都会把劳动分工安排得如此井然有序、有条不紊。",
+            "很少有家庭不会把劳动分工安排得如此井然有序、有条不紊。",
+            "很少有家庭会把劳动分工安排得如此混乱随意。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "There are a lot of tasks to be done, there are inadequate rewards for most of them.",
+          "correct": "有许多任务要完成，而其中大多数任务得到的回报都不足。",
+          "distractors": [
+            "有许多任务要完成，而其中大多数任务得到的回报都很丰厚。",
+            "任务很少，而其中大多数任务得到的回报都不足。",
+            "有许多任务要完成，而其中大多数任务都不会得到奖励，只得到惩罚。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "Your home colleagues – your family – have no clear rewards for their labor; they need to be talked into it, or if they’re teenagers, threatened with complete removal of all electronic devices.",
+          "correct": "你的家庭同事——也就是你的家人——他们的劳动没有明确的回报；你需要说服他们去做，如果他们是青少年，则要威胁彻底没收所有电子设备。",
+          "distractors": [
+            "你的家庭同事——也就是你的家人——他们的劳动有明确的回报；你无需说服他们去做，如果他们是青少年，则要威胁彻底没收所有电子设备。",
+            "你的家庭同事——也就是你的家人——他们的劳动没有明确的回报；你需要说服他们去做，如果他们是青少年，则要奖励新的电子设备。",
+            "你的公司同事——他们则没有家庭——他们的劳动没有明确的回报；你需要说服他们去做，如果他们是青少年，则要威胁彻底没收所有电子设备。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "Plus, they’re your family.",
+          "correct": "再说，他们是你的家人。",
+          "distractors": [
+            "再说，他们是你的同事。",
+            "但是，他们不是你的家人。",
+            "因此，他们就是你的家人。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "You cannot fire your family.",
+          "correct": "你无法解雇你的家人。",
+          "distractors": [
+            "你可以解雇你的家人。",
+            "你无法说服你的家人。",
+            "你无法解雇你的同事。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "You never really get to go home from home.",
+          "correct": "你永远无法真正从家里“下班回家”。",
+          "distractors": [
+            "你总是能够真正从家里“下班回家”。",
+            "你永远无法真正离开家去上班。",
+            "你偶尔能真正从家里“下班回家”。"
+          ]
+        },
+        {
+          "index": 23,
+          "en": "So it’s not surprising that people are more stressed at home.",
+          "correct": "所以，人们在家压力更大并不令人意外。",
+          "distractors": [
+            "所以，人们在家压力更大非常令人意外。",
+            "所以，人们在家压力更小并不令人意外。",
+            "因此，人们在工作时压力更大并不令人意外。"
+          ]
+        },
+        {
+          "index": 24,
+          "en": "Not only are the tasks apparently infinite, the co-workers are much harder to motivate.",
+          "correct": "不仅任务显然无穷无尽，而且“同事”也更难被激励起来。",
+          "distractors": [
+            "不仅任务显然有限，而且“同事”也更难被激励起来。",
+            "虽然任务显然无穷无尽，但“同事”却更容易被激励起来。",
+            "不仅任务显然无穷无尽，而且“同事”也更容易被激励起来。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2015-t2",
+      "year": 2015,
+      "textNum": 2,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "For years, studies have found that first-generation college students – those who do not have a parent with a college degree – lag other students on a range of education achievement factors.",
+          "correct": "多年来，研究一直发现，第一代大学生——即父母没有大学学位的学生——在一系列教育成就指标上落后于其他学生。",
+          "distractors": [
+            "多年来，研究一直发现，第一代大学生——即父母拥有大学学位的学生——在一系列教育成就指标上落后于其他学生。",
+            "多年来，研究一直发现，第一代大学生——即父母没有大学学位的学生——在一系列教育成就指标上领先于其他学生。",
+            "多年来，研究一直发现，所有大学生——无论父母是否有大学学位——在一系列教育成就指标上都落后于其他学生。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Their grades are lower and their dropout rates are higher.",
+          "correct": "他们的成绩更低，辍学率更高。",
+          "distractors": [
+            "他们的成绩更高，辍学率更低。",
+            "他们的成绩更低，辍学率也更低。",
+            "他们的成绩更低，但毕业率更高。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "But since such students are most likely to advance economically if they succeed in higher education, colleges and universities have pushed for decades to recruit more of them.",
+          "correct": "但由于这类学生如果能在高等教育中取得成功，就最有可能实现经济上的提升，因此几十年来高校一直在努力招收更多这样的学生。",
+          "distractors": [
+            "但由于这类学生即使不能在高等教育中取得成功，也最有可能实现经济上的提升，因此几十年来高校一直在努力招收更多这样的学生。",
+            "但由于这类学生如果能在高等教育中取得成功，就最不可能实现经济上的提升，因此几十年来高校一直在努力减少招收这样的学生。",
+            "而且这类学生如果能在高等教育中取得成功，就最有可能实现经济上的提升，因此几十年来高校一直在努力招收更多这样的学生。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "This has created “a paradox” in that recruiting first-generation students, but then watching many of them fail, means that higher education has “continued to reproduce and widen, rather than close” an achievement gap based on social class, according to the depressing beginning of a paper forthcoming in the journal Psychological Science.",
+          "correct": "这造成了一种“悖论”：招收第一代大学生，却又眼看着其中许多人失败，意味着高等教育“继续复制并扩大而非缩小”基于社会阶层的成就差距——这是即将发表于《心理科学》期刊的一篇论文令人沮丧的开头所表达的观点。",
+          "distractors": [
+            "这造成了一种“悖论”：招收第一代大学生，却又眼看着其中许多人失败，意味着高等教育“继续缩小而非扩大”基于社会阶层的成就差距——这是即将发表于《心理科学》期刊的一篇论文令人沮丧的开头所表达的观点。",
+            "这造成了一种“悖论”：招收第一代大学生，却又眼看着其中许多人失败，意味着高等教育“继续复制并扩大而非缩小”基于社会阶层的成就差距——这是已经发表于《心理科学》期刊的一篇论文令人振奋的开头所表达的观点。",
+            "这并非悖论：招收第一代大学生，并帮助其中许多人取得成功，意味着高等教育“继续复制并扩大而非缩小”基于社会阶层的成就差距——这是即将发表于《心理科学》期刊的一篇论文令人沮丧的开头所表达的观点。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "But the article is actually quite optimistic, as it outlines a potential solution to this problem, suggesting that an approach (which involves a one-hour, next-to-no-cost program) can close 63 percent of the achievement gap (measured by such factors as grades) between first-generation and other students.",
+          "correct": "但这篇文章实际上相当乐观，因为它勾勒出了这一问题的潜在解决方案，指出一种方法（涉及一个时长一小时、几乎零成本的项目）可以缩小第一代大学生与其他学生之间 63% 的成就差距（以成绩等因素衡量）。",
+          "distractors": [
+            "但这篇文章实际上相当悲观，因为它勾勒出了这一问题的潜在解决方案，指出一种方法（涉及一个时长一小时、几乎零成本的项目）可以缩小第一代大学生与其他学生之间 63% 的成就差距（以成绩等因素衡量）。",
+            "但这篇文章实际上相当乐观，因为它勾勒出了这一问题的潜在解决方案，指出一种方法（涉及一个时长一小时、成本高昂的项目）可以缩小第一代大学生与其他学生之间 36% 的成就差距（以成绩等因素衡量）。",
+            "但这篇文章实际上相当乐观，因为它勾勒出了这一问题的潜在解决方案，指出一种方法可以扩大第一代大学生与其他学生之间 63% 的成就差距（以成绩等因素衡量）。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "The authors of the paper are from different universities, and their findings are based on a study involving 147 students (who completed the project) at an unnamed private university.",
+          "correct": "这篇论文的作者来自不同的大学，他们的发现基于一项研究，该研究涉及一所未具名私立大学的 147 名学生（这些学生完成了该项目）。",
+          "distractors": [
+            "这篇论文的作者来自不同的大学，他们的发现基于一项研究，该研究涉及一所未具名公立大学的 147 名学生（这些学生完成了该项目）。",
+            "这篇论文的作者来自同一所大学，他们的发现基于一项研究，该研究涉及一所未具名私立大学的 147 名学生（这些学生完成了该项目）。",
+            "这篇论文的作者来自不同的大学，他们的发现基于一项研究，该研究涉及一所未具名私立大学的 1470 名学生（这些学生完成了该项目）。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "First generation was defined as not having a parent with a four-year college degree.",
+          "correct": "“第一代”被定义为父母没有四年制大学学位。",
+          "distractors": [
+            "“第一代”被定义为父母拥有四年制大学学位。",
+            "“第一代”被定义为本人没有四年制大学学位。",
+            "“第一代”被定义为父母没有高中文凭。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Most of the first-generation students (59.1 percent) were recipients of Pell Grants, a federal grant for undergraduates with financial need, while this was true only for 8.6 percent of the students with at least one parent with a four-year degree.",
+          "correct": "大多数第一代大学生（59.1%）获得了佩尔助学金——这是一项面向有经济需要的本科生的联邦助学金——而至少有一位父母拥有四年制大学学位的学生中，只有 8.6% 的人获得该助学金。",
+          "distractors": [
+            "大多数第一代大学生（59.1%）获得了佩尔助学金——这是一项面向有经济需要的本科生的联邦助学金——而至少有一位父母拥有四年制大学学位的学生中，也只有 59.1% 的人获得该助学金。",
+            "少数第一代大学生（8.6%）获得了佩尔助学金——这是一项面向有经济需要的本科生的联邦助学金——而至少有一位父母拥有四年制大学学位的学生中，只有 59.1% 的人获得该助学金。",
+            "大多数第一代大学生（59.1%）获得了佩尔助学金——这是一项面向成绩优异的本科生的联邦助学金——而至少有一位父母拥有四年制大学学位的学生中，只有 8.6% 的人获得该助学金。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Their thesis – that a relatively modest intervention could have a big impact – was based on the view that first-generation students may be most lacking not in potential but in practical knowledge about how to deal with the issues that face most college students.",
+          "correct": "他们的论点是：相对温和的干预也能产生巨大影响；这一论点基于这样一种看法：第一代大学生最缺乏的可能不是潜力，而是如何应对大多数大学生所面临问题的实用知识。",
+          "distractors": [
+            "他们的论点是：相对温和的干预只能产生微小影响；这一论点基于这样一种看法：第一代大学生最缺乏的可能不是潜力，而是如何应对大多数大学生所面临问题的实用知识。",
+            "他们的论点是：相对温和的干预也能产生巨大影响；这一论点基于这样一种看法：第一代大学生最缺乏的可能不是实用知识，而是潜力。",
+            "他们的论点是：相对激烈的干预才能产生巨大影响；这一论点基于这样一种看法：第一代大学生最缺乏的可能不是潜力，而是如何应对大多数大学生所面临问题的实用知识。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "They cite past research by several authors to show that this is the gap that must be narrowed to close the achievement gap.",
+          "correct": "他们援引了几位作者过去的研究，以表明正是这一差距必须被缩小，才能弥合成就差距。",
+          "distractors": [
+            "他们援引了几位作者过去的研究，以表明这一差距无需缩小，成就差距也能弥合。",
+            "他们援引了几位作者过去的研究，以表明正是这一差距必须被扩大，才能弥合成就差距。",
+            "他们否认了几位作者过去的研究，以表明正是这一差距必须被缩小，才能弥合成就差距。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Many first-generation students “struggle to navigate the middle-class culture of higher education, learn the ‘rules of the game,’ and take advantage of college resources,” they write.",
+          "correct": "他们写道，许多第一代大学生“难以适应高等教育的中产阶级文化、学会‘游戏规则’并利用大学资源”。",
+          "distractors": [
+            "他们写道，许多第一代大学生“轻松适应高等教育的中产阶级文化、学会‘游戏规则’并利用大学资源”。",
+            "他们写道，许多第一代大学生“难以适应高等教育的中产阶级文化、学会‘游戏规则’并拒绝利用大学资源”。",
+            "他们写道，许多第一代大学生“难以适应高等教育的精英文化、学会‘游戏规则’并利用大学资源”。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "And this becomes more of a problem when colleges don’t talk about the class advantages and disadvantages of different groups of students.",
+          "correct": "当高校不谈论不同学生群体在阶层上的优势与劣势时，这就会成为一个更严重的问题。",
+          "distractors": [
+            "当高校谈论不同学生群体在阶层上的优势与劣势时，这就会成为一个更严重的问题。",
+            "当高校不谈论不同学生群体在阶层上的优势与劣势时，这就不再是一个问题。",
+            "当高校不谈论不同学生群体在性别上的优势与劣势时，这就会成为一个更严重的问题。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "“Because US colleges and universities seldom acknowledge how social class can affect students’ educational experiences, many first-generation students lack insight about why they are struggling and do not understand how students ‘like them’ can improve.”",
+          "correct": "“由于美国高校很少承认社会阶层会如何影响学生的教育经历，许多第一代大学生不明白自己为何陷入困境，也不理解‘像他们这样的’学生如何才能进步。”",
+          "distractors": [
+            "“由于美国高校经常承认社会阶层会如何影响学生的教育经历，许多第一代大学生不明白自己为何陷入困境，也不理解‘像他们这样的’学生如何才能进步。”",
+            "“由于美国高校很少承认社会阶层会如何影响学生的教育经历，许多第一代大学生很清楚自己为何陷入困境，也理解‘像他们这样的’学生如何才能进步。”",
+            "“由于美国高校很少承认社会阶层会如何影响学生的教育经历，许多第一代大学生不明白自己为何成功，也不理解‘像他们这样的’学生为何会退步。”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2015-t3",
+      "year": 2015,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Even in traditional offices, “the lingua franca of corporate America has gotten much more emotional and much more right-brained than it was 20 years ago,” said Harvard Business School professor Nancy Koehn.",
+          "correct": "哈佛商学院教授南希·科恩说，即使在传统办公室里，“美国企业界的通用语言也比 20 年前更具情感色彩，也更偏右脑思维”。",
+          "distractors": [
+            "哈佛商学院教授南希·科恩说，即使在传统办公室里，“美国企业界的通用语言也比 20 年前更加理性，也更偏左脑思维”。",
+            "哈佛商学院教授南希·科恩说，即使在现代办公室里，“美国企业界的通用语言也比 20 年前更具情感色彩，也更偏右脑思维”。",
+            "哈佛商学院教授南希·科恩说，即使在传统办公室里，“美国企业界的通用语言与 20 年前相比几乎没有变化，仍然更偏右脑思维”。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "She started spinning off examples.",
+          "correct": "她开始接连举例。",
+          "distractors": [
+            "她开始停止举例。",
+            "她开始编造例子。",
+            "她拒绝举例说明。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "“If you and I parachuted back to Fortune 500 companies in 1990, we would see much less frequent use of terms like journey, mission, passion.",
+          "correct": "“如果你我空降到 1990 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要低得多。",
+          "distractors": [
+            "“如果你我空降到 1990 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要高得多。",
+            "“如果你我空降到 2020 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要低得多。",
+            "“如果你我步行回到 1990 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要低得多。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "There were goals, there were strategies, there were objectives, but we didn't talk about energy; we didn't talk about passion.”",
+          "correct": "那时有目标、有战略、有指标，但我们不谈“能量”，也不谈“激情”。",
+          "distractors": [
+            "那时有目标、有战略、有指标，而且我们大谈“能量”与“激情”。",
+            "那时没有目标、没有战略、没有指标，但我们不谈“能量”，也不谈“激情”。",
+            "那时有目标、有战略、有指标，但我们不谈“能量”，也不谈“利润”。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Koehn pointed out that this new era of corporate vocabulary is very “team”-oriented – and not by coincidence.",
+          "correct": "科恩指出，这个企业词汇的新时代非常以“团队”为导向——而这并非巧合。",
+          "distractors": [
+            "科恩指出，这个企业词汇的新时代非常以“团队”为导向——而这纯属巧合。",
+            "科恩指出，这个企业词汇的新时代非常以“个人”为导向——而这并非巧合。",
+            "科恩否认这个企业词汇的新时代非常以“团队”为导向——而这是有原因的。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "“Let’s not forget sports – in male-dominated corporate America, it’s still a big deal.",
+          "correct": "“别忘了体育——在男性主导的美国企业界，这仍然是个大事。",
+          "distractors": [
+            "“别忘了体育——在女性主导的美国企业界，这仍然是个大事。",
+            "“别忘了体育——在男性主导的美国企业界，这已经不再重要。",
+            "“别提体育——在男性主导的美国企业界，这仍然是个大事。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "It’s not explicitly conscious; it’s the idea that I’m a coach, and you’re my team, and we’re in this together.",
+          "correct": "这种心态并非明确意识到的东西；它是一种观念：我是教练，你是我的团队，我们同舟共济。",
+          "distractors": [
+            "这种心态是明确意识到的东西；它是一种观念：我是教练，你是我的团队，我们同舟共济。",
+            "这种心态并非明确意识到的东西；它是一种观念：你是教练，我是你的团队，我们各自为战。",
+            "这种心态并非明确意识到的东西；它是一种观念：我是教练，你是我的团队，我们彼此对立。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "There are lots and lots of CEOs in very different companies, but most think of themselves as coaches and this is their team and they want to win.”",
+          "correct": "在许多大不相同的公司里有许许多多首席执行官，但大多数人把自己看作教练，这是他们的团队，他们想赢。",
+          "distractors": [
+            "在许多大不相同的公司里有许许多多首席执行官，但大多数人把自己看作球员，这是他们的团队，他们想赢。",
+            "在许多大不相同的公司里有许许多多首席执行官，但大多数人认为教练才是团队的核心，自己并不想赢。",
+            "在少数几家公司里有为数不多的首席执行官，但大多数人把自己看作教练，这是他们的团队，他们想赢。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "These terms are also intended to infuse work with meaning – and, as Rakesh Khurana, another professor, points out, increase allegiance to the firm.",
+          "correct": "这些用语还意在为工作注入意义——并且正如另一位教授拉凯什·库拉纳所指出的，增强对公司的忠诚。",
+          "distractors": [
+            "这些用语还意在为工作注入意义——并且正如另一位教授拉凯什·库拉纳所指出的，削弱对公司的忠诚。",
+            "这些用语还意在剥夺工作的意义——并且正如另一位教授拉凯什·库拉纳所指出的，增强对公司的忠诚。",
+            "这些用语还意在为工作注入意义——不过正如另一位教授拉凯什·库拉纳所指出的，它们并未增强对公司的忠诚。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "“You have the importation of terminology that historically used to be associated with non-profit organizations and religious organizations: terms like vision, values, passion, and purpose,” said Khurana.",
+          "correct": "库拉纳说：“人们把历史上通常与非营利组织和宗教组织相联系的术语引了进来：比如愿景、价值观、激情和目标。”",
+          "distractors": [
+            "库拉纳说：“人们把历史上通常与营利组织和世俗组织相联系的术语引了进来：比如愿景、价值观、激情和目标。”",
+            "库拉纳说：“人们拒绝把历史上通常与非营利组织和宗教组织相联系的术语引进来：比如愿景、价值观、激情和目标。”",
+            "库拉纳说：“人们把历史上通常与非营利组织和宗教组织相联系的术语赶了出去：比如愿景、价值观、激情和目标。”"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "This new focus on personal fulfillment can help keep employees motivated amid increasingly loud debates over work-life balance.",
+          "correct": "这种对个人满足感的新关注，有助于在关于工作与生活平衡日益激烈的争论中保持员工的积极性。",
+          "distractors": [
+            "这种对个人满足感的新关注，有助于在关于工作与生活平衡日益激烈的争论中削弱员工的积极性。",
+            "这种对个人满足感的新关注，无助于在关于工作与生活平衡日益激烈的争论中保持员工的积极性。",
+            "这种对个人收入的旧关注，有助于在关于工作与生活平衡日益激烈的争论中保持员工的积极性。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "The “mommy wars” of the 1990s are still going on today, prompting arguments about why women still can’t have it all and books like Sheryl Sandberg’s Lean In, whose title has become a buzzword in its own right.",
+          "correct": "20 世纪 90 年代的“妈咪大战”至今仍在继续，引发了关于女性为何仍无法拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身已成为一个流行热词。",
+          "distractors": [
+            "20 世纪 90 年代的“妈咪大战”至今仍在继续，引发了关于女性为何已能拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身已成为一个流行热词。",
+            "20 世纪 90 年代的“妈咪大战”早已平息，不再引发关于女性为何仍无法拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身已成为一个流行热词。",
+            "20 世纪 90 年代的“妈咪大战”至今仍在继续，引发了关于女性为何仍无法拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身从未成为流行热词。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Terms like unplug, offline, life-hack, bandwidth, and capacity are all about setting boundaries between the office and the home.",
+          "correct": "“拔掉插头”“离线”“生活小妙招”“带宽”和“容量”这类词，都在于划清办公室与家庭之间的界限。",
+          "distractors": [
+            "“拔掉插头”“离线”“生活小妙招”“带宽”和“容量”这类词，都在于模糊办公室与家庭之间的界限。",
+            "“拔掉插头”“离线”“生活小妙招”“带宽”和“容量”这类词，都在于划清上班与下班时间之间的界限，与家庭无关。",
+            "“拔掉插头”“在线”“生活大麻烦”“宽带”和“容量”这类词，都在于划清办公室与家庭之间的界限。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "But if your work is your “passion,” you’ll be more likely to devote yourself to it, even if that means going home for dinner and then working long after the kids are in bed.",
+          "correct": "但如果你的工作是自己的“激情”所在，你就更可能全身心投入其中——即使这意味着回家吃完晚饭后，还要在孩子上床睡觉之后工作很久。",
+          "distractors": [
+            "但如果你的工作是自己的“激情”所在，你就更不可能全身心投入其中——即使这意味着回家吃完晚饭后，还要在孩子上床睡觉之后工作很久。",
+            "但如果你的工作只是谋生手段，你就更可能全身心投入其中——即使这意味着回家吃完晚饭后，还要在孩子上床睡觉之后工作很久。",
+            "但如果你的工作是自己的“激情”所在，你就更可能全身心投入其中——不过这意味着你可以不回家吃晚饭，也不必在孩子睡后工作。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "But this seems to be the irony of office speak: Everyone makes fun of it, but managers love it, companies depend on it, and regular people willingly absorb it.",
+          "correct": "但这似乎正是“办公室话语”的讽刺之处：人人都拿它打趣，但管理者喜爱它，公司依赖它，普通人则心甘情愿地接受它。",
+          "distractors": [
+            "但这似乎正是“办公室话语”的讽刺之处：人人都拿它打趣，管理者厌恶它，公司依赖它，普通人则心甘情愿地接受它。",
+            "但这似乎正是“办公室话语”的讽刺之处：人人都赞美它，管理者喜爱它，公司依赖它，普通人则心甘情愿地接受它。",
+            "但这似乎正是“办公室话语”的讽刺之处：人人都拿它打趣，管理者喜爱它，公司依赖它，普通人却拒绝接受它。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "As a linguist once said, “You can get people to think it’s nonsense at the same time that you buy into it.”",
+          "correct": "正如一位语言学家曾说过的：“你可以让人一边觉得它是胡说八道，一边又对它深信不疑。",
+          "distractors": [
+            "正如一位语言学家曾说过的：“你可以让人一边觉得它是胡说八道，一边又对它嗤之以鼻。",
+            "正如一位语言学家曾说过的：“你可以让人一边觉得它是金玉良言，一边又对它深信不疑。",
+            "正如一位语言学家曾说过的：“你无法让人既觉得它是胡说八道，又对它深信不疑。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "In a workplace that’s fundamentally indifferent to your life and its meaning, office speak can help you figure out how you relate to your work – and how your work defines who you are.",
+          "correct": "在一个对你的生活及其意义根本上漠不关心的工作场所，“办公室话语”能帮助你弄清自己与工作的关系——以及工作如何定义你是谁。",
+          "distractors": [
+            "在一个对你的生活及其意义根本上十分关心的工作场所，“办公室话语”能帮助你弄清自己与工作的关系——以及工作如何定义你是谁。",
+            "在一个对你的生活及其意义根本上漠不关心的工作场所，“办公室话语”会妨碍你弄清自己与工作的关系——以及工作如何定义你是谁。",
+            "在一个对你的生活及其意义根本上漠不关心的工作场所，“办公室话语”能帮助你弄清自己与家庭的关系——以及家庭如何定义你是谁。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2015-t4",
+      "year": 2015,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Many people talked of the 288,000 new jobs the Labor Department reported for June, along with the drop in the unemployment rate to 6.1 percent, as good news.",
+          "correct": "许多人把劳工部报告的 6 月新增 28.8 万个就业岗位，以及失业率降至 6.1%，都称为好消息。",
+          "distractors": [
+            "许多人把劳工部报告的 6 月新增 28.8 万个就业岗位，以及失业率升至 6.1%，都称为好消息。",
+            "许多人把劳工部报告的 6 月新增 2.88 万个就业岗位，以及失业率降至 6.1%，都称为坏消息。",
+            "许多人把劳工部报告的 6 月新增 28.8 万个就业岗位，以及失业率降至 6.1%，都称为坏消息。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "And they were right.",
+          "correct": "他们是对的。",
+          "distractors": [
+            "他们错了。",
+            "他们并不完全正确。",
+            "而我们错了。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "For now it appears the economy is creating jobs at a decent pace.",
+          "correct": "目前看来，经济创造就业的速度还算不错。",
+          "distractors": [
+            "目前看来，经济创造就业的速度相当糟糕。",
+            "目前看来，经济正在以不错的速度流失就业岗位。",
+            "目前看来，经济创造就业的速度还算不错，但很快就会停滞。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "We still have a long way to go to get back to full employment, but at least we are now finally moving forward at a faster pace.",
+          "correct": "要回到充分就业，我们仍有很长的路要走，但至少我们现在终于以更快的速度向前迈进。",
+          "distractors": [
+            "要回到充分就业，我们已经走完了很长的路，但至少我们现在终于以更快的速度向前迈进。",
+            "要回到充分就业，我们仍有很长的路要走，但至少我们现在终于以更慢的速度向前迈进。",
+            "要回到充分就业，我们仍有很长的路要走，而且我们现在反而以更慢的速度倒退。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "However, there is another important part of the jobs picture that was largely overlooked.",
+          "correct": "然而，就业图景中还有另一个重要方面在很大程度上被忽视了。",
+          "distractors": [
+            "然而，就业图景中还有另一个重要方面在很大程度上被重视了。",
+            "然而，就业图景中还有一个不重要的方面在很大程度上被忽视了。",
+            "然而，就业图景中没有任何其他方面被忽视。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "There was a big jump in the number of people who report voluntarily working part-time.",
+          "correct": "报告自愿从事兼职工作的人数大幅增加。",
+          "distractors": [
+            "报告自愿从事兼职工作的人数大幅减少。",
+            "报告被迫从事兼职工作的人数大幅增加。",
+            "报告自愿从事全职工作的人数大幅增加。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "This figure is now 830,000（4.4 percent）above its year ago level.",
+          "correct": "这一数字目前比一年前高出 83 万（4.4%）。",
+          "distractors": [
+            "这一数字目前比一年前低了 83 万（4.4%）。",
+            "这一数字目前比一年前高出 8.3 万（4.4%）。",
+            "这一数字目前与一年前持平（4.4%）。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Before explaining the connection to the Obamacare, it is worth making an important distinction.",
+          "correct": "在解释与奥巴马医改之间的联系之前，有必要先做一个重要区分。",
+          "distractors": [
+            "在解释与奥巴马医改之间的联系之前，没有必要做任何区分。",
+            "在解释与奥巴马医改之间的联系之前，有必要先做一个不重要的区分。",
+            "在解释与奥巴马医改之间的区别之前，有必要先做一个重要联系。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Many people who work part-time jobs actually want full-time jobs.",
+          "correct": "许多从事兼职工作的人实际上想要全职工作。",
+          "distractors": [
+            "许多从事兼职工作的人实际上只想要兼职工作。",
+            "少数从事兼职工作的人实际上想要全职工作。",
+            "许多从事全职工作的人实际上想要兼职工作。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "They take part-time work because this is all they can get.",
+          "correct": "他们接受兼职工作，因为这是他们唯一能得到的。",
+          "distractors": [
+            "他们拒绝兼职工作，因为他们能找到更好的。",
+            "他们接受兼职工作，尽管他们还能得到全职工作。",
+            "他们接受全职工作，因为这是他们唯一能得到的。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "An increase in involuntary part-time work is evidence of weakness in the labor market and it means that many people will be having a very hard time making ends meet.",
+          "correct": "非自愿兼职工作的增加是劳动力市场疲软的证据，这意味着许多人将很难维持生计。",
+          "distractors": [
+            "非自愿兼职工作的增加是劳动力市场强劲的证据，这意味着许多人将很难维持生计。",
+            "非自愿兼职工作的增加是劳动力市场疲软的证据，这意味着许多人将很容易维持生计。",
+            "自愿兼职工作的增加是劳动力市场疲软的证据，这意味着许多人将很难维持生计。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "There was an increase in involuntary part-time in June, but the general direction has been down.",
+          "correct": "6 月非自愿兼职人数有所增加，但总体趋势是下降的。",
+          "distractors": [
+            "6 月非自愿兼职人数有所增加，且总体趋势也是上升的。",
+            "6 月非自愿兼职人数有所下降，但总体趋势是上升的。",
+            "6 月自愿兼职人数有所增加，但总体趋势是下降的。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Involuntary part-time employment is still far higher than before the recession, but it is down by 640,000 (7.9 percent) from its year ago level.",
+          "correct": "非自愿兼职就业仍远高于衰退前的水平，但比一年前减少了 64 万（7.9%）。",
+          "distractors": [
+            "非自愿兼职就业仍远高于衰退前的水平，但比一年前增加了 64 万（7.9%）。",
+            "非自愿兼职就业仍远低于衰退前的水平，且比一年前减少了 64 万（7.9%）。",
+            "非自愿兼职就业仍远高于衰退前的水平，但比一年前减少了 640 万（7.9%）。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "We know the difference between voluntary and involuntary part-time employment because people tell us.",
+          "correct": "我们之所以能区分自愿兼职就业与非自愿兼职就业，是因为人们会告诉我们。",
+          "distractors": [
+            "我们无法区分自愿兼职就业与非自愿兼职就业，因为人们不会告诉我们。",
+            "我们之所以能区分自愿兼职就业与非自愿兼职就业，是因为我们根据数据推算。",
+            "我们之所以能区分全职就业与非自愿兼职就业，是因为人们会告诉我们。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "The survey used by the Labor Department asks people if they worked less than 35 hours in the reference week.",
+          "correct": "劳工部使用的调查会询问人们，在参考周内的工作时间是否少于 35 小时。",
+          "distractors": [
+            "劳工部使用的调查会询问人们，在参考周内的工作时间是否多于 35 小时。",
+            "劳工部使用的调查不会询问人们，在参考周内的工作时间是否少于 35 小时。",
+            "劳工部使用的调查会询问人们，在过去一个月内的工作时间是否少于 35 小时。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "If the answer is “yes,” they are classified as working part-time.",
+          "correct": "如果回答是“是”，他们就被归类为从事兼职工作。",
+          "distractors": [
+            "如果回答是“否”，他们就被归类为从事兼职工作。",
+            "如果回答是“是”，他们就被归类为从事全职工作。",
+            "如果回答是“是”，他们就被排除在就业统计之外。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "The survey then asks whether they worked less than 35 hours in that week because they wanted to work less than full time or because they had no choice.",
+          "correct": "调查接着询问他们那周工作时间少于 35 小时，是因为他们想工作少于全职时间，还是因为他们别无选择。",
+          "distractors": [
+            "调查接着询问他们那周工作时间多于 35 小时，是因为他们想工作少于全职时间，还是因为他们别无选择。",
+            "调查接着询问他们那周工作时间少于 35 小时，是因为他们想工作多于全职时间，还是因为他们别无选择。",
+            "调查接着询问他们那周工作时间少于 35 小时，是因为他们想工作少于全职时间，还是因为他们可以自由选择。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "They are only classified as voluntary part-time workers if they tell the survey taker they chose to work less than 35 hours a week.",
+          "correct": "只有当受访者告诉调查员自己选择每周工作少于 35 小时，他们才会被归类为自愿兼职工作者。",
+          "distractors": [
+            "只有当受访者告诉调查员自己被迫每周工作少于 35 小时，他们才会被归类为自愿兼职工作者。",
+            "即使受访者告诉调查员自己选择每周工作少于 35 小时，他们也不会被归类为自愿兼职工作者。",
+            "只有当受访者告诉调查员自己选择每周工作多于 35 小时，他们才会被归类为自愿兼职工作者。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "The issue of voluntary part-time relates to Obamacare because one of the main purposes was to allow people to get insurance outside of employment.",
+          "correct": "自愿兼职问题与奥巴马医改有关，因为其主要目的之一就是让人们能够在就业之外获得保险。",
+          "distractors": [
+            "自愿兼职问题与奥巴马医改有关，因为其主要目的之一就是让人们只能在就业之内获得保险。",
+            "自愿兼职问题与奥巴马医改无关，尽管其主要目的之一就是让人们能够在就业之外获得保险。",
+            "非自愿兼职问题与奥巴马医改有关，因为其主要目的之一就是让人们能够在就业之外获得保险。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "For many people, especially those with serious health conditions or family members with serious health conditions, before Obamacare the only way to get insurance was through a job that provided health insurance.",
+          "correct": "对许多人来说，尤其是那些自己患有严重疾病或家人患有严重疾病的人，在奥巴马医改之前，获得保险的唯一途径是一份提供医疗保险的工作。",
+          "distractors": [
+            "对许多人来说，尤其是那些自己患有严重疾病或家人患有严重疾病的人，在奥巴马医改之前，获得保险的唯一途径是自己购买商业保险。",
+            "对许多人来说，尤其是那些身体健康的人，在奥巴马医改之前，获得保险的唯一途径是一份提供医疗保险的工作。",
+            "对许多人来说，尤其是那些自己患有严重疾病或家人患有严重疾病的人，在奥巴马医改之前，获得保险的途径很多，其中一份提供医疗保险的工作只是其中之一。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "However, Obamacare has allowed more than 12 million people to either get insurance through Medicaid or the exchanges.",
+          "correct": "然而，奥巴马医改已经让超过 1200 万人得以通过医疗补助计划或保险交易所获得保险。",
+          "distractors": [
+            "然而，奥巴马医改只让不到 1200 万人得以通过医疗补助计划或保险交易所获得保险。",
+            "然而，奥巴马医改已经让超过 1200 万人失去通过医疗补助计划或保险交易所获得保险的资格。",
+            "然而，奥巴马医改已经让超过 120 万人得以通过医疗补助计划或保险交易所获得保险。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "These are people who may previously have felt the need to get a full-time job that provided insurance in order to cover themselves and their families.",
+          "correct": "这些人过去可能觉得需要找一份提供保险的全职工作，以保障自己和家人。",
+          "distractors": [
+            "这些人过去从来不需要找一份提供保险的全职工作来保障自己和家人。",
+            "这些人过去可能觉得需要找一份不提供保险的全职工作，以保障自己和家人。",
+            "这些人现在可能觉得需要找一份提供保险的全职工作，以保障自己和家人。"
+          ]
+        },
+        {
+          "index": 23,
+          "en": "With Obamacare there is no longer a link between employment and insurance.",
+          "correct": "有了奥巴马医改，就业与保险之间不再挂钩。",
+          "distractors": [
+            "有了奥巴马医改，就业与保险之间的联系更加紧密。",
+            "在奥巴马医改之前，就业与保险之间就已经不再挂钩。",
+            "有了奥巴马医改，就业与保险之间仍然存在密切联系。"
+          ]
+        }
+      ]
+    }
+  ]
+}

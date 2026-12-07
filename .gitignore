@@ -35,6 +35,10 @@ dist/*.mp4
 !dist/ciya-1.7.0.apk
 !dist/ciya-1.8.0.apk
 !dist/ciya-1.9.0.apk
+!dist/ciya-1.9.1.apk
+!dist/ciya-1.9.2.apk
+!dist/ciya-1.9.2-hyperos.apk
+.workbuddy/
 
 # 本地编译校验目录（小米分支）
 build-check/

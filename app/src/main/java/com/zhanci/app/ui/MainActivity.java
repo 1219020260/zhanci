@@ -56,6 +56,8 @@ import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Input;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
+import com.zhanci.app.util.UpdateDownloader;
+import com.zhanci.app.update.UpdateInstaller;
 import com.zhanci.app.util.WindowSize;
 import com.zhanci.app.view.FluidBackgroundView;
 import com.zhanci.app.view.ForestView;
@@ -127,6 +129,8 @@ public class MainActivity extends Activity {
     private TextView tvForestCount;
     private TextView tvForestSub;
     private UpdateNoticeDialog updateNoticeDialog;
+    private UpdateDownloader updateDownloader;
+    private UpdateDownloadDialog updateDownloadDialog;
 
     private static final String[][] QUOTES = {
             {"A little progress each day adds up to big results.", "每天进步一点点，日积月累就是大成就。"},
@@ -686,7 +690,7 @@ public class MainActivity extends Activity {
             btnPracticeExam.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(MainActivity.this, ExamActivity.class));
+                startActivity(new Intent(MainActivity.this, ExamSentenceActivity.class));
                 Ui.seamlessForward(MainActivity.this);
             }
         });
@@ -1392,6 +1396,12 @@ public class MainActivity extends Activity {
             fold = null;
         }
         stopQuoteRotation();
+        if (updateDownloader != null) {
+            updateDownloader.cancel();
+        }
+        if (updateDownloadDialog != null) {
+            updateDownloadDialog.dismiss();
+        }
         super.onDestroy();
     }
 
@@ -1573,26 +1583,112 @@ public class MainActivity extends Activity {
                             getString(R.string.update_latest, versionName()));
                 } else {
                     String notes = result.notes == null ? "" : result.notes.trim();
-                    if (notes.length() > 500) {
-                        notes = notes.substring(0, 500) + "…";
+                    notes = notes.replace("#", "").replace("*", "").replace("`", "");
+                    notes = notes.replaceAll("\n{2,}", "\n").trim();
+                    if (notes.length() > 180) {
+                        notes = notes.substring(0, 180) + "…";
                     }
                     OppoDialog.confirm(MainActivity.this,
                             getString(R.string.update_found, result.latestTag),
-                            notes.isEmpty() ? getString(R.string.check_update_sub) : notes,
-                            getString(R.string.update_go), false, new OppoDialog.OnAction() {
+                            notes.isEmpty() ? getString(R.string.check_update_sub) : notes
+                                    + "\n\n" + getString(R.string.update_security_tip),
+                            getString(R.string.update_go_download), false, new OppoDialog.OnAction() {
                                 @Override
                                 public void onAction() {
-                                    try {
-                                        startActivity(new Intent(Intent.ACTION_VIEW,
-                                                Uri.parse(result.latestUrl)));
-                                    } catch (Exception ignored) {
-                                        Ui.toast(MainActivity.this, result.latestUrl);
-                                    }
+                                    startUpdateDownload(result);
                                 }
                             });
                 }
             }
         });
+    }
+
+    private void startUpdateDownload(final UpdateChecker.Result result) {
+        if (result == null || result.apkUrl == null || result.apkSha256 == null) {
+            openRelease(result == null ? null : result.latestUrl);
+            return;
+        }
+        if (updateDownloader != null) {
+            updateDownloader.cancel();
+        }
+        if (updateDownloadDialog != null && updateDownloadDialog.isShowing()) {
+            updateDownloadDialog.dismiss();
+        }
+        updateDownloadDialog = new UpdateDownloadDialog(this, result.latestTag,
+                new UpdateDownloadDialog.Listener() {
+                    @Override
+                    public void onCancel() {
+                        if (updateDownloader != null) {
+                            updateDownloader.cancel();
+                        }
+                        Ui.toast(MainActivity.this, getString(R.string.update_cancelled));
+                    }
+                });
+        updateDownloadDialog.show();
+        updateDownloader = new UpdateDownloader();
+        updateDownloader.download(this, result.apkUrl, result.apkSha256, result.apkSize,
+                new UpdateDownloader.Callback() {
+                    @Override
+                    public void onProgress(int percent) {
+                        if (updateDownloadDialog != null && updateDownloadDialog.isShowing()) {
+                            updateDownloadDialog.setProgress(percent);
+                        }
+                    }
+
+                    @Override
+                    public void onSuccess(final java.io.File apk) {
+                        if (updateDownloadDialog != null) {
+                            updateDownloadDialog.setProgress(100);
+                            updateDownloadDialog.setStatus(R.string.update_download_verifying);
+                            updateDownloadDialog.dismiss();
+                        }
+                        UpdateInstaller.verifyAndOpen(MainActivity.this, apk,
+                                new UpdateInstaller.Callback() {
+                                    @Override
+                                    public void onLaunched() {
+                                    }
+
+                                    @Override
+                                    public void onFailure(String message) {
+                                        OppoDialog.message(MainActivity.this,
+                                                getString(R.string.update_install_failed), message);
+                                    }
+                                });
+                    }
+
+                    @Override
+                    public void onFailure(String message) {
+                        if (updateDownloadDialog != null) {
+                            updateDownloadDialog.dismiss();
+                        }
+                        if (message != null && message.contains("已取消")) {
+                            return;
+                        }
+                        OppoDialog.confirmWithCancel(MainActivity.this,
+                                getString(R.string.update_download_failed),
+                                getString(R.string.update_download_failed_msg, message),
+                                getString(R.string.cancel),
+                                getString(R.string.update_open_release), false,
+                                new OppoDialog.OnAction() {
+                                    @Override
+                                    public void onAction() {
+                                        openRelease(result.latestUrl);
+                                    }
+                                });
+                    }
+                });
+    }
+
+    private void openRelease(String url) {
+        String safe = "https://github.com/1219020260/zhanci/releases";
+        if (url != null && url.startsWith("https://github.com/1219020260/zhanci/releases/")) {
+            safe = url;
+        }
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(safe)));
+        } catch (Exception e) {
+            Ui.toast(this, safe);
+        }
     }
 
     private void maybeShowUpdateNotice() {
@@ -1661,4 +1757,5 @@ public class MainActivity extends Activity {
         }
         super.onBackPressed();
     }
+
 }

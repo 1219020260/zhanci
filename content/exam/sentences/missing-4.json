@@ -1,0 +1,853 @@
+{
+  "range": "missing-4",
+  "passages": [
+    {
+      "id": "ky2-2012-t3",
+      "year": 2012,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "In 2010, a federal judge shook America’s biotech industry to its core.",
+          "correct": "2010年，一位联邦法官震动了美国生物技术产业的核心。",
+          "distractors": [
+            "2010年，一位联邦法官安抚了美国生物技术产业的核心。",
+            "2001年，一位联邦法官震动了美国生物技术产业的核心。",
+            "2010年，一位州法官震动了美国生物技术产业的核心。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Companies had won patents for isolated DNA for decades – by 2005 some 20% of human genes were patented.",
+          "correct": "几十年来，公司一直为分离出的DNA申请专利——到2005年，约20%的人类基因已被授予专利。",
+          "distractors": [
+            "几十年来，公司一直为分离出的DNA申请专利——到2005年，约12%的人类基因已被授予专利。",
+            "几十年来，公司一直为分离出的DNA申请专利——到2005年，约20%的人类基因仍无法申请专利。",
+            "几十年来，公司一直反对为分离出的DNA申请专利——到2005年，约20%的人类基因已被授予专利。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "But in March 2010 a judge ruled that genes were unpatentable.",
+          "correct": "但在2010年3月，一位法官裁定基因不可申请专利。",
+          "distractors": [
+            "但在2010年3月，一位法官裁定基因可以申请专利。",
+            "但在2010年6月，一位法官裁定基因不可申请专利。",
+            "但在2010年3月，一位法官建议基因应当可以申请专利，推翻了此前的裁定。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "Executives were violently agitated.",
+          "correct": "公司高管们情绪激烈、焦躁不安。",
+          "distractors": [
+            "公司高管们对此无动于衷。",
+            "公司员工们情绪激烈、焦躁不安。",
+            "公司高管们感到欢欣鼓舞。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "The Biotechnology Industry Organisation (BIO), a trade group, assured members that this was just a “preliminary step” in a longer battle.",
+          "correct": "行业组织美国生物技术产业组织（BIO）向会员保证，这只是更长期斗争中的“第一步”。",
+          "distractors": [
+            "行业组织美国生物技术产业组织（BIO）向会员保证，这已经是更长期斗争的“最后一步”。",
+            "政府机构美国生物技术产业组织（BIO）向会员保证，这只是更长期斗争中的“第一步”。",
+            "行业组织美国生物技术产业组织（BIO）警告会员，这是更长期斗争中“无法逾越的障碍”。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "On July 29th they were relieved, at least temporarily.",
+          "correct": "7月29日，他们松了一口气，至少是暂时松了一口气。",
+          "distractors": [
+            "7月29日，他们再次陷入恐慌，至少暂时如此。",
+            "6月29日，他们松了一口气，至少是暂时松了一口气。",
+            "7月29日，他们彻底摆脱了困境，从此再无担忧。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "A federal appeals court overturned the prior decision, ruling that Myriad Genetics could indeed hold patents to two genes that help forecast a woman’s risk of breast cancer.",
+          "correct": "一家联邦上诉法院推翻了此前的判决，裁定万基遗传公司确实可以持有两项有助于预测女性乳腺癌风险的基因专利。",
+          "distractors": [
+            "一家联邦上诉法院维持了此前的判决，裁定万基遗传公司确实可以持有两项有助于预测女性乳腺癌风险的基因专利。",
+            "一家联邦上诉法院推翻了此前的判决，裁定万基遗传公司不得持有两项有助于预测女性乳腺癌风险的基因专利。",
+            "一家联邦上诉法院推翻了此前的判决，裁定万基遗传公司确实可以持有两项有助于治疗男性前列腺癌的基因专利。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "The chief executive of Myriad, a company in Utah, said the ruling was a blessing to firms and patients alike.",
+          "correct": "总部位于犹他州的万基遗传公司首席执行官表示，这一裁决对企业与患者都是福音。",
+          "distractors": [
+            "总部位于犹他州的万基遗传公司首席执行官表示，这一裁决只对企业有利，对患者则是灾难。",
+            "总部位于纽约的万基遗传公司首席执行官表示，这一裁决对企业与患者都是福音。",
+            "总部位于犹他州的万基遗传公司董事长表示，这一裁决对企业与患者都是福音。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "But as companies continue their attempts at personalised medicine, the courts will remain rather busy.",
+          "correct": "但随着各公司继续尝试个性化医疗，法院仍将相当忙碌。",
+          "distractors": [
+            "但随着各公司放弃个性化医疗，法院将清闲下来。",
+            "但由于各公司继续尝试个性化医疗，法院将不再受理相关案件。",
+            "但随着各公司继续尝试大众化医疗，法院仍将相当忙碌。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "The Myriad case itself is probably not over.",
+          "correct": "万基遗传案本身可能尚未结束。",
+          "distractors": [
+            "万基遗传案本身可能已经彻底结束。",
+            "万基遗传案本身可能即将结束。",
+            "另一桩基因专利案本身可能尚未结束。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Critics make three main arguments against gene patents: a gene is a product of nature, so it may not be patented; gene patents suppress innovation rather than reward it; and patents’ monopolies restrict access to genetic tests such as Myriad’s.",
+          "correct": "批评者反对基因专利主要有三条理由：基因是自然的产物，因此不应被授予专利；基因专利压制而非激励创新；专利垄断限制了人们获取诸如万基遗传公司所提供的基因检测。",
+          "distractors": [
+            "批评者反对基因专利主要有三条理由：基因是自然的产物，因此不应被授予专利；基因专利激励而非压制创新；专利垄断限制了人们获取诸如万基遗传公司所提供的基因检测。",
+            "支持者反对基因专利主要有三条理由：基因是自然的产物，因此不应被授予专利；基因专利压制而非激励创新；专利垄断扩大了人们获取基因检测的渠道。",
+            "批评者反对基因专利只有一条理由：基因是人造产物，因此可以被授予专利，而且专利垄断有利于创新。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "A growing number seem to agree.",
+          "correct": "越来越多的人似乎赞同这一观点。",
+          "distractors": [
+            "越来越少的人似乎赞同这一观点。",
+            "越来越多的人似乎对此表示怀疑。",
+            "绝大多数人似乎明确反对这一观点。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Last year a federal task-force urged reform for patents related to genetic tests.",
+          "correct": "去年，一个联邦特别工作组敦促对与基因检测相关的专利进行改革。",
+          "distractors": [
+            "去年，一个联邦特别工作组反对对与基因检测相关的专利进行改革。",
+            "今年，一个联邦特别工作组敦促对与基因检测相关的专利进行改革。",
+            "去年，一个州级特别工作组敦促对与药物研发相关的专利进行改革。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "In October the Department of Justice filed a brief in the Myriad case, arguing that an isolated DNA molecule “is no less a product of nature…than are cotton fibres that have been separated from cotton seeds.”",
+          "correct": "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。",
+          "distractors": [
+            "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“并非自然的产物，与从棉籽中分离出来的棉纤维不同”。",
+            "12月，卫生部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。",
+            "10月，司法部在万基遗传案中提交了一份意见书，承认分离出的DNA分子“是自然的产物，因此不应授予专利”。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Despite the appeals court’s decision, big questions remain unanswered.",
+          "correct": "尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
+          "distractors": [
+            "尽管上诉法院已作出裁决，所有重大疑问都已得到解答。",
+            "尽管上诉法院尚未作出裁决，重大疑问仍未得到解答。",
+            "尽管上诉法院已作出裁决，重大疑问很快就会有答案。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "For example, it is unclear whether the sequencing of a whole genome violates the patents of individual genes within it.",
+          "correct": "例如，目前尚不清楚对完整基因组进行测序是否会侵犯其中各个基因的专利。",
+          "distractors": [
+            "例如，目前已经明确对完整基因组进行测序不会侵犯其中各个基因的专利。",
+            "例如，目前尚不清楚对单个基因进行测序是否会侵犯完整基因组的专利。",
+            "例如，目前尚不清楚对完整基因组进行测序是否会侵犯其他物种基因的专利。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "The case may yet reach the Supreme Court.",
+          "correct": "此案可能最终会诉至最高法院。",
+          "distractors": [
+            "此案已不可能诉至最高法院。",
+            "此案可能最终会诉至州最高法院。",
+            "此案可能最终在地区法院了结。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "As the industry advances, however, other suits may have an even greater impact.",
+          "correct": "然而，随着该行业的发展，其他诉讼可能产生更大的影响。",
+          "distractors": [
+            "然而，随着该行业的衰退，其他诉讼可能产生更大的影响。",
+            "不过，随着该行业的发展，其他诉讼可能产生的影响会小得多。",
+            "因此，随着该行业的发展，这些诉讼将不再产生任何影响。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "Companies are unlikely to file many more patents for human DNA molecules – most are already patented or in the public domain.",
+          "correct": "各公司不太可能再为人类DNA分子申请更多专利——大多数已经获得专利或属于公共领域。",
+          "distractors": [
+            "各公司很可能再为人类DNA分子申请更多专利——大多数已经获得专利或属于公共领域。",
+            "各公司不太可能再为人类DNA分子申请更多专利——大多数已被禁止申请专利。",
+            "各公司不太可能再为动物DNA分子申请更多专利——大多数已经获得专利或属于公共领域。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "Firms are now studying how genes interact, looking for correlations that might be used to determine the causes of disease or predict a drug’s efficacy.",
+          "correct": "如今，各公司正在研究基因之间如何相互作用，寻找可用于确定疾病成因或预测药物疗效的关联。",
+          "distractors": [
+            "如今，各公司正在研究基因之间如何相互作用，寻找可用于掩盖疾病成因或夸大药物疗效的关联。",
+            "如今，各公司正在研究蛋白质之间如何相互作用，寻找可用于确定疾病成因或预测药物疗效的关联。",
+            "如今，各公司正在研究基因之间如何相互作用，但尚未找到任何可用于确定疾病成因或预测药物疗效的关联。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "Companies are eager to win patents for “connecting the dots,” explains Hans Sauer, a lawyer for the BIO.",
+          "correct": "生物技术产业组织的律师汉斯·绍尔解释说，各公司都渴望赢得“把点连起来”这类专利。",
+          "distractors": [
+            "生物技术产业组织的律师汉斯·绍尔解释说，各公司都无意赢得“把点连起来”这类专利。",
+            "生物技术产业组织的律师汉斯·绍尔解释说，各公司都渴望赢得“切断联系”这类专利。",
+            "万基遗传公司的律师汉斯·绍尔解释说，各公司都渴望赢得“把点连起来”这类专利。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "Their success may be determined by a suit related to this issue, brought by the Mayo Clinic, which the Supreme Court will hear in its next term.",
+          "correct": "它们的成败可能取决于梅奥诊所就此问题提起的一桩诉讼，最高法院将在下一开庭期审理该案。",
+          "distractors": [
+            "它们的成败已经取决于梅奥诊所就此问题提起的一桩诉讼，最高法院驳回了该案。",
+            "它们的成败可能取决于梅奥诊所就此问题提起的一桩诉讼，最高法院将在本开庭期审理该案。",
+            "它们的成败可能取决于克利夫兰诊所就此问题提起的一桩诉讼，最高法院将在下一开庭期审理该案。"
+          ]
+        },
+        {
+          "index": 23,
+          "en": "The BIO recently held a convention which included sessions to coach lawyers on the shifting landscape for patents.",
+          "correct": "生物技术产业组织最近召开了一次大会，其中安排多场会议，指导律师应对专利领域不断变化的格局。",
+          "distractors": [
+            "生物技术产业组织最近召开了一次大会，其中安排多场会议，指导律师应对专利领域一成不变的格局。",
+            "生物技术产业组织最近取消了年度大会，其中原本安排多场会议指导律师。",
+            "生物技术产业组织最近召开了一次大会，其中安排多场会议指导法官应对专利领域的变化。"
+          ]
+        },
+        {
+          "index": 24,
+          "en": "Each meeting was packed.",
+          "correct": "每场会议都座无虚席。",
+          "distractors": [
+            "每场会议都门可罗雀。",
+            "只有一场会议座无虚席。",
+            "每场会议都被迫取消。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2012-t4",
+      "year": 2012,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "The great recession may be over, but this era of high joblessness is probably beginning.",
+          "correct": "大衰退可能已经结束，但这个高失业率的时代或许才刚刚开始。",
+          "distractors": [
+            "大衰退可能已经结束，而这个高失业率的时代也已随之结束。",
+            "大衰退可能才刚刚开始，但这个高失业率的时代或许已经结束。",
+            "大衰退可能已经结束，但这个低失业率的时代或许才刚刚开始。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Before it ends, it will likely change the life course and character of a generation of young adults.",
+          "correct": "在它结束之前，它可能会改变整整一代年轻人的生命轨迹与性格。",
+          "distractors": [
+            "在它结束之前，它可能会改变整整一代中年人的生命轨迹与性格。",
+            "在它结束之后，它可能会改变整整一代年轻人的生命轨迹与性格。",
+            "在它结束之前，它不太可能改变整整一代年轻人的生命轨迹与性格。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "And ultimately, it is likely to reshape our politics, our culture, and the character of our society for years.",
+          "correct": "而最终，它可能会在未来多年里重塑我们的政治、文化以及社会性格。",
+          "distractors": [
+            "而最终，它可能会在未来多年里维护我们的政治、文化以及社会性格。",
+            "而最终，它可能会在未来几个月里重塑我们的政治、文化以及社会性格。",
+            "而最终，它绝不可能重塑我们的政治、文化以及社会性格。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "No one tries harder than the jobless to find silver linings in this national economic disaster.",
+          "correct": "没有人比失业者更努力地在这场国家经济灾难中寻找一线希望。",
+          "distractors": [
+            "没有人比失业者更努力地在这场国家经济灾难中寻找更多救济。",
+            "没有人比雇主更努力地在这场国家经济灾难中寻找一线希望。",
+            "没有人比失业者更不情愿在这场国家经济灾难中寻找一线希望。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Many said that unemployment, while extremely painful, had improved them in some ways: they had become less materialistic and more financially prudent; they were more aware of the struggles of others.",
+          "correct": "许多人说，失业虽然极其痛苦，却在某些方面改善了自身：他们变得不那么物质主义，在财务上更加谨慎；他们也更体察到他人的挣扎。",
+          "distractors": [
+            "许多人说，失业虽然极其痛苦，却没有给他们带来任何改善：他们变得更加物质主义，在财务上更加挥霍。",
+            "许多人说，失业虽然极其痛苦，却在某些方面改善了自身：他们变得不那么物质主义，但对他人挣扎更加漠不关心。",
+            "少数人认为，失业不仅不痛苦，反而使他们在各方面都变得更好：他们变得更有物质追求，也更少关心他人。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "In limited respects, perhaps the recession will leave society better off.",
+          "correct": "在有限的方面，这场衰退或许会使社会变得更好。",
+          "distractors": [
+            "在有限的方面，这场衰退或许会使社会变得更糟。",
+            "在几乎所有方面，这场衰退或许会使社会变得更好。",
+            "这场衰退绝不会使社会在任何一个方面变得更好。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "At the very least, it has awoken us from our national fever dream of easy riches and bigger houses, and put a necessary end to an era of reckless personal spending.",
+          "correct": "至少，它把我们从轻松致富、住更大房子的全国性狂热幻梦中唤醒，并为肆意个人消费的时代画上了必要的句号。",
+          "distractors": [
+            "至少，它把我们推入轻松致富、住更大房子的全国性狂热幻梦，并为肆意个人消费的时代推波助澜。",
+            "至少，它把我们从轻松致富、住更大房子的全国性狂热幻梦中唤醒，但也开启了一个肆意个人消费的时代。",
+            "至少，它把我们从节俭生活的全国性幻梦中唤醒，并为肆意个人消费的时代画上了必要的句号。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "But for the most part, these benefits seem thin, uncertain, and far off.",
+          "correct": "但在大多数情况下，这些好处似乎微薄、不确定且遥远。",
+          "distractors": [
+            "但在大多数情况下，这些好处似乎丰厚、确定且近在眼前。",
+            "但在少数情况下，这些好处似乎微薄、不确定且遥远。",
+            "而且总的来说，这些坏处似乎微薄、不确定且遥远。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "In The Moral Consequences of Economic Growth, the economic historian Benjamin Friedman argues that both inside and outside the U.S., lengthy periods of economic stagnation or decline have almost always left society more mean-spirited and less inclusive, and have usually stopped or reversed the advance of rights and freedoms.",
+          "correct": "经济历史学家本杰明·弗里德曼在《经济增长的道德后果》一书中指出，无论在美国国内还是国外，长期的经济停滞或衰退几乎总是使社会更加心胸狭隘、包容性更差，并且通常会阻止或逆转权利与自由的进步。",
+          "distractors": [
+            "经济历史学家本杰明·弗里德曼在《经济增长的道德后果》一书中指出，长期的经济停滞或衰退几乎总是使社会更加宽容、包容性更强，并推动权利与自由的进步。",
+            "经济历史学家本杰明·弗里德曼在《经济增长的道德后果》一书中指出，只有美国国内长期的经济停滞或衰退会使社会更加心胸狭隘、包容性更差。",
+            "社会学家本杰明·弗里德曼在《经济增长的道德后果》一书中指出，长期的经济繁荣几乎总是使社会更加心胸狭隘、包容性更差。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Anti-immigrant sentiment typically increases, as does conflict between races and classes.",
+          "correct": "反移民情绪通常会上涨，种族和阶级之间的冲突也会加剧。",
+          "distractors": [
+            "反移民情绪通常会下降，种族和阶级之间的冲突也会缓解。",
+            "反移民情绪通常会上涨，而种族和阶级之间的冲突会减少。",
+            "欢迎移民的情绪通常会上涨，种族和阶级之间的冲突也会加剧。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Income inequality usually falls during a recession, but it has not shrunk in this one.",
+          "correct": "经济衰退期间收入不平等通常会缩小，但在这场衰退中它并未缩小。",
+          "distractors": [
+            "经济衰退期间收入不平等通常会扩大，而在这场衰退中它确实缩小了。",
+            "经济衰退期间收入不平等通常会缩小，在这场衰退中它也缩小了。",
+            "经济衰退期间收入不平等通常会缩小，但在这场衰退中它扩大得更快。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Indeed, this period of economic weakness may reinforce class divides, and decrease opportunities to cross them – especially for young people.",
+          "correct": "事实上，这段经济疲弱时期可能会强化阶级分化，并减少跨越阶级鸿沟的机会——对年轻人尤其如此。",
+          "distractors": [
+            "事实上，这段经济疲弱时期可能会弥合阶级分化，并增加跨越阶级鸿沟的机会。",
+            "事实上，这段经济强劲时期可能会强化阶级分化，并减少跨越阶级鸿沟的机会。",
+            "事实上，这段经济疲弱时期可能会强化阶级分化，但为年轻人提供了更多跨越阶级鸿沟的机会。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "The research of Till Von Wachter, the economist at Columbia University, suggests that not all people graduating into a recession see their life chances dimmed: those with degrees from elite universities catch up fairly quickly to where they otherwise would have been if they had graduated in better times; it is the masses beneath them that are left behind.",
+          "correct": "哥伦比亚大学经济学家蒂尔·冯·瓦赫特的研究表明，并非所有在经济衰退中毕业的人都会觉得人生机会暗淡：拥有精英大学学位的人很快就能赶上他们在经济景气时毕业本应达到的水平；被落在后面的是他们之下的普通大众。",
+          "distractors": [
+            "哥伦比亚大学经济学家蒂尔·冯·瓦赫特的研究表明，所有在经济衰退中毕业的人都会觉得人生机会暗淡：拥有精英大学学位的人也无法赶上他们在经济景气时毕业本应达到的水平。",
+            "哥伦比亚大学经济学家蒂尔·冯·瓦赫特的研究表明，并非所有在经济衰退中毕业的人都会觉得人生机会暗淡：拥有普通大学学位的人很快就能赶上精英大学毕业生；被落在后面的是他们之下的普通大众。",
+            "哥伦比亚大学经济学家蒂尔·冯·瓦赫特的研究表明，在经济衰退中毕业的人反而更容易成功：拥有精英大学学位的人很快就能赶上，而普通大众也并未被落下。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "In the Internet age, it is particularly easy to see the resentment that has always been hidden within American society.",
+          "correct": "在互联网时代，人们特别容易看到一直隐藏在美国社会内部的怨恨。",
+          "distractors": [
+            "在互联网时代，人们几乎看不到一直隐藏在美国社会内部的怨恨。",
+            "在前互联网时代，人们特别容易看到一直隐藏在美国社会内部的怨恨。",
+            "在互联网时代，人们特别容易看到一直隐藏在美国社会外部的怨恨。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "More difficult, in the moment, is discerning precisely how these lean times are affecting society’s character.",
+          "correct": "此时更难的是准确辨别这些艰难时期正在如何影响社会的性格。",
+          "distractors": [
+            "此时更容易的是准确辨别这些艰难时期正在如何影响社会的性格。",
+            "此时更难的是准确辨别这些繁荣时期正在如何影响社会的性格。",
+            "此时更难的是准确辨别这些艰难时期正在如何影响个人的财富。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "In many respects, the U.S. was more socially tolerant entering this recession than at any time in its history, and a variety of national polls on social conflict since then have shown mixed results.",
+          "correct": "在许多方面，美国进入这场衰退时的社会宽容程度超过其历史上任何时期，而此后多项关于社会冲突的全国性民调结果不一。",
+          "distractors": [
+            "在许多方面，美国进入这场衰退时的社会宽容程度低于其历史上任何时期，而此后多项关于社会冲突的全国性民调结果不一。",
+            "在许多方面，美国进入这场衰退时的社会宽容程度超过其历史上任何时期，而此后多项关于社会冲突的全国性民调一致显示宽容度下降。",
+            "在少数方面，美国进入这场衰退时的社会宽容程度超过其历史上任何时期，而此后多项关于经济政策的全国性民调结果不一。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "We will have to wait and see exactly how these hard times will reshape our social fabric.",
+          "correct": "我们只能拭目以待，看这些艰难时期究竟将如何重塑我们的社会结构。",
+          "distractors": [
+            "我们无需等待，因为这些艰难时期不会重塑我们的社会结构。",
+            "我们只能拭目以待，看这些繁荣时期究竟将如何重塑我们的社会结构。",
+            "我们只能拭目以待，看这些艰难时期究竟将如何摧毁我们的社会结构。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "But they certainly will reshape it, and all the more so the longer they extend.",
+          "correct": "但它们必定会重塑社会结构，而且持续的时间越长，重塑的程度就越深。",
+          "distractors": [
+            "但它们绝不会重塑社会结构，无论持续多久。",
+            "但它们必定会重塑社会结构，而且持续的时间越短，重塑的程度就越深。",
+            "但它们必定会削弱社会结构，而且持续的时间越长，削弱得越彻底。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2015-t3",
+      "year": 2015,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Even in traditional offices, “the lingua franca of corporate America has gotten much more emotional and much more right-brained than it was 20 years ago,” said Harvard Business School professor Nancy Koehn.",
+          "correct": "哈佛商学院教授南希·科恩说，即使在传统办公室里，“美国企业界的通用语言也比 20 年前更具情感色彩，也更偏右脑思维”。",
+          "distractors": [
+            "哈佛商学院教授南希·科恩说，即使在传统办公室里，“美国企业界的通用语言也比 20 年前更加理性，也更偏左脑思维”。",
+            "哈佛商学院教授南希·科恩说，即使在现代办公室里，“美国企业界的通用语言也比 20 年前更具情感色彩，也更偏右脑思维”。",
+            "哈佛商学院教授南希·科恩说，即使在传统办公室里，“美国企业界的通用语言与 20 年前相比几乎没有变化，仍然更偏右脑思维”。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "She started spinning off examples.",
+          "correct": "她开始接连举例。",
+          "distractors": [
+            "她开始停止举例。",
+            "她开始编造例子。",
+            "她拒绝举例说明。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "“If you and I parachuted back to Fortune 500 companies in 1990, we would see much less frequent use of terms like journey, mission, passion.",
+          "correct": "“如果你我空降到 1990 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要低得多。",
+          "distractors": [
+            "“如果你我空降到 1990 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要高得多。",
+            "“如果你我空降到 2020 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要低得多。",
+            "“如果你我步行回到 1990 年的《财富》500 强公司，我们会发现‘旅程’‘使命’‘激情’这类词的使用频率要低得多。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "There were goals, there were strategies, there were objectives, but we didn't talk about energy; we didn't talk about passion.”",
+          "correct": "那时有目标、有战略、有指标，但我们不谈“能量”，也不谈“激情”。",
+          "distractors": [
+            "那时有目标、有战略、有指标，而且我们大谈“能量”与“激情”。",
+            "那时没有目标、没有战略、没有指标，但我们不谈“能量”，也不谈“激情”。",
+            "那时有目标、有战略、有指标，但我们不谈“能量”，也不谈“利润”。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Koehn pointed out that this new era of corporate vocabulary is very “team”-oriented – and not by coincidence.",
+          "correct": "科恩指出，这个企业词汇的新时代非常以“团队”为导向——而这并非巧合。",
+          "distractors": [
+            "科恩指出，这个企业词汇的新时代非常以“团队”为导向——而这纯属巧合。",
+            "科恩指出，这个企业词汇的新时代非常以“个人”为导向——而这并非巧合。",
+            "科恩否认这个企业词汇的新时代非常以“团队”为导向——而这是有原因的。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "“Let’s not forget sports – in male-dominated corporate America, it’s still a big deal.",
+          "correct": "“别忘了体育——在男性主导的美国企业界，这仍然是个大事。",
+          "distractors": [
+            "“别忘了体育——在女性主导的美国企业界，这仍然是个大事。",
+            "“别忘了体育——在男性主导的美国企业界，这已经不再重要。",
+            "“别提体育——在男性主导的美国企业界，这仍然是个大事。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "It’s not explicitly conscious; it’s the idea that I’m a coach, and you’re my team, and we’re in this together.",
+          "correct": "这种心态并非明确意识到的东西；它是一种观念：我是教练，你是我的团队，我们同舟共济。",
+          "distractors": [
+            "这种心态是明确意识到的东西；它是一种观念：我是教练，你是我的团队，我们同舟共济。",
+            "这种心态并非明确意识到的东西；它是一种观念：你是教练，我是你的团队，我们各自为战。",
+            "这种心态并非明确意识到的东西；它是一种观念：我是教练，你是我的团队，我们彼此对立。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "There are lots and lots of CEOs in very different companies, but most think of themselves as coaches and this is their team and they want to win. ”",
+          "correct": "在许多大不相同的公司里有许许多多首席执行官，但大多数人把自己看作教练，这是他们的团队，他们想赢。",
+          "distractors": [
+            "在许多大不相同的公司里有许许多多首席执行官，但大多数人把自己看作球员，这是他们的团队，他们想赢。",
+            "在许多大不相同的公司里有许许多多首席执行官，但大多数人认为教练才是团队的核心，自己并不想赢。",
+            "在少数几家公司里有为数不多的首席执行官，但大多数人把自己看作教练，这是他们的团队，他们想赢。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "These terms are also intended to infuse work with meaning – and, as Rakesh Khurana, another professor, points out, increase allegiance to the firm.",
+          "correct": "这些用语还意在为工作注入意义——并且正如另一位教授拉凯什·库拉纳所指出的，增强对公司的忠诚。",
+          "distractors": [
+            "这些用语还意在为工作注入意义——并且正如另一位教授拉凯什·库拉纳所指出的，削弱对公司的忠诚。",
+            "这些用语还意在剥夺工作的意义——并且正如另一位教授拉凯什·库拉纳所指出的，增强对公司的忠诚。",
+            "这些用语还意在为工作注入意义——不过正如另一位教授拉凯什·库拉纳所指出的，它们并未增强对公司的忠诚。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "“You have the importation of terminology that historically used to be associated with non-profit organizations and religious organizations: terms like vision, values, passion, and purpose,” said Khurana.",
+          "correct": "库拉纳说：“人们把历史上通常与非营利组织和宗教组织相联系的术语引了进来：比如愿景、价值观、激情和目标。”",
+          "distractors": [
+            "库拉纳说：“人们把历史上通常与营利组织和世俗组织相联系的术语引了进来：比如愿景、价值观、激情和目标。”",
+            "库拉纳说：“人们拒绝把历史上通常与非营利组织和宗教组织相联系的术语引进来：比如愿景、价值观、激情和目标。”",
+            "库拉纳说：“人们把历史上通常与非营利组织和宗教组织相联系的术语赶了出去：比如愿景、价值观、激情和目标。”"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "This new focus on personal fulfillment can help keep employees motivated amid increasingly loud debates over work-life balance.",
+          "correct": "这种对个人满足感的新关注，有助于在关于工作与生活平衡日益激烈的争论中保持员工的积极性。",
+          "distractors": [
+            "这种对个人满足感的新关注，有助于在关于工作与生活平衡日益激烈的争论中削弱员工的积极性。",
+            "这种对个人满足感的新关注，无助于在关于工作与生活平衡日益激烈的争论中保持员工的积极性。",
+            "这种对个人收入的旧关注，有助于在关于工作与生活平衡日益激烈的争论中保持员工的积极性。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "The “mommy wars” of the 1990s are still going on today, prompting arguments about why women still can’t have it all and books like Sheryl Sandberg’s Lean In, whose title has become a buzzword in its own right.",
+          "correct": "20 世纪 90 年代的“妈咪大战”至今仍在继续，引发了关于女性为何仍无法拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身已成为一个流行热词。",
+          "distractors": [
+            "20 世纪 90 年代的“妈咪大战”至今仍在继续，引发了关于女性为何已能拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身已成为一个流行热词。",
+            "20 世纪 90 年代的“妈咪大战”早已平息，不再引发关于女性为何仍无法拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身已成为一个流行热词。",
+            "20 世纪 90 年代的“妈咪大战”至今仍在继续，引发了关于女性为何仍无法拥有一切的争论，也催生了谢丽尔·桑德伯格的《向前一步》等书——该书书名本身从未成为流行热词。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Terms like unplug, offline, life-hack, bandwidth, and capacity are all about setting boundaries between the office and the home.",
+          "correct": "“拔掉插头”“离线”“生活小妙招”“带宽”和“容量”这类词，都在于划清办公室与家庭之间的界限。",
+          "distractors": [
+            "“拔掉插头”“离线”“生活小妙招”“带宽”和“容量”这类词，都在于模糊办公室与家庭之间的界限。",
+            "“拔掉插头”“离线”“生活小妙招”“带宽”和“容量”这类词，都在于划清上班与下班时间之间的界限，与家庭无关。",
+            "“拔掉插头”“在线”“生活大麻烦”“宽带”和“容量”这类词，都在于划清办公室与家庭之间的界限。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "But if your work is your “passion,” you’ll be more likely to devote yourself to it, even if that means going home for dinner and then working long after the kids are in bed.",
+          "correct": "但如果你的工作是自己的“激情”所在，你就更可能全身心投入其中——即使这意味着回家吃完晚饭后，还要在孩子上床睡觉之后工作很久。",
+          "distractors": [
+            "但如果你的工作是自己的“激情”所在，你就更不可能全身心投入其中——即使这意味着回家吃完晚饭后，还要在孩子上床睡觉之后工作很久。",
+            "但如果你的工作只是谋生手段，你就更可能全身心投入其中——即使这意味着回家吃完晚饭后，还要在孩子上床睡觉之后工作很久。",
+            "但如果你的工作是自己的“激情”所在，你就更可能全身心投入其中——不过这意味着你可以不回家吃晚饭，也不必在孩子睡后工作。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "But this seems to be the irony of office speak: Everyone makes fun of it, but managers love it, companies depend on it, and regular people willingly absorb it.",
+          "correct": "但这似乎正是“办公室话语”的讽刺之处：人人都拿它打趣，但管理者喜爱它，公司依赖它，普通人则心甘情愿地接受它。",
+          "distractors": [
+            "但这似乎正是“办公室话语”的讽刺之处：人人都拿它打趣，管理者厌恶它，公司依赖它，普通人则心甘情愿地接受它。",
+            "但这似乎正是“办公室话语”的讽刺之处：人人都赞美它，管理者喜爱它，公司依赖它，普通人则心甘情愿地接受它。",
+            "但这似乎正是“办公室话语”的讽刺之处：人人都拿它打趣，管理者喜爱它，公司依赖它，普通人却拒绝接受它。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "As a linguist once said, “You can get people to think it’s nonsense at the same time that you buy into it.”",
+          "correct": "正如一位语言学家曾说过的：“你可以让人一边觉得它是胡说八道，一边又对它深信不疑。",
+          "distractors": [
+            "正如一位语言学家曾说过的：“你可以让人一边觉得它是胡说八道，一边又对它嗤之以鼻。",
+            "正如一位语言学家曾说过的：“你可以让人一边觉得它是金玉良言，一边又对它深信不疑。",
+            "正如一位语言学家曾说过的：“你无法让人既觉得它是胡说八道，又对它深信不疑。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "In a workplace that’s fundamentally indifferent to your life and its meaning, office speak can help you figure out how you relate to your work – and how your work defines who you are.",
+          "correct": "在一个对你的生活及其意义根本上漠不关心的工作场所，“办公室话语”能帮助你弄清自己与工作的关系——以及工作如何定义你是谁。",
+          "distractors": [
+            "在一个对你的生活及其意义根本上十分关心的工作场所，“办公室话语”能帮助你弄清自己与工作的关系——以及工作如何定义你是谁。",
+            "在一个对你的生活及其意义根本上漠不关心的工作场所，“办公室话语”会妨碍你弄清自己与工作的关系——以及工作如何定义你是谁。",
+            "在一个对你的生活及其意义根本上漠不关心的工作场所，“办公室话语”能帮助你弄清自己与家庭的关系——以及家庭如何定义你是谁。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2015-t4",
+      "year": 2015,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Many people talked of the 288,000 new jobs the Labor Department reported for June, along with the drop in the unemployment rate to 6.1 percent, as good news.",
+          "correct": "许多人把劳工部报告的6月新增28.8万个就业岗位，以及失业率降至6.1%，视为好消息。",
+          "distractors": [
+            "很少有人把劳工部报告的6月新增28.8万个就业岗位以及失业率降至6.1%当作好消息。",
+            "许多人把劳工部报告的6月新增28.8万个就业岗位，以及失业率升至6.1%，视为好消息。",
+            "许多人把商务部报告的6月新增28.8万个就业岗位，以及失业率降至6.1%，视为好消息。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "And they were right.",
+          "correct": "他们说得对。",
+          "distractors": [
+            "他们说得并不对。",
+            "他们当时是对的，如今却不然。",
+            "他们的话有一定道理，但结论完全错了。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "For now it appears the economy is creating jobs at a decent pace.",
+          "correct": "就目前来看，经济似乎正以相当不错的速度创造就业岗位。",
+          "distractors": [
+            "就目前来看，经济曾以相当不错的速度创造就业岗位。",
+            "就目前来看，经济正以极其缓慢的速度创造就业岗位。",
+            "就目前来看，经济并没有以像样的速度创造就业岗位。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "We still have a long way to go to get back to full employment, but at least we are now finally moving forward at a faster pace.",
+          "correct": "要恢复充分就业，我们仍有很长的路要走，但至少现在我们终于在以更快的速度前进。",
+          "distractors": [
+            "要恢复充分就业，我们仍有很长的路要走，而且现在我们前进的速度反而更慢了。",
+            "要恢复充分就业，我们已经走完大半路程，但至少现在我们终于加快了前进速度。",
+            "要恢复充分就业，我们仍有很长的路要走，不过我们至今仍未开始加快前进的步伐。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "However, there is another important part of the jobs picture that was largely overlooked.",
+          "correct": "然而，就业形势中还有另一个重要方面在很大程度上被忽视了。",
+          "distractors": [
+            "然而，就业形势中并没有其他重要方面被忽视。",
+            "然而，就业形势中还有另一个重要方面几乎完全被忽视了。",
+            "然而，就业形势中还有一个不重要的方面被大多数人注意到了。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "There was a big jump in the number of people who report voluntarily working part-time.",
+          "correct": "报告自己自愿从事兼职工作的人数出现了大幅跃升。",
+          "distractors": [
+            "报告自己被迫从事兼职工作的人数出现了大幅跃升。",
+            "报告自己自愿从事兼职工作的人数并没有明显增加。",
+            "报告自己自愿从事兼职工作的人数曾出现小幅上升。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "This figure is now 830,000（4.4 percent）above its year ago level.",
+          "correct": "这一数字目前比一年前的水平高出83万（4.4%）。",
+          "distractors": [
+            "这一数字目前比一年前的水平低83万（4.4%）。",
+            "这一数字目前比一年前的水平高出83万（44%）。",
+            "这一数字曾比一年前的水平高出83万（4.4%）。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Before explaining the connection to the Obamacare, it is worth making an important distinction.",
+          "correct": "在解释这与奥巴马医改的关联之前，有必要先做一个重要区分。",
+          "distractors": [
+            "在解释这与奥巴马医改的关联之前，没有必要做任何重要区分。",
+            "在解释这与奥巴马医改的关联之前，我们已经做出了一个重要区分。",
+            "在解释这与奥巴马医改的区别之前，有必要先做一个重要关联。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Many people who work part-time jobs actually want full-time jobs.",
+          "correct": "许多从事兼职工作的人实际上想要全职工作。",
+          "distractors": [
+            "许多从事兼职工作的人实际上并不想要全职工作。",
+            "许多从事全职工作的人实际上想要兼职工作。",
+            "许多从事兼职工作的人只是表面上想要全职工作。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "They take part-time work because this is all they can get.",
+          "correct": "他们接受兼职工作，是因为这已是他们所能得到的一切。",
+          "distractors": [
+            "他们接受兼职工作，并不是因为只能找到这样的工作。",
+            "他们拒绝兼职工作，因为能得到的远不止这些。",
+            "他们接受兼职工作，是因为这是他们最理想的选择。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "An increase in involuntary part-time work is evidence of weakness in the labor market and it means that many people will be having a very hard time making ends meet.",
+          "correct": "非自愿兼职工作的增加是劳动力市场疲软的证据，这意味着许多人将很难维持生计。",
+          "distractors": [
+            "非自愿兼职工作的增加并不能说明劳动力市场疲软，也不意味着许多人会难以维持生计。",
+            "自愿兼职工作的增加是劳动力市场强劲的证据，这意味着许多人将能轻松维持生计。",
+            "非自愿兼职工作的增加是劳动力市场疲软的明显证据，这意味着少数人将在短期内难以维持生计。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "There was an increase in involuntary part-time in June, but the general direction has been down.",
+          "correct": "6月份非自愿兼职人数有所增加，但总体趋势一直在下降。",
+          "distractors": [
+            "6月份非自愿兼职人数有所下降，但总体趋势一直在上升。",
+            "6月份非自愿兼职人数并未增加，总体趋势也无法判断。",
+            "6月份非自愿兼职人数曾有所增加，而总体趋势此前一直持平。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Involuntary part-time employment is still far higher than before the recession, but it is down by 640,000 (7.9 percent) from its year ago level.",
+          "correct": "非自愿兼职就业仍远高于经济衰退前的水平，但比一年前减少了64万（7.9%）。",
+          "distractors": [
+            "非自愿兼职就业仍远高于经济衰退前的水平，但比一年前增加了64万（7.9%）。",
+            "非自愿兼职就业已略高于经济衰退前的水平，但比一年前减少了64万（7.9%）。",
+            "非自愿兼职就业仍远低于经济衰退前的水平，但比一年前减少了64万（7.9%）。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "We know the difference between voluntary and involuntary part-time employment because people tell us.",
+          "correct": "我们之所以知道自愿兼职与非自愿兼职就业之间的区别，是因为人们会告诉我们。",
+          "distractors": [
+            "我们之所以知道自愿兼职与非自愿兼职就业之间的区别，并不是因为人们告诉了我们。",
+            "人们之所以知道自愿兼职与非自愿兼职就业之间的区别，是因为我们告诉了他们。",
+            "我们知道自愿兼职与非自愿兼职就业之间的区别。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "The survey used by the Labor Department asks people if they worked less than 35 hours in the reference week.",
+          "correct": "劳工部采用的调查会询问人们，在参考周内的工作时间是否少于35小时。",
+          "distractors": [
+            "劳工部采用的调查会询问人们，在参考周内的工作时间是否超过35小时。",
+            "劳工部采用的调查会告诉人们，在参考周内的工作时间是否少于35小时。",
+            "劳工部采用的调查会询问人们，在参考周内的工作时间是否恰好35小时。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "If the answer is “yes,” they are classified as working part-time.",
+          "correct": "如果回答是“是”，他们就被归类为从事兼职工作。",
+          "distractors": [
+            "如果回答是“是”，他们也不会被归类为从事兼职工作。",
+            "如果回答是“否”，他们就被归类为从事兼职工作。",
+            "如果回答是“是”，他们就被归类为从事全职工作。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "The survey then asks whether they worked less than 35 hours in that week because they wanted to work less than full time or because they had no choice.",
+          "correct": "调查随后会询问他们，那一周工作时间少于35小时，是因为他们想少于全职工作，还是因为他们别无选择。",
+          "distractors": [
+            "调查随后会询问他们，那一周工作时间少于35小时，是否是因为他们想少于全职工作，而不问是否别无选择。",
+            "调查随后会询问他们，那一周工作时间超过35小时，是因为他们想少于全职工作，还是因为别无选择。",
+            "调查随后会询问他们，那一周工作时间少于35小时，是因为他们想全职工作，还是因为他们自愿如此。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "They are only classified as voluntary part-time workers if they tell the survey taker they chose to work less than 35 hours a week.",
+          "correct": "只有当他们告诉调查员自己是选择每周工作少于35小时，他们才会被归类为自愿兼职工作者。",
+          "distractors": [
+            "即使他们告诉调查员自己是选择每周工作少于35小时，他们也不会被归类为自愿兼职工作者。",
+            "只有当他们告诉调查员自己想改为全职工作时，他们才会被归类为自愿兼职工作者。",
+            "只有当他们告诉调查员自己每周工作少于53小时，他们才会被归类为自愿兼职工作者。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "The issue of voluntary part-time relates to Obamacare because one of the main purposes was to allow people to get insurance outside of employment.",
+          "correct": "自愿兼职这一问题与奥巴马医改有关，因为其主要目的之一就是让人们能够在就业之外获得保险。",
+          "distractors": [
+            "自愿兼职这一问题与奥巴马医改无关，尽管其主要目的之一是让人们能够在就业之外获得保险。",
+            "奥巴马医改这一问题与自愿兼职有关，因为其主要目的之一是让人们只能在就业中获得保险。",
+            "自愿兼职这一问题与奥巴马医改有关，因为其主要目的之一就是让人们能够通过雇主获得保险。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "For many people, especially those with serious health conditions or family members with serious health conditions, before Obamacare the only way to get insurance was through a job that provided health insurance.",
+          "correct": "对许多人——尤其是患有严重疾病或家人患有严重疾病的人——来说，在奥巴马医改之前，获得保险的唯一途径就是通过一份提供医疗保险的工作。",
+          "distractors": [
+            "对许多人来说，在奥巴马医改之前，获得保险的途径有很多，不一定要通过提供医疗保险的工作。",
+            "对许多人来说，在奥巴马医改之后，获得保险的唯一途径是通过一份提供医疗保险的工作。",
+            "对许多人——尤其是患有轻微疾病的人——来说，在奥巴马医改之前，获得保险的唯一途径是通过一份提供医疗保险的工作。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "However, Obamacare has allowed more than 12 million people to either get insurance through Medicaid or the exchanges.",
+          "correct": "然而，奥巴马医改已使超过1200万人得以通过医疗补助计划或保险交易所获得保险。",
+          "distractors": [
+            "然而，奥巴马医改仅使不到1200万人通过医疗补助计划或保险交易所获得保险。",
+            "然而，奥巴马医改曾允许1200多万人通过医疗保险或就业获得保险。",
+            "然而，奥巴马医改已使超过1200万人只能通过医疗补助计划获得保险。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "These are people who may previously have felt the need to get a full-time job that provided insurance in order to cover themselves and their families.",
+          "correct": "这些人此前可能觉得需要找一份提供保险的全职工作，以便为自己和家人提供保障。",
+          "distractors": [
+            "这些人此前并不觉得需要找一份提供保险的全职工作来保障自己和家人。",
+            "这些人现在觉得需要找一份提供保险的全职工作，以便只为家人提供保障。",
+            "这些人此前可能觉得需要找一份提供保险的兼职工作，以便为自己和家人提供保障。"
+          ]
+        },
+        {
+          "index": 23,
+          "en": "With Obamacare there is no longer a link between employment and insurance.",
+          "correct": "有了奥巴马医改，就业与保险之间不再存在关联。",
+          "distractors": [
+            "有了奥巴马医改，就业与保险之间仍存在关联。",
+            "有了奥巴马医改，保险与就业之间建立了更紧密的关联。",
+            "有了奥巴马医改，就业与保险之间已基本没有直接关联。"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <queries>
         <intent>
@@ -83,6 +84,14 @@
             android:theme="@style/Theme.ZhanCi" />
 
         <activity
+            android:name=".ui.ExamSentenceActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density|keyboard|keyboardHidden|navigation"
+            android:exported="false"
+            android:resizeableActivity="true"
+            android:theme="@style/Theme.ZhanCi"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".ui.ExamActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density|keyboard|keyboardHidden|navigation"
             android:exported="true"
@@ -107,6 +116,21 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/zhanci_widget_info" />
+        </receiver>
+
+        <provider
+            android:name=".update.UpdateFileProvider"
+            android:authorities="com.zhanci.app.updates"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <receiver
+            android:name=".system.MemoryReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="itgsa.intent.action.TRIM" />
+                <action android:name="itgsa.intent.action.KILL" />
+            </intent-filter>
         </receiver>
 
         <receiver
