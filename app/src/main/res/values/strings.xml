@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">斩词</string>
-    <string name="app_slogan">把单词，一刀斩下</string>
-    <string name="app_version">1.4.1</string>
+    <string name="app_name">词芽</string>
+    <string name="app_slogan">每天，长出一个新词</string>
+    <string name="app_version">1.5.0</string>
 
     <string name="tab_home">首页</string>
     <string name="tab_books">词书</string>
     <string name="tab_stats">统计</string>
     <string name="tab_profile">我的</string>
 
-    <string name="greeting_morning">早上好，单词猎人</string>
-    <string name="greeting_noon">中午好，单词猎人</string>
-    <string name="greeting_afternoon">下午好，单词猎人</string>
-    <string name="greeting_evening">晚上好，单词猎人</string>
-    <string name="greeting_night">夜深了，单词猎人</string>
+    <string name="greeting_morning">早上好，词芽园丁</string>
+    <string name="greeting_noon">中午好，词芽园丁</string>
+    <string name="greeting_afternoon">下午好，词芽园丁</string>
+    <string name="greeting_evening">晚上好，词芽园丁</string>
+    <string name="greeting_night">夜深了，词芽园丁</string>
     <string name="streak_days">连续 %1$d 天</string>
     <string name="streak_none">今天开始打卡</string>
 
     <string name="today_plan">今日计划</string>
     <string name="today_plan_remain">还差 %1$d 个词</string>
     <string name="today_plan_done">今日目标已达成</string>
-    <string name="start_learn">开始斩词</string>
+    <string name="start_learn">开始培育</string>
     <string name="continue_learn">继续学习</string>
     <string name="today_learned">今日已学</string>
     <string name="review_title">复习</string>
@@ -60,7 +60,7 @@
     <string name="book_local">完全离线，学习记录只保存在本机</string>
 
     <string name="stats_title">学习统计</string>
-    <string name="stats_sub">每一刀，都算数</string>
+    <string name="stats_sub">每一次，都算数</string>
     <string name="heatmap_title">近 5 周学习记录</string>
     <string name="heatmap_less">少</string>
     <string name="heatmap_more">多</string>
@@ -79,7 +79,7 @@
     <string name="haptic">按键与答题震动</string>
     <string name="support">关于与隐私</string>
     <string name="privacy_policy">隐私政策</string>
-    <string name="about_app">关于斩词</string>
+    <string name="about_app">关于词芽</string>
     <string name="clear_data">清除全部学习记录</string>
     <string name="clear_data_confirm">确定清除全部学习记录吗？
 单词状态、打卡与统计都会被重置，设置和词库会保留。</string>
@@ -90,18 +90,18 @@
     <string name="save">保存</string>
     <string name="exit">退出</string>
     <string name="setting_saved">已保存</string>
-    <string name="footer_version">斩词 v%1$s  ·  离线 · 无广告 · 不收集信息</string>
+    <string name="footer_version">词芽 v%1$s  ·  离线 · 无广告 · 不收集信息</string>
 
-    <string name="onboarding_welcome">欢迎来到斩词</string>
-    <string name="onboarding_title">你的手写单词本\n已经装进口袋</string>
-    <string name="onboarding_desc">选词、拼写、间隔复习，三种方式把笔记里的词真正记住。完全离线，随时开斩。</string>
+    <string name="onboarding_welcome">欢迎来到词芽</string>
+    <string name="onboarding_title">把每一个词\n种成一片森林</string>
+    <string name="onboarding_desc">选词、拼写、翻译、间隔复习——把单词种下、发芽、扎根，慢慢长成你的词汇森林。完全离线，随时开始。</string>
     <string name="onboarding_book">你的词库</string>
     <string name="onboarding_book_meta">%1$d 页手写原稿 · %2$d 个词条</string>
     <string name="onboarding_goal">每天学多少？</string>
     <string name="onboarding_goal_hint">目标可以随时在「我的」里调整</string>
     <string name="onboarding_privacy_prefix">我已阅读并同意</string>
     <string name="onboarding_privacy_link">《隐私政策》</string>
-    <string name="onboarding_start">开始斩词</string>
+    <string name="onboarding_start">开始培育</string>
     <string name="onboarding_agree_first">请先阅读并勾选同意隐私政策</string>
     <string name="onboarding_footer">离线运行 · 无广告 · 不收集个人信息</string>
     <string name="feature_choice">选词</string>
@@ -116,7 +116,7 @@
 
     <string name="learn_new_tag">新词</string>
     <string name="learn_review_tag">复习</string>
-    <string name="learn_redo_tag">再斩一次</string>
+    <string name="learn_redo_tag">再试一次</string>
     <string name="learn_practice_tag">练习</string>
     <string name="learn_remember">记住了，开始选词</string>
     <string name="learn_choose_mean">选出正确的中文释义</string>
@@ -128,7 +128,7 @@
     <string name="learn_play">听发音</string>
     <string name="learn_hint">提示一个字母</string>
     <string name="learn_delete">删除</string>
-    <string name="learn_correct">斩对了！</string>
+    <string name="learn_correct">答对啦！</string>
     <string name="learn_wrong">差一点，再记一遍</string>
     <string name="learn_correct_review">复习通过</string>
     <string name="learn_continue">继续</string>
@@ -168,8 +168,8 @@
 
     <string name="privacy_title">隐私政策</string>
     <string name="privacy_updated">更新日期：2026 年 12 月 7 日</string>
-    <string name="about_title">关于斩词</string>
-    <string name="about_text">斩词 v%1$s\n\n一个完全离线的背单词应用。词库来自你的 32 页手写单词本，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：根据释义拼出单词\n· 复习：基于间隔重复安排复习\n\n不联网、无广告、无第三方 SDK。所有学习记录仅保存在本机。\n\n兼容 Android 6.0 及以上，已针对 OPPO/ColorOS 及 Android 15 做适配。</string>
+    <string name="about_title">关于词芽</string>
+    <string name="about_text">词芽 v%1$s\n\n一个完全离线的背单词应用。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换\n· 复习：基于间隔重复安排复习\n\n不联网、无广告、无第三方 SDK。所有学习记录仅保存在本机。\n\n兼容 Android 6.0 及以上，已针对 OPPO/ColorOS 及 Android 15 做适配。</string>
 
     <string name="name_hint">输入昵称</string>
     <string name="goal_dialog_title">每日目标</string>
@@ -183,9 +183,24 @@
     <string name="practice_more">专项练习</string>
     <string name="practice_choice">选词练习</string>
     <string name="practice_spell">拼写挑战</string>
-    <string name="privacy_body">斩词（以下简称“本应用”）是一个完全离线的背单词工具。我们非常重视你的隐私，本政策说明本应用如何处理信息。\n\n一、我们不收集任何个人信息\n本应用未申请网络权限，无法联网；不收集、不上传你的设备信息、位置、通讯录、相册、麦克风、剪贴板或任何账号信息。应用内没有广告，没有第三方统计、推送或广告 SDK。\n\n二、数据只保存在你的手机里\n学习进度、单词状态、打卡记录、昵称与设置仅保存在本机应用的私有存储（SharedPreferences）中，其他应用无法读取。我们不提供云同步，也关闭了系统自动备份。卸载本应用或清除应用数据后，这些记录会被删除，且无法恢复。\n你可以手动「导出学习数据」：备份文件由系统文件选择器保存到你指定的位置，不经过网络、不上传；换机或重装后可通过「导入学习数据」恢复。\n\n三、权限与系统能力说明\n本应用不申请网络、存储、定位、通讯录等敏感权限，也不会收集、上传任何个人信息。\n1. 通知权限（可选）：仅用于每日学习提醒，提醒内容只包含本机学习进度，不联网、不上传；拒绝不影响学习、选词、拼写等主要功能。\n2. 开机广播（可选）：仅用于在手机重启后恢复你已开启的提醒计划，不读取其他信息。\n3. 拼写练习使用应用内自绘键盘，不会调用系统输入法收集输入内容；答题震动只调用系统马达，可在「我的」里关闭，不包含任何个人信息。\n4. 发音功能调用手机系统自带的文字转语音（TTS）引擎：待朗读的英文单词会交给系统 TTS 处理，系统 TTS 的行为取决于手机厂商或所安装语音引擎的隐私政策；本应用不录音、不联网。\n\n四、未成年人保护\n本应用不面向未成年人收集任何个人信息。若未成年人使用，建议在监护人指导下进行。\n\n五、隐私政策的更新\n若未来功能变化涉及个人信息处理，我们会更新本政策并在应用内显著提示，重新征得你的同意。\n\n六、联系我们\n如对本政策有疑问，可通过应用商店页面提供的开发者联系方式与我们联系。\n\n生效日期：2026 年 12 月 7 日</string>
+    <string name="practice_translate">翻译选择</string>
+    <string name="practice_translate_sub">考研句子 · 易混词/同义替换</string>
+    <string name="translation_tag">考研翻译 · 易混词与同义替换</string>
+    <string name="translation_prompt">选出最准确的中文翻译</string>
+    <string name="translation_speak">🔊 听句子</string>
+    <string name="translation_explain_title">易混点 / 同义替换</string>
+    <string name="translation_next">下一题</string>
+    <string name="translation_show_result">查看本组结果</string>
+    <string name="translation_again">再来一组</string>
+    <string name="translation_summary">本组完成：答对 %1$d / %2$d</string>
+    <string name="translation_summary_sub">句子翻译重在辨析易混词与同义替换；错题建议回看解析，再练一组。</string>
+    <string name="translation_empty">翻译题库还在准备中，请稍后再试</string>
+    <string name="translation_counter">%1$d / %2$d</string>
+    <string name="translation_correct">答对啦</string>
+    <string name="translation_wrong">再辨析一次</string>
+    <string name="privacy_body">词芽（以下简称“本应用”）是一个完全离线的背单词工具。我们非常重视你的隐私，本政策说明本应用如何处理信息。\n\n一、我们不收集任何个人信息\n本应用未申请网络权限，无法联网；不收集、不上传你的设备信息、位置、通讯录、相册、麦克风、剪贴板或任何账号信息。应用内没有广告，没有第三方统计、推送或广告 SDK。\n\n二、数据只保存在你的手机里\n学习进度、单词状态、打卡记录、昵称与设置仅保存在本机应用的私有存储（SharedPreferences）中，其他应用无法读取。我们不提供云同步，也关闭了系统自动备份。卸载本应用或清除应用数据后，这些记录会被删除，且无法恢复。\n你可以手动「导出学习数据」：备份文件由系统文件选择器保存到你指定的位置，不经过网络、不上传；换机或重装后可通过「导入学习数据」恢复。\n\n三、权限与系统能力说明\n本应用不申请网络、存储、定位、通讯录等敏感权限，也不会收集、上传任何个人信息。\n1. 通知权限（可选）：仅用于每日学习提醒，提醒内容只包含本机学习进度，不联网、不上传；拒绝不影响学习、选词、拼写等主要功能。\n2. 开机广播（可选）：仅用于在手机重启后恢复你已开启的提醒计划，不读取其他信息。\n3. 拼写练习使用手机系统输入法的英文键盘；本应用只接收输入字母用于本地判分，不收集、不上传输入内容；答题震动只调用系统马达，可在「我的」里关闭，不包含任何个人信息。\n4. 发音功能调用手机系统自带的文字转语音（TTS）引擎：待朗读的英文单词会交给系统 TTS 处理，系统 TTS 的行为取决于手机厂商或所安装语音引擎的隐私政策；本应用不录音、不联网。\n\n四、未成年人保护\n本应用不面向未成年人收集任何个人信息。若未成年人使用，建议在监护人指导下进行。\n\n五、隐私政策的更新\n若未来功能变化涉及个人信息处理，我们会更新本政策并在应用内显著提示，重新征得你的同意。\n\n六、联系我们\n如对本政策有疑问，可通过应用商店页面提供的开发者联系方式与我们联系。\n\n生效日期：2026 年 12 月 7 日</string>
 
-    <string name="widget_name">斩词 · 今日计划</string>
+    <string name="widget_name">词芽 · 今日计划</string>
     <string name="widget_desc">在桌面查看今天的学习进度，一键开始学习或复习</string>
     <string name="widget_today_plan">今日计划</string>
     <string name="widget_streak_default">🔥 今天开始打卡</string>
@@ -193,11 +208,15 @@
     <string name="widget_sub_default">还差 20 个词</string>
     <string name="widget_action_default">开始学习</string>
     <string name="widget_add">添加桌面小组件</string>
-    <string name="widget_add_tip">长按桌面，在「小组件」中选择「斩词 · 今日计划」</string>
+    <string name="widget_add_tip">长按桌面，在「小组件」中选择「词芽 · 今日计划」</string>
     <string name="reminder_title">学习提醒</string>
     <string name="reminder_time">提醒时间</string>
-    <string name="reminder_channel_name">背单词提醒</string>
-    <string name="reminder_channel_desc">每天在你设定的时间提醒你完成单词计划</string>
+    <string name="reminder_channel_name">学习提醒</string>
+    <string name="reminder_notification_title">今日学习提醒</string>
+    <string name="reminder_body_new">还差 %1$d 个新词，花几分钟照料一下</string>
+    <string name="reminder_body_review">今天新词已完成，还有 %1$d 个词待复习</string>
+    <string name="reminder_body_both">还差 %1$d 个新词 · %2$d 个待复习</string>
+    <string name="reminder_channel_desc">每天提醒你回来学习词芽</string>
     <string name="reminder_permission_denied">未获得通知权限，无法发送学习提醒</string>
     <string name="reminder_no_permission">需要通知权限才能开启学习提醒</string>
     <string name="reminder_enabled">已开启每日提醒</string>

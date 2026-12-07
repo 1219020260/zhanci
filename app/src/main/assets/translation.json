@@ -1,0 +1,1086 @@
+{
+  "id": "kaoyan-translation",
+  "name": "考研翻译 · 易混词与同义替换",
+  "items": [
+    {
+      "id": "tr001",
+      "sentence": "The prolonged downturn has seriously affected consumer confidence, and its effects on small businesses may persist long after the official recovery has begun.",
+      "answer": "长期的经济低迷已严重影响消费者信心，而它对小企业的影响可能在官方所称的复苏开始后仍久久不退。",
+      "options": [
+        "长期的经济低迷已严重影响消费者信心，但对小企业的影响会随着官方复苏的开始迅速消失。",
+        "长期的经济低迷已严重影响了消费者信心，而小企业的效率可能要到官方复苏开始很久之后才能恢复。",
+        "长期的经济低迷已深刻影响消费者信心，其后果要到官方宣布复苏之后才会波及小企业。",
+        "长期的经济低迷已严重影响消费者信心，而它对小企业的影响可能在官方所称的复苏开始后仍久久不退。"
+      ],
+      "explanation": "affect 是动词，表示“影响”；effect 作名词表示“结果、影响”。本句中 affected 为动词，effects 为名词，两者不可互换；另注意 persist long after 表示“在……之后仍持续很久”，不是“之后才出现”。",
+      "tags": [
+        "affect/effect",
+        "经济",
+        "因果"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr002",
+      "sentence": "Universities that fail to adapt their curricula to the demands of the digital age may find it harder to attract students than those that adopt new teaching models.",
+      "answer": "那些未能让课程适应数字时代需求的大学，或许会比那些采用新教学模式的大学更难吸引学生。",
+      "options": [
+        "那些未能采用数字时代所需课程的大学，可能会发现吸引学生比那些调整新教学模式的大学更难。",
+        "那些未能让课程适应数字时代需求的大学，也许会发现吸引新教学模式的学生更为困难。",
+        "那些未能让课程适应数字时代需求的大学，或许会比那些采用新教学模式的大学更难吸引学生。",
+        "那些已经让课程适应数字时代需求的大学，可能会比采用新教学模式的大学更难吸引学生。"
+      ],
+      "explanation": "adapt 指“使适应、改编”，常与 to 搭配；adopt 指“采用、采纳”。两个定语从句分别用了 adapt...to 与 adopt，误译会颠倒两者的比较关系。",
+      "tags": [
+        "adapt/adopt",
+        "教育",
+        "比较结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr003",
+      "sentence": "The principal reason for the reform, according to the report, is not a shortage of funds but a widespread failure to apply the basic principles of fair assessment.",
+      "answer": "根据这份报告，改革的主要原因并非资金短缺，而是公平评估的基本原则在实施中普遍缺位。",
+      "options": [
+        "根据这份报告，改革的根本原则不是资金短缺，而是未能普遍落实公平评估的基本原因。",
+        "根据这份报告，改革的主要原因并非资金短缺，而是公平评估的基本原则在实施中普遍缺位。",
+        "这份报告指出，改革的主要原因不是资金不足，而是公平评估的基本原则普遍遭到质疑。",
+        "这份报告认为，改革最重要的原因不是缺少资金，而是公平评估的基本条件尚未得到广泛落实。"
+      ],
+      "explanation": "principal 作形容词是“主要的”，作名词可指“校长”；principle 是名词“原则、原理”。句中是 the principal reason 与 the basic principles，前者修饰 reason，后者才是“原则”。not...but... 表“不是……而是……”。",
+      "tags": [
+        "principal/principle",
+        "教育",
+        "并列结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr004",
+      "sentence": "The author implies that politicians who promise immediate results are either misinformed about the complexity of social change or deliberately inviting public disappointment.",
+      "answer": "作者暗示，承诺立竿见影的政客要么对社会变革的复杂性一无所知，要么是在有意招致公众的失望。",
+      "options": [
+        "作者暗示，承诺立竿见影的政客要么对社会变革的复杂性一无所知，要么是在有意招致公众的失望。",
+        "作者推断出，承诺立即见效的政客要么对社会变革的复杂性了解有误，要么是在有意招致公众的失望。",
+        "作者暗示，那些承诺立刻见效的政客受到社会变革复杂性的误导，因而有意让公众失望。",
+        "作者明确指出，承诺立竿见影的政客不是对社会变革的复杂性缺乏了解，就是故意让公众失望。"
+      ],
+      "explanation": "imply 是作者“暗示、含有……的意思”，infer 是读者“推断”，方向相反。either...or... 表示二者之一，不能译为因果；deliberately inviting 意为“有意招致”。",
+      "tags": [
+        "imply/infer",
+        "社会",
+        "并列结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr005",
+      "sentence": "The report argues that economically viable solutions need not be the most economical ones, since long-term maintenance costs often outweigh the savings achieved at the outset.",
+      "answer": "该报告认为，经济上可行的方案未必就是最省钱的方案，因为长期的维护费用往往超过初期节省下来的开支。",
+      "options": [
+        "该报告认为，最省钱的方案未必在经济上可行，因为长期维护费用往往超过初期节省的开支。",
+        "该报告称，经济上可行的方案不一定最省钱，因为长期维护成本常常低于初期节省的费用。",
+        "该报告认为，经济上最划算的方案未必可行，因为长期维护费用往往抵消了起初节省的开支。",
+        "该报告认为，经济上可行的方案未必就是最省钱的方案，因为长期的维护费用往往超过初期节省下来的开支。"
+      ],
+      "explanation": "economically viable 是“经济上可行”，economical 是“节约的、省钱的”，economic 才是“经济的”。need not be 表示“未必是”，不是“不必是”；outweigh 是“超过、大于”。",
+      "tags": [
+        "economic/economical",
+        "经济",
+        "因果"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr006",
+      "sentence": "The agreement was signed in a historic building, yet historians note that its historical significance lies less in the document itself than in the compromise it represented.",
+      "answer": "该协议是在一栋具有历史意义的建筑中签署的，但历史学家指出，它的历史意义主要在于它所代表的妥协，而非文件本身。",
+      "options": [
+        "该协议是在一栋具有历史意义的建筑里签署的，但历史学家认为，它的历史价值更多取决于建筑而非文件所体现的妥协。",
+        "该协议在一座历史悠久的建筑中签署，不过历史学家指出，该文件本身的历史意义比它所代表的妥协更大。",
+        "该协议是在一栋具有历史意义的建筑中签署的，但历史学家指出，它的历史意义主要在于它所代表的妥协，而非文件本身。",
+        "该协议签署于一栋古老的建筑，然而历史学家强调，它的历史地位与文件本身无关，只与当时的妥协有关。"
+      ],
+      "explanation": "historic 指“有历史意义的、历史上著名的”，historical 指“与历史有关的、历史的”。a historic building 是“有历史意义的建筑”，historical significance 是“历史意义”，二者不能互换。",
+      "tags": [
+        "historic/historical",
+        "学术",
+        "比较结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr007",
+      "sentence": "A considerable number of residents objected to the plan, though the council insisted that the compensation offered was considerate of the needs of elderly households.",
+      "answer": "相当多的居民反对该计划，尽管市政委员会坚称，所提供的补偿考虑到了老年家庭的需求。",
+      "options": [
+        "一大批居民反对该计划，尽管委员会坚持认为，补偿金额对老年家庭而言是可观的一笔。",
+        "相当多的居民反对该计划，尽管市政委员会坚称，所提供的补偿考虑到了老年家庭的需求。",
+        "数量有限的居民反对该计划，虽然委员会坚称提供补偿时考虑到了老年家庭的需求。",
+        "相当多的居民反对该计划，但委员会坚持认为，补偿方案对老年家庭的需求考虑得并不周到。"
+      ],
+      "explanation": "considerable 是“相当大的、可观的”，considerate 是“体贴的、考虑周到的”，常接 of。considerable number 修饰居民数量，considerate of the needs 才表示“顾及需求”。",
+      "tags": [
+        "considerable/considerate",
+        "社会",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr008",
+      "sentence": "Farmers are being encouraged to alternate their crops and to explore alternative sources of income when drought makes a single harvest unreliable.",
+      "answer": "农民被鼓励轮种作物，并在干旱使单一收成变得不可靠时，探索其他收入来源。",
+      "options": [
+        "农民被鼓励轮种作物，并在干旱使单一收成变得不可靠时，探索其他收入来源。",
+        "农民被鼓励改变作物，并寻找可替代的收入来源，只要干旱使得单一收成变得不可靠。",
+        "农民被鼓励交替种植作物，并探索一种替代收入，因为干旱使单一收成已经不可靠。",
+        "农民被鼓励轮作并提供可替代的收入来源，因为干旱会使单一收成变得不可靠。"
+      ],
+      "explanation": "alternate 作动词是“交替、轮流”，作形容词是“交替的”；alternative 是“可供选择的、替代的”，alternative sources 不能译为“轮流来源”。when 引导时间或条件状语从句，不是“只要”。",
+      "tags": [
+        "alternate/alternative",
+        "环境",
+        "时间状语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr009",
+      "sentence": "The review provides a comprehensive survey of the field, yet its conclusions are hardly comprehensible to readers who lack a background in statistics.",
+      "answer": "这篇综述对该领域作了全面的考察，但其结论对缺乏统计学背景的读者来说几乎无法理解。",
+      "options": [
+        "这篇综述对该领域作了可理解的考察，不过其结论对没有统计学背景的读者而言几乎无法理解。",
+        "这篇综述全面考察了该领域，但其结论对缺乏统计学背景的读者几乎不构成影响。",
+        "这篇综述对该领域进行了全面调查，然而其结论很难让有统计学背景的读者理解。",
+        "这篇综述对该领域作了全面的考察，但其结论对缺乏统计学背景的读者来说几乎无法理解。"
+      ],
+      "explanation": "comprehensive 是“全面的、综合的”，comprehensible 是“可以理解的”。hardly comprehensible 意为“几乎无法理解”，hardly 表否定，不能漏译，也不能把 comprehensible 换成“有影响力”。",
+      "tags": [
+        "comprehensive/comprehensible",
+        "学术",
+        "否定词 hardly"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr010",
+      "sentence": "The three scholars, whose respective fields rarely overlap, agreed that the proposal deserved respectful debate rather than dismissal, though they judged its evidence respectable rather than conclusive.",
+      "answer": "这三位学者的研究领域很少重叠，他们一致认为该提案理应得到认真而尊重的讨论，而不是被轻易否定；不过在他们看来，其证据虽有其可取之处，却尚无定论。",
+      "options": [
+        "这三位学者的研究领域很少重叠，他们一致认为该提案应受到尊重而非被否定，尽管其证据虽可敬但尚无定论。",
+        "这三位可敬的学者在各自领域很少重叠，一致认为该提案值得尊重的讨论而非驳回，尽管其证据尚可但不够充分。",
+        "这三位学者的研究领域很少重叠，他们一致认为该提案理应得到认真而尊重的讨论，而不是被轻易否定；不过在他们看来，其证据虽有其可取之处，却尚无定论。",
+        "这三位学者各自的领域很少重叠，他们认为该提案应得到尊重的讨论而非被解雇，尽管其证据虽值得尊敬但并非定论。"
+      ],
+      "explanation": "respectable 是“体面的、尚可的、值得尊重的”，respectful 是“恭敬的、表示尊重的”，respective 是“各自的”。respectful debate 是“相互尊重的讨论”，respectable rather than conclusive 指证据“尚可但非定论”。",
+      "tags": [
+        "respectable/respectful/respective",
+        "学术",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr011",
+      "sentence": "A sensible approach to data protection must remain sensitive to regional differences in privacy expectations rather than impose a single standard on every market.",
+      "answer": "一种明智的数据保护方式必须始终顾及各地区在隐私期待上的差异，而不是对所有市场强加统一标准。",
+      "options": [
+        "一种敏感的数据保护方式必须对区域性隐私期待差异保持理智，而不是对每个市场强加统一标准。",
+        "一种明智的数据保护方式必须始终顾及各地区在隐私期待上的差异，而不是对所有市场强加统一标准。",
+        "一种明智的数据保护方式必须对各地区隐私期待上的差异十分敏感，否则就要对所有市场实行单一标准。",
+        "一种合理的数据保护方式应当对区域隐私期待保持敏感，而不是让每个市场自行施加单一标准。"
+      ],
+      "explanation": "sensible 是“明智的、合理的”，sensitive 是“敏感的、体察的”。remain sensitive to 表示“对……保持敏感、顾及”，rather than 引出被否定的做法，不能改写为“否则”。",
+      "tags": [
+        "sensible/sensitive",
+        "科技",
+        "rather than"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr012",
+      "sentence": "As rents continue to rise in major cities, local governments are under pressure to raise the supply of affordable housing, not simply to warn landlords against raising prices.",
+      "answer": "随着大城市房租持续上涨，地方政府面临压力：要提高可负担住房的供给，而不是仅仅警告房东不要涨价。",
+      "options": [
+        "随着大城市房租持续上涨，地方政府面临压力：要提高可负担住房的供给，而不是仅仅警告房东不要涨价。",
+        "随着大城市房租不断上升，地方政府承受着提高可负担住房供给的压力，而不是仅仅被警告不要向房东涨租。",
+        "随着大城市房租持续上涨，地方政府面临提高可负担住房供给的压力，而不是仅仅警告房东不要降低租金。",
+        "随着大城市房租不断上涨，地方政府面临压力去上涨可负担住房的供应，而不是警告房东不要提价。"
+      ],
+      "explanation": "rise 是不及物动词“上升、上涨”，raise 是及物动词“提高、增加”。rents rise、raise the supply、raising prices 三处分别对应，不能混用；not simply to warn 的主语仍是地方政府，不是“被警告”。",
+      "tags": [
+        "rise/raise",
+        "经济",
+        "rather than"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr013",
+      "sentence": "The old factory lies abandoned near the river, where waste has lain untouched for years, and residents now demand that the company lay out a credible plan for cleanup.",
+      "answer": "这座旧工厂弃置在河边，那里的废弃物多年来一直无人处理，居民们现在要求公司制定一份可信的清理方案。",
+      "options": [
+        "这座旧工厂位于河边的废弃地，废弃物多年无人触碰，居民现在要求公司摆放出一份可信的清理计划。",
+        "这座旧工厂弃置在河边，废弃物多年来一直堆在那里无人处理，居民如今要求公司铺设一份可信的清理方案。",
+        "这座旧工厂位于河边，废弃物多年来一直无人处理，而居民现在要求公司隐瞒一份可信的清理方案。",
+        "这座旧工厂弃置在河边，那里的废弃物多年来一直无人处理，居民们现在要求公司制定一份可信的清理方案。"
+      ],
+      "explanation": "lie 作“位于、处于（某状态）”解时过去式 lay、过去分词 lain；lay 是及物动词“放置、制定”，过去式与过去分词均为 laid。lies abandoned、has lain untouched、lay out a plan 三处分别对应，不能混用。",
+      "tags": [
+        "lie/lay",
+        "环境",
+        "定语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr014",
+      "sentence": "The government has assured the public that it will ensure fair compensation for those affected, though critics doubt whether the fund is large enough to insure the scheme against collapse.",
+      "answer": "政府已向公众保证，将确保受影响者获得公平的补偿；不过批评者怀疑，该基金是否足以保障该计划免于崩溃。",
+      "options": [
+        "政府向公众保证，将确保受影响者获得公平补偿，尽管批评者怀疑这笔基金是否足以让计划为崩溃投保。",
+        "政府向公众保证，受影响者一定会得到公平补偿，尽管批评者相信基金规模足以保障该计划免于失败。",
+        "政府已向公众保证，将确保受影响者获得公平的补偿；不过批评者怀疑，该基金是否足以保障该计划免于崩溃。",
+        "政府向公众确保，受影响的人将获得公平赔付，但批评者怀疑该基金是否小到无法保障该计划免于崩溃。"
+      ],
+      "explanation": "assure 是“向某人保证”，ensure 是“确保（某事发生）”，insure 是“给……保险、保障”。assure the public that...、ensure fair compensation、insure the scheme against collapse 各有分工；doubt whether 是“怀疑是否”。",
+      "tags": [
+        "assure/ensure/insure",
+        "经济",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr015",
+      "sentence": "Most reviewers accept the study's main findings except its claim that the results can be generalized to every age group, a claim the authors themselves describe as preliminary.",
+      "answer": "多数评论者接受这项研究的主要发现，唯独不接受其结果可推广到所有年龄段的主张——作者本人也称这一主张尚属初步。",
+      "options": [
+        "多数评论者除了该研究的主要发现之外，也接受结果可推广到所有年龄段的主张，而作者自己称这一主张尚属初步。",
+        "多数评论者接受这项研究的主要发现，唯独不接受其结果可推广到所有年龄段的主张——作者本人也称这一主张尚属初步。",
+        "多数评论者认可该研究的主要发现，唯独不认可结果可推广到所有年龄段的说法，尽管作者本人并不认为该说法是初步的。",
+        "多数评论者接受这项研究的主要发现，只有作者本人对结果能推广到各年龄段的主张仍持保留态度。"
+      ],
+      "explanation": "accept 是“接受”，except 是“除……之外”。except its claim 是“除了……这一主张之外”，即不接受该主张；a claim the authors themselves describe as preliminary 是同位语，需补出“作者自称尚属初步”。",
+      "tags": [
+        "accept/except",
+        "学术",
+        "同位语"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr016",
+      "sentence": "The new evidence complements rather than contradicts the earlier findings, and the authors deserve credit for presenting it without complimenting their own contribution.",
+      "answer": "新证据补充而非否定了早先的发现，作者在呈现证据时没有自我吹捧，这一点值得肯定。",
+      "options": [
+        "新证据补充而非否定了早先的发现，作者在呈现证据时没有自我吹捧，这一点值得肯定。",
+        "新证据赞美而非否定了早先的发现，作者也因未夸赞自己的贡献而值得赞扬。",
+        "新证据补充而不是反驳先前的结论，作者在陈述时没有自我恭维，这一点应受到赞扬，尽管他们确实夸大了自己的贡献。",
+        "新证据补充并否定了早先的发现，作者在未贬低自身贡献的情况下呈现证据，这值得肯定。"
+      ],
+      "explanation": "complement 是“补充、与……相配”，compliment 是“赞美、恭维”。complements rather than contradicts 是“补充而非否定”，without complimenting their own contribution 是“没有自我吹嘘”。",
+      "tags": [
+        "compliment/complement",
+        "学术",
+        "并列"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr017",
+      "sentence": "The scandal damaged the morale of the staff more than it damaged public morals, and management's moral appeals sounded hollow to employees who had witnessed the cover-up.",
+      "answer": "这起丑闻对员工士气的打击超过了对公共道德的损害，而对于目睹了掩盖行为的员工来说，管理层的道德说教显得空洞无力。",
+      "options": [
+        "这起丑闻对员工道德的损害超过对公众士气的损害，管理层关于士气的呼吁在目睹掩盖行为的员工听来空洞无力。",
+        "这起丑闻对公共道德的损害超过了对员工士气的打击，管理层道德上的呼吁在目睹掩盖行为的员工听来显得空洞。",
+        "这起丑闻损害了员工的情绪多于公共道德，管理层在道德上的呼吁对目睹丑闻的员工而言显得十分虚伪。",
+        "这起丑闻对员工士气的打击超过了对公共道德的损害，而对于目睹了掩盖行为的员工来说，管理层的道德说教显得空洞无力。"
+      ],
+      "explanation": "morale 是“士气、斗志”，moral 作名词是“道德”，作形容词是“道德的”。damaged the morale、public morals、moral appeals 三处词性与词义各不相同，且 more than 的比较方向不能译反。",
+      "tags": [
+        "moral/morale",
+        "社会",
+        "比较结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr018",
+      "sentence": "The company's personnel department has been criticized for monitoring personal messages on staff devices, a practice that many consider an invasion of privacy.",
+      "answer": "该公司的人事部门因监控员工设备上的私人信息而受到批评，许多人认为这种做法侵犯了隐私。",
+      "options": [
+        "该公司的私人部门因监控员工设备上的人事信息而受到批评，许多人认为这种做法侵犯了隐私。",
+        "该公司的人事部门因监控员工设备上的个人信息而受到批评，但许多人认为这种做法并不构成对隐私的侵犯。",
+        "该公司的人事部门因监控员工设备上的私人信息而受到批评，许多人认为这种做法侵犯了隐私。",
+        "该公司的全体员工因监督私人手机上的信息而受到批评，很多人觉得这侵犯了个人隐私。"
+      ],
+      "explanation": "personnel 是“全体人员、人事（部门）”，personal 是“个人的、私人的”。personnel department 是“人事部门”，personal messages 是“私人信息”，二者不可互换；a practice that... 是同位语，不能增译否定。",
+      "tags": [
+        "personal/personnel",
+        "科技",
+        "同位语"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr019",
+      "sentence": "Although the witness gave a credible account, the jury proved surprisingly credulous about the defendant's creditable record of community service and refused to examine the physical evidence.",
+      "answer": "尽管证人提供了可信的陈述，陪审团却出人意料地轻信了被告那份值得称赞的社区服务记录，并拒绝审查实物证据。",
+      "options": [
+        "尽管证人提供了轻信的陈述，陪审团却出人意料地相信了被告可信的社区服务记录，并拒绝审查实物证据。",
+        "尽管证人提供了可信的陈述，陪审团却出人意料地轻信了被告那份值得称赞的社区服务记录，并拒绝审查实物证据。",
+        "尽管证人的陈述可信，陪审团却对被告值得称赞的社区服务记录出人意料地轻信，并审查了实物证据。",
+        "虽然证人给出了可信的说法，但陪审团对被告堪称可敬的社区服务记录出人意料地深信不疑，并拒绝检查物证。"
+      ],
+      "explanation": "credible 是“可信的”，credulous 是“轻信的”，creditable 是“值得称赞的”。三者词根相同、含义各异：credible account 可信陈述，credulous jury 轻信，creditable record 值得称赞的记录。refused 表否定，不能漏译。",
+      "tags": [
+        "credible/credulous/creditable",
+        "学术",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr020",
+      "sentence": "The region's industrial base has declined, but its industrious workforce and low energy costs have attracted manufacturers seeking to relocate production.",
+      "answer": "该地区的工业基础已经衰落，但其勤劳的劳动力和低廉的能源成本吸引了寻求迁址生产的制造商。",
+      "options": [
+        "该地区的工业基础已经衰落，但其勤劳的劳动力和低廉的能源成本吸引了寻求迁址生产的制造商。",
+        "该地区勤劳的工业基础已经衰落，但其工业劳动力与低廉的能源成本吸引了寻求转移生产的制造商。",
+        "该地区的产业基础衰退了，而它勤勉的劳动力与偏低的能源价格吸引了希望把生产迁走的制造商。",
+        "该地区工业基础已经萎缩，但其工业劳动力与低廉的能源成本吸引了寻找外包生产的企业。"
+      ],
+      "explanation": "industrial 是“工业的”，industrious 是“勤劳的、勤奋的”。industrial base 是“工业基础”，industrious workforce 是“勤劳的劳动力”；seeking to relocate production 指迁入该地区，不是“迁走”。",
+      "tags": [
+        "industrial/industrious",
+        "经济",
+        "转折"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr021",
+      "sentence": "Economists have long sought to account for the gap between productivity growth and wage growth, but many attribute it to institutional factors rather than to technology alone.",
+      "answer": "经济学家长期以来一直试图解释生产率增长与工资增长之间的差距，但许多人将其归因于制度因素，而不是仅仅归因于技术。",
+      "options": [
+        "经济学家长期试图为生产率与工资增长之间的差距负责，但许多人把它归功于制度因素而非技术。",
+        "经济学家长期试图解释生产率增长与工资增长之间的差距，但许多人把它归因于技术而非制度因素。",
+        "经济学家长期想要核算生产率与工资增长之间的差距，但许多人的解释是技术本身而非制度因素。",
+        "经济学家长期以来一直试图解释生产率增长与工资增长之间的差距，但许多人将其归因于制度因素，而不是仅仅归因于技术。"
+      ],
+      "explanation": "account for 在此是“解释、说明（原因）”，不是“占……比例”或“负责”；attribute A to B 是“把 A 归因于 B”。rather than to technology alone 表明归因于制度因素而非仅技术，关系不能颠倒。",
+      "tags": [
+        "account for/attribute to",
+        "经济",
+        "rather than"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr022",
+      "sentence": "The rapid expansion of private tutoring has given rise to concerns about educational inequality, though the phenomenon itself results from parents' anxiety rather than from any single policy.",
+      "answer": "课外辅导的迅速扩张引起了人们对教育不平等的担忧，尽管这一现象本身源于家长的焦虑，而非任何单一政策。",
+      "options": [
+        "课外辅导的迅速扩张源于教育不平等引发的担忧，尽管这一现象本身导致家长的焦虑，而非单一政策的结果。",
+        "课外辅导的迅速扩张引起了教育不平等方面的担忧，尽管这一现象本身会导致家长焦虑，而不是由任何单一政策引起。",
+        "课外辅导的迅速扩张引起了人们对教育不平等的担忧，尽管这一现象本身源于家长的焦虑，而非任何单一政策。",
+        "私立辅导的迅速扩张引起了关于教育不平等的关切，不过这一现象本身既是家长焦虑的结果，也是某种单一政策的结果。"
+      ],
+      "explanation": "give rise to 是“引起、导致”，result from 是“由……引起”，两者方向相反。rather than from any single policy 表明现象源于家长焦虑，而非单一政策，不能译成“既是……也是……”。",
+      "tags": [
+        "give rise to/result from",
+        "教育",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr023",
+      "sentence": "All research involving human participants is subject to strict ethical review, and institutions that fail to comply may find their funding subjected to additional conditions.",
+      "answer": "一切涉及人类受试者的研究都须接受严格的伦理审查，未能遵守规定的机构可能会发现其经费被附加了额外条件。",
+      "options": [
+        "所有涉及人类受试者的研究都属于严格伦理审查的主体，而未遵守规定的机构可能发现其经费成了附加条件的对象。",
+        "一切涉及人类受试者的研究都须接受严格的伦理审查，未能遵守规定的机构可能会发现其经费被附加了额外条件。",
+        "所有涉及人类受试者的研究都必须接受严格的伦理审查，而未遵守规定的机构可能发现其经费将被免除附加条件。",
+        "所有涉及人类参与者的研究都须经过严格的伦理审查，而遵守规定的机构可能发现其经费被附加额外条件。"
+      ],
+      "explanation": "be subject to 是“受……约束、须接受”，be subjected to 是“被施加、遭受”。第一处是主动接受审查，第二处 funding subjected to conditions 是“经费被附加条件”；subject 不是“主体”。",
+      "tags": [
+        "be subject to/be subjected to",
+        "社会",
+        "并列"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr024",
+      "sentence": "In terms of output, the two regions are now roughly equal, though with regard to environmental standards the northern one remains far stricter.",
+      "answer": "就产出而言，这两个地区如今大致相当，不过就环境标准而言，北方地区仍然严格得多。",
+      "options": [
+        "就产出而言，这两个地区如今大致相当，不过就环境标准而言，北方地区仍然严格得多。",
+        "就产出而言，这两个地区现在大致持平，尽管在环境标准方面，北方地区反而宽松得多。",
+        "在产出方面，两个地区大致相当，不过关于环境标准，北方地区需要更加严格。",
+        "在术语方面，这两个地区现在大致相当，尽管在环境标准上北方地区要严格得多。"
+      ],
+      "explanation": "in terms of 是“就……而言、在……方面”，不是“在术语方面”；with regard to 是“关于、就……而言”。though 引出让步，remains far stricter 是“仍然严格得多”，不是“需要更严格”。",
+      "tags": [
+        "in terms of/with regard to",
+        "经济",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr025",
+      "sentence": "The software is designed to assist physicians rather than replace them, and it should not be used for any purpose other than routine screening.",
+      "answer": "这款软件的设计用途是辅助医生而非取代医生，并且除常规筛查外不应被用于任何其他目的。",
+      "options": [
+        "这款软件旨在辅助医生，而非被医生取代，并且除常规筛查外不应用于任何目的。",
+        "这款软件旨在辅助医生而不是取代他们，因此可以被用于常规筛查之外的任何用途。",
+        "这款软件的设计目的除了辅助医生之外，还包括取代医生，并且除常规筛查外不应挪作他用。",
+        "这款软件的设计用途是辅助医生而非取代医生，并且除常规筛查外不应被用于任何其他目的。"
+      ],
+      "explanation": "rather than 是“而不是”，other than 是“除……之外”。assist rather than replace 是“辅助而非取代”，not...other than 是“除……外不用于其他目的”，两个短语不能互换，也不能译为“包括”。",
+      "tags": [
+        "rather than/other than",
+        "科技",
+        "并列"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr026",
+      "sentence": "Far from being a neutral summary, the report is anything but balanced, and its conclusion is nothing but a restatement of the sponsor's position.",
+      "answer": "这份报告远非中立综述，它根本谈不上平衡；其结论不过是对赞助方立场的重申。",
+      "options": [
+        "这份报告远非中立综述，它除了平衡什么都是；其结论只是对赞助方立场的重申。",
+        "这份报告不是中立综述，反而相当平衡；其结论远不只是赞助方立场的重申。",
+        "这份报告远非中立综述，它根本谈不上平衡；其结论不过是对赞助方立场的重申。",
+        "这份报告远非中立综述，而是无所不包的；其结论不过是对赞助方立场的重申。"
+      ],
+      "explanation": "anything but 是“根本不、绝非”，nothing but 是“不过是、仅仅是”，all but 是“几乎”。anything but balanced 是“根本谈不上平衡”，nothing but a restatement 是“不过是重申”。",
+      "tags": [
+        "anything but/nothing but",
+        "学术",
+        "否定结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr027",
+      "sentence": "Few local authorities can afford to repair the existing bridges in the region, let alone build new ones that meet modern safety standards.",
+      "answer": "该地区很少有地方当局修得起现有桥梁，更不用说新建符合现代安全标准的桥梁了。",
+      "options": [
+        "该地区很少有地方当局能负担维修现有桥梁的费用，更别说建新桥了，除非符合现代安全标准。",
+        "该地区很少有地方当局修得起现有桥梁，更不用说新建符合现代安全标准的桥梁了。",
+        "该地区少数地方当局既有能力修理现有桥梁，也能建造符合现代安全标准的新桥。",
+        "该地区许多地方当局负担不起修缮现有桥梁的费用，更不用说新建满足现代安全标准的桥梁了。"
+      ],
+      "explanation": "few 表否定，是“几乎没有”，不是“少数几个”；let alone 是“更不用说”，其后的内容与前面同类递进，不另加条件从句。",
+      "tags": [
+        "let alone/few",
+        "社会",
+        "否定"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr028",
+      "sentence": "Teachers cannot be too careful when evaluating a child's progress, for early misjudgments may shape a student's confidence for years to come and are hard to correct.",
+      "answer": "教师在评估孩子进步时再谨慎也不为过，因为早期的误判可能影响学生未来数年的自信，而且很难纠正。",
+      "options": [
+        "教师在评估孩子进步时再谨慎也不为过，因为早期的误判可能影响学生未来数年的自信，而且很难纠正。",
+        "教师在评估孩子进步时不能过于谨慎，因为早期误判会影响学生多年的自信，而且难以纠正。",
+        "教师在评估孩子进步时不能太小心，否则早期的误判便可能塑造学生数年的自信。",
+        "教师在评估孩子的进步时不必过于谨慎，因为早期的错误判断可能多年塑造学生的自信，却容易纠正。"
+      ],
+      "explanation": "cannot...too... 是“再……也不过分”，不能译为“不能过于……”。for 引导原因；are hard to correct 与 may shape... 并列，不能漏译，也不能改作“容易纠正”。",
+      "tags": [
+        "cannot...too",
+        "教育",
+        "否定结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr029",
+      "sentence": "Money is the last thing those volunteers want, and publicity is the last thing they expect from a project they joined out of conviction.",
+      "answer": "那些志愿者最不想要的就是钱，而他们出于信念参与的这个项目，最不指望得到的便是宣传。",
+      "options": [
+        "那些志愿者最终想要的东西是钱，而他们出于信念参与的项目最后期待的是宣传。",
+        "那些志愿者唯一想要的就是钱，而他们出于信念参与的这个项目唯一期待的便是宣传。",
+        "那些志愿者最不想要的就是钱，但他们出于信念加入的项目恰恰最期待宣传。",
+        "那些志愿者最不想要的就是钱，而他们出于信念参与的这个项目，最不指望得到的便是宣传。"
+      ],
+      "explanation": "the last + 名词 表示“最不……的”，是强势否定，不能按字面译为“最后的”。两处 the last thing 分别指“最不想要”和“最不指望”，期望的主体都是志愿者，不能转移给项目。",
+      "tags": [
+        "the last + 名词",
+        "社会",
+        "否定结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr030",
+      "sentence": "Not until the archive was opened to the public did scholars realize how deliberately the records had been edited before their release.",
+      "answer": "直到档案馆向公众开放，学者们才意识到这些记录在公布之前曾被多么刻意地删改过。",
+      "options": [
+        "档案馆向公众开放后，学者们才意识到这些记录曾被多么随意地编辑，而这一发现来得并不及时。",
+        "在档案馆向公众开放之前，学者们就已意识到这些记录在公布前被刻意删改过。",
+        "直到档案馆向公众开放，学者们才意识到这些记录在公布之前曾被多么刻意地删改过。",
+        "直到档案馆向公众开放，学者们才意识到这些记录在公布之前并未被刻意编辑过。"
+      ],
+      "explanation": "not until 置于句首时主句部分倒装（did scholars realize），意为“直到……才”。how deliberately the records had been edited 是宾语从句，deliberately 表示“刻意地”，不能译为“随意地”，也不能否定。",
+      "tags": [
+        "not until 倒装",
+        "学术",
+        "强调"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr031",
+      "sentence": "Much as critics admire the ambition of the reform, they doubt whether a plan that relies so heavily on voluntary compliance can deliver results within the stated deadline.",
+      "answer": "尽管批评者赞赏这项改革的雄心，他们仍怀疑一个如此依赖自愿配合的计划能否在规定的期限内取得成果。",
+      "options": [
+        "批评者越是赞赏改革的雄心，就越怀疑这样一个依赖自愿配合的计划能否按期取得成果。",
+        "尽管批评者赞赏这项改革的雄心，他们仍怀疑一个如此依赖自愿配合的计划能否在规定的期限内取得成果。",
+        "批评者非常赞赏改革的雄心，也怀疑这样一个依赖自愿配合的计划能否在规定期限内取得成果。",
+        "虽然批评者怀疑改革的雄心，但他们赞赏这一计划主要依靠自愿配合，并能在期限内出成果。"
+      ],
+      "explanation": "much as 引导让步状语从句，相当于 although，意为“尽管”，不能按字面理解为“非常”或“越……越……”。doubt whether 表示“怀疑是否”，不是“怀疑不”。",
+      "tags": [
+        "much as 让步",
+        "社会",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr032",
+      "sentence": "The scholarship will be renewed provided that the recipient maintains a satisfactory academic record, unless the committee grants an exception on medical grounds.",
+      "answer": "只要获奖者保持令人满意的学业成绩，奖学金就会续发，除非委员会基于医疗理由给予例外。",
+      "options": [
+        "只要获奖者保持令人满意的学业成绩，奖学金就会续发，除非委员会基于医疗理由给予例外。",
+        "如果该奖学金需要续期，获奖者就要保持令人满意的学业成绩，除非委员会以医疗为由授予例外。",
+        "获奖者只有保持令人满意的学业成绩，奖学金才会续发，虽然委员会会以医疗为由予以豁免。",
+        "奖学金续发的条件是获奖者保持良好成绩，不过委员会以医疗为由给予的例外除外，也就是说，除非获奖者有医疗问题，否则奖学金不予续发。"
+      ],
+      "explanation": "provided that 是“只要、如果”，引导条件；unless 是“除非”，引出例外。两者方向不同：前者使奖学金续发，后者取消这一结果，不能把 unless 译成“虽然”。",
+      "tags": [
+        "provided that/unless",
+        "教育",
+        "条件句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr033",
+      "sentence": "The failure of the initiative was not so much a matter of poor design as of weak political support at the local level.",
+      "answer": "这一倡议之所以失败，与其说是设计不善，不如说是缺乏地方层面的政治支持。",
+      "options": [
+        "这一倡议的失败不只是设计不善的问题，更是地方层面政治支持薄弱造成的。",
+        "这一倡议的失败与其说是地方层面缺乏政治支持，不如说是设计不善的问题。",
+        "这一倡议之所以失败，不是因为设计糟糕，而是因为地方政治支持薄弱；不过后者并非决定性因素。",
+        "这一倡议之所以失败，与其说是设计不善，不如说是缺乏地方层面的政治支持。"
+      ],
+      "explanation": "not so much A as B 是“与其说 A，不如说 B”，重点是 B，不能译成“不只是……更是……”的递进，也不能把 A、B 对调。",
+      "tags": [
+        "not so much A as B",
+        "社会",
+        "比较结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr034",
+      "sentence": "The stimulus package announced last year is no less than three times the size of the one introduced in 2019, yet it is expected to create no more than a modest number of jobs.",
+      "answer": "去年宣布的刺激方案规模多达 2019 年方案的三倍，但预计它能创造的就业岗位却屈指可数。",
+      "options": [
+        "去年宣布的刺激计划规模不超过 2019 年计划的三倍，预计创造的岗位也只有有限数量。",
+        "去年宣布的刺激方案规模不到 2019 年计划的三倍，但预计创造的就业岗位数量也相当有限。",
+        "去年宣布的刺激方案规模多达 2019 年方案的三倍，但预计它能创造的就业岗位却屈指可数。",
+        "去年宣布的刺激计划规模至少是 2019 年计划的三倍，不过预计它将创造的就业岗位不会少于一个可观的数量。"
+      ],
+      "explanation": "no less than 是“不少于、多达”，用于强调数量之大；no more than 是“至多、仅仅”，强调数量之少。两者都含否定词，但语气相反，不能译反。",
+      "tags": [
+        "no less than/no more than",
+        "经济",
+        "比较结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr035",
+      "sentence": "The regulations assume that firms will report violations voluntarily; otherwise, the entire monitoring system would depend on an army of inspectors that the agency cannot afford.",
+      "answer": "这些规定假定企业会主动报告违规行为；否则，整个监督体系就得依赖大批检查人员，而该机构根本养不起这么多的人。",
+      "options": [
+        "这些规定要求企业自愿上报违规行为；因此，整个监督体系将会依赖该机构无力负担的大批检查人员。",
+        "这些规定假定企业会主动报告违规行为；否则，整个监督体系就得依赖大批检查人员，而该机构根本养不起这么多的人。",
+        "规定假定企业不会自愿报告违规；若非如此，整个监督体系就将依赖该机构承担不起的检查队伍。",
+        "这些规定假定企业会自愿上报违规行为；不然的话，整个监控系统本来会依赖大量检查员，而该机构现在完全负担得起。"
+      ],
+      "explanation": "otherwise 在此是“否则、不然”，引出与前文假设相反的虚拟结果；would depend 是虚拟语气。不能把 otherwise 译为“因此”，也不能把 cannot afford 译反。",
+      "tags": [
+        "otherwise 虚拟",
+        "社会",
+        "虚拟语气"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr036",
+      "sentence": "But for the wetlands that absorb floodwater, the delta would have suffered far greater damage, a fact that policymakers were slow to recognize.",
+      "answer": "若不是有吸收洪水的湿地，三角洲遭受的损失会大得多；而政策制定者迟迟没有认识到这一点。",
+      "options": [
+        "若不是有吸收洪水的湿地，三角洲遭受的损失会大得多；而政策制定者迟迟没有认识到这一点。",
+        "除了吸收洪水的湿地之外，三角洲本来会遭受更大的损失，而政策制定者对此认识得太晚。",
+        "要不是湿地已经吸收了大量洪水，三角洲本会遭受更大损失，这一事实政策制定者很早就已认识到。",
+        "湿地在吸收洪水方面起了作用，但三角洲仍会遭受更大损失；政策制定者对此认识迟缓。"
+      ],
+      "explanation": "but for 是“要不是、若非”，引导虚拟条件；主句 would have suffered 表示与过去事实相反。slow to recognize 意为“迟迟没有认识到”，不是“很早就认识到”，也不是普通的转折。",
+      "tags": [
+        "but for 虚拟",
+        "环境",
+        "虚拟语气"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr037",
+      "sentence": "The city's economic revival has come at the expense of the green spaces that once gave its neighborhoods a sense of identity.",
+      "answer": "这座城市的经济复兴是以牺牲那些曾赋予各社区认同感的绿地为代价的。",
+      "options": [
+        "城市的经济复兴需要为绿地支付费用，而这些绿地曾让社区拥有认同感。",
+        "城市的经济复兴以绿地为代价，而这些绿地从未赋予社区认同感。",
+        "城市经济的复兴是在绿地匮乏的情况下实现的，而绿地曾给街区带来认同感。",
+        "这座城市的经济复兴是以牺牲那些曾赋予各社区认同感的绿地为代价的。"
+      ],
+      "explanation": "at the expense of 是“以……为代价”，不是“为……支付费用”。that once gave... 是定语从句，once 表示“曾经”，不能译为“从未”。",
+      "tags": [
+        "at the expense of",
+        "环境",
+        "定语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr038",
+      "sentence": "In the rush to raise test scores, many schools have lost sight of the broader purpose of education, which is to help students think for themselves.",
+      "answer": "在急于提高考试成绩的过程中，许多学校忽视了教育更宏大的目的——帮助学生独立思考。",
+      "options": [
+        "在争相提高考试成绩的过程中，许多学校看不见教育更广泛的目的，即帮助学生自己思考。",
+        "为了尽快提高考试分数，许多学校忽视了教育更广泛的目标，也就是让学生替自己思考。",
+        "在急于提高考试成绩的过程中，许多学校忽视了教育更宏大的目的——帮助学生独立思考。",
+        "在追求高分的热潮中，许多学校重新认识到教育更宏大的目的，即帮助学生独立思考。"
+      ],
+      "explanation": "lose sight of 是“忽视、忘记”，不是字面“看不见”。think for themselves 是“独立思考”，不是“替自己思考”；which 引导非限制性定语从句，指代 the broader purpose。",
+      "tags": [
+        "lose sight of",
+        "教育",
+        "非限制性定语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr039",
+      "sentence": "We tend to take for granted the infrastructure that delivers clean water and removes waste, and only notice it when the system fails.",
+      "answer": "我们往往把输送清洁用水、处理废弃物的基础设施视为理所当然，只有系统出故障时才会注意到它。",
+      "options": [
+        "我们往往把输送净水、清除废物的基础设施当作已获批准的项目，只有系统失灵时才会注意。",
+        "我们往往把输送清洁用水、处理废弃物的基础设施视为理所当然，只有系统出故障时才会注意到它。",
+        "我们倾向于免费获取输送清洁水和处理废弃物的基础设施，只有在系统失灵时才会注意。",
+        "我们总是把基础设施的清洁供水和废物处理当作理所当然，而当系统正常时反倒会注意它。"
+      ],
+      "explanation": "take...for granted 是“认为……理所当然”，granted 在此不是“已批准”，也不是“免费获取”。only notice it when the system fails 表示“只有出故障才会注意到”，不能改成“正常时反倒注意”。",
+      "tags": [
+        "take...for granted",
+        "社会",
+        "时间状语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr040",
+      "sentence": "In the light of recent evidence, the committee has revised its earlier recommendation, which was issued before the long-term effects of the technology were known.",
+      "answer": "鉴于近期出现的证据，委员会修改了先前的建议，该建议是在这项技术的长期影响尚不明确时提出的。",
+      "options": [
+        "鉴于近期出现的证据，委员会修改了先前的建议，该建议是在这项技术的长期影响尚不明确时提出的。",
+        "在近期证据的启发下，委员会修改了先前的建议，该建议是在这项技术长期影响为人所知之后提出的。",
+        "根据近期证据的启示，委员会可能修改早期建议，而该建议是在技术长期影响未知之前发布的。",
+        "在近期证据面前，委员会重新提出了先前的建议，该建议是在技术长期影响未知时提出的。"
+      ],
+      "explanation": "in the light of 是“鉴于、根据”，不是“在……的启发下”。which 引导非限制性定语从句，先行词是 recommendation；before...were known 表示“在……为人所知之前”，不能译反。",
+      "tags": [
+        "in the light of",
+        "学术",
+        "非限制性定语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr041",
+      "sentence": "Any system that relies on a single point of failure is bound to be attacked sooner or later, and companies that ignore this are liable to lose both data and trust.",
+      "answer": "任何依赖单点故障的系统迟早都会遭到攻击，而忽视了这一点的公司很可能既失去数据又失去信任。",
+      "options": [
+        "任何依赖单点故障的系统都注定迟早遭到攻击，而忽视这一点的公司有责任同时失去数据和信任。",
+        "任何依赖单点故障的系统都必然会受到攻击，而忽视这一点的公司一定会同时失去数据和信任。",
+        "任何依靠单一故障点的系统都不会迟早受攻击，忽视这一点的公司可能既丢数据又失信任。",
+        "任何依赖单点故障的系统迟早都会遭到攻击，而忽视了这一点的公司很可能既失去数据又失去信任。"
+      ],
+      "explanation": "be bound to 是“必定、注定”，be liable to 是“很可能、易于”，两者都表推断但后者程度较弱，不是“有责任”。双重否定加“不会”会改变原意。",
+      "tags": [
+        "be bound to/be liable to",
+        "科技",
+        "并列"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr042",
+      "sentence": "The course teaches students to distinguish reliable evidence from plausible assertion, a skill that cannot be acquired simply by memorizing definitions.",
+      "answer": "这门课程教学生区分可靠证据与貌似合理的断言，这种能力无法仅靠背诵定义获得。",
+      "options": [
+        "这门课程教学生把可靠证据与看似合理的断言等同起来，这种能力不能单靠背熟定义获得。",
+        "这门课程教学生区分可靠证据与貌似合理的断言，但这一技能只能通过背诵定义来获得。",
+        "这门课程教学生区分可靠证据与貌似合理的断言，这种能力无法仅靠背诵定义获得。",
+        "这门课程教学生区别对待可靠证据与看似合理的说法，而这种能力不能单靠记忆定义取得。"
+      ],
+      "explanation": "distinguish A from B 是“把 A 与 B 区分开”，不是“把二者等同”，也不是“区别对待”。cannot be acquired simply by... 是“仅靠……无法获得”，否定需保留。",
+      "tags": [
+        "distinguish A from B",
+        "教育",
+        "同位语"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr043",
+      "sentence": "Firms that fail to comply with the new disclosure rules may face fines, while those that conform to the spirit of the regulation often gain a competitive advantage.",
+      "answer": "未能遵守新披露规则的公司可能面临罚款，而那些符合该监管规定精神的公司则往往能获得竞争优势。",
+      "options": [
+        "未能遵从新披露规则的公司可能面临罚款，而顺应监管精神的那些公司常常取得竞争优势，不过前者更为常见。",
+        "未能遵守新披露规则的公司可能面临罚款，而那些符合该监管规定精神的公司则往往能获得竞争优势。",
+        "未能符合新披露规则的公司可能面临罚款，而那些遵守监管规定表述的公司通常获得竞争优势。",
+        "未能遵守新披露规则的公司可能面临罚款，而那些使监管精神顺从自己的公司往往获得竞争优势。"
+      ],
+      "explanation": "comply with 是“遵守（规定）”，conform to 是“符合、顺应（精神、标准）”。the spirit of the regulation 是“规定的精神”，不是“规定的表述”；conform to 的主语是公司，不能主客颠倒。",
+      "tags": [
+        "comply with/conform to",
+        "社会",
+        "while 对比"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr044",
+      "sentence": "The proposal is attractive in that it requires no additional funding, though critics argue that its benefits are largely symbolic rather than practical.",
+      "answer": "该提案之所以有吸引力，是因为它不需要额外资金；不过批评者认为，其好处很大程度上是象征性的，而非实际的。",
+      "options": [
+        "该提案之所以有吸引力，是因为它不需要额外资金；不过批评者认为，其好处很大程度上是象征性的，而非实际的。",
+        "该提案在不需要额外资金这一点上是有吸引力的，不过批评者说得对，它的好处主要是象征性的。",
+        "该提案具有吸引力，因为它要求不提供额外资金，尽管批评者认为其好处大体上是象征性的。",
+        "该提案具有吸引力，尽管它并不需要额外资金，而批评者认为其好处很大程度上只是象征性的。"
+      ],
+      "explanation": "in that 是复合连词，意为“因为、在于”，引导原因状语从句，不是“在……方面”，也不是 although 式的让步。no additional funding 是“不需要额外资金”，不是“不提供资金”。",
+      "tags": [
+        "in that",
+        "社会",
+        "原因状语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr045",
+      "sentence": "While the new subway line has reduced commuting time for thousands, its construction has displaced long-established businesses in the city center.",
+      "answer": "尽管新地铁线路缩短了成千上万人的通勤时间，但其施工也使市中心许多经营多年的商铺被迫迁离。",
+      "options": [
+        "当新地铁线路缩短了数千人的通勤时间时，它的建设已经把市中心的老牌企业迁走了。",
+        "新地铁线路缩短了数千人的通勤时间，同时其建设也取代了市中心的历史建筑。",
+        "虽然新地铁缩短了许多人的通勤时间，但它的修建却让市中心那些历史悠久的企业得以迁回。",
+        "尽管新地铁线路缩短了成千上万人的通勤时间，但其施工也使市中心许多经营多年的商铺被迫迁离。"
+      ],
+      "explanation": "while 在此引导让步状语从句，意为“尽管”，不是“当……时”。displaced 是“使……被迫迁离”，不能译为“使……迁回”，businesses 也不是“历史建筑”。",
+      "tags": [
+        "while 让步",
+        "社会",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr046",
+      "sentence": "If anything, the latest figures suggest that inflation is accelerating rather than slowing down, contrary to what the government has repeatedly claimed in recent months.",
+      "answer": "最新数据反而表明，通胀正在加速而非放缓，这与政府近几个月反复宣称的情况正好相反。",
+      "options": [
+        "如果真有不同之处，最新数据表明通胀在加速，而非如政府过去几个月反复声称的那样在放缓。",
+        "最新数据表明通胀正在放缓而非加速，这与政府近几个月反复声称的相反。",
+        "最新数据反而表明，通胀正在加速而非放缓，这与政府近几个月反复宣称的情况正好相反。",
+        "如果有任何变化，最新数据表明通胀正在加速，而不是政府近几个月反复声称的放缓。"
+      ],
+      "explanation": "if anything 是“如果有什么区别的话、反而”，用于修正或加强前文，不能译为“无论如何”或“如果真有不同”。accelerating rather than slowing down 是“加速而非放缓”，不能译反。",
+      "tags": [
+        "if anything",
+        "经济",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr047",
+      "sentence": "The court blocked the merger on the grounds that it would substantially reduce competition, a ruling the company has vowed to appeal.",
+      "answer": "法院以该合并会大幅削弱竞争为由阻止了合并，公司已誓言将对此裁决提起上诉。",
+      "options": [
+        "法院根据合并会大幅减少竞争的理由封锁了合并，公司已发誓对这一裁决提出上诉。",
+        "法院以该合并会大幅削弱竞争为由阻止了合并，公司已誓言将对此裁决提起上诉。",
+        "法院批准了合并，理由是它会大幅削弱竞争，而公司已发誓要对这一裁决提起上诉。",
+        "法院以该合并会大幅削弱竞争为据阻止了合并，然而公司已发誓放弃上诉。"
+      ],
+      "explanation": "on the grounds that 是“以……为理由”，that 从句说明理由；blocked 是“阻止、驳回”，不是“批准”。vowed to appeal 是“誓言上诉”，不是“放弃上诉”。",
+      "tags": [
+        "on the grounds that",
+        "社会",
+        "同位语"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr048",
+      "sentence": "The findings are more than interesting; they challenge assumptions that researchers have more or less taken for granted for three decades.",
+      "answer": "这些发现绝非仅仅有趣；它们挑战了研究者三十年来或多或少视为理所当然的一些假设。",
+      "options": [
+        "这些发现绝非仅仅有趣；它们挑战了研究者三十年来或多或少视为理所当然的一些假设。",
+        "这些发现比有趣更有趣；它们挑战了研究者三十年来大致视为理所当然的假设。",
+        "这些发现相当有趣，因此挑战了研究者三十年来几乎不假思索地接受的假设。",
+        "这些发现十分有趣，而且挑战了研究者三十年来多少视为理所当然的假设，不过事实未必如此。"
+      ],
+      "explanation": "more than + 形容词 表示“不只是、极其”，more than interesting 是“绝非仅仅有趣”，不是“比有趣更有趣”。more or less 是“或多或少、大致”，不能强加因果或转折。",
+      "tags": [
+        "more than + 形容词",
+        "学术",
+        "递进"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr049",
+      "sentence": "The algorithm is not a substitute for professional judgment, and as such it should never be used to make final decisions about patient care.",
+      "answer": "该算法不能替代专业判断，因此绝不应被用来对病人护理做出最终决定。",
+      "options": [
+        "该算法不是专业判断的替代品，而作为这样一种算法，它绝不应用于对病患护理做最终决定。",
+        "该算法并不是专业判断的替代物，正因如此，它可以被用来对病患护理做出最终决定。",
+        "该算法并非专业判断的替代品，所以它过去不应被用于对病患护理做最终决定。",
+        "该算法不能替代专业判断，因此绝不应被用来对病人护理做出最终决定。"
+      ],
+      "explanation": "as such 是“因此、就这一点而言”，指代前文“不能替代专业判断”这一性质，不是“作为这样一种算法”。never 表强否定，不能译为“可以”。",
+      "tags": [
+        "as such",
+        "科技",
+        "否定"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr050",
+      "sentence": "The treatment is effective but not particularly efficient, since it requires weekly hospital visits that many patients in rural areas cannot sustain.",
+      "answer": "这种治疗有效，但效率并不算高，因为它要求每周到医院就诊，而农村地区的许多病人无法长期坚持。",
+      "options": [
+        "这种治疗很高效但不特别有效，因为它要求每周去医院，而许多农村病人难以维持。",
+        "该治疗效果不错，但并非特别经济，因为它需要病人每周到医院就诊，而农村许多患者负担不起。",
+        "这种治疗有效，但效率并不算高，因为它要求每周到医院就诊，而农村地区的许多病人无法长期坚持。",
+        "这种治疗既有效又高效，因为它要求每周到医院就诊，而农村地区的许多病人能够坚持。"
+      ],
+      "explanation": "effective 是“有效的”，efficient 是“高效的、效率高的”，effective but not particularly efficient 是“有效但效率不高”。sustain 在此是“长期坚持”，不是“负担费用”；cannot 的否定也不能漏。",
+      "tags": [
+        "effective/efficient",
+        "科技",
+        "原因状语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr051",
+      "sentence": "A disinterested observer would note that the panel's members were largely uninterested in the evidence presented by the minority, and focused instead on procedure.",
+      "answer": "一个公正的观察者会注意到，该委员会成员对少数派提交的证据大多不感兴趣，而是转而关注程序问题。",
+      "options": [
+        "一个不感兴趣的观察者会注意到，委员会成员对少数派提出的证据大多没有利害关系，而是转而关注程序问题。",
+        "一个公正的观察者会注意到，该委员会成员对少数派提交的证据大多不感兴趣，而是转而关注程序问题。",
+        "一个公正的观察者肯定会注意到，委员会成员对少数派提供的证据基本上不感兴趣，因此专注于程序。",
+        "一个无利害关系的观察者会发现，委员会成员对少数派提出的证据并非不感兴趣，只是转而关注程序问题。"
+      ],
+      "explanation": "disinterested 是“公正的、无利害关系的”，uninterested 是“不感兴趣的”。两词都含 interest，但 disinterested 强调公正，不能混用；would 表推测，largely 表程度。",
+      "tags": [
+        "uninterested/disinterested",
+        "学术",
+        "并列"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr052",
+      "sentence": "Excess data stored without proper access controls creates both legal and security risks, particularly when employees can access records from personal devices.",
+      "answer": "在缺乏适当访问控制的情况下存储过多数据会带来法律和安全双重风险，尤其是当员工能从个人设备访问记录时。",
+      "options": [
+        "在缺乏适当访问控制的情况下存储过多数据会带来法律和安全双重风险，尤其是当员工能从个人设备访问记录时。",
+        "缺乏适当准入控制的额外数据会带来法律和安全风险，尤其当员工能从私人设备获取记录时。",
+        "缺少适当访问控制的过量数据会产生法律与安全双重风险，尤其当员工无法从个人设备访问记录时。",
+        "无法访问控制系统的过量数据会带来法律和安全风险，特别是当员工可以用个人设备访问记录时。"
+      ],
+      "explanation": "excess 是“过量的、过多的”，access 是“进入、访问（权）”；access controls 是“访问控制”，excess data 是“过量数据”。without 表否定，不能译为“无法访问”，when...can 也不能译反。",
+      "tags": [
+        "access/excess",
+        "科技",
+        "时间状语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr053",
+      "sentence": "Many consumers are conscious of the environmental cost of fast fashion, yet few act on their conscience when a cheaper alternative is available.",
+      "answer": "许多消费者意识到快时尚的环境代价，但当有更便宜的替代品时，很少有人会凭良心行事。",
+      "options": [
+        "许多消费者对快时尚的环境代价有良心，但当更便宜的替代品出现时，很少有人会意识到自己在做什么。",
+        "很多消费者意识到快时尚的环境成本，不过当更便宜的选择摆在面前时，几乎没人会认真考虑良心的代价。",
+        "许多消费者并未意识到快时尚的环境代价，因此当有更便宜的替代品时，他们都凭良心行事。",
+        "许多消费者意识到快时尚的环境代价，但当有更便宜的替代品时，很少有人会凭良心行事。"
+      ],
+      "explanation": "conscious 是形容词“意识到的”，conscience 是名词“良心、良知”。be conscious of 是“意识到”，act on one's conscience 是“凭良心行事”，few 表否定。",
+      "tags": [
+        "conscience/conscious",
+        "社会",
+        "转折"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr054",
+      "sentence": "The incidence of reported crimes has fallen, though one widely covered incident last month has renewed public anxiety about safety in the city center.",
+      "answer": "报案犯罪的发生率已经下降，尽管上月一起被广泛报道的事件重新引发了公众对市中心安全的担忧。",
+      "options": [
+        "已报告的犯罪事件有所减少，不过上个月一起广受报道的发生率再次引发了公众对市中心安全的担忧。",
+        "报案犯罪的发生率已经下降，但上个月一起被广泛掩盖的事件再次引发了公众对安全的焦虑。",
+        "报案犯罪的发生率已经下降，尽管上月一起被广泛报道的事件重新引发了公众对市中心安全的担忧。",
+        "报案犯罪的发生率有所下降，尽管上个月一起被广泛报道的事故让公众对市中心的安全更加放心。"
+      ],
+      "explanation": "incidence 是“发生率、发病率”，incident 是“事件、事故”。the incidence of reported crimes 是“报案犯罪的发生率”，one widely covered incident 是“一起被广泛报道的事件”；renewed anxiety 不能译反。",
+      "tags": [
+        "incident/incidence",
+        "社会",
+        "让步"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr055",
+      "sentence": "A careful review of the evidence must precede any decision to withdraw the drug, and regulators have promised to proceed cautiously once the review is complete.",
+      "answer": "在决定撤回该药物之前，必须先仔细审查证据；监管机构已承诺，一旦审查完成将谨慎推进。",
+      "options": [
+        "谨慎的证据审查必须领先于任何撤回药物的决定，监管机构已承诺审查完成后会谨慎地继续进行。",
+        "在决定撤回该药物之前，必须先仔细审查证据；监管机构已承诺，一旦审查完成将谨慎推进。",
+        "必须先行仔细审查证据才能决定撤回该药，而监管机构承诺审查结束后会谨慎地中止。",
+        "对证据的仔细审查可能先于撤回药物的任何决定，监管机构也已承诺审查完成后将迅速推进。"
+      ],
+      "explanation": "precede 是“先于、在……之前发生”，proceed 是“继续进行、着手”。must precede 表示审查在先，proceed cautiously 表示谨慎推进，不能译为“中止”；cautiously 也不是“迅速”。",
+      "tags": [
+        "precede/proceed",
+        "科技",
+        "时间顺序"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr056",
+      "sentence": "Fresh water is a limited resource, and the region's main source of it lies in glaciers that are shrinking faster than models predicted.",
+      "answer": "淡水是一种有限的资源，而该地区淡水的主要来源是冰川，这些冰川正以快于模型预测的速度消融。",
+      "options": [
+        "淡水是一种有限的资源，而该地区淡水的主要来源是冰川，这些冰川正以快于模型预测的速度消融。",
+        "淡水是一种有限的来源，而该地区的主要资源位于冰川之中，这些冰川的缩减速度比模型预测的更快。",
+        "淡水是有限资源，该地区淡水的主要源头在于冰川，而这些冰川正以慢于模型预测的速度缩小。",
+        "淡水资源有限，该地区主要的淡水来源在于正在扩大的冰川，其速度比模型预测的更快。"
+      ],
+      "explanation": "resource 是“资源”，source 是“来源、源头”。a limited resource 是“有限的资源”，main source 是“主要来源”；faster than 不能译反，shrinking 也不是“扩大”。",
+      "tags": [
+        "source/resource",
+        "环境",
+        "比较结构"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr057",
+      "sentence": "Teachers who overlook persistent signs of stress may unintentionally neglect the very students who most need support from an adult they trust.",
+      "answer": "忽视持续压力迹象的教师，可能会在无意中冷落了那些最需要一位可信任成年人支持的学生。",
+      "options": [
+        "忽略持续性压力信号的老师也许会无意间忽视最需要信任的成年人支持的学生。",
+        "那些忽视持续压力迹象的老师可能会故意忽略最需要支持的学生，而这些学生恰恰信任成年人。",
+        "老师如果发现学生持续的压力迹象，就会有意冷落最需要支持的学生，尽管学生信任他们。",
+        "忽视持续压力迹象的教师，可能会在无意中冷落了那些最需要一位可信任成年人支持的学生。"
+      ],
+      "explanation": "overlook 是“忽视、未注意到”，neglect 是“疏于照顾、冷落”，ignore 是“故意不理睬”。unintentionally 表示“无意中”，不是“故意”；the very students 强调“正是那些学生”。",
+      "tags": [
+        "neglect/ignore/overlook",
+        "教育",
+        "定语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr058",
+      "sentence": "A growing amount of plastic waste ends up in the ocean, and the number of species affected by it has risen sharply over the past decade.",
+      "answer": "越来越多的塑料垃圾最终流入海洋，而受其影响的物种数量在过去十年间急剧上升。",
+      "options": [
+        "越来越多的塑料垃圾数量最终流入海洋，受其影响物种的数量在过去十年里急剧上升。",
+        "越来越多的塑料废物流入海洋，而受其影响物种的数量却在过去十年中急剧下降。",
+        "越来越多的塑料垃圾最终流入海洋，而受其影响的物种数量在过去十年间急剧上升。",
+        "大量增长的塑料垃圾最终进入海洋，受影响的物种数目在过去十年里缓慢上升。"
+      ],
+      "explanation": "amount 修饰不可数名词（waste），number 修饰可数名词（species）；a growing amount of 是“越来越多的”，the number of...has risen 是“数量上升”。risen sharply 不是“下降”，也不是“缓慢上升”。",
+      "tags": [
+        "amount/number",
+        "环境",
+        "并列"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr059",
+      "sentence": "The program enjoys favorable conditions for expansion, but it is not the favorite of the ministry, which prefers shorter, cheaper pilot projects.",
+      "answer": "该计划具备有利的扩展条件，但它并非教育部的首选，教育部更青睐周期更短、成本更低的试点项目。",
+      "options": [
+        "该计划拥有最受青睐的扩展条件，但它并不是教育部的最爱，教育部更青睐较短的廉价试点项目。",
+        "该计划具备有利的扩展条件，但它并非教育部的首选，教育部更青睐周期更短、成本更低的试点项目。",
+        "该计划具备有利的扩张条件，但它并不是教育部喜欢的项目，因此教育部更青睐周期短、花费低的试点。",
+        "该计划享受有利的扩张条件，而教育部最喜欢它，因为教育部更青睐更短更省的试点项目。"
+      ],
+      "explanation": "favorable 是“有利的”，favorite 是“最喜爱的、首选”。favorable conditions 是“有利条件”，the favorite of the ministry 是“教育部的最爱、首选”；which 引导非限制性定语从句，不是因果关系。",
+      "tags": [
+        "favorable/favorite",
+        "教育",
+        "非限制性定语从句"
+      ],
+      "level": "考研"
+    },
+    {
+      "id": "tr060",
+      "sentence": "Continual interruptions may be more damaging to deep work than continuous noise, because each interruption forces the brain to rebuild its focus from scratch.",
+      "answer": "频繁的打断对深度工作的危害可能大于持续不断的噪音，因为每一次打断都迫使大脑从零开始重建专注。",
+      "options": [
+        "频繁的打断对深度工作的危害可能大于持续不断的噪音，因为每一次打断都迫使大脑从零开始重建专注。",
+        "持续不断的打断对深度工作的损害可能大于频繁的噪音，因为每次打断都会迫使大脑从头重建注意力。",
+        "反复的打断对深度工作的伤害可能超过持续不断的噪音，但每次打断都让大脑不必重新集中注意力。",
+        "持续打断对深度工作的损害比持续的噪声更大，因为每次干扰都会让大脑彻底忘记专注的方法。"
+      ],
+      "explanation": "continual 是“反复发生的、时断时续的”，continuous 是“连续不断的”。continual interruptions 是“不断被打断”，continuous noise 是“持续的噪音”，两者不能互换；forces 不能译成“让……不必”。",
+      "tags": [
+        "continual/continuous",
+        "科技",
+        "比较结构"
+      ],
+      "level": "考研"
+    }
+  ]
+}

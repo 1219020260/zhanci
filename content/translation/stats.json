@@ -1,0 +1,644 @@
+{
+  "id": "kaoyan-translation",
+  "name": "考研翻译 · 易混词与同义替换",
+  "contentVersion": "1.0.0",
+  "generatedAt": "2026-12-07",
+  "totalItems": 60,
+  "idRange": [
+    "tr001",
+    "tr060"
+  ],
+  "counts": {
+    "items": 60,
+    "options": 240,
+    "distinctSentences": 60,
+    "distinctOptionStrings": 240,
+    "distinctPointTags": 60
+  },
+  "topicDistribution": {
+    "学术": 11,
+    "社会": 16,
+    "经济": 9,
+    "教育": 9,
+    "科技": 9,
+    "环境": 6
+  },
+  "topicSource": "每题的 tags 中恰好含一个话题标签：学术/社会/经济/教育/科技/环境",
+  "pointCoverage": [
+    {
+      "point": "affect/effect",
+      "count": 1,
+      "ids": [
+        "tr001"
+      ]
+    },
+    {
+      "point": "adapt/adopt",
+      "count": 1,
+      "ids": [
+        "tr002"
+      ]
+    },
+    {
+      "point": "principal/principle",
+      "count": 1,
+      "ids": [
+        "tr003"
+      ]
+    },
+    {
+      "point": "imply/infer",
+      "count": 1,
+      "ids": [
+        "tr004"
+      ]
+    },
+    {
+      "point": "economic/economical",
+      "count": 1,
+      "ids": [
+        "tr005"
+      ]
+    },
+    {
+      "point": "historic/historical",
+      "count": 1,
+      "ids": [
+        "tr006"
+      ]
+    },
+    {
+      "point": "considerable/considerate",
+      "count": 1,
+      "ids": [
+        "tr007"
+      ]
+    },
+    {
+      "point": "alternate/alternative",
+      "count": 1,
+      "ids": [
+        "tr008"
+      ]
+    },
+    {
+      "point": "comprehensive/comprehensible",
+      "count": 1,
+      "ids": [
+        "tr009"
+      ]
+    },
+    {
+      "point": "respectable/respectful/respective",
+      "count": 1,
+      "ids": [
+        "tr010"
+      ]
+    },
+    {
+      "point": "sensible/sensitive",
+      "count": 1,
+      "ids": [
+        "tr011"
+      ]
+    },
+    {
+      "point": "rise/raise",
+      "count": 1,
+      "ids": [
+        "tr012"
+      ]
+    },
+    {
+      "point": "lie/lay",
+      "count": 1,
+      "ids": [
+        "tr013"
+      ]
+    },
+    {
+      "point": "assure/ensure/insure",
+      "count": 1,
+      "ids": [
+        "tr014"
+      ]
+    },
+    {
+      "point": "accept/except",
+      "count": 1,
+      "ids": [
+        "tr015"
+      ]
+    },
+    {
+      "point": "compliment/complement",
+      "count": 1,
+      "ids": [
+        "tr016"
+      ]
+    },
+    {
+      "point": "moral/morale",
+      "count": 1,
+      "ids": [
+        "tr017"
+      ]
+    },
+    {
+      "point": "personal/personnel",
+      "count": 1,
+      "ids": [
+        "tr018"
+      ]
+    },
+    {
+      "point": "credible/credulous/creditable",
+      "count": 1,
+      "ids": [
+        "tr019"
+      ]
+    },
+    {
+      "point": "industrial/industrious",
+      "count": 1,
+      "ids": [
+        "tr020"
+      ]
+    },
+    {
+      "point": "account for/attribute to",
+      "count": 1,
+      "ids": [
+        "tr021"
+      ]
+    },
+    {
+      "point": "give rise to/result from",
+      "count": 1,
+      "ids": [
+        "tr022"
+      ]
+    },
+    {
+      "point": "be subject to/be subjected to",
+      "count": 1,
+      "ids": [
+        "tr023"
+      ]
+    },
+    {
+      "point": "in terms of/with regard to",
+      "count": 1,
+      "ids": [
+        "tr024"
+      ]
+    },
+    {
+      "point": "rather than/other than",
+      "count": 1,
+      "ids": [
+        "tr025"
+      ]
+    },
+    {
+      "point": "anything but/nothing but",
+      "count": 1,
+      "ids": [
+        "tr026"
+      ]
+    },
+    {
+      "point": "let alone/few",
+      "count": 1,
+      "ids": [
+        "tr027"
+      ]
+    },
+    {
+      "point": "cannot...too",
+      "count": 1,
+      "ids": [
+        "tr028"
+      ]
+    },
+    {
+      "point": "the last + 名词",
+      "count": 1,
+      "ids": [
+        "tr029"
+      ]
+    },
+    {
+      "point": "not until 倒装",
+      "count": 1,
+      "ids": [
+        "tr030"
+      ]
+    },
+    {
+      "point": "much as 让步",
+      "count": 1,
+      "ids": [
+        "tr031"
+      ]
+    },
+    {
+      "point": "provided that/unless",
+      "count": 1,
+      "ids": [
+        "tr032"
+      ]
+    },
+    {
+      "point": "not so much A as B",
+      "count": 1,
+      "ids": [
+        "tr033"
+      ]
+    },
+    {
+      "point": "no less than/no more than",
+      "count": 1,
+      "ids": [
+        "tr034"
+      ]
+    },
+    {
+      "point": "otherwise 虚拟",
+      "count": 1,
+      "ids": [
+        "tr035"
+      ]
+    },
+    {
+      "point": "but for 虚拟",
+      "count": 1,
+      "ids": [
+        "tr036"
+      ]
+    },
+    {
+      "point": "at the expense of",
+      "count": 1,
+      "ids": [
+        "tr037"
+      ]
+    },
+    {
+      "point": "lose sight of",
+      "count": 1,
+      "ids": [
+        "tr038"
+      ]
+    },
+    {
+      "point": "take...for granted",
+      "count": 1,
+      "ids": [
+        "tr039"
+      ]
+    },
+    {
+      "point": "in the light of",
+      "count": 1,
+      "ids": [
+        "tr040"
+      ]
+    },
+    {
+      "point": "be bound to/be liable to",
+      "count": 1,
+      "ids": [
+        "tr041"
+      ]
+    },
+    {
+      "point": "distinguish A from B",
+      "count": 1,
+      "ids": [
+        "tr042"
+      ]
+    },
+    {
+      "point": "comply with/conform to",
+      "count": 1,
+      "ids": [
+        "tr043"
+      ]
+    },
+    {
+      "point": "in that",
+      "count": 1,
+      "ids": [
+        "tr044"
+      ]
+    },
+    {
+      "point": "while 让步",
+      "count": 1,
+      "ids": [
+        "tr045"
+      ]
+    },
+    {
+      "point": "if anything",
+      "count": 1,
+      "ids": [
+        "tr046"
+      ]
+    },
+    {
+      "point": "on the grounds that",
+      "count": 1,
+      "ids": [
+        "tr047"
+      ]
+    },
+    {
+      "point": "more than + 形容词",
+      "count": 1,
+      "ids": [
+        "tr048"
+      ]
+    },
+    {
+      "point": "as such",
+      "count": 1,
+      "ids": [
+        "tr049"
+      ]
+    },
+    {
+      "point": "effective/efficient",
+      "count": 1,
+      "ids": [
+        "tr050"
+      ]
+    },
+    {
+      "point": "uninterested/disinterested",
+      "count": 1,
+      "ids": [
+        "tr051"
+      ]
+    },
+    {
+      "point": "access/excess",
+      "count": 1,
+      "ids": [
+        "tr052"
+      ]
+    },
+    {
+      "point": "conscience/conscious",
+      "count": 1,
+      "ids": [
+        "tr053"
+      ]
+    },
+    {
+      "point": "incident/incidence",
+      "count": 1,
+      "ids": [
+        "tr054"
+      ]
+    },
+    {
+      "point": "precede/proceed",
+      "count": 1,
+      "ids": [
+        "tr055"
+      ]
+    },
+    {
+      "point": "source/resource",
+      "count": 1,
+      "ids": [
+        "tr056"
+      ]
+    },
+    {
+      "point": "neglect/ignore/overlook",
+      "count": 1,
+      "ids": [
+        "tr057"
+      ]
+    },
+    {
+      "point": "amount/number",
+      "count": 1,
+      "ids": [
+        "tr058"
+      ]
+    },
+    {
+      "point": "favorable/favorite",
+      "count": 1,
+      "ids": [
+        "tr059"
+      ]
+    },
+    {
+      "point": "continual/continuous",
+      "count": 1,
+      "ids": [
+        "tr060"
+      ]
+    }
+  ],
+  "coreConfusableChecklist": {
+    "affect/effect": {
+      "id": "tr001",
+      "covered": true
+    },
+    "adapt/adopt": {
+      "id": "tr002",
+      "covered": true
+    },
+    "principal/principle": {
+      "id": "tr003",
+      "covered": true
+    },
+    "imply/infer": {
+      "id": "tr004",
+      "covered": true
+    },
+    "economic/economical": {
+      "id": "tr005",
+      "covered": true
+    },
+    "historic/historical": {
+      "id": "tr006",
+      "covered": true
+    },
+    "considerable/considerate": {
+      "id": "tr007",
+      "covered": true
+    },
+    "alternate/alternative": {
+      "id": "tr008",
+      "covered": true
+    },
+    "comprehensive/comprehensible": {
+      "id": "tr009",
+      "covered": true
+    },
+    "respectable/respectful/respective": {
+      "id": "tr010",
+      "covered": true
+    },
+    "sensible/sensitive": {
+      "id": "tr011",
+      "covered": true
+    },
+    "rise/raise": {
+      "id": "tr012",
+      "covered": true
+    },
+    "lie/lay": {
+      "id": "tr013",
+      "covered": true
+    },
+    "assure/ensure/insure": {
+      "id": "tr014",
+      "covered": true
+    }
+  },
+  "synonymPhraseChecklist": {
+    "account for / attribute to": {
+      "id": "tr021",
+      "covered": true
+    },
+    "give rise to / result from（对比 result in）": {
+      "id": "tr022",
+      "covered": true
+    },
+    "be subject to / be subjected to": {
+      "id": "tr023",
+      "covered": true
+    },
+    "in terms of / with regard to": {
+      "id": "tr024",
+      "covered": true
+    },
+    "rather than / other than": {
+      "id": "tr025",
+      "covered": true
+    }
+  },
+  "answerPositionDistribution": {
+    "第1项": 15,
+    "第2项": 15,
+    "第3项": 15,
+    "第4项": 15
+  },
+  "sentenceLength": {
+    "min": 21,
+    "max": 34,
+    "avg": 24.8,
+    "unit": "词"
+  },
+  "levelDistribution": {
+    "考研": 60
+  },
+  "checks": {
+    "totalItems": 60,
+    "idsUniqueSequential": true,
+    "sentencesUnique": true,
+    "sentenceWordRange20to55": true,
+    "optionsExactly4": true,
+    "answerAppearsExactlyOnce": true,
+    "optionsUniqueWithinItem": true,
+    "explanation1to3Sentences": true,
+    "tags1to3WithTopic": true,
+    "levelAllKaoyan": true,
+    "distinctPointTags": 60,
+    "topicsCovered": true,
+    "coreConfusable14Covered": true,
+    "synonymPhraseCovered": true,
+    "utf8NoBom": true,
+    "jsonParsable": true,
+    "errorCount": 0
+  },
+  "sampleReview": {
+    "reviewed": 10,
+    "ids": [
+      "tr001",
+      "tr008",
+      "tr012",
+      "tr014",
+      "tr019",
+      "tr023",
+      "tr025",
+      "tr030",
+      "tr037",
+      "tr058"
+    ],
+    "method": "逐题人工核对 sentence 语法与词数、answer 忠实度/通顺度/漏译、3 个干扰项各自的错误依据、explanation 是否指向目标考点",
+    "result": "10/10 通过",
+    "items": [
+      {
+        "id": "tr001",
+        "focus": "affect/effect + persist long after",
+        "verdict": "通过"
+      },
+      {
+        "id": "tr008",
+        "focus": "alternate/alternative + when 从句",
+        "verdict": "通过"
+      },
+      {
+        "id": "tr012",
+        "focus": "rise/raise + not simply 主语",
+        "verdict": "通过（复核时改写第 2 项干扰句，使错误更明确）"
+      },
+      {
+        "id": "tr014",
+        "focus": "assure/ensure/insure + doubt whether",
+        "verdict": "通过（复核时把第 2 项“怀疑…足以”改为“相信…足以”，避免歧义）"
+      },
+      {
+        "id": "tr019",
+        "focus": "credible/credulous/creditable + refused 否定",
+        "verdict": "通过"
+      },
+      {
+        "id": "tr023",
+        "focus": "be subject to / be subjected to",
+        "verdict": "通过"
+      },
+      {
+        "id": "tr025",
+        "focus": "rather than / other than",
+        "verdict": "通过（复核时改写第 2 项干扰句）"
+      },
+      {
+        "id": "tr030",
+        "focus": "not until 部分倒装 + deliberately",
+        "verdict": "通过"
+      },
+      {
+        "id": "tr037",
+        "focus": "at the expense of + once 定语从句",
+        "verdict": "通过"
+      },
+      {
+        "id": "tr058",
+        "focus": "amount/number + risen sharply",
+        "verdict": "通过"
+      }
+    ],
+    "fixesApplied": [
+      "tr012",
+      "tr014",
+      "tr025",
+      "tr046"
+    ]
+  },
+  "notes": [
+    "每题 options 由 3 个针对性误译 + 1 个正确译文组成，正确项在 4 个位置各 15 题，避免位置规律。",
+    "tags[0] 为该题主考点（易混词 / 同义替换 / 固定短语 / 语法结构），其余标签为话题与辅助点。",
+    "全量校验由本地脚本对 items.json 执行：60/60 通过，0 错误；文件 UTF-8 无 BOM、JSON 可解析。",
+    "本目录只包含 items.json、README.md、stats.json 三个文件，不依赖 App 或构建产物。"
+  ]
+}

@@ -148,6 +148,7 @@ public class MainActivity extends Activity {
     private TextView btnWordList;
     private TextView btnPracticeChoice;
     private TextView btnPracticeSpell;
+    private TextView btnPracticeTranslate;
 
     private TextView tvStatsLearned;
     private TextView tvStatsMastered;
@@ -294,7 +295,7 @@ public class MainActivity extends Activity {
                 } else if (due > 0) {
                     startLearning(LearnActivity.MODE_REVIEW);
                 } else {
-                    Ui.toast(MainActivity.this, "今日目标已完成，明天再来斩词吧");
+                    Ui.toast(MainActivity.this, "今日目标已完成，明天再来词芽吧");
                 }
             }
         });
@@ -385,6 +386,7 @@ public class MainActivity extends Activity {
         btnWordList = panelBooks.findViewById(R.id.btn_word_list);
         btnPracticeChoice = panelBooks.findViewById(R.id.btn_practice_choice);
         btnPracticeSpell = panelBooks.findViewById(R.id.btn_practice_spell);
+        btnPracticeTranslate = panelBooks.findViewById(R.id.btn_practice_translate);
 
         btnWordList.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -406,7 +408,14 @@ public class MainActivity extends Activity {
             });
         }
         if (btnPracticeSpell != null) {
-            btnPracticeSpell.setOnClickListener(new View.OnClickListener() {
+            btnPracticeTranslate.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(MainActivity.this, TranslationActivity.class));
+                Ui.seamlessForward(MainActivity.this);
+            }
+        });
+        btnPracticeSpell.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
                     if (store.learnedCount(deck) < 1) {
@@ -748,7 +757,7 @@ public class MainActivity extends Activity {
                 checked = i;
             }
         }
-        OppoSheet.choice(this, getString(R.string.goal_dialog_title), "每天想斩多少个词？",
+        OppoSheet.choice(this, getString(R.string.goal_dialog_title), "每天想培育多少个词？",
                 labels, checked, new OppoSheet.OnChoice() {
                     @Override
                     public void onChoice(int index) {
@@ -1098,7 +1107,7 @@ public class MainActivity extends Activity {
             tvProfileSub.setText("已连续打卡 " + streak + " 天 · 累计学会 "
                     + store.learnedCount(deck) + " 词");
         } else {
-            tvProfileSub.setText("今天也要斩几个词");
+            tvProfileSub.setText("今天也要种几个新词");
         }
         tvGoalValue.setText(getString(R.string.daily_goal_value, store.goal()));
         switchSpeak.setChecked(store.autoSpeak());

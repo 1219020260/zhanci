@@ -100,15 +100,15 @@ public final class ReminderScheduler {
         }
         PendingIntent contentIntent = PendingIntent.getActivity(context, 31001, open, flags);
 
-        String title;
+        // OPPO 通知设计规范：标题短且固定、避免变量与重复应用名；正文一行可展开
+        String title = context.getString(R.string.reminder_notification_title);
         String text;
-        if (remaining > 0) {
-            title = "今天还差 " + remaining + " 个词";
-            text = due > 0 ? "还有 " + due + " 个词等着复习，来斩几刀吧"
-                    : "花几分钟，把今天的单词斩完";
+        if (remaining > 0 && due > 0) {
+            text = context.getString(R.string.reminder_body_both, remaining, due);
+        } else if (remaining > 0) {
+            text = context.getString(R.string.reminder_body_new, remaining);
         } else {
-            title = "今日新词已完成，复习一下？";
-            text = "还有 " + due + " 个词等着复习";
+            text = context.getString(R.string.reminder_body_review, due);
         }
 
         Notification.Builder builder;
@@ -124,6 +124,8 @@ public final class ReminderScheduler {
                 .setAutoCancel(true)
                 .setContentIntent(contentIntent)
                 .setShowWhen(true)
+                .setCategory(Notification.CATEGORY_REMINDER)
+                .setOnlyAlertOnce(true)
                 .setWhen(System.currentTimeMillis());
         if (Build.VERSION.SDK_INT >= 21) {
             builder.setColor(Ui.color(context, R.color.brand));

@@ -63,8 +63,8 @@ public final class WidgetUpdater {
         int actionMode = 0;
         if (!onboarded) {
             streak = "📒 " + deck.words.size() + " 词";
-            sub = "打开斩词，开始你的手写词库";
-            action = "打开斩词";
+            sub = "打开词芽，开始你的手写词库";
+            action = "打开词芽";
         } else if (guest) {
             streak = "🛡️ 访客模式";
             sub = "未开启学习记录 · 还差 " + remaining + " 个词";
@@ -109,7 +109,7 @@ public final class WidgetUpdater {
         PendingIntent actionPi = PendingIntent.getActivity(context, REQ_START, target,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         views.setOnClickPendingIntent(R.id.widget_action, actionPi);
-        views.setContentDescription(R.id.widget_root, "斩词今日学习进度，点击打开应用");
+        views.setContentDescription(R.id.widget_root, "词芽今日学习进度，点击打开应用");
         return views;
     }
 }

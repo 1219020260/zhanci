@@ -33,7 +33,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-black"
-                    android:text="晚上好，单词猎人"
+                    android:text="晚上好，词芽园丁"
                     android:textColor="@color/text_primary"
                     android:textSize="22sp" />
 

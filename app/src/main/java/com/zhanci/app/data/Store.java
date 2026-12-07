@@ -47,7 +47,7 @@ public class Store {
     private final Map<String, DayStat> days = new TreeMap<>();
 
     private int goal = 20;
-    private String nickname = "单词猎人";
+    private String nickname = "词芽园丁";
     private boolean autoSpeak = true;
     private boolean haptic = true;
     private boolean onboarded = false;
@@ -69,7 +69,10 @@ public class Store {
 
     private void load() {
         goal = sp.getInt("goal", 20);
-        nickname = sp.getString("nickname", "单词猎人");
+        nickname = sp.getString("nickname", "词芽园丁");
+        if ("单词猎人".equals(nickname) || "斩词用户".equals(nickname)) {
+            nickname = "词芽园丁";
+        }
         autoSpeak = sp.getBoolean("auto_speak", true);
         haptic = sp.getBoolean("haptic", true);
         onboarded = sp.getBoolean("onboarded", false);

@@ -31,7 +31,7 @@
         android:layout_marginTop="4dp"
         android:paddingLeft="24dp"
         android:paddingRight="24dp"
-        android:text="每天到点提醒你回来斩几个词"
+        android:text="每天到点提醒你回来看看词芽"
         android:textColor="@color/text_secondary"
         android:textSize="12sp" />
 

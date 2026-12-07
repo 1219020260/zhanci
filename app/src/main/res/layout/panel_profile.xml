@@ -55,7 +55,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-black"
-                    android:text="单词猎人"
+                    android:text="词芽园丁"
                     android:textColor="@color/text_primary"
                     android:textSize="19sp" />
 
@@ -64,7 +64,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="3dp"
-                    android:text="今天也要斩几个词"
+                    android:text="今天也要种几个新词"
                     android:textColor="@color/text_secondary"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -528,7 +528,7 @@
             android:layout_marginTop="26dp"
             android:gravity="center"
             android:lineSpacingMultiplier="1.3"
-            android:text="斩词 v1.0.0 · 离线 · 无广告 · 不收集信息"
+            android:text="词芽 v1.0.0 · 离线 · 无广告 · 不收集信息"
             android:textColor="@color/text_tertiary"
             android:textSize="11sp" />
     </LinearLayout>

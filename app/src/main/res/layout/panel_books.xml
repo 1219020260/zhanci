@@ -186,7 +186,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="学过的词，换一种方式再斩一遍"
+                android:text="学过的词，换一种方式再练一遍"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
 
@@ -213,6 +213,13 @@
                     android:layout_weight="1"
                     android:text="@string/practice_spell" />
             </LinearLayout>
+            <TextView
+                android:id="@+id/btn_practice_translate"
+                style="@style/Widget.ZhanCi.ButtonSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/practice_translate" />
         </LinearLayout>
 
         <LinearLayout

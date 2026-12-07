@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""斩词仓库轻量校验（push / PR 时由 .github/workflows/repository-checks.yml 调用）。
+"""词芽仓库轻量校验（push / PR 时由 .github/workflows/repository-checks.yml 调用）。
 
 只做静态、离线、无副作用的校验，不构建 APK（构建依赖本地 Windows 工具链）：
 
@@ -350,7 +350,7 @@ def check_readme_links():
 # ---------------------------------------------------------------- 汇总
 
 def main():
-    print("== 斩词仓库校验（%s）==" % ROOT)
+    print("== 词芽仓库校验（%s）==" % ROOT)
     files = tracked_files()
     check_tracked_files(files)
     check_json(files)
@@ -363,7 +363,7 @@ def main():
 
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
-        lines = ["## 斩词仓库校验", ""]
+        lines = ["## 词芽仓库校验", ""]
         lines.append("- 通过：%d 项" % len(PASSED))
         lines.append("- 警告：%d 项" % len(WARNINGS))
         lines.append("- 失败：%d 项" % len(ERRORS))

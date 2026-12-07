@@ -56,6 +56,12 @@
             android:windowSoftInputMode="adjustNothing" />
 
         <activity
+            android:name=".ui.TranslationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.ZhanCi" />
+
+        <activity
             android:name=".ui.WordListActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:exported="false"

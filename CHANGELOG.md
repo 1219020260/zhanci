@@ -1,10 +1,25 @@
 # 更新日志
 
-记录斩词（ZhanCi）的可见变更。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
+记录词芽（WordSprout，曾用名「斩词」）的可见变更。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
+
+## [1.5.0] · 品牌升级「词芽」+ 考研翻译 - 2026-12-07
+
+### 变更 / 新增
+
+- 品牌从「斩词」升级为「词芽 WordSprout」：新名称、slogan「每天长出一个新词」、新芽苗 App 图标、控件/引导页/关于/隐私/小组件/通知文案全面更新
+- 新增「考研翻译」练习：60 道英文长难句四选一中文翻译，训练易混词与同义替换，含解析；从词书页进入
+- 首页「今日一句」14 句中英鼓励语轮播；学习卡/拼写页移除单词配图，页面更紧凑
+- 通知按 OPPO《通知设计规范》调整：单色芽苗小图标、固定短标题、单行正文、学习提醒通道、CATEGORY_REMINDER
+- 词芽 banner/通知/小组件预览/商店 512 图标全部更新
+
+### 数据
+
+- 包名、签名、versionCode 继续递增（7），覆盖安装 v1.4.1 → v1.5.0 保留学习数据
+- 昵称仅迁移旧默认「单词猎人」→「词芽园丁」，不覆盖自定义昵称
 
 ## [1.4.1] · 移除单词配图 - 2026-12-07
 
@@ -85,7 +100,8 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.4.1...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.5.0...HEAD
+- [1.5.0]: https://github.com/1219020260/zhanci/compare/v1.4.1...v1.5.0
 - [1.4.1]: https://github.com/1219020260/zhanci/compare/v1.4.0...v1.4.1
 - [1.4.0]: https://github.com/1219020260/zhanci/compare/v1.2.0...v1.4.0
 - [1.2.0]: https://github.com/1219020260/zhanci/compare/v1.1.0...v1.2.0

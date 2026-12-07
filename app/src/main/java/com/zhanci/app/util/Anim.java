@@ -25,7 +25,7 @@ import java.util.Locale;
 import java.util.WeakHashMap;
 
 /**
- * 斩词 · 动效工具箱（OPPO ColorOS 「轻盈」风格）。
+ * 词芽 · 动效工具箱（OPPO ColorOS 「轻盈」风格）。
  *
  * <p>设计原则：
  * <ul>

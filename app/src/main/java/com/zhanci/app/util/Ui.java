@@ -178,6 +178,21 @@ public final class Ui {
         }
     }
 
+    /** OPPO 无缝过渡的本地降级：卡片/全屏页进入用缩放+淡入，保持视觉连续。 */
+    public static void seamlessForward(Activity activity) {
+        try {
+            activity.overridePendingTransition(R.anim.seamless_enter, R.anim.fade_out);
+        } catch (Exception ignored) {
+        }
+    }
+
+    public static void seamlessBack(Activity activity) {
+        try {
+            activity.overridePendingTransition(R.anim.slide_in_left, R.anim.fade_in);
+        } catch (Exception ignored) {
+        }
+    }
+
     public static void slideBack(Activity activity) {
         try {
             activity.overridePendingTransition(R.anim.slide_in_left, R.anim.fade_in);
