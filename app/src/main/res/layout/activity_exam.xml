@@ -20,7 +20,9 @@
             style="@style/Widget.ZhanCi.IconButton"
             android:layout_width="40dp"
             android:layout_height="40dp"
-            android:contentDescription="@string/cancel"
+            android:contentDescription="@string/a11y_close"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:src="@drawable/ic_close"
             android:tint="@color/text_primary" />
 
@@ -42,6 +44,7 @@
             android:clickable="true"
             android:focusable="true"
             android:fontFamily="sans-serif-medium"
+            android:minHeight="48dp"
             android:paddingLeft="12dp"
             android:paddingTop="7dp"
             android:paddingRight="12dp"

@@ -23,6 +23,10 @@ import com.zhanci.app.util.Ui;
  * 统一的 OPPO 风格底部弹层（替代系统单选/详情 AlertDialog）。
  *
  * <p>自底部滑入，顶部大圆角、把手、选项列表；选项按下有缩放反馈，点击后弹层下滑退出。
+ *
+ * <p>大屏适配：窗口宽 ≥600dp 时限宽为 {@code min(窗口宽 - 2*24dp, 480dp/520dp)} 并水平居中，
+ * 顶部圆角与把手保留；高度不超过窗口 78%，超出时选项列表内部滚动、取消按钮固定可见；
+ * 分屏/小窗（窗口高 &lt; 480dp）压缩上下留白；旋转/窗口尺寸变化后按新窗口重算。
  */
 public final class OppoSheet {
 
@@ -68,7 +72,7 @@ public final class OppoSheet {
                 close(dialog, root, null);
             }
         });
-        show(activity, dialog, root, content);
+        show(activity, dialog, root, content, content);
     }
 
     /** 内容详情弹层（单词详情等）。 */
@@ -101,7 +105,7 @@ public final class OppoSheet {
                 close(dialog, root, null);
             }
         });
-        show(activity, dialog, root, null);
+        show(activity, dialog, root, null, bodyView);
     }
 
     private static Dialog createDialog(Activity activity) {
@@ -152,22 +156,34 @@ public final class OppoSheet {
         return row;
     }
 
-    private static void show(Activity activity, Dialog dialog, View root,
-                             LinearLayout staggerContent) {
-        styleWindow(dialog);
+    /**
+     * @param staggerContent 逐条入场动画的容器
+     * @param fitContent     高度超限时需要改为内部滚动的区域（选项列表，取消按钮不参与滚动）
+     */
+    private static void show(final Activity activity, final Dialog dialog, final View root,
+                             LinearLayout staggerContent, final View fitContent) {
+        styleWindow(activity, dialog, root);
         try {
             dialog.show();
         } catch (Throwable ignored) {
             return;
         }
-        styleWindow(dialog);
+        styleWindow(activity, dialog, root);
+        DialogFit.limitHeight(activity, dialog, root, fitContent);
+        DialogFit.watchWindowResize(activity, dialog, new Runnable() {
+            @Override
+            public void run() {
+                styleWindow(activity, dialog, root);
+                DialogFit.limitHeight(activity, dialog, root, fitContent);
+            }
+        });
         Anim.sheetIn(root);
         if (staggerContent != null && staggerContent.getChildCount() > 0) {
             Anim.staggerOptions(staggerContent);
         }
     }
 
-    private static void styleWindow(Dialog dialog) {
+    private static void styleWindow(Activity activity, Dialog dialog, View root) {
         Window window = dialog.getWindow();
         if (window == null) {
             return;
@@ -177,16 +193,14 @@ public final class OppoSheet {
         window.getDecorView().setFilterTouchesWhenObscured(true);
         window.setBackgroundDrawable(new ColorDrawable(0));
         window.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
-            Ui.enableWindowBlur(window);
+        Ui.enableWindowBlur(window);
         window.setWindowAnimations(0);
         WindowManager.LayoutParams params = window.getAttributes();
         params.dimAmount = 0.45f;
-        params.gravity = Gravity.BOTTOM;
-        params.width = WindowManager.LayoutParams.MATCH_PARENT;
-        params.height = WindowManager.LayoutParams.WRAP_CONTENT;
         window.setAttributes(params);
-        window.setLayout(WindowManager.LayoutParams.MATCH_PARENT,
-                WindowManager.LayoutParams.WRAP_CONTENT);
+        // 手机（<600dp）保持铺满；大屏限宽居中，顶部圆角与把手不变。
+        // 10/20 为 sheet_oppo.xml 的原始上下内边距（小窗时按档位压缩，可复原）。
+        DialogFit.applyBottomSheet(activity, window, root, 10, 20);
     }
 
     private static void close(final Dialog dialog, final View sheet, final Runnable after) {

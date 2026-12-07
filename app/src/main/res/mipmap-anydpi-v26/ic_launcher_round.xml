@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  圆形图标版本：与 ic_launcher 同源同尺寸（Android 8.0+ 由系统遮罩决定形状，
+  roundIcon 仅作旧版本/部分定制 ROM 的圆角兜底），因此三层定义保持一致。
+  安全区处理同 ic_launcher.xml：前景内容实测 35.3~73.0dp / 36.0~72.5dp，位于 72dp 安全区内。
+-->
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
     <background android:drawable="@drawable/ic_launcher_background" />
     <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
 </adaptive-icon>

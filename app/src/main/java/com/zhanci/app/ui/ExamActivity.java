@@ -25,6 +25,7 @@ import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.WindowSize;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -85,6 +86,8 @@ public class ExamActivity extends Activity {
         setContentView(R.layout.activity_exam);
         Ui.edgeToEdge(this);
         Ui.padVertical(findViewById(R.id.exam_root));
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
+        Ui.adaptiveContentWidth(this, findViewById(R.id.exam_root), 760);
 
         picker = findViewById(R.id.tv_exam_picker);
         meta = findViewById(R.id.tv_exam_meta);

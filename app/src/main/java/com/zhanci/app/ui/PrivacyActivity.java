@@ -17,6 +17,7 @@ import android.widget.TextView;
 
 import com.zhanci.app.R;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.WindowSize;
 
 import java.util.ArrayList;
 
@@ -53,6 +54,8 @@ public class PrivacyActivity extends Activity {
         setContentView(R.layout.activity_privacy);
         Ui.edgeToEdge(this);
         Ui.padVertical(findViewById(R.id.root));
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
+        Ui.adaptiveContentWidth(this, findViewById(R.id.root), 720);
         readAnimatorScale();
 
         topBar = findViewById(R.id.top_bar);

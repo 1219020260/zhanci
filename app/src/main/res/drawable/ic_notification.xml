@@ -1,14 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  通知小图标（small icon）：词芽剪影。
+  依据：小米《通知小图标适配规范》(dev.mi.com/xiaomihyperos pId=1582) 要求通知必须设置 smallIcon，
+  并与原生 Android 通知样式保持一致；另按 Android 通知最佳实践：
+  · 纯单色剪影（仅 #FFFFFFFF 填充），透明底，无背景/渐变/多色；系统会按主题着色并反相，故不可用彩色。
+  · 24dp 画布，图形整体缩至约 22dp 居中，留出安全边距，避免状态栏里被裁切或显得过大。
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp" android:height="24dp"
     android:viewportWidth="24" android:viewportHeight="24">
-    <!-- 词芽：白色芽苗剪影，符合 OPPO 通知小图标规范（单色/透明底） -->
-    <path android:fillColor="#FFFFFFFF"
-        android:pathData="M11.2,22 L11.2,12.6 L12.8,12.6 L12.8,22 Z" />
-    <path android:fillColor="#FFFFFFFF"
-        android:pathData="M12,15.2 C8.4,15.2 6.2,13 6.2,9.2 C10,9.2 12,11.5 12,15.2 Z" />
-    <path android:fillColor="#FFFFFFFF"
-        android:pathData="M12.6,14 C12.6,10.2 14.8,8 18.4,8 C18.4,11.8 16.2,14 12.6,14 Z" />
-    <path android:fillColor="#FFFFFFFF"
-        android:pathData="M12,11.6 C10.8,11.6 9.8,10.6 9.8,9.4 C9.8,8.2 10.8,7.2 12,7.2 C13.2,7.2 14.2,8.2 14.2,9.4 C14.2,10.6 13.2,11.6 12,11.6 Z" />
+    <group
+        android:scaleX="0.92"
+        android:scaleY="0.92"
+        android:pivotX="12"
+        android:pivotY="12"
+        android:translateY="-0.4">
+        <!-- 苗茎 -->
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M11.2,22 L11.2,12.6 L12.8,12.6 L12.8,22 Z" />
+        <!-- 左叶 -->
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M12,15.2 C8.4,15.2 6.2,13 6.2,9.2 C10,9.2 12,11.5 12,15.2 Z" />
+        <!-- 右叶 -->
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M12.6,14 C12.6,10.2 14.8,8 18.4,8 C18.4,11.8 16.2,14 12.6,14 Z" />
+        <!-- 芽尖 -->
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M12,11.6 C10.8,11.6 9.8,10.6 9.8,9.4 C9.8,8.2 10.8,7.2 12,7.2 C13.2,7.2 14.2,8.2 14.2,9.4 C14.2,10.6 13.2,11.6 12,11.6 Z" />
+    </group>
 </vector>

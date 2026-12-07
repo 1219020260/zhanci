@@ -172,6 +172,46 @@ public final class Ui {
         view.requestApplyInsets();
     }
 
+    /**
+     * 大屏限宽：给容器左右补内边距，使内容不超过 maxDp 并居中。
+     * 只收窄内容区，不影响外层背景铺满。
+     */
+    public static void capContentWidth(Activity activity, View view, int maxDp) {
+        if (activity == null || view == null || maxDp <= 0) {
+            return;
+        }
+        int width = WindowSize.widthPx(activity);
+        int max = dp(activity, maxDp);
+        int pad = Math.max(0, (width - max) / 2);
+        view.setPadding(pad, view.getPaddingTop(), pad, view.getPaddingBottom());
+    }
+
+    /**
+     * 跟随窗口宽度自动限宽：宽度变化（转屏 / 分屏 / 折叠展开 / 投屏改 density）后
+     * 重新计算左右留白，不依赖 Activity 重建。
+     */
+    public static void adaptiveContentWidth(final Activity activity, final View root,
+                                            final int maxDp) {
+        if (activity == null || root == null || maxDp <= 0) {
+            return;
+        }
+        capContentWidth(activity, root, maxDp);
+        root.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+            @Override
+            public void onLayoutChange(View v, int left, int top, int right, int bottom,
+                                       int oldLeft, int oldTop, int oldRight, int oldBottom) {
+                if (right - left == oldRight - oldLeft) {
+                    return;
+                }
+                int max = dp(activity, maxDp);
+                int pad = Math.max(0, (right - left - max) / 2);
+                if (pad != v.getPaddingLeft() || pad != v.getPaddingRight()) {
+                    v.setPadding(pad, v.getPaddingTop(), pad, v.getPaddingBottom());
+                }
+            }
+        });
+    }
+
     /** Android 12+ 系统窗口模糊（若设备支持）；不支持时保留现有半透明玻璃材质。 */
     public static void enableWindowBlur(Window window) {
         if (window == null || Build.VERSION.SDK_INT < 31) {

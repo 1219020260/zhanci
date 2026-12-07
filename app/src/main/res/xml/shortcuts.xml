@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  词芽 WordSprout · 桌面长按图标快捷方式（静态快捷方式，API 25+ 生效，低于 25 忽略）
+  注册：AndroidManifest 的 application 内
+      <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+  - shortcutId 固定：start_learn / review / exam
+  - intent 默认落在本应用包名；LearnActivity 读取字符串 extra "mode"（learn / review）
+  - 标签必须引用 string 资源（shortcut*Label 只接受资源引用）
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_book"
+        android:shortcutDisabledMessage="@string/shortcut_start_disabled"
+        android:shortcutId="start_learn"
+        android:shortcutLongLabel="@string/shortcut_start_long"
+        android:shortcutShortLabel="@string/shortcut_start_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.zhanci.app.ui.LearnActivity">
+            <extra
+                android:name="mode"
+                android:value="learn" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_refresh"
+        android:shortcutDisabledMessage="@string/shortcut_review_disabled"
+        android:shortcutId="review"
+        android:shortcutLongLabel="@string/shortcut_review_long"
+        android:shortcutShortLabel="@string/shortcut_review_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.zhanci.app.ui.LearnActivity">
+            <extra
+                android:name="mode"
+                android:value="review" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_edit"
+        android:shortcutDisabledMessage="@string/shortcut_exam_disabled"
+        android:shortcutId="exam"
+        android:shortcutLongLabel="@string/shortcut_exam_long"
+        android:shortcutShortLabel="@string/shortcut_exam_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.zhanci.app.ui.ExamActivity" />
+    </shortcut>
+</shortcuts>

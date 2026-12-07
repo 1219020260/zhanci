@@ -5,6 +5,8 @@ import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.res.Configuration;
+import android.graphics.Rect;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
@@ -13,6 +15,7 @@ import android.text.Editable;
 import android.text.InputFilter;
 import android.text.InputType;
 import android.text.TextWatcher;
+import android.view.Gravity;
 import android.view.KeyEvent;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -36,9 +39,12 @@ import com.zhanci.app.model.Deck;
 import com.zhanci.app.model.Word;
 import com.zhanci.app.model.WordState;
 import com.zhanci.app.util.Anim;
+import com.zhanci.app.util.FoldPosture;
 import com.zhanci.app.util.Haptics;
+import com.zhanci.app.util.Input;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.WindowSize;
 import com.zhanci.app.view.ConfettiView;
 import com.zhanci.app.view.LetterSlotsView;
 import com.zhanci.app.widget.WidgetUpdater;
@@ -65,6 +71,9 @@ public class LearnActivity extends Activity {
     private String mode = MODE_LEARN;
 
     private FrameLayout contentFrame;
+    private LinearLayout learnBody;
+    private LinearLayout hoverDock;
+    private FoldPosture fold;
     private ProgressBar progressBar;
     private TextView counterView;
     private final Handler handler = new Handler(Looper.getMainLooper());
@@ -94,6 +103,21 @@ public class LearnActivity extends Activity {
     private static final int QUESTION_EN_ZH = 0;
     private static final int QUESTION_ZH_EN = 1;
     private int questionType;
+    private String restoredTyped = "";
+
+    private static final String STATE_MODE = "learn.state.mode";
+    private static final String STATE_INDEX = "learn.state.index";
+    private static final String STATE_ANSWERED = "learn.state.answered";
+    private static final String STATE_CORRECT = "learn.state.correct";
+    private static final String STATE_NEW = "learn.state.new";
+    private static final String STATE_REVIEWED = "learn.state.reviewed";
+    private static final String STATE_REQUEUED = "learn.state.requeued";
+    private static final String STATE_STARTED = "learn.state.started";
+    private static final String STATE_TIME_ADDED = "learn.state.time_added";
+    private static final String STATE_QTYPE = "learn.state.qtype";
+    private static final String STATE_TYPED = "learn.state.typed";
+    private static final String STATE_TERMS = "learn.state.terms";
+    private static final String STATE_FLAGS = "learn.state.flags";
 
     private static class Item {
         final Word word;
@@ -131,8 +155,12 @@ public class LearnActivity extends Activity {
         }
         setContentView(R.layout.activity_learning);
         Ui.edgeToEdge(this);
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
         Ui.padVertical(findViewById(R.id.root));
         contentFrame = findViewById(R.id.content_frame);
+        learnBody = findViewById(R.id.learn_body);
+        hoverDock = findViewById(R.id.hover_dock);
+        Ui.adaptiveContentWidth(this, contentFrame, 720);
         progressBar = findViewById(R.id.learn_progress);
         counterView = findViewById(R.id.tv_counter);
         // 系统键盘弹出时（API 30+）让内容区自动让出 IME 高度，避免输入框被遮挡
@@ -150,6 +178,15 @@ public class LearnActivity extends Activity {
             }
         });
         contentFrame.requestApplyInsets();
+        fold = new FoldPosture(this);
+        fold.start(new FoldPosture.Listener() {
+            @Override
+            public void onPostureChanged(FoldPosture posture) {
+                applyHoverLayout();
+                syncHoverDock();
+            }
+        });
+        applyHoverLayout();
         speaker = new Speaker(this);
         contentFrame.postDelayed(new Runnable() {
             @Override
@@ -165,14 +202,357 @@ public class LearnActivity extends Activity {
                 confirmExit();
             }
         });
-        startedAt = System.currentTimeMillis();
-        buildSession();
+        boolean restored = savedInstanceState != null && restoreSession(savedInstanceState);
+        if (!restored) {
+            startedAt = System.currentTimeMillis();
+            buildSession();
+        }
         if (queue.isEmpty()) {
             finish();
             return;
         }
         updateTop();
         showCurrent();
+        applyRestoredInput();
+        Input.enhance(getWindow().getDecorView());
+    }
+
+    /**
+     * 旋转以外的重建（例如显示大小 / 进程回收）也要保住本轮进度：
+     * 队列、序号、答题统计、已输入字母都序列化到 Bundle。
+     */
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        if (queue.isEmpty()) {
+            return;
+        }
+        outState.putString(STATE_MODE, mode);
+        outState.putInt(STATE_INDEX, index);
+        outState.putInt(STATE_ANSWERED, answered);
+        outState.putInt(STATE_CORRECT, correctAnswers);
+        outState.putInt(STATE_NEW, newLearned);
+        outState.putInt(STATE_REVIEWED, reviewed);
+        outState.putInt(STATE_REQUEUED, wrongRequeued);
+        outState.putLong(STATE_STARTED, startedAt);
+        outState.putBoolean(STATE_TIME_ADDED, timeAdded);
+        outState.putInt(STATE_QTYPE, questionType);
+        outState.putString(STATE_TYPED, typed);
+        ArrayList<String> terms = new ArrayList<>();
+        ArrayList<String> flags = new ArrayList<>();
+        for (Item item : queue) {
+            terms.add(item.word.term);
+            flags.add((item.isNew ? "1" : "0") + ","
+                    + (item.redo ? "1" : "0") + ","
+                    + (item.spell ? "1" : "0"));
+        }
+        outState.putStringArrayList(STATE_TERMS, terms);
+        outState.putStringArrayList(STATE_FLAGS, flags);
+    }
+
+    private boolean restoreSession(Bundle state) {
+        ArrayList<String> terms = state.getStringArrayList(STATE_TERMS);
+        ArrayList<String> flags = state.getStringArrayList(STATE_FLAGS);
+        if (terms == null || flags == null || terms.isEmpty() || terms.size() != flags.size()
+                || deck == null) {
+            return false;
+        }
+        ArrayList<Item> restoredQueue = new ArrayList<>();
+        for (int i = 0; i < terms.size(); i++) {
+            Word word = findWord(terms.get(i));
+            if (word == null) {
+                return false;
+            }
+            String[] parts = flags.get(i).split(",");
+            restoredQueue.add(new Item(word,
+                    parts.length > 0 && "1".equals(parts[0]),
+                    parts.length > 1 && "1".equals(parts[1]),
+                    parts.length > 2 && "1".equals(parts[2])));
+        }
+        mode = state.getString(STATE_MODE, mode);
+        queue.clear();
+        queue.addAll(restoredQueue);
+        index = Math.max(0, Math.min(state.getInt(STATE_INDEX, 0), queue.size() - 1));
+        answered = state.getInt(STATE_ANSWERED, 0);
+        correctAnswers = state.getInt(STATE_CORRECT, 0);
+        newLearned = state.getInt(STATE_NEW, 0);
+        reviewed = state.getInt(STATE_REVIEWED, 0);
+        wrongRequeued = state.getInt(STATE_REQUEUED, 0);
+        startedAt = state.getLong(STATE_STARTED, System.currentTimeMillis());
+        timeAdded = state.getBoolean(STATE_TIME_ADDED, false);
+        questionType = state.getInt(STATE_QTYPE, QUESTION_EN_ZH);
+        restoredTyped = state.getString(STATE_TYPED, "");
+        return true;
+    }
+
+    private Word findWord(String term) {
+        for (Word word : deck.words) {
+            if (word.term.equals(term)) {
+                return word;
+            }
+        }
+        return null;
+    }
+
+    private void applyRestoredInput() {
+        if (restoredTyped == null || restoredTyped.isEmpty()) {
+            return;
+        }
+        EditText input = contentFrame.findViewById(R.id.et_spell);
+        if (input == null) {
+            restoredTyped = "";
+            return;
+        }
+        suppressSpellWatcher = true;
+        input.setText(restoredTyped);
+        input.setSelection(restoredTyped.length());
+        suppressSpellWatcher = false;
+        typed = restoredTyped;
+        LetterSlotsView slots = contentFrame.findViewById(R.id.slots);
+        if (slots != null) {
+            slots.setTyped(restoredTyped);
+        }
+        restoredTyped = "";
+    }
+
+    /**
+     * 悬停（半折）布局：内容与主要操作分置折痕两侧。
+     * 横折（TableTop）：上内容、下操作；竖折（Book）：左内容、右操作。
+     * 折痕坐标拿不到或不合理时退回「单侧展示 + 内容避让」，不做激进分栏。
+     */
+    private void applyHoverLayout() {
+        if (learnBody == null || hoverDock == null) {
+            return;
+        }
+        LinearLayout.LayoutParams contentParams =
+                (LinearLayout.LayoutParams) contentFrame.getLayoutParams();
+        LinearLayout.LayoutParams dockParams =
+                (LinearLayout.LayoutParams) hoverDock.getLayoutParams();
+        boolean active = fold != null && fold.isHalfOpened()
+                && !WindowSize.isMultiWindow(this);
+        if (!active) {
+            learnBody.setOrientation(LinearLayout.VERTICAL);
+            contentParams.width = LinearLayout.LayoutParams.MATCH_PARENT;
+            contentParams.height = 0;
+            contentParams.weight = 1f;
+            dockParams.width = LinearLayout.LayoutParams.MATCH_PARENT;
+            dockParams.height = LinearLayout.LayoutParams.WRAP_CONTENT;
+            dockParams.weight = 0f;
+            dockParams.leftMargin = 0;
+            dockParams.topMargin = 0;
+            contentFrame.setLayoutParams(contentParams);
+            hoverDock.setLayoutParams(dockParams);
+            hoverDock.setVisibility(View.GONE);
+            return;
+        }
+        int[] location = new int[2];
+        learnBody.getLocationOnScreen(location);
+        Rect hinge = fold.hingeBounds();
+        int crease = fold.creaseThicknessPx();
+        int bodyWidth = Math.max(1, learnBody.getWidth());
+        int bodyHeight = Math.max(1, learnBody.getHeight());
+        int minimum = Ui.dp(this, 150);
+        if (fold.isVerticalCreaseOnScreen()) {
+            int rightWidth = WindowSize.widthPx(this) - (hinge.left + crease / 2) - location[0];
+            if (rightWidth < minimum || rightWidth > bodyWidth * 0.78f) {
+                rightWidth = Math.max(minimum, bodyWidth / 2);
+            }
+            learnBody.setOrientation(LinearLayout.HORIZONTAL);
+            contentParams.width = 0;
+            contentParams.height = LinearLayout.LayoutParams.MATCH_PARENT;
+            contentParams.weight = 1f;
+            dockParams.width = rightWidth;
+            dockParams.height = LinearLayout.LayoutParams.MATCH_PARENT;
+            dockParams.weight = 0f;
+            dockParams.leftMargin = Ui.dp(this, 8);
+            dockParams.topMargin = 0;
+            hoverDock.setOrientation(LinearLayout.VERTICAL);
+        } else {
+            int lowerHeight = WindowSize.heightPx(this) - (hinge.top + crease / 2) - location[1];
+            if (lowerHeight < minimum || lowerHeight > bodyHeight * 0.78f) {
+                lowerHeight = Math.max(minimum, bodyHeight / 2);
+            }
+            learnBody.setOrientation(LinearLayout.VERTICAL);
+            contentParams.width = LinearLayout.LayoutParams.MATCH_PARENT;
+            contentParams.height = 0;
+            contentParams.weight = 1f;
+            dockParams.width = LinearLayout.LayoutParams.MATCH_PARENT;
+            dockParams.height = lowerHeight;
+            dockParams.weight = 0f;
+            dockParams.leftMargin = 0;
+            dockParams.topMargin = Ui.dp(this, 8);
+            hoverDock.setOrientation(LinearLayout.VERTICAL);
+        }
+        contentFrame.setLayoutParams(contentParams);
+        hoverDock.setLayoutParams(dockParams);
+        hoverDock.setVisibility(View.VISIBLE);
+    }
+
+    /** 悬停态下把当前阶段的主要操作镜像到折痕另一侧，内容区保持可读。 */
+    private void syncHoverDock() {
+        if (hoverDock == null) {
+            return;
+        }
+        hoverDock.removeAllViews();
+        if (fold == null || !fold.isHalfOpened() || contentFrame.getChildCount() == 0) {
+            hoverDock.setVisibility(View.GONE);
+            return;
+        }
+        View options = contentFrame.findViewById(R.id.options_container);
+        if (options instanceof LinearLayout && ((LinearLayout) options).getChildCount() > 0) {
+            LinearLayout container = (LinearLayout) options;
+            String[] letters = {"A", "B", "C", "D"};
+            for (int i = 0; i < container.getChildCount(); i++) {
+                final View optionView = container.getChildAt(i);
+                String label = ((TextView) optionView).getText().toString();
+                label = label.replaceFirst("^[A-D]\\.\\s*", "");
+                TextView button = dockButton(letters[i] + ". " + label);
+                button.setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View v) {
+                        optionView.performClick();
+                    }
+                });
+                hoverDock.addView(button);
+            }
+            hoverDock.setVisibility(View.VISIBLE);
+            return;
+        }
+        View remember = contentFrame.findViewById(R.id.btn_remember);
+        if (remember != null && remember.getVisibility() == View.VISIBLE) {
+            addDockMirror(remember, getString(R.string.learn_remember));
+            return;
+        }
+        View feedback = contentFrame.findViewById(R.id.btn_fb_continue);
+        if (feedback != null && feedback.getVisibility() == View.VISIBLE) {
+            addDockMirror(feedback, getString(R.string.learn_continue));
+            return;
+        }
+        EditText spellInput = contentFrame.findViewById(R.id.et_spell);
+        if (spellInput != null) {
+            TextView submit = dockButton(getString(R.string.learn_spell_submit));
+            submit.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    maybeAutoCheck();
+                }
+            });
+            hoverDock.addView(submit);
+            View hint = contentFrame.findViewById(R.id.btn_hint);
+            if (hint != null) {
+                addDockMirror(hint, getString(R.string.learn_hint));
+            }
+            hoverDock.setVisibility(View.VISIBLE);
+            return;
+        }
+        View home = contentFrame.findViewById(R.id.btn_summary_home);
+        if (home != null) {
+            addDockMirror(home, getString(R.string.summary_home));
+            View again = contentFrame.findViewById(R.id.btn_summary_again);
+            if (again != null) {
+                addDockMirror(again, getString(R.string.summary_again));
+            }
+            View spell = contentFrame.findViewById(R.id.btn_summary_spell);
+            if (spell != null) {
+                addDockMirror(spell, getString(R.string.summary_spell));
+            }
+            hoverDock.setVisibility(View.VISIBLE);
+        }
+    }
+
+    private void addDockMirror(final View source, String label) {
+        TextView button = dockButton(label);
+        button.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                source.performClick();
+            }
+        });
+        hoverDock.addView(button);
+    }
+
+    private TextView dockButton(String label) {
+        TextView button = new TextView(this);
+        button.setText(label);
+        button.setTextSize(15);
+        button.setTypeface(android.graphics.Typeface.create("sans-serif-medium",
+                android.graphics.Typeface.NORMAL));
+        button.setTextColor(Ui.color(this, R.color.white));
+        button.setBackgroundResource(R.drawable.bg_btn_primary);
+        button.setGravity(Gravity.CENTER_VERTICAL);
+        button.setPadding(Ui.dp(this, 18), Ui.dp(this, 12), Ui.dp(this, 18), Ui.dp(this, 12));
+        button.setMinHeight(Ui.dp(this, 48));
+        button.setClickable(true);
+        button.setFocusable(true);
+        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        params.bottomMargin = Ui.dp(this, 8);
+        button.setLayoutParams(params);
+        return button;
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        WindowSize.applyOrientation(this, newConfig);
+        Ui.edgeToEdge(this);
+        if (fold != null) {
+            fold.notifyNow();
+        }
+        applyHoverLayout();
+        syncHoverDock();
+        Input.enhance(getWindow().getDecorView());
+    }
+
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent event) {
+        if (event.getAction() == KeyEvent.ACTION_DOWN
+                && !event.isCtrlPressed() && !event.isAltPressed()) {
+            boolean typing = getCurrentFocus() instanceof EditText;
+            if (!typing) {
+                int option = event.getKeyCode() - KeyEvent.KEYCODE_1;
+                if (option >= 0 && option <= 3 && clickOption(option)) {
+                    return true;
+                }
+                int keyCode = event.getKeyCode();
+                if (keyCode == KeyEvent.KEYCODE_ENTER
+                        || keyCode == KeyEvent.KEYCODE_NUMPAD_ENTER
+                        || keyCode == KeyEvent.KEYCODE_DPAD_CENTER) {
+                    if (clickPrimary()) {
+                        return true;
+                    }
+                }
+            }
+        }
+        return super.dispatchKeyEvent(event);
+    }
+
+    private boolean clickOption(int index) {
+        View container = contentFrame.findViewById(R.id.options_container);
+        if (container instanceof LinearLayout) {
+            LinearLayout options = (LinearLayout) container;
+            if (index < options.getChildCount()) {
+                View option = options.getChildAt(index);
+                if (option.isClickable()) {
+                    option.performClick();
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    private boolean clickPrimary() {
+        int[] ids = {R.id.btn_remember, R.id.btn_fb_continue,
+                R.id.btn_summary_again, R.id.btn_summary_home};
+        for (int id : ids) {
+            View view = contentFrame.findViewById(id);
+            if (view != null && view.getVisibility() == View.VISIBLE && view.isClickable()) {
+                view.performClick();
+                return true;
+            }
+        }
+        return false;
     }
 
     private void buildSession() {
@@ -280,6 +660,13 @@ public class LearnActivity extends Activity {
         contentFrame.addView(view, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         Anim.phaseIn(view);
+        // 等本阶段控件（选项、按钮）全部挂载后，再同步悬停态的操作区
+        view.post(new Runnable() {
+            @Override
+            public void run() {
+                syncHoverDock();
+            }
+        });
         return view;
     }
 
@@ -995,6 +1382,10 @@ public class LearnActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        if (fold != null) {
+            fold.stop();
+            fold = null;
+        }
         handler.removeCallbacksAndMessages(null);
         WidgetUpdater.updateAll(this);
         if (!timeAdded && startedAt > 0 && answered > 0) {

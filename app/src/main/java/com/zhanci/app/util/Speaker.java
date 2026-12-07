@@ -2,16 +2,20 @@ package com.zhanci.app.util;
 
 import android.content.Context;
 import android.media.AudioAttributes;
+import android.media.AudioManager;
 import android.media.MediaPlayer;
 import android.net.ConnectivityManager;
 import android.net.NetworkCapabilities;
 import android.os.Build;
+import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
 import android.util.Log;
 
 import com.zhanci.app.App;
+import com.zhanci.app.system.PronounceSession;
 
 import java.net.URLEncoder;
 import java.util.Locale;
@@ -20,23 +24,66 @@ import java.util.regex.Pattern;
 /**
  * 发音播放器：优先系统 TTS；开启「在线真人发音」时，对单个英文单词尝试
  * dictionaryapi.dev 的真人音频，失败/断网/短语自动回退 TTS。
+ *
+ * <p>播放行为按小米「Audio 接口使用规范」适配：
+ * <ul>
+ *     <li>每次朗读申请瞬态焦点 {@link AudioManager#AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK}，
+ *     朗读结束 / 播报出错 / 页面销毁时 abandon。</li>
+ *     <li>收到 AUDIOFOCUS_LOSS、LOSS_TRANSIENT 立即停止；CAN_DUCK 只把「本次朗读」调低到
+ *     {@link #DUCK_VOLUME}，不动系统音量，也不修改用户的静音设置。</li>
+ *     <li>静音模式（{@link AudioManager#RINGER_MODE_SILENT}）与通话中不强行出声。</li>
+ *     <li>连续点击使用 {@link TextToSpeech#QUEUE_FLUSH}，不会排队叠加多段朗读。</li>
+ * </ul>
  */
 public class Speaker {
 
     private static final String TAG = "Speaker";
     private static final Pattern WORD = Pattern.compile("[A-Za-z][A-Za-z'-]*");
+    /** 焦点被其他应用临时共享时，本次朗读的播放音量（仅作用于 TTS 的 KEY_PARAM_VOLUME）。 */
+    private static final float DUCK_VOLUME = 0.3f;
 
     private final Context context;
     private final TextToSpeech tts;
+    private final AudioFocus audioFocus;
     private final Handler main = new Handler(Looper.getMainLooper());
     private boolean ready;
     private boolean failed;
     private String pending;
     private MediaPlayer player;
     private int requestId;
+    private volatile boolean ducked;
+
+    /** TTS 播报结束/出错 → 释放焦点，避免焦点泄漏。 */
+    private final UtteranceProgressListener progress = new UtteranceProgressListener() {
+        @Override
+        public void onStart(String utteranceId) {
+        }
+
+        @Override
+        public void onDone(String utteranceId) {
+            finishUtterance(utteranceId);
+        }
+
+        @Override
+        public void onError(String utteranceId) {
+            finishUtterance(utteranceId);
+        }
+
+        @Override
+        public void onError(String utteranceId, int errorCode) {
+            finishUtterance(utteranceId);
+        }
+    };
 
     public Speaker(Context context) {
         this.context = context.getApplicationContext();
+        PronounceSession.get(this.context).attach(this);
+        audioFocus = new AudioFocus(this.context, new AudioFocus.Listener() {
+            @Override
+            public void onFocusChange(int focusChange) {
+                postFocusChange(focusChange);
+            }
+        });
         tts = new TextToSpeech(this.context, new TextToSpeech.OnInitListener() {
             @Override
             public void onInit(int status) {
@@ -56,6 +103,7 @@ public class Speaker {
                     }
                     tts.setSpeechRate(0.88f);
                     tts.setPitch(1.0f);
+                    tts.setOnUtteranceProgressListener(progress);
                     ready = true;
                     if (pending != null) {
                         speak(pending);
@@ -69,17 +117,63 @@ public class Speaker {
     }
 
     public void speak(String text) {
+        speak(text, false);
+    }
+
+    /**
+     * 朗读文本。
+     *
+     * @param userTap 是否为「用户主动点击发音按钮」触发。按产品现状，自动发音与点击发音
+     *                都通过无参 {@link #speak(String)} 调用，故静音模式下统一不出声；
+     *                若产品确认「自动发音已开启 + 用户主动点击」需在静音下出声，
+     *                由 UI 层传入 true（本类不擅自改变现有语义）。
+     */
+    public void speak(String text, boolean userTap) {
         if (text == null || text.trim().isEmpty()) {
             return;
         }
         final int id = ++requestId;
+        ducked = false;
         stopPlayback();
+        if (!canPlay(userTap)) {
+            return;
+        }
+        if (!audioFocus.request()) {
+            Log.i(TAG, "skip speaking: audio focus unavailable");
+            return;
+        }
         boolean online = onlineEnabled();
         boolean net = hasNetwork();
+        // 同步到系统播控中心（单词发音可在耳机 / 播控中心继续上一词 / 下一词）
+        PronounceSession.get(context).onSpeak(text.trim());
         if (online && net && WORD.matcher(text.trim()).matches()) {
             playOnline(onlineUrl(text.trim()), text.trim(), id);
         } else {
             speakTts(text);
+        }
+    }
+
+    /** 静音模式 / 通话中 / 有其他应用占用时不出声；不修改系统音量与静音状态。 */
+    private boolean canPlay(boolean userTap) {
+        if (AudioFocus.isInCall(context)) {
+            Log.i(TAG, "skip speaking: in call");
+            return false;
+        }
+        if (AudioFocus.isSilent(context)) {
+            boolean userOverride = userTap && autoSpeakEnabled();
+            if (!userOverride) {
+                Log.i(TAG, "skip speaking: ringer silent");
+                return false;
+            }
+        }
+        return true;
+    }
+
+    private boolean autoSpeakEnabled() {
+        try {
+            return App.get(context).store().autoSpeak();
+        } catch (Throwable ignored) {
+            return false;
         }
     }
 
@@ -138,6 +232,12 @@ public class Speaker {
                         releasePlayer();
                         return;
                     }
+                    if (ducked) {
+                        try {
+                            mp.setVolume(DUCK_VOLUME, DUCK_VOLUME);
+                        } catch (Throwable ignored) {
+                        }
+                    }
                     mp.start();
                 }
             });
@@ -145,6 +245,9 @@ public class Speaker {
                 @Override
                 public void onCompletion(MediaPlayer mp) {
                     releasePlayer();
+                    if (id == requestId) {
+                        audioFocus.abandon();
+                    }
                 }
             });
             player.setOnErrorListener(new MediaPlayer.OnErrorListener() {
@@ -165,7 +268,13 @@ public class Speaker {
     }
 
     private void speakTts(String text) {
-        if (text == null || text.isEmpty() || failed) {
+        if (text == null || text.isEmpty()) {
+            audioFocus.abandon();
+            return;
+        }
+        if (failed) {
+            // TTS 不可用时不再占用焦点，避免异常路径泄漏。
+            audioFocus.abandon();
             return;
         }
         if (!ready) {
@@ -173,8 +282,81 @@ public class Speaker {
             return;
         }
         try {
-            tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "ciya");
+            Bundle params = new Bundle();
+            // 只影响本次朗读的音量，不写系统音量；被临时共享焦点时压低而不是硬抢。
+            params.putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, ducked ? DUCK_VOLUME : 1.0f);
+            tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, String.valueOf(requestId));
         } catch (Exception ignored) {
+        }
+    }
+
+    private void finishUtterance(String utteranceId) {
+        final int id;
+        try {
+            id = Integer.parseInt(utteranceId);
+        } catch (Exception e) {
+            return;
+        }
+        main.post(new Runnable() {
+            @Override
+            public void run() {
+                if (id == requestId && player == null) {
+                    audioFocus.abandon();
+                }
+            }
+        });
+    }
+
+    private void postFocusChange(final int change) {
+        main.post(new Runnable() {
+            @Override
+            public void run() {
+                handleFocusChange(change);
+            }
+        });
+    }
+
+    private void handleFocusChange(int change) {
+        if (change == AudioManager.AUDIOFOCUS_LOSS) {
+            // 长时间失去焦点：停止并立即放弃，绝不强行恢复播放或其他应用的静音状态。
+            Log.i(TAG, "focus LOSS: stop and abandon");
+            ducked = false;
+            stopPlayback();
+            audioFocus.abandon();
+        } else if (change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) {
+            // 通话等临时占用：停止本次朗读，焦点恢复后由用户再次触发时才重新申请。
+            Log.i(TAG, "focus LOSS_TRANSIENT: stop and abandon");
+            ducked = false;
+            stopPlayback();
+            // 放弃这次瞬态申请，等用户再次点击时重新申请，避免通话期间一直挂着焦点。
+            audioFocus.abandon();
+        } else if (change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) {
+            duck();
+        } else if (change == AudioManager.AUDIOFOCUS_GAIN) {
+            unduck();
+        }
+    }
+
+    private void duck() {
+        ducked = true;
+        if (player != null) {
+            try {
+                player.setVolume(DUCK_VOLUME, DUCK_VOLUME);
+            } catch (Throwable ignored) {
+            }
+        }
+    }
+
+    private void unduck() {
+        if (!ducked) {
+            return;
+        }
+        ducked = false;
+        if (player != null) {
+            try {
+                player.setVolume(1f, 1f);
+            } catch (Throwable ignored) {
+            }
         }
     }
 
@@ -207,11 +389,23 @@ public class Speaker {
         return failed;
     }
 
+    /** 播控中心暂停：停止当前朗读并放弃焦点（不改变用户系统音量/静音状态）。 */
+    public void stopSpeak() {
+        requestId++;
+        ducked = false;
+        stopPlayback();
+        audioFocus.abandon();
+        PronounceSession.get(context).onFinished();
+    }
+
+    /** Activity 销毁 / 释放 TTS 时必须调用：停止播放并放弃音频焦点。 */
     public void shutdown() {
         requestId++;
-        releasePlayer();
+        ducked = false;
+        stopPlayback();
+        audioFocus.abandon();
+        PronounceSession.get(context).detach(this);
         try {
-            tts.stop();
             tts.shutdown();
         } catch (Exception ignored) {
         }

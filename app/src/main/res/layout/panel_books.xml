@@ -48,6 +48,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_icon_circle"
                     android:gravity="center"
+                    android:importantForAccessibility="no"
                     android:text="📒"
                     android:textSize="27sp" />
 
@@ -127,6 +128,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="8dp"
                 android:layout_marginTop="18dp"
+                android:importantForAccessibility="no"
                 android:indeterminate="false"
                 android:max="100"
                 android:progress="0"
@@ -202,6 +204,7 @@
                     android:layout_width="0dp"
                     android:layout_height="44dp"
                     android:layout_weight="1"
+                    android:minHeight="48dp"
                     android:text="@string/practice_choice" />
 
                 <TextView
@@ -211,6 +214,7 @@
                     android:layout_height="44dp"
                     android:layout_marginStart="10dp"
                     android:layout_weight="1"
+                    android:minHeight="48dp"
                     android:text="@string/practice_spell" />
             </LinearLayout>
             <TextView
@@ -219,6 +223,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="44dp"
                 android:layout_marginTop="10dp"
+                android:minHeight="48dp"
                 android:text="@string/practice_translate" />
 
             <TextView
@@ -227,6 +232,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="44dp"
                 android:layout_marginTop="10dp"
+                android:minHeight="48dp"
                 android:text="@string/practice_exam" />
         </LinearLayout>
 
@@ -246,6 +252,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="📝"
                     android:textSize="18sp" />
 

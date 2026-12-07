@@ -20,6 +20,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
+            android:importantForAccessibility="no"
             android:text="🎉"
             android:textSize="68sp" />
 
@@ -158,7 +159,8 @@
 
             <View
                 style="@style/Widget.ZhanCi.Divider"
-                android:layout_marginTop="16dp" />
+                android:layout_marginTop="16dp"
+                android:importantForAccessibility="no" />
 
             <TextView
                 android:id="@+id/tv_sum_streak"

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  词芽 WordSprout 自适应图标（Android 8.0+ / HyperOS / MIUI 桌面统一生效）
+  - 画布 108x108dp，系统遮罩只在中央 72dp 内保证可见（四周各 18dp 安全边距）。
+  - background：品牌渐变（#2BD9C7 → #1B9FE0 → #5B6BE8，315°），满铺 108dp，允许被裁切。
+  - foreground：@mipmap/ic_launcher_foreground（各密度 png，满铺 108dp），
+    实测内容包围盒 x 35.3~73.0dp / y 36.0~72.5dp（xxxhdpi 432px 取样），
+    完全落在 18~90dp 安全区内，距安全区边缘 ≥17dp，圆形/圆角遮罩下不会被裁。
+  - monochrome：Android 13+ 主题图标 / 澎湃OS 图标风格用单色层，
+    纯白矢量、无渐变无位图，几何比例与前景 png 一致。
+  - 顺序必须为 background → foreground → monochrome（AAPT2 按标签名解析）。
+-->
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
     <background android:drawable="@drawable/ic_launcher_background" />
     <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
 </adaptive-icon>

@@ -8,6 +8,42 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 > 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 延续该口径并新增真题在线释义。
 
+## [1.9.0-hyperos] · 小米澎湃OS 大屏适配分支 - 2026-12-08（预览，未发布）
+
+> 分支：`feature/hyperos-large-screen`（独立 worktree，不改 `main` 工作区）。版本号仍为 1.9.0 / versionCode 11，**预览包使用临时密钥签名，不能覆盖已安装的正式版**；正式发布须用原签名密钥重新构建。
+
+### 新增
+
+- **断点自适应（600 / 840dp）**：按当前窗口宽度（WindowMetrics）而非屏幕尺寸判定；≥840dp 显示侧边导航 rail 取代底部导航，内容限宽居中（Medium 720dp / Expanded 880dp）
+- **大屏首页双列**：Expanded 断点切换到 `panel_home_wide`，左列问候/今日主卡/统计、右列复习/拼写/词汇森林/每日一句，两列独立滚动；跨断点只切换一次、不重播整页
+- **折叠悬停监听（无 AndroidX）**：`FoldPosture` 监听 `Settings.Global.display_features`，识别 flat / half-opened、TableTop / Book 与折痕区域；主界面内容与导航分置折痕两侧，学习页在折痕另一侧生成「操作区」dock 镜像当前操作
+- **键鼠与焦点体验**：悬停/聚焦反馈、非触屏模式初始焦点、`Ctrl/Alt + 1–4` 切换 tab、学习页 `1–4` 选选项 / `Enter` 主操作
+- **画中画单词浮窗（Level 1）**：`WordPipActivity`，16:9 画中画轮播待复习单词，8 秒换词
+- **系统媒体播控（Level 1）**：`PronounceSession` 标准 MediaSession + MediaStyle 通知，播控中心/耳机可播放、暂停、上一词、下一词
+- **桌面小部件多尺寸**：2×2 / 4×2 / 4×4 三种形态，按 `AppWidgetOptions` 选择布局，拖拽改尺寸立即重建
+- **桌面图标与快捷方式**：自适应图标补 monochrome 单色层；长按图标 3 个静态快捷方式（开始学习 / 复习 / 模拟考试）
+- **英文文案**：`values-en/strings.xml` 全量 256 条对应，新增文案同步英文
+
+### 变更
+
+- 移除全部 Activity 的 `screenOrientation="portrait"`，改为动态方向策略（窄长屏锁竖屏、大屏不锁）
+- `configChanges` 补齐 `density|keyboard|navigation`，投屏改密度、外接键鼠插拔不再重建
+- `application` 增加 `resizeableActivity`、`LandscapeForPad`、`android.supports_size_changes`、`miui.supportAppContinuity`
+- 弹窗/底部 Sheet/时间选择器按窗口限宽（480/520dp）与限高（78%），旋转、分屏、小窗下重算；关闭与确认按钮始终可达
+- 通知：补 `setShowBadge`、锁屏可见性，修复「通知异常导致每日提醒链中断」的隐患
+- 音频：朗读申请瞬态音频焦点（可 duck），失去焦点即停；不修改系统音量/静音状态
+- 触觉：改用 `VibrationEffect` 预置效果/短波形，尊重系统触觉开关
+- 对比度：品牌绿加深（`brand #00796B`）、主按钮与 hero 渐变同步调整，白字达 WCAG AA；品牌底文字改用 `on_brand`
+- 固定高度容器（导航、设置行、时间步进按钮）改为 `wrap_content + minHeight`，系统字号 200% 不裁切
+
+### 状态保存
+
+- 主界面保存当前 tab；学习页保存队列与标记、序号、答题统计、开始时间、题型与已输入拼写，重建后继续同一题
+
+### 文档
+
+- `docs/HyperOS大屏兼容性适配.md`（实现对照）、`docs/HyperOS大屏验收清单.md`（真机矩阵）、`docs/小米通知与状态栏适配.md`、`docs/小米功能适配-音频与触觉.md`、`docs/小米字体与暗色适配.md`、`docs/小米桌面适配.md`
+
 ## [1.9.0] · 考研英语二真题 + 安全加固 - 2026-12-07（待发布）
 
 > 状态：**待 QA 最终确认（待发布）**。`dist/ciya-1.9.0.apk` 647,788 字节，versionCode 11，SHA-256 见 README；本地构建已完成，GitHub tag/Release 尚未创建；QA 通过并正式发版后补。**尚未发布。**

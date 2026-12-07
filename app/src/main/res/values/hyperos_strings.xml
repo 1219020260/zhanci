@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_spell_submit">提交拼写</string>
+    <string name="summary_home">回到首页</string>
+    <string name="size_rail_desc">应用主导航</string>
+    <string name="hover_dock_desc">主要操作</string>
+
+    <string name="shortcut_start_short">开始学习</string>
+    <string name="shortcut_start_long">立即开始今日新词学习</string>
+    <string name="shortcut_start_disabled">请先完成新手引导</string>
+    <string name="shortcut_review_short">复习巩固</string>
+    <string name="shortcut_review_long">复习已学单词，巩固记忆</string>
+    <string name="shortcut_review_disabled">暂无可复习的单词</string>
+    <string name="shortcut_exam_short">模拟考试</string>
+    <string name="shortcut_exam_long">进入考研英语二真题模拟</string>
+    <string name="shortcut_exam_disabled">暂无可用真题</string>
+    <string name="pip_title">单词浮窗</string>
+    <string name="pip_sub">在系统画中画里边做事边背词</string>
+    <string name="pip_unsupported">当前系统不支持画中画</string>
+    <string name="pip_hint">轻点画面回到词芽 · 自动轮播待复习单词</string>
+</resources>

@@ -20,7 +20,9 @@
             style="@style/Widget.ZhanCi.IconButton"
             android:layout_width="40dp"
             android:layout_height="40dp"
-            android:contentDescription="@string/cancel"
+            android:contentDescription="@string/a11y_back"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:src="@drawable/ic_back"
             android:tint="@color/text_primary" />
 
@@ -52,6 +54,7 @@
         android:background="@drawable/bg_card"
         android:hint="@string/word_list_search"
         android:imeOptions="actionSearch"
+        android:importantForAutofill="no"
         android:inputType="text"
         android:maxLines="1"
         android:paddingLeft="16dp"

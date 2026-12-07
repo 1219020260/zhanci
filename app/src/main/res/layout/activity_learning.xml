@@ -41,16 +41,35 @@
             android:id="@+id/tv_counter"
             android:layout_width="54dp"
             android:layout_height="wrap_content"
-            android:gravity="end"
             android:fontFamily="sans-serif-medium"
+            android:gravity="end"
             android:text="1 / 20"
             android:textColor="@color/text_secondary"
             android:textSize="12sp" />
     </LinearLayout>
 
-    <FrameLayout
-        android:id="@+id/content_frame"
+    <!-- 悬停（半折）时：内容收在一侧，主要操作放在另一侧，均避开折痕 -->
+    <LinearLayout
+        android:id="@+id/learn_body"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:id="@+id/content_frame"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/hover_dock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hover_dock"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone" />
+    </LinearLayout>
 </LinearLayout>

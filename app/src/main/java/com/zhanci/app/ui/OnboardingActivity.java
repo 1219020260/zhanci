@@ -31,6 +31,7 @@ import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.WindowSize;
 
 import java.util.ArrayList;
 
@@ -76,6 +77,8 @@ public class OnboardingActivity extends Activity {
         readAnimatorScale();
         View content = findViewById(R.id.onboard_content);
         Ui.padVertical(content);
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
+        Ui.adaptiveContentWidth(this, content, 600);
         App app = App.get(this);
         store = app.store();
         Deck deck = app.deck();

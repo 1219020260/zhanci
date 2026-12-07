@@ -18,6 +18,7 @@ import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.WindowSize;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -67,6 +68,8 @@ public class TranslationActivity extends Activity {
         setContentView(R.layout.activity_translation);
         Ui.edgeToEdge(this);
         Ui.padVertical(findViewById(R.id.translation_root));
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
+        Ui.adaptiveContentWidth(this, findViewById(R.id.translation_root), 720);
 
         content = findViewById(R.id.translation_content);
         optionsContainer = findViewById(R.id.translation_options);

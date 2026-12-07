@@ -114,6 +114,31 @@
 - 本地替代：桌面 AppWidget、每日通知提醒、应用内复习提醒。
 - 端侧能力：系统 TTS 本地发音 + 本地贝叶斯记忆模型；可选在线真人发音 / 真题释义 / 更新检查（不上传学习数据）。没有云端大模型/AndesGPT；要做云 AI 需要服务端/API Key，当前未接入。
 
+## 小米澎湃OS / HyperOS 适配（分支 `feature/hyperos-large-screen`）
+
+> 该分支从 `main` 独立出来做澎湃OS 大屏适配，`main` 工作区的 v1.9.0 改动不受影响；合并前请先跑完真机验收。
+
+- **断点**：按当前窗口宽度（600 / 840dp，`WindowMetrics`）判定，不按屏幕尺寸；分屏、小窗、平行窗口都按各自窗口算。
+- **导航与布局**：≥840dp 用侧边导航 rail 取代底部导航，内容限宽居中（Medium 720dp / Expanded 880dp）；大屏首页切换为左右双列（今日主卡 / 统计 ｜ 复习、拼写、词汇森林、每日一句），两列独立滚动。
+- **折叠与悬停**：监听 `Settings.Global.display_features`（官方 pId=2046 的无 AndroidX 方案），识别 TableTop / Book 与折痕；内容与主要操作分置折痕两侧，学习页在另一侧生成操作区（选项 / 记住了 / 继续 / 提交）。
+- **连续运行**：移除全部竖屏锁，改为「窄长屏锁竖屏、大屏不锁」；`configChanges` 含 `density|keyboard|navigation`；主界面保存 tab，学习页保存队列、序号、统计与已输入拼写。
+- **键鼠/焦点**：悬停与聚焦反馈、非触屏初始焦点、`Ctrl/Alt+1–4` 切 tab、`1–4` 选选项、`Enter` 触发主操作。
+- **Level 1**：画中画「单词浮窗」（`WordPipActivity`，轮播待复习词）、系统媒体播控（标准 `MediaSession`，耳机/播控中心可上一词/下一词）、系统字体缩放、TalkBack/自动填充、中英双语已接入；应用接力、小米妙播、相机引擎、通行密钥、小米账号、超级岛需厂商 SDK/资质，**明确不接入、不宣称**。
+- **桌面**：小部件 2×2 / 4×2 / 4×4；图标补 monochrome 单色层；长按图标 3 个快捷方式（开始学习 / 复习 / 模拟考试）。
+- **视觉**：品牌绿与渐变按 WCAG 2.1 AA 重新校色，深浅色都保证白字可读；固定高度容器改 `wrap_content + minHeight`，字号 200% 不裁切。
+
+构建与验收：
+
+```powershell
+# 与 OPPO 相同：build.ps1 需要 JDK17 + SDK35 + Python + 签名密钥
+$env:ZHANCI_KS_PASS = '你的密钥密码'
+& .\build.ps1
+```
+
+本分支预览包 `dist/ciya-1.9.0-hyperos-preview.apk` 使用**临时预览密钥**签名，只能全新安装验收，**不能覆盖已安装的正式版**；正式发布必须用原签名密钥重建。
+
+详细对照见 [docs/HyperOS大屏兼容性适配.md](docs/HyperOS大屏兼容性适配.md)，真机矩阵见 [docs/HyperOS大屏验收清单.md](docs/HyperOS大屏验收清单.md)。
+
 ## 词库与内容
 
 - 手写笔记词库：965 条（681 单词 + 284 短语），`content/final/deck.json`。

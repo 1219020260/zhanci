@@ -168,7 +168,8 @@
                 android:id="@+id/heatmap"
                 android:layout_width="match_parent"
                 android:layout_height="190dp"
-                android:layout_marginTop="12dp" />
+                android:layout_marginTop="12dp"
+                android:contentDescription="@string/a11y_heatmap" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -188,31 +189,36 @@
                     android:layout_width="12dp"
                     android:layout_height="12dp"
                     android:layout_marginStart="6dp"
-                    android:background="@color/heat_empty" />
+                    android:background="@color/heat_empty"
+                    android:importantForAccessibility="no" />
 
                 <View
                     android:layout_width="12dp"
                     android:layout_height="12dp"
                     android:layout_marginStart="3dp"
-                    android:background="@color/heat_1" />
+                    android:background="@color/heat_1"
+                    android:importantForAccessibility="no" />
 
                 <View
                     android:layout_width="12dp"
                     android:layout_height="12dp"
                     android:layout_marginStart="3dp"
-                    android:background="@color/heat_2" />
+                    android:background="@color/heat_2"
+                    android:importantForAccessibility="no" />
 
                 <View
                     android:layout_width="12dp"
                     android:layout_height="12dp"
                     android:layout_marginStart="3dp"
-                    android:background="@color/heat_3" />
+                    android:background="@color/heat_3"
+                    android:importantForAccessibility="no" />
 
                 <View
                     android:layout_width="12dp"
                     android:layout_height="12dp"
                     android:layout_marginStart="3dp"
-                    android:background="@color/heat_4" />
+                    android:background="@color/heat_4"
+                    android:importantForAccessibility="no" />
 
                 <TextView
                     android:layout_width="wrap_content"

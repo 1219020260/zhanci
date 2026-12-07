@@ -10,13 +10,17 @@ import android.content.ComponentName;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.graphics.PorterDuff;
+import android.graphics.Rect;
 import android.graphics.Typeface;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.text.InputType;
+import android.view.Gravity;
+import android.view.KeyEvent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -47,9 +51,12 @@ import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.reminder.ReminderScheduler;
 import com.zhanci.app.util.Anim;
+import com.zhanci.app.util.FoldPosture;
 import com.zhanci.app.util.Haptics;
+import com.zhanci.app.util.Input;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
+import com.zhanci.app.util.WindowSize;
 import com.zhanci.app.view.FluidBackgroundView;
 import com.zhanci.app.view.ForestView;
 import com.zhanci.app.view.HeatmapView;
@@ -62,19 +69,28 @@ public class MainActivity extends Activity {
     private static final int REQUEST_NOTIFICATIONS = 501;
     private static final int REQUEST_EXPORT_BACKUP = 601;
     private static final int REQUEST_IMPORT_BACKUP = 602;
+    private static final String STATE_TAB = "hyperos_current_tab";
 
     private App app;
     private Store store;
     private Deck deck;
 
     private FrameLayout contentFrame;
+    private FrameLayout contentArea;
+    private LinearLayout bottomNavContainer;
     private LinearLayout bottomNav;
+    private LinearLayout navRail;
     private LinearLayout[] navItems;
     private ImageView[] navIcons;
     private TextView[] navLabels;
+    private LinearLayout[] railItems;
+    private ImageView[] railIcons;
+    private TextView[] railLabels;
     private View[] panels;
     private int currentTab;
     private boolean tabShown;
+    private boolean homeWide;
+    private FoldPosture fold;
 
     // 动画状态：只有数值真正变化时才滚动 / 重播，避免回到前台反复入场
     private int shownRingLearned = -1;
@@ -198,17 +214,23 @@ public class MainActivity extends Activity {
             return;
         }
         setContentView(R.layout.activity_main);
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
         Ui.edgeToEdge(this);
         contentFrame = findViewById(R.id.content_frame);
+        contentArea = findViewById(R.id.content_area);
+        bottomNavContainer = findViewById(R.id.bottom_nav_container);
         bottomNav = findViewById(R.id.bottom_nav);
+        navRail = findViewById(R.id.nav_rail);
         Ui.padTop(contentFrame);
-        Ui.padBottom(findViewById(R.id.bottom_nav_container));
+        Ui.padTop(navRail);
+        Ui.padBottom(bottomNavContainer);
 
         contentFrame.addView(new FluidBackgroundView(this), new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
         LayoutInflater inflater = LayoutInflater.from(this);
-        panelHome = inflater.inflate(R.layout.panel_home, contentFrame, false);
+        homeWide = WindowSize.isExpanded(this);
+        panelHome = inflateHome(inflater);
         panelBooks = inflater.inflate(R.layout.panel_books, contentFrame, false);
         panelStats = inflater.inflate(R.layout.panel_stats, contentFrame, false);
         panelProfile = inflater.inflate(R.layout.panel_profile, contentFrame, false);
@@ -224,8 +246,141 @@ public class MainActivity extends Activity {
         bindBooks();
         bindStats();
         bindProfile();
-        selectTab(0);
+        if (savedInstanceState != null) {
+            int tab = savedInstanceState.getInt(STATE_TAB, 0);
+            currentTab = (tab >= 0 && tab < panels.length) ? tab : 0;
+        }
+        selectTab(currentTab);
+        applyWindowLayout();
+        fold = new FoldPosture(this);
+        fold.start(new FoldPosture.Listener() {
+            @Override
+            public void onPostureChanged(FoldPosture posture) {
+                applyFoldAdjustment();
+            }
+        });
+        applyFoldAdjustment();
+        Input.enhance(getWindow().getDecorView());
+        if (Input.shouldTakeInitialFocus(this)) {
+            navItems[currentTab].requestFocus();
+        }
         maybeShowUpdateNotice();
+    }
+
+    private View inflateHome(LayoutInflater inflater) {
+        int layoutId = homeWide ? R.layout.panel_home_wide : R.layout.panel_home;
+        return inflater.inflate(layoutId, contentFrame, false);
+    }
+
+    /**
+     * 断点跨过 840dp 时表格形态变化：单列 ⇄ 双列。
+     * 只重组首页布局，当前 tab、学习数据、引用与事件都在，滚动位置按需恢复。
+     */
+    private void rebuildHomeIfNeeded() {
+        boolean wide = WindowSize.isExpanded(this);
+        if (wide == homeWide || panelHome == null) {
+            return;
+        }
+        int scrollY = 0;
+        if (panelHome instanceof ScrollView) {
+            scrollY = ((ScrollView) panelHome).getScrollY();
+        }
+        homeWide = wide;
+        stopQuoteRotation();
+        contentFrame.removeView(panelHome);
+        shownRingLearned = -1;
+        shownRingGoal = -1;
+        shownHomeStatLearned = -1;
+        shownHomeStatMastered = -1;
+        shownHomeStatDays = -1;
+        panelHome = inflateHome(LayoutInflater.from(this));
+        panels[0] = panelHome;
+        contentFrame.addView(panelHome, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        panelHome.setVisibility(tabShown && currentTab == 0 ? View.VISIBLE : View.GONE);
+        bindHome();
+        refreshHome();
+        Input.enhance(panelHome);
+        if (currentTab == 0) {
+            startQuoteRotation();
+        }
+    }
+
+    /**
+     * 断点布局：≥840dp 用侧边导航（Navigation rail）+ 内容限宽居中；
+     * 600–839dp 保留底部导航但内容限宽；手机铺满。
+     */
+    private void applyWindowLayout() {
+        int widthPx = WindowSize.widthPx(this);
+        int widthDp = WindowSize.widthDp(this);
+        boolean expanded = widthDp >= 840;
+        navRail.setVisibility(expanded ? View.VISIBLE : View.GONE);
+        bottomNavContainer.setVisibility(expanded ? View.GONE : View.VISIBLE);
+
+        int railSpace = expanded ? Ui.dp(this, 96) : 0;
+        int capDp = WindowSize.contentMaxWidthDp(this);
+        int available = Math.max(0, widthPx - railSpace);
+        int cap = capDp > 0 ? Math.min(Ui.dp(this, capDp), available) : available;
+        int side = Math.max(0, (available - cap) / 2);
+
+        FrameLayout.LayoutParams areaParams =
+                (FrameLayout.LayoutParams) contentArea.getLayoutParams();
+        areaParams.leftMargin = railSpace;
+        areaParams.rightMargin = 0;
+        contentArea.setLayoutParams(areaParams);
+
+        FrameLayout.LayoutParams frameParams =
+                (FrameLayout.LayoutParams) contentFrame.getLayoutParams();
+        frameParams.leftMargin = side;
+        frameParams.rightMargin = side;
+        contentFrame.setLayoutParams(frameParams);
+
+        int navSide = Math.max(Ui.dp(this, 16), (widthPx - Ui.dp(this, 520)) / 2);
+        bottomNavContainer.setPadding(navSide, 0, navSide, Ui.dp(this, 8));
+    }
+
+    /**
+     * 悬停（半折）避让：折痕两侧不跨内容。
+     * - 横折（上/下两半）：内容收在上半屏，底部导航留在下半屏
+     * - 竖折（左/右两半）：内容收在左半屏，底部导航跟随左半屏，不跨折痕
+     * 分屏/小窗下折痕坐标与窗口坐标不再对应，此时保守跳过。
+     */
+    private void applyFoldAdjustment() {
+        if (contentArea == null || bottomNavContainer == null) {
+            return;
+        }
+        FrameLayout.LayoutParams areaParams =
+                (FrameLayout.LayoutParams) contentArea.getLayoutParams();
+        FrameLayout.LayoutParams navParams =
+                (FrameLayout.LayoutParams) bottomNavContainer.getLayoutParams();
+        int widthPx = WindowSize.widthPx(this);
+        int heightPx = WindowSize.heightPx(this);
+        areaParams.bottomMargin = 0;
+        areaParams.rightMargin = 0;
+        navParams.width = FrameLayout.LayoutParams.MATCH_PARENT;
+        navParams.gravity = Gravity.BOTTOM;
+
+        boolean active = fold != null && fold.isHalfOpened()
+                && !WindowSize.isMultiWindow(this) && widthPx > 0 && heightPx > 0;
+        if (active) {
+            Rect hinge = fold.hingeBounds();
+            int crease = fold.creaseThicknessPx();
+            if (fold.isVerticalCreaseOnScreen()) {
+                int half = hinge.left - crease / 2;
+                if (half > widthPx * 0.28f && half < widthPx * 0.72f) {
+                    areaParams.rightMargin = Math.max(0, widthPx - half);
+                    navParams.width = Math.max(0, half);
+                    navParams.gravity = Gravity.BOTTOM | Gravity.START;
+                }
+            } else {
+                int top = hinge.top - crease / 2;
+                if (top > heightPx * 0.28f && top < heightPx * 0.72f) {
+                    areaParams.bottomMargin = Math.max(0, heightPx - top);
+                }
+            }
+        }
+        contentArea.setLayoutParams(areaParams);
+        bottomNavContainer.setLayoutParams(navParams);
     }
 
     private void bindBottomNav() {
@@ -247,6 +402,24 @@ public class MainActivity extends Activity {
                 findViewById(R.id.label_stats),
                 findViewById(R.id.label_profile)
         };
+        railItems = new LinearLayout[]{
+                findViewById(R.id.rail_home),
+                findViewById(R.id.rail_books),
+                findViewById(R.id.rail_stats),
+                findViewById(R.id.rail_profile)
+        };
+        railIcons = new ImageView[]{
+                findViewById(R.id.rail_icon_home),
+                findViewById(R.id.rail_icon_books),
+                findViewById(R.id.rail_icon_stats),
+                findViewById(R.id.rail_icon_profile)
+        };
+        railLabels = new TextView[]{
+                findViewById(R.id.rail_label_home),
+                findViewById(R.id.rail_label_books),
+                findViewById(R.id.rail_label_stats),
+                findViewById(R.id.rail_label_profile)
+        };
         for (int i = 0; i < navItems.length; i++) {
             final int index = i;
             navItems[i].setOnClickListener(new View.OnClickListener() {
@@ -259,7 +432,20 @@ public class MainActivity extends Activity {
                 }
             });
         }
+        for (int i = 0; i < railItems.length; i++) {
+            final int index = i;
+            railItems[i].setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    if (store.haptic()) {
+                        Haptics.tick();
+                    }
+                    selectTab(index);
+                }
+            });
+        }
         Anim.pressFeedback(navItems);
+        Anim.pressFeedback(railItems);
     }
 
     private void bindHome() {
@@ -500,6 +686,17 @@ public class MainActivity extends Activity {
         switchHaptic = panelProfile.findViewById(R.id.switch_haptic);
         switchOnlineSpeak = panelProfile.findViewById(R.id.switch_online_speak);
         rowCheckUpdate = panelProfile.findViewById(R.id.row_check_update);
+        panelProfile.findViewById(R.id.row_pip).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (Build.VERSION.SDK_INT < 26) {
+                    Ui.toast(MainActivity.this, getString(R.string.pip_unsupported));
+                    return;
+                }
+                startActivity(new Intent(MainActivity.this, WordPipActivity.class));
+                Ui.slideForward(MainActivity.this);
+            }
+        });
         switchReminder = panelProfile.findViewById(R.id.switch_reminder);
         tvReminderTime = panelProfile.findViewById(R.id.tv_reminder_time);
         rowReminderTime = panelProfile.findViewById(R.id.row_reminder_time);
@@ -977,6 +1174,7 @@ public class MainActivity extends Activity {
         if (tabShown && index == currentTab) {
             // 重复点击当前 tab：只做一次呼吸反馈，不重播整页入场
             Anim.navSelected(navItems[index], navIcons[index]);
+            Anim.navSelected(railItems[index], railIcons[index]);
             return;
         }
         View oldPanel = tabShown ? panels[currentTab] : null;
@@ -1013,6 +1211,20 @@ public class MainActivity extends Activity {
                 Anim.navSelected(navItems[i], navIcons[i]);
             } else {
                 Anim.navUnselected(navItems[i], navIcons[i]);
+            }
+        }
+        // 侧边导航（大屏）与底部导航保持同一选中态
+        for (int i = 0; i < railItems.length; i++) {
+            boolean selected = i == index;
+            railItems[i].setSelected(selected);
+            railItems[i].setBackgroundResource(selected ? R.drawable.bg_nav_item_selected : 0);
+            railIcons[i].setColorFilter(selected ? active : inactive, PorterDuff.Mode.SRC_IN);
+            railLabels[i].setTextColor(selected ? active : inactive);
+            railLabels[i].setTypeface(null, selected ? Typeface.BOLD : Typeface.NORMAL);
+            if (selected) {
+                Anim.navSelected(railItems[i], railIcons[i]);
+            } else {
+                Anim.navUnselected(railItems[i], railIcons[i]);
             }
         }
         refreshAll();
@@ -1064,6 +1276,9 @@ public class MainActivity extends Activity {
         WidgetUpdater.updateAll(this);
         refreshAll();
         startQuoteRotation();
+        if (fold != null) {
+            fold.notifyNow();
+        }
         maybeShowUpdateNotice();
     }
 
@@ -1071,6 +1286,81 @@ public class MainActivity extends Activity {
     protected void onPause() {
         stopQuoteRotation();
         super.onPause();
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        // 不重启 Activity 处理配置变更：转屏、折叠展开、投屏改 density 都走这里
+        WindowSize.applyOrientation(this, newConfig);
+        Ui.edgeToEdge(this);
+        rebuildHomeIfNeeded();
+        applyWindowLayout();
+        if (fold != null) {
+            fold.notifyNow();
+        }
+        applyFoldAdjustment();
+        Input.enhance(getWindow().getDecorView());
+        refreshAll();
+    }
+
+    @Override
+    public void onMultiWindowModeChanged(boolean isInMultiWindowMode, Configuration newConfig) {
+        super.onMultiWindowModeChanged(isInMultiWindowMode, newConfig);
+        if (newConfig != null) {
+            WindowSize.applyOrientation(this, newConfig);
+        }
+        rebuildHomeIfNeeded();
+        applyWindowLayout();
+        applyFoldAdjustment();
+    }
+
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        outState.putInt(STATE_TAB, currentTab);
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (fold != null) {
+            fold.stop();
+            fold = null;
+        }
+        stopQuoteRotation();
+        super.onDestroy();
+    }
+
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent event) {
+        if (event.getAction() == KeyEvent.ACTION_DOWN
+                && (event.isCtrlPressed() || event.isAltPressed())) {
+            int index = shortcutTab(event.getKeyCode());
+            if (index >= 0) {
+                selectTab(index);
+                return true;
+            }
+        }
+        return super.dispatchKeyEvent(event);
+    }
+
+    private int shortcutTab(int keyCode) {
+        switch (keyCode) {
+            case KeyEvent.KEYCODE_1:
+            case KeyEvent.KEYCODE_NUMPAD_1:
+                return 0;
+            case KeyEvent.KEYCODE_2:
+            case KeyEvent.KEYCODE_NUMPAD_2:
+                return 1;
+            case KeyEvent.KEYCODE_3:
+            case KeyEvent.KEYCODE_NUMPAD_3:
+                return 2;
+            case KeyEvent.KEYCODE_4:
+            case KeyEvent.KEYCODE_NUMPAD_4:
+                return 3;
+            default:
+                return -1;
+        }
     }
 
     private void refreshAll() {

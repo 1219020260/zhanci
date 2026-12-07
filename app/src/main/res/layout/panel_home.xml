@@ -102,7 +102,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:alpha="0.9"
+                            android:alpha="1.0"
                             android:fontFamily="sans-serif-medium"
                             android:text="@string/today_plan"
                             android:textColor="@color/white"
@@ -113,7 +113,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="3dp"
-                            android:alpha="0.72"
+                            android:alpha="0.95"
                             android:text="考研阅读手记"
                             android:textColor="@color/white"
                             android:textSize="12sp" />
@@ -133,7 +133,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:alpha="0.78"
+                            android:alpha="0.95"
                             android:text="目标 20 词 · 今日已学 12"
                             android:textColor="@color/white"
                             android:textSize="12sp" />
@@ -167,7 +167,7 @@
                                 android:id="@+id/tv_ring_label"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:alpha="0.8"
+                                android:alpha="0.95"
                                 android:text="@string/today_learned"
                                 android:textColor="@color/white"
                                 android:textSize="11sp" />

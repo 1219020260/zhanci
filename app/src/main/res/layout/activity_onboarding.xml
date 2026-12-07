@@ -23,7 +23,7 @@
             android:id="@+id/iv_onboard_logo"
             android:layout_width="92dp"
             android:layout_height="92dp"
-            android:contentDescription="@string/app_name"
+            android:importantForAccessibility="no"
             android:src="@mipmap/ic_launcher" />
 
         <LinearLayout
@@ -90,6 +90,7 @@
                 android:layout_height="52dp"
                 android:background="@drawable/bg_icon_circle"
                 android:gravity="center"
+                android:importantForAccessibility="no"
                 android:text="📒"
                 android:textSize="24sp" />
 
@@ -149,6 +150,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="✅"
                     android:textSize="18sp" />
 
@@ -182,6 +184,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="⌨️"
                     android:textSize="18sp" />
 
@@ -215,6 +218,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🔁"
                     android:textSize="18sp" />
 
@@ -330,6 +334,7 @@
             android:clickable="true"
             android:focusable="true"
             android:gravity="center"
+            android:minHeight="48dp"
             android:padding="8dp"
             android:text="暂不同意，仅浏览（不保存记录）"
             android:textColor="@color/text_secondary"

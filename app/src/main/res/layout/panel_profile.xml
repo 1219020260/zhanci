@@ -40,6 +40,7 @@
                 android:layout_height="58dp"
                 android:background="@drawable/bg_avatar"
                 android:gravity="center"
+                android:importantForAccessibility="no"
                 android:text="🦊"
                 android:textSize="27sp" />
 
@@ -72,6 +73,7 @@
             <ImageView
                 android:layout_width="20dp"
                 android:layout_height="20dp"
+                android:importantForAccessibility="no"
                 android:src="@drawable/ic_edit"
                 android:tint="@color/text_tertiary" />
         </LinearLayout>
@@ -93,7 +95,8 @@
             <LinearLayout
                 android:id="@+id/row_goal"
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -105,6 +108,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🎯"
                     android:textSize="16sp" />
 
@@ -129,15 +133,19 @@
                     android:layout_width="18dp"
                     android:layout_height="18dp"
                     android:layout_marginStart="6dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:paddingLeft="18dp"
@@ -146,6 +154,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🔊"
                     android:textSize="16sp" />
 
@@ -163,10 +172,14 @@
                     style="@style/Widget.ZhanCi.Switch"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:checked="true" />
+                    android:checked="true"
+                    android:contentDescription="@string/auto_speak"
+                    android:minHeight="48dp" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -179,6 +192,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🌐"
                     android:textSize="16sp" />
 
@@ -210,14 +224,19 @@
                     style="@style/Widget.ZhanCi.Switch"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:checked="false" />
+                    android:checked="false"
+                    android:contentDescription="@string/online_speak"
+                    android:minHeight="48dp" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:paddingLeft="18dp"
@@ -226,6 +245,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="📳"
                     android:textSize="16sp" />
 
@@ -243,14 +263,19 @@
                     style="@style/Widget.ZhanCi.Switch"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:checked="true" />
+                    android:checked="true"
+                    android:contentDescription="@string/haptic"
+                    android:minHeight="48dp" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
+                android:layout_height="wrap_content"
+                android:minHeight="56dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:paddingLeft="18dp"
@@ -259,6 +284,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="⏰"
                     android:textSize="16sp" />
 
@@ -276,7 +302,9 @@
                     style="@style/Widget.ZhanCi.Switch"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:checked="false" />
+                    android:checked="false"
+                    android:contentDescription="@string/reminder_title"
+                    android:minHeight="48dp" />
             </LinearLayout>
 
             <View
@@ -287,7 +315,8 @@
             <LinearLayout
                 android:id="@+id/row_reminder_time"
                 android:layout_width="match_parent"
-                android:layout_height="52dp"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -318,6 +347,7 @@
                     android:layout_width="16dp"
                     android:layout_height="16dp"
                     android:layout_marginStart="6dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
@@ -340,7 +370,8 @@
             <LinearLayout
                 android:id="@+id/row_export"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -352,6 +383,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="⬇️"
                     android:textSize="16sp" />
 
@@ -367,16 +399,20 @@
                 <ImageView
                     android:layout_width="18dp"
                     android:layout_height="18dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:id="@+id/row_import"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -388,6 +424,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="⬆️"
                     android:textSize="16sp" />
 
@@ -403,6 +440,7 @@
                 <ImageView
                     android:layout_width="18dp"
                     android:layout_height="18dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
@@ -434,7 +472,8 @@
             <LinearLayout
                 android:id="@+id/row_widget"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -446,6 +485,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🧩"
                     android:textSize="16sp" />
 
@@ -461,16 +501,78 @@
                 <ImageView
                     android:layout_width="18dp"
                     android:layout_height="18dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
+
+            <!-- 单词浮窗（画中画）：大屏/折叠/手机均可使用 -->
+            <LinearLayout
+                android:id="@+id/row_pip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="56dp"
+                android:orientation="horizontal"
+                android:paddingLeft="18dp"
+                android:paddingTop="8dp"
+                android:paddingRight="14dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
+                    android:text="🪟"
+                    android:textSize="16sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/pip_title"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/pip_sub"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right"
+                    android:tint="@color/text_tertiary" />
+            </LinearLayout>
+
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:id="@+id/row_check_update"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -482,6 +584,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🔄"
                     android:textSize="16sp" />
 
@@ -511,16 +614,20 @@
                 <ImageView
                     android:layout_width="18dp"
                     android:layout_height="18dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:id="@+id/row_privacy"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -532,6 +639,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🛡️"
                     android:textSize="16sp" />
 
@@ -547,16 +655,20 @@
                 <ImageView
                     android:layout_width="18dp"
                     android:layout_height="18dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:id="@+id/row_about"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -568,6 +680,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="ℹ️"
                     android:textSize="16sp" />
 
@@ -583,16 +696,20 @@
                 <ImageView
                     android:layout_width="18dp"
                     android:layout_height="18dp"
+                    android:importantForAccessibility="no"
                     android:src="@drawable/ic_chevron_right"
                     android:tint="@color/text_tertiary" />
             </LinearLayout>
 
-            <View style="@style/Widget.ZhanCi.Divider" />
+            <View
+                style="@style/Widget.ZhanCi.Divider"
+                android:importantForAccessibility="no" />
 
             <LinearLayout
                 android:id="@+id/row_clear"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="wrap_content"
+                android:minHeight="54dp"
                 android:background="?android:attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
@@ -604,6 +721,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:importantForAccessibility="no"
                     android:text="🗑️"
                     android:textSize="16sp" />
 

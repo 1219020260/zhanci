@@ -11,6 +11,7 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 
 import com.zhanci.app.R;
@@ -23,6 +24,10 @@ import java.util.Locale;
 /**
  * OPPO 风格学习提醒时间选择（替代系统 TimePickerDialog）：
  * 大号时间 + 时/分加减按钮 + 常用时间 chips，底部弹层滑入。
+ *
+ * <p>大屏适配：窗口宽 ≥600dp 时限宽为 {@code min(窗口宽 - 2*24dp, 480dp/520dp)} 并居中；
+ * 高度不超过窗口 78%，小窗/分屏下标题与时间区改为内部滚动、取消/保存按钮固定在底部；
+ * 旋转或窗口尺寸变化后重算宽度与留白。
  */
 public final class OppoTimePicker {
 
@@ -42,7 +47,9 @@ public final class OppoTimePicker {
         final Dialog dialog = new Dialog(activity);
         dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
         dialog.setCanceledOnTouchOutside(true);
-        final View root = LayoutInflater.from(activity).inflate(R.layout.sheet_time_picker, null);
+        final LinearLayout root =
+                (LinearLayout) LayoutInflater.from(activity)
+                        .inflate(R.layout.sheet_time_picker, null);
         dialog.setContentView(root);
 
         final TextView hourView = root.findViewById(R.id.tv_time_hour);
@@ -176,18 +183,59 @@ public final class OppoTimePicker {
             }
         });
 
-        styleWindow(dialog);
+        styleWindow(activity, dialog, root);
         try {
             dialog.show();
         } catch (Throwable ignored) {
             return;
         }
-        styleWindow(dialog);
+        styleWindow(activity, dialog, root);
         render.run();
+        fitHeight(activity, dialog, root);
+        DialogFit.watchWindowResize(activity, dialog, new Runnable() {
+            @Override
+            public void run() {
+                styleWindow(activity, dialog, root);
+                fitHeight(activity, dialog, root);
+            }
+        });
         Anim.sheetIn(root);
     }
 
-    private static void styleWindow(Dialog dialog) {
+    /**
+     * 高度适配：窗口高度 &lt; 内容所需高度（分屏 / 小窗 / 横屏）时，
+     * 把「标题 + 时间区 + 常用时间」移入可滚动区，取消/保存按钮固定在底部不被裁切。
+     */
+    private static void fitHeight(final Activity activity, final Dialog dialog,
+                                  final LinearLayout root) {
+        DialogFit.whenLaidOut(root, new Runnable() {
+            @Override
+            public void run() {
+                Window window = dialog.getWindow();
+                if (window == null) {
+                    return;
+                }
+                int maxH = DialogFit.maxWindowHeightPx(activity);
+                if (maxH <= 0 || root.getHeight() <= maxH) {
+                    return;
+                }
+                int width = window.getAttributes().width;
+                // 已经压缩过（第二次回调/窗口继续变小）：只需收窗口高度，避免重复嵌套滚动。
+                if (root.getChildCount() > 1 && root.getChildAt(1) instanceof ScrollView) {
+                    window.setLayout(width, maxH);
+                    return;
+                }
+                // 先定窗口高度，ScrollView 的 weight 才能拿到剩余空间。
+                window.setLayout(width, maxH);
+                if (root.getChildCount() > 2) {
+                    DialogFit.scrollMiddle(activity, root, 1, root.getChildCount() - 1);
+                }
+                root.requestLayout();
+            }
+        });
+    }
+
+    private static void styleWindow(Activity activity, Dialog dialog, View root) {
         Window window = dialog.getWindow();
         if (window == null) {
             return;
@@ -197,16 +245,14 @@ public final class OppoTimePicker {
         window.getDecorView().setFilterTouchesWhenObscured(true);
         window.setBackgroundDrawable(new ColorDrawable(0));
         window.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
-            Ui.enableWindowBlur(window);
+        Ui.enableWindowBlur(window);
         window.setWindowAnimations(0);
         WindowManager.LayoutParams params = window.getAttributes();
         params.dimAmount = 0.45f;
-        params.gravity = Gravity.BOTTOM;
-        params.width = WindowManager.LayoutParams.MATCH_PARENT;
-        params.height = WindowManager.LayoutParams.WRAP_CONTENT;
         window.setAttributes(params);
-        window.setLayout(WindowManager.LayoutParams.MATCH_PARENT,
-                WindowManager.LayoutParams.WRAP_CONTENT);
+        // <600dp 铺满；≥600dp 限宽居中，顶部圆角保留。
+        // 10/22 为 sheet_time_picker.xml 的原始上下内边距（小窗时压缩，可复原）。
+        DialogFit.applyBottomSheet(activity, window, root, 10, 22);
     }
 
     private static void close(final Dialog dialog, final View sheet, final Runnable after) {

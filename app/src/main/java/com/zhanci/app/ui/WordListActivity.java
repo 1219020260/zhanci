@@ -23,6 +23,7 @@ import com.zhanci.app.model.Word;
 import com.zhanci.app.model.WordState;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.WindowSize;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -61,6 +62,8 @@ public class WordListActivity extends Activity {
         deck = app.deck();
         store = app.store();
         Ui.padVertical(findViewById(R.id.root));
+        WindowSize.applyOrientation(this, getResources().getConfiguration());
+        Ui.adaptiveContentWidth(this, findViewById(R.id.root), 760);
 
         listView = findViewById(R.id.word_list);
         emptyView = findViewById(R.id.tv_empty);

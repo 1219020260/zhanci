@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  词芽 WordSprout 自适应图标 · 单色层（Android 13+ 主题图标 / 澎湃OS 图标风格）
+  - 画布 108dp x 108dp，与 foreground png 同比例：叶片/茎/地平线包围盒
+    x 35.0~72.9dp、y 39.2~72.9dp，落在 18~90dp 安全区内（圆形遮罩 r=33dp 内亦安全）。
+  - 只允许纯白填充/描边，无渐变、无位图；系统会自动着色（单色/主题色）。
+  - 造型与 mipmap-*/ic_launcher_foreground.png 对齐：左叶（较小，朝左上）、
+    右叶（较大，朝右上）、顶端胚芽圆头、茎、弧形地平线；右叶尖的金色种子点
+    在单色层省略（白色小点会与叶片糊成一团，反而失真），其余几何一致。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 茎：宽 3.2dp，顶端圆头，底端被地平线覆盖 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52.7,45.8 A1.6,1.6 0 0 1 55.9,45.8 L55.9,70.4 L52.7,70.4 Z" />
+
+    <!-- 左叶：椭圆 (44.1,49.5) rx10.5 ry4.8，顺时针 34.4°，叶尖朝左上 -->
+    <group
+        android:name="leaf_left"
+        android:pivotX="44.1"
+        android:pivotY="49.5"
+        android:rotation="34.4">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M33.6,49.5 a10.5,4.8 0 1,0 21.0,0 a10.5,4.8 0 1,0 -21.0,0 z" />
+    </group>
+
+    <!-- 右叶：椭圆 (64.2,43.2) rx9.9 ry5.4，逆时针 35.7°，叶尖朝右上 -->
+    <group
+        android:name="leaf_right"
+        android:pivotX="64.2"
+        android:pivotY="43.2"
+        android:rotation="-35.7">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M54.3,43.2 a9.9,5.4 0 1,0 19.8,0 a9.9,5.4 0 1,0 -19.8,0 z" />
+    </group>
+
+    <!-- 胚芽圆头：茎顶的小椭圆 (54.3,42.2) rx2.4 ry3.0 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M51.9,42.2 a2.4,3.0 0 1,0 4.8,0 a2.4,3.0 0 1,0 -4.8,0 z" />
+
+    <!-- 地平线：向左上弓起的弧，圆头描边 1.9dp（与项目内 ic_refresh 等矢量图标画法一致） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:pathData="M43.6,71.9 Q54,68.6 64.4,71.9" />
+</vector>

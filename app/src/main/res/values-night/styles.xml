@@ -22,5 +22,6 @@
     <style name="Theme.ZhanCi.Dialog" parent="android:Theme.Material.Dialog.Alert">
         <item name="android:colorAccent">@color/brand</item>
         <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:forceDarkAllowed">false</item>
     </style>
 </resources>

@@ -5,14 +5,19 @@
     <color name="surface_alt">#FF1B2C32</color>
     <color name="text_primary">#FFF0FAF9</color>
     <color name="text_secondary">#FFA0B8B6</color>
-    <color name="text_tertiary">#FF6F8A88</color>
+    <color name="text_tertiary">#FF7C9693</color>
     <color name="brand">#FF4EE3D2</color>
     <color name="brand_2">#FF5DC9F2</color>
     <color name="brand_dark">#FF7DF3E4</color>
+    <!-- 深色下 brand 为亮青绿，其上的文字必须用深色：白字 1.59（不可用），本色 9.91 -->
+    <color name="on_brand">#FF062824</color>
     <color name="brand_soft">#FF123B39</color>
-    <color name="hero_start">#FF1FA99E</color>
-    <color name="hero_center">#FF176FA8</color>
-    <color name="hero_end">#FF3A4FB5</color>
+    <color name="hero_start">#FF12897F</color>
+    <color name="hero_center">#FF14618F</color>
+    <color name="hero_end">#FF2E43A0</color>
+    <color name="btn_grad_start">#FF00796B</color>
+    <color name="btn_grad_center">#FF0A78A6</color>
+    <color name="btn_grad_end">#FF3B57C4</color>
     <color name="accent">#FF9D8CFF</color>
     <color name="accent_soft">#FF24224A</color>
     <color name="green">#FF4EE3D2</color>

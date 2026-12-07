@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pip_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF0B151A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingLeft="20dp"
+        android:paddingTop="16dp"
+        android:paddingRight="20dp"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/pip_tag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/pip_title"
+            android:textColor="#FF4EE3D2"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/pip_term"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-black"
+            android:maxLines="1"
+            android:text="word"
+            android:textColor="#FFF0FAF9"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/pip_phonetic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#FFA0B8B6"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/pip_meaning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#FFF0FAF9"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/pip_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/pip_hint"
+            android:textColor="#FF7C9693"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/pip_exit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_btn_secondary"
+        android:clickable="true"
+        android:focusable="true"
+        android:minHeight="40dp"
+        android:minWidth="48dp"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:gravity="center"
+        android:text="@string/summary_home"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp" />
+</FrameLayout>

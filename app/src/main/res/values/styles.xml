@@ -26,48 +26,56 @@
     <style name="Theme.ZhanCi.Dialog" parent="android:Theme.Material.Light.Dialog.Alert">
         <item name="android:colorAccent">@color/brand</item>
         <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:forceDarkAllowed">false</item>
     </style>
 
+    <!-- 所有文字样式统一使用 sp，并设置行距倍数：字号放大到 200% 时行高同比放大，避免行间压字 -->
     <style name="Text.ZhanCi.Display" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:textSize">38sp</item>
         <item name="android:fontFamily">sans-serif-black</item>
         <item name="android:letterSpacing">0.01</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
     </style>
 
     <style name="Text.ZhanCi.H1" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:textSize">26sp</item>
         <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
     </style>
 
     <style name="Text.ZhanCi.H2" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:textSize">19sp</item>
         <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
     </style>
 
     <style name="Text.ZhanCi.Title" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:textSize">16sp</item>
         <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
     </style>
 
     <style name="Text.ZhanCi.Body" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:textSize">14sp</item>
-        <item name="android:lineSpacingMultiplier">1.25</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
     </style>
 
     <style name="Text.ZhanCi.Caption" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:textSize">12sp</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
     </style>
 
     <style name="Text.ZhanCi.Label" parent="@android:style/TextAppearance.Material">
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:textSize">13sp</item>
         <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
     </style>
 
     <style name="Widget.ZhanCi.Card">
