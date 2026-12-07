@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 无障碍专用文案（TalkBack 朗读用），统一前缀 a11y_ -->
+<resources>
+    <!-- 导航 / 图标按钮 -->
+    <string name="a11y_back">返回</string>
+    <string name="a11y_close">关闭</string>
+    <string name="a11y_speak_again">再听一遍</string>
+
+    <!-- 时间选择器加减按钮 -->
+    <string name="a11y_hour_increase">小时加一</string>
+    <string name="a11y_hour_decrease">小时减一</string>
+    <string name="a11y_minute_increase">分钟加一</string>
+    <string name="a11y_minute_decrease">分钟减一</string>
+
+    <!-- 图表 -->
+    <string name="a11y_heatmap">学习记录热力图，按日期显示每天的学习量</string>
+</resources>

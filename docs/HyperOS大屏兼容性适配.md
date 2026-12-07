@@ -76,7 +76,7 @@
 - **系统字体大小**：全量 `sp`；固定高度容器改为 `wrap_content + minHeight`（导航、设置行、时间步进按钮），200% 字号不裁切；行距倍数随字号等比放大。
 - **显示大小 / 投屏 density**：`density` 进 `configChanges`，宽度变化由 `adaptiveContentWidth` 与断点重算兜底。
 - **系统栏沉浸**：`Ui.edgeToEdge`（透明状态栏/导航栏、浅色图标跟随明暗、cutout 全屏布局）。
-- **多语言**：`values-en/strings.xml`（256 条全量对应）+ `values-en/hyperos_strings.xml`；系统语言非中文时回落英文。
+- **多语言**：默认资源（`values/`）为英文，中文在 `values-zh/`，`values-en/` 与默认一致；共 283 条 key 一一对应。系统语言为中文显示中文，其余语言（法/日/德…）按 2040 L1 要求回落英文。
 - **无障碍**：图标按钮补 `contentDescription`，装饰 Emoji/分隔线/进度条设 `importantForAccessibility="no"`，Switch 有名称，热力图有整体描述，触控目标 ≥48dp；输入框补 `importantForAutofill` 语义。
 
 ## 6. 通知、小部件、桌面
@@ -109,6 +109,7 @@
 ## 9. 构建与版本
 
 - 版本号沿用 `1.9.0 (versionCode 11)`，包名 `com.zhanci.app` 不变（保证覆盖安装保留学习数据）。
+- 本分支另附三份静态验收报告：`docs/HyperOS静态验收报告-资源与打包.md`、`docs/HyperOS静态验收报告-标准对照.md`，以及 `docs/HyperOS大屏验收清单.md`（真机矩阵）。
 - 本分支预览包：`dist/ciya-1.9.0-hyperos-preview.apk`，**用临时预览密钥签名**，仅用于安装验收，不可覆盖已安装的正式版（正式发布须用仓库外的原签名密钥重新构建）。
 - 编译校验：`aapt2 compile/link` + `javac`（android-35）+ `d8` + `zipalign` + `apksigner verify` 全通过；未做真机/模拟器运行验证。
 

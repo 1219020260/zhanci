@@ -247,6 +247,7 @@ public class Speaker {
                     releasePlayer();
                     if (id == requestId) {
                         audioFocus.abandon();
+                        PronounceSession.get(context).onFinished();
                     }
                 }
             });

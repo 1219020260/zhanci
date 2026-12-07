@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_week_title">近 7 天打卡</string>
+    <string name="widget_week_default">▮ ▯ ▯ ▯ ▯ ▯ ▯  0/7 天</string>
+    <string name="widget_streak_words">%1$d 词</string>
+    <string name="widget_streak_guest">🛡️ 访客模式</string>
+    <string name="widget_streak_days">🔥 连续 %1$d 天</string>
+    <string name="widget_streak_none">🔥 今天开始打卡</string>
+    <string name="widget_sub_onboard">打开词芽，开始你的手写词库</string>
+    <string name="widget_sub_onboard_small">先建一个自己的词库</string>
+    <string name="widget_sub_guest">未开启学习记录 · 还差 %1$d 个词</string>
+    <string name="widget_sub_guest_small">还差 %1$d 个词</string>
+    <string name="widget_sub_remain">还差 %1$d 个词</string>
+    <string name="widget_sub_due_suffix"> · 待复习 %1$d</string>
+    <string name="widget_sub_done_due">今日目标已完成 · 待复习 %1$d</string>
+    <string name="widget_sub_done_due_small">待复习 %1$d 个词</string>
+    <string name="widget_sub_done">今日目标已完成 · 明天见</string>
+    <string name="widget_sub_done_small">今日目标已完成</string>
+    <string name="widget_action_open">打开词芽</string>
+    <string name="widget_action_go">去学习</string>
+    <string name="widget_action_start">开始学习</string>
+    <string name="widget_action_review">去复习</string>
+    <string name="widget_action_done">已达标</string>
+    <string name="widget_week_text">%1$s  %2$d/%3$d 天</string>
+    <string name="widget_desc_progress">词芽，今日进度 %1$d / %2$d，%3$s</string>
+    <string name="widget_desc_deck">词芽，词库 %1$d 个词，%2$s</string>
+    <string name="widget_desc_week">，近 7 天打卡 %1$d 天</string>
+    <string name="widget_desc_open">，点按打开词芽</string>
+    <string name="widget_desc_start">，点按开始今日学习</string>
+    <string name="widget_desc_review">，点按进入复习</string>
+</resources>

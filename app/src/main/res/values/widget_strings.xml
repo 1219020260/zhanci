@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_week_title">近 7 天打卡</string>
-    <string name="widget_week_default">▮ ▯ ▯ ▯ ▯ ▯ ▯  0/7 天</string>
+    <string name="widget_week_title">7-day check-in</string>
+    <string name="widget_week_default">▮ ▯ ▯ ▯ ▯ ▯ ▯  0/7 days</string>
+    <string name="widget_streak_words">%1$d words</string>
+    <string name="widget_streak_guest">🛡️ Guest mode</string>
+    <string name="widget_streak_days">🔥 %1$d-day streak</string>
+    <string name="widget_streak_none">🔥 Start today</string>
+    <string name="widget_sub_onboard">Open WordSprout to build your own word list</string>
+    <string name="widget_sub_onboard_small">Build your word list first</string>
+    <string name="widget_sub_guest">Records off · %1$d words to go</string>
+    <string name="widget_sub_guest_small">%1$d words to go</string>
+    <string name="widget_sub_remain">%1$d words to go</string>
+    <string name="widget_sub_due_suffix"> · %1$d to review</string>
+    <string name="widget_sub_done_due">Goal done · %1$d to review</string>
+    <string name="widget_sub_done_due_small">%1$d to review</string>
+    <string name="widget_sub_done">Goal done · see you tomorrow</string>
+    <string name="widget_sub_done_small">Goal done</string>
+    <string name="widget_action_open">Open</string>
+    <string name="widget_action_go">Study</string>
+    <string name="widget_action_start">Start</string>
+    <string name="widget_action_review">Review</string>
+    <string name="widget_action_done">Done</string>
+    <string name="widget_week_text">%1$s  %2$d/%3$d days</string>
+    <string name="widget_desc_progress">WordSprout, today %1$d of %2$d, %3$s</string>
+    <string name="widget_desc_deck">WordSprout, %1$d words in deck, %2$s</string>
+    <string name="widget_desc_week">, %1$d of 7 days checked in</string>
+    <string name="widget_desc_open">, tap to open WordSprout</string>
+    <string name="widget_desc_start">, tap to start today\'s study</string>
+    <string name="widget_desc_review">, tap to review</string>
 </resources>

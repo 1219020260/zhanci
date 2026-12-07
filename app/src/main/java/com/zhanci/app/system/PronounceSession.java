@@ -61,6 +61,7 @@ public final class PronounceSession {
     private MediaSession session;
     private Speaker bridge;
     private String current = "";
+    private String queueDeckId = "";
     private int index = -1;
     private boolean playing;
 
@@ -157,14 +158,19 @@ public final class PronounceSession {
     }
 
     private void loadQueue() {
-        if (!queue.isEmpty()) {
-            return;
-        }
         try {
             Deck deck = App.get(context).deck();
             if (deck == null) {
                 return;
             }
+            String deckId = deck.id == null ? "" : deck.id;
+            // 切换词书后重建队列，避免播控「下一词」还在旧词书里打转
+            if (deckId.equals(queueDeckId) && !queue.isEmpty()) {
+                return;
+            }
+            queueDeckId = deckId;
+            queue.clear();
+            index = -1;
             for (Word word : deck.words) {
                 if (word.term != null && !word.term.isEmpty()) {
                     queue.add(word.term);
@@ -174,15 +180,28 @@ public final class PronounceSession {
         }
     }
 
+    /** Activity 的 Speaker 已销毁时，用应用级 Speaker 兜底，保证播控仍能发声。 */
+    private Speaker speakerOrFallback() {
+        if (bridge == null) {
+            try {
+                bridge = new Speaker(context);
+            } catch (Throwable ignored) {
+                return null;
+            }
+        }
+        return bridge;
+    }
+
     private void play() {
         if (current.isEmpty()) {
             step(1);
             return;
         }
         playing = true;
-        publishState();
-        if (bridge != null) {
-            bridge.speak(current, true);
+        publish();
+        Speaker speaker = speakerOrFallback();
+        if (speaker != null) {
+            speaker.speak(current, true);
         }
     }
 
@@ -191,7 +210,7 @@ public final class PronounceSession {
         if (bridge != null) {
             bridge.stopSpeak();
         }
-        publishState();
+        publish();
     }
 
     private void stop() {
@@ -218,8 +237,9 @@ public final class PronounceSession {
         current = queue.get(index);
         playing = true;
         publish();
-        if (bridge != null) {
-            bridge.speak(current, true);
+        Speaker speaker = speakerOrFallback();
+        if (speaker != null) {
+            speaker.speak(current, true);
         }
     }
 

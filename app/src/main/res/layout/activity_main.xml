@@ -20,6 +20,7 @@
     <!-- 大屏（≥840dp）侧边导航：取代底部导航条，选中项与页面层级保持一致 -->
     <LinearLayout
         android:id="@+id/nav_rail"
+        android:contentDescription="@string/size_rail_desc"
         android:layout_width="88dp"
         android:layout_height="match_parent"
         android:layout_gravity="start"

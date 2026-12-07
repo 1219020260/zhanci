@@ -112,36 +112,49 @@ public final class FoldPosture {
         String raw = readFeatureString();
         if (!TextUtils.isEmpty(raw)) {
             try {
+                // display_features 可能同时列出 fold / hinge 多个特征，取第一个带状态的
                 Matcher matcher = FEATURE_PATTERN.matcher(raw);
-                if (matcher.matches()) {
-                    String type = matcher.group(1);
-                    int left = Integer.parseInt(matcher.group(2));
-                    int top = Integer.parseInt(matcher.group(3));
-                    int right = Integer.parseInt(matcher.group(4));
-                    int bottom = Integer.parseInt(matcher.group(5));
-                    String state = matcher.group(6);
-                    Rect feature = new Rect(left, top, right, bottom);
-                    if (feature.width() != 0 || feature.height() != 0
-                            || FEATURE_TYPE_FOLD.equals(type) || FEATURE_TYPE_HINGE.equals(type)) {
-                        // 官方只写入 rotation=0 的坐标，转屏后需要交换宽高
-                        Rect maxBounds = WindowSize.maxWindowBounds(activity);
-                        if (feature.width() > feature.height()) {
-                            if (maxBounds.width() != feature.width()) {
-                                swap(feature);
-                            }
-                        } else if (maxBounds.height() != feature.height()) {
+                String type = null;
+                Rect feature = new Rect();
+                String state = null;
+                while (matcher.find()) {
+                    String candidateState = matcher.group(6);
+                    if (type == null || candidateState != null) {
+                        type = matcher.group(1);
+                        feature = new Rect(Integer.parseInt(matcher.group(2)),
+                                Integer.parseInt(matcher.group(3)),
+                                Integer.parseInt(matcher.group(4)),
+                                Integer.parseInt(matcher.group(5)));
+                        state = candidateState;
+                    }
+                    if (candidateState != null) {
+                        break;
+                    }
+                }
+                if (type != null
+                        && (feature.width() != 0 || feature.height() != 0
+                        || FEATURE_TYPE_FOLD.equals(type) || FEATURE_TYPE_HINGE.equals(type))) {
+                    // 物理折痕方向必须先于转屏坐标交换判定
+                    boolean physicalHorizontal = featureWide(feature);
+                    // 官方只写入 rotation=0 的坐标，转屏后需要交换宽高
+                    Rect maxBounds = WindowSize.maxWindowBounds(activity);
+                    if (physicalHorizontal) {
+                        if (maxBounds.width() != feature.width()) {
                             swap(feature);
                         }
-                        boolean physicalHorizontal = featureWide(feature);
-                        if (STATE_HALF_OPENED.equals(state)) {
-                            newPosture = physicalHorizontal ? TABLETOP : BOOK;
-                            rect.set(feature);
-                            // 转屏后物理横向折痕在屏幕上呈纵向细带
-                            vertical = rect.height() > rect.width();
-                        } else if (STATE_FLAT.equals(state)) {
-                            newPosture = FLAT;
-                            rect.set(feature);
-                        }
+                    } else if (maxBounds.height() != feature.height()) {
+                        swap(feature);
+                    }
+                    boolean verticalOnScreen = feature.height() > feature.width();
+                    if (STATE_HALF_OPENED.equals(state)) {
+                        newPosture = physicalHorizontal ? TABLETOP : BOOK;
+                        rect.set(feature);
+                        // 转屏后物理横向折痕在屏幕上呈纵向细带
+                        vertical = verticalOnScreen;
+                    } else if (STATE_FLAT.equals(state)) {
+                        newPosture = FLAT;
+                        rect.set(feature);
+                        vertical = verticalOnScreen;
                     }
                 }
             } catch (Throwable ignored) {

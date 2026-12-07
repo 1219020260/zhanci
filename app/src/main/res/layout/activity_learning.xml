@@ -9,7 +9,8 @@
     <LinearLayout
         android:id="@+id/learn_top_bar"
         android:layout_width="match_parent"
-        android:layout_height="58dp"
+        android:layout_height="wrap_content"
+        android:minHeight="58dp"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingLeft="10dp"
@@ -39,8 +40,9 @@
 
         <TextView
             android:id="@+id/tv_counter"
-            android:layout_width="54dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:minWidth="54dp"
             android:fontFamily="sans-serif-medium"
             android:gravity="end"
             android:text="1 / 20"
@@ -64,6 +66,7 @@
 
         <LinearLayout
             android:id="@+id/hover_dock"
+            android:contentDescription="@string/hover_dock_desc"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/bg_hover_dock"

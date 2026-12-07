@@ -281,10 +281,9 @@ public class MainActivity extends Activity {
         if (wide == homeWide || panelHome == null) {
             return;
         }
-        int scrollY = 0;
-        if (panelHome instanceof ScrollView) {
-            scrollY = ((ScrollView) panelHome).getScrollY();
-        }
+        final int scrollY = panelHome instanceof ScrollView
+                ? ((ScrollView) panelHome).getScrollY() : 0;
+        final int savedQuote = quoteIndex;
         homeWide = wide;
         stopQuoteRotation();
         contentFrame.removeView(panelHome);
@@ -299,8 +298,19 @@ public class MainActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         panelHome.setVisibility(tabShown && currentTab == 0 ? View.VISIBLE : View.GONE);
         bindHome();
+        quoteIndex = savedQuote;
+        applyQuote();
         refreshHome();
         Input.enhance(panelHome);
+        if (scrollY > 0 && panelHome instanceof ScrollView) {
+            final ScrollView scroll = (ScrollView) panelHome;
+            scroll.post(new Runnable() {
+                @Override
+                public void run() {
+                    scroll.scrollTo(0, scrollY);
+                }
+            });
+        }
         if (currentTab == 0) {
             startQuoteRotation();
         }
@@ -334,6 +344,7 @@ public class MainActivity extends Activity {
         frameParams.leftMargin = side;
         frameParams.rightMargin = side;
         contentFrame.setLayoutParams(frameParams);
+        applyContentWidthMargins();
 
         int navSide = Math.max(Ui.dp(this, 16), (widthPx - Ui.dp(this, 520)) / 2);
         // 只改左右留白，底部继续由系统栏 inset 监听维护
@@ -374,6 +385,7 @@ public class MainActivity extends Activity {
 
         boolean active = fold != null && fold.isHalfOpened()
                 && !WindowSize.isMultiWindow(this) && widthPx > 0 && heightPx > 0;
+        boolean verticalCrease = active && fold.isVerticalCreaseOnScreen();
         if (active) {
             Rect hinge = fold.hingeBounds();
             int crease = fold.creaseThicknessPx();
@@ -394,9 +406,35 @@ public class MainActivity extends Activity {
                 }
             }
         }
+        // 竖折后导航只剩半屏宽，左右留白按容器宽度重算，避免 4 个 tab 被压没
+        int baseSide = Math.max(Ui.dp(this, 16), (widthPx - Ui.dp(this, 520)) / 2);
+        int navSide = verticalCrease
+                ? Math.min(baseSide, Ui.dp(this, 12)) : baseSide;
+        bottomNavContainer.setPadding(navSide, bottomNavContainer.getPaddingTop(),
+                navSide, bottomNavContainer.getPaddingBottom());
         contentArea.setLayoutParams(areaParams);
         bottomNavContainer.setLayoutParams(navParams);
         navRail.setLayoutParams(railParams);
+        applyContentWidthMargins();
+    }
+
+    /** 内容限宽：可用宽度 = 窗口宽 - 侧栏 - 折痕占位，超宽时限宽居中。 */
+    private void applyContentWidthMargins() {
+        int widthPx = WindowSize.widthPx(this);
+        int railSpace = WindowSize.isExpanded(this) ? Ui.dp(this, 96) : 0;
+        FrameLayout.LayoutParams areaParams =
+                (FrameLayout.LayoutParams) contentArea.getLayoutParams();
+        int available = Math.max(0, widthPx - railSpace - areaParams.rightMargin);
+        int capDp = WindowSize.contentMaxWidthDp(this);
+        int cap = capDp > 0 ? Math.min(Ui.dp(this, capDp), available) : available;
+        int side = Math.max(0, (available - cap) / 2);
+        FrameLayout.LayoutParams frameParams =
+                (FrameLayout.LayoutParams) contentFrame.getLayoutParams();
+        if (frameParams.leftMargin != side || frameParams.rightMargin != side) {
+            frameParams.leftMargin = side;
+            frameParams.rightMargin = side;
+            contentFrame.setLayoutParams(frameParams);
+        }
     }
 
     private void bindBottomNav() {
@@ -635,7 +673,7 @@ public class MainActivity extends Activity {
                 }
             });
         }
-        if (btnPracticeSpell != null) {
+        if (btnPracticeTranslate != null) {
             btnPracticeTranslate.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -643,14 +681,18 @@ public class MainActivity extends Activity {
                 Ui.seamlessForward(MainActivity.this);
             }
         });
-        btnPracticeExam.setOnClickListener(new View.OnClickListener() {
+        }
+        if (btnPracticeExam != null) {
+            btnPracticeExam.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 startActivity(new Intent(MainActivity.this, ExamActivity.class));
                 Ui.seamlessForward(MainActivity.this);
             }
         });
-        btnPracticeSpell.setOnClickListener(new View.OnClickListener() {
+        }
+        if (btnPracticeSpell != null) {
+            btnPracticeSpell.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
                     if (store.learnedCount(deck) < 1) {
@@ -676,6 +718,12 @@ public class MainActivity extends Activity {
         }
         if (btnPracticeSpell != null) {
             Anim.pressFeedback(btnPracticeSpell);
+        }
+        if (btnPracticeTranslate != null) {
+            Anim.pressFeedback(btnPracticeTranslate);
+        }
+        if (btnPracticeExam != null) {
+            Anim.pressFeedback(btnPracticeExam);
         }
     }
 

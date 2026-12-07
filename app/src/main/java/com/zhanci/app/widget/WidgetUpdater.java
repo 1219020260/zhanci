@@ -120,34 +120,35 @@ public final class WidgetUpdater {
         String action;
         int actionMode = 0;
         if (!onboarded) {
-            streak = "📒 " + deck.words.size() + " 词";
-            sub = "打开词芽，开始你的手写词库";
-            smallSub = "先建一个自己的词库";
-            action = "打开词芽";
+            streak = "📒 " + context.getString(R.string.widget_streak_words, deck.words.size());
+            sub = context.getString(R.string.widget_sub_onboard);
+            smallSub = context.getString(R.string.widget_sub_onboard_small);
+            action = context.getString(R.string.widget_action_open);
         } else if (guest) {
-            streak = "🛡️ 访客模式";
-            sub = "未开启学习记录 · 还差 " + remaining + " 个词";
-            smallSub = "还差 " + remaining + " 个词";
-            action = "去学习";
+            streak = context.getString(R.string.widget_streak_guest);
+            sub = context.getString(R.string.widget_sub_guest, remaining);
+            smallSub = context.getString(R.string.widget_sub_guest_small, remaining);
+            action = context.getString(R.string.widget_action_go);
             actionMode = remaining > 0 ? 1 : 2;
         } else {
             streak = store.currentStreak() > 0
-                    ? "🔥 连续 " + store.currentStreak() + " 天"
-                    : "🔥 今天开始打卡";
+                    ? context.getString(R.string.widget_streak_days, store.currentStreak())
+                    : context.getString(R.string.widget_streak_none);
             if (remaining > 0) {
-                sub = "还差 " + remaining + " 个词" + (due > 0 ? " · 待复习 " + due : "");
-                smallSub = "还差 " + remaining + " 个词";
-                action = "开始学习";
+                sub = context.getString(R.string.widget_sub_remain, remaining)
+                        + (due > 0 ? context.getString(R.string.widget_sub_due_suffix, due) : "");
+                smallSub = context.getString(R.string.widget_sub_remain, remaining);
+                action = context.getString(R.string.widget_action_start);
                 actionMode = 1;
             } else if (due > 0) {
-                sub = "今日目标已完成 · 待复习 " + due;
-                smallSub = "待复习 " + due + " 个词";
-                action = "去复习";
+                sub = context.getString(R.string.widget_sub_done_due, due);
+                smallSub = context.getString(R.string.widget_sub_done_due_small, due);
+                action = context.getString(R.string.widget_action_review);
                 actionMode = 2;
             } else {
-                sub = "今日目标已完成 · 明天见";
-                smallSub = "今日目标已完成";
-                action = "已达标";
+                sub = context.getString(R.string.widget_sub_done);
+                smallSub = context.getString(R.string.widget_sub_done_small);
+                action = context.getString(R.string.widget_action_done);
             }
         }
 
@@ -165,7 +166,8 @@ public final class WidgetUpdater {
                 bars.append(' ');
             }
         }
-        String weekText = bars + "  " + weekActive + "/" + WEEK_DAYS + " 天";
+        String weekText = context.getString(R.string.widget_week_text,
+                bars.toString(), weekActive, WEEK_DAYS);
 
         RemoteViews views = new RemoteViews(context.getPackageName(), layoutId);
 
@@ -202,21 +204,22 @@ public final class WidgetUpdater {
         views.setOnClickPendingIntent(R.id.widget_action, actionPi);
 
         // 无障碍：整卡与动作按钮各自有独立、可读的描述
-        String rootDesc = "词芽，" + (onboarded ? "今日进度 " : "词库 ") + learned + " / " + goalRaw
-                + "，" + sub;
+        String rootDesc = onboarded
+                ? context.getString(R.string.widget_desc_progress, learned, goalRaw, sub)
+                : context.getString(R.string.widget_desc_deck, deck.words.size(), sub);
         if (layoutId == R.layout.widget_zhanci_tall) {
-            rootDesc += "，近 7 天打卡 " + weekActive + " 天";
+            rootDesc += context.getString(R.string.widget_desc_week, weekActive);
         }
-        rootDesc += "，点按打开词芽";
+        rootDesc += context.getString(R.string.widget_desc_open);
         views.setContentDescription(R.id.widget_root, rootDesc);
 
         String actionDesc;
         if (actionMode == 1) {
-            actionDesc = action + "，点按开始今日学习";
+            actionDesc = action + context.getString(R.string.widget_desc_start);
         } else if (actionMode == 2) {
-            actionDesc = action + "，点按进入复习";
+            actionDesc = action + context.getString(R.string.widget_desc_review);
         } else {
-            actionDesc = action + "，点按打开词芽";
+            actionDesc = action + context.getString(R.string.widget_desc_open);
         }
         views.setContentDescription(R.id.widget_action, actionDesc);
         return views;

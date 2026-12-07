@@ -99,12 +99,16 @@ public class LearnActivity extends Activity {
     private boolean spellHintUsed;
     private boolean lastSpellHinted;
     private String lastAnswerText = "";
+    private boolean lastCorrectAnswer;
     private List<Option> currentOptions;
 
     private static final int QUESTION_EN_ZH = 0;
     private static final int QUESTION_ZH_EN = 1;
     private int questionType;
     private String restoredTyped = "";
+    private boolean restoredAnswered;
+    private boolean restoredLastCorrect = true;
+    private boolean restoredHintUsed;
 
     private static final String STATE_MODE = "learn.state.mode";
     private static final String STATE_INDEX = "learn.state.index";
@@ -117,6 +121,10 @@ public class LearnActivity extends Activity {
     private static final String STATE_TIME_ADDED = "learn.state.time_added";
     private static final String STATE_QTYPE = "learn.state.qtype";
     private static final String STATE_TYPED = "learn.state.typed";
+    private static final String STATE_ANSWERED_CURRENT = "learn.state.answered_current";
+    private static final String STATE_HINT_USED = "learn.state.hint_used";
+    private static final String STATE_LAST_HINTED = "learn.state.last_hinted";
+    private static final String STATE_LAST_CORRECT = "learn.state.last_correct";
     private static final String STATE_TERMS = "learn.state.terms";
     private static final String STATE_FLAGS = "learn.state.flags";
 
@@ -154,6 +162,11 @@ public class LearnActivity extends Activity {
         if (mode == null) {
             mode = MODE_LEARN;
         }
+        if (!store.onboarded()) {
+            startActivity(new Intent(this, OnboardingActivity.class));
+            finish();
+            return;
+        }
         setContentView(R.layout.activity_learning);
         Ui.edgeToEdge(this);
         WindowSize.applyOrientation(this, getResources().getConfiguration());
@@ -189,6 +202,13 @@ public class LearnActivity extends Activity {
             }
         });
         applyHoverLayout();
+        learnBody.post(new Runnable() {
+            @Override
+            public void run() {
+                applyHoverLayout();
+                syncHoverDock();
+            }
+        });
         speaker = new Speaker(this);
         contentFrame.postDelayed(new Runnable() {
             @Override
@@ -215,7 +235,15 @@ public class LearnActivity extends Activity {
         }
         updateTop();
         showCurrent();
-        applyRestoredInput();
+        if (restored && restoredAnswered) {
+            // 已作答但还没点「继续」：直接回到结果页，避免重复计分
+            answeredCurrent = true;
+            spellHintUsed = restoredHintUsed;
+            lastSpellHinted = restoredHintUsed;
+            showFeedback(restoredLastCorrect);
+        } else {
+            applyRestoredInput();
+        }
         Input.enhance(getWindow().getDecorView());
     }
 
@@ -240,6 +268,10 @@ public class LearnActivity extends Activity {
         outState.putBoolean(STATE_TIME_ADDED, timeAdded);
         outState.putInt(STATE_QTYPE, questionType);
         outState.putString(STATE_TYPED, typed);
+        outState.putBoolean(STATE_ANSWERED_CURRENT, answeredCurrent);
+        outState.putBoolean(STATE_HINT_USED, spellHintUsed);
+        outState.putBoolean(STATE_LAST_HINTED, lastSpellHinted);
+        outState.putBoolean(STATE_LAST_CORRECT, lastCorrectAnswer);
         ArrayList<String> terms = new ArrayList<>();
         ArrayList<String> flags = new ArrayList<>();
         for (Item item : queue) {
@@ -284,6 +316,9 @@ public class LearnActivity extends Activity {
         timeAdded = state.getBoolean(STATE_TIME_ADDED, false);
         questionType = state.getInt(STATE_QTYPE, QUESTION_EN_ZH);
         restoredTyped = state.getString(STATE_TYPED, "");
+        restoredAnswered = state.getBoolean(STATE_ANSWERED_CURRENT, false);
+        restoredLastCorrect = state.getBoolean(STATE_LAST_CORRECT, true);
+        restoredHintUsed = state.getBoolean(STATE_HINT_USED, false);
         return true;
     }
 
@@ -902,6 +937,7 @@ public class LearnActivity extends Activity {
     private void answerChoice(TextView chosenView, Option chosen) {
         answeredCurrent = true;
         lastAnswerText = chosen.text;
+        lastCorrectAnswer = chosen.correct;
         LinearLayout container = (LinearLayout) chosenView.getParent();
         for (int i = 0; i < container.getChildCount(); i++) {
             TextView optionView = (TextView) container.getChildAt(i);
@@ -1119,6 +1155,7 @@ public class LearnActivity extends Activity {
         lastSpellHinted = spellHintUsed;
         final boolean correct = typed.equalsIgnoreCase(currentItem.word.term) && !lastSpellHinted;
         lastAnswerText = typed;
+        lastCorrectAnswer = correct;
         record(correct);
         if (store.haptic()) {
             if (correct) {

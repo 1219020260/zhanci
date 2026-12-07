@@ -36,6 +36,7 @@ public class WordPipActivity extends Activity {
     private final List<Word> words = new ArrayList<>();
     private int index;
     private boolean inPip;
+    private boolean pipRequested;
 
     private TextView termView;
     private TextView phoneticView;
@@ -81,7 +82,22 @@ public class WordPipActivity extends Activity {
                 finish();
             }
         });
-        enterPip();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (!inPip && !pipRequested) {
+            pipRequested = true;
+            exitView.post(new Runnable() {
+                @Override
+                public void run() {
+                    enterPip();
+                }
+            });
+        }
+        handler.removeCallbacks(rotate);
+        handler.postDelayed(rotate, ROTATE_MS);
     }
 
     private void loadWords() {
@@ -143,11 +159,9 @@ public class WordPipActivity extends Activity {
         if (exitView != null) {
             exitView.setVisibility(inPip ? View.GONE : View.VISIBLE);
         }
+        handler.removeCallbacks(rotate);
         if (inPip) {
-            handler.removeCallbacks(rotate);
             handler.postDelayed(rotate, ROTATE_MS);
-        } else {
-            handler.removeCallbacks(rotate);
         }
     }
 
@@ -155,6 +169,15 @@ public class WordPipActivity extends Activity {
     protected void onStop() {
         handler.removeCallbacks(rotate);
         super.onStop();
+    }
+
+    @Override
+    protected void onUserLeaveHint() {
+        // 用户按 Home / 切走时继续保持浮窗（若首次进入未成功）
+        if (!inPip && Build.VERSION.SDK_INT >= 26) {
+            enterPip();
+        }
+        super.onUserLeaveHint();
     }
 
     @Override
