@@ -1,0 +1,26 @@
+# 本地工具链 / 构建目录
+.toolchain/
+build/
+*.log
+
+# 本地签名密钥（绝不提交）
+keystore/
+*.jks
+*.keystore
+
+# 手写原稿等私人素材（词库转录结果在 content/ 中）
+单词/
+work/
+.oppo_tmp*/
+
+# 自动生成 / 重复产物
+dist/*.apk
+!dist/zhanci-1.1.0.apk
+dist/*.idsig
+dist/*-source.zip
+dist/斩词*.apk
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

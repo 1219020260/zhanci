@@ -1,0 +1,804 @@
+{
+ "batch": 5,
+ "count": 133,
+ "items": [
+  {
+   "term": "rhythm",
+   "pos": "n.",
+   "meaning": "节律；节奏",
+   "page": 25
+  },
+  {
+   "term": "significantly",
+   "pos": "adv.",
+   "meaning": "显著地",
+   "page": 25
+  },
+  {
+   "term": "storage",
+   "pos": "n.",
+   "meaning": "存储；保管",
+   "page": 25
+  },
+  {
+   "term": "target",
+   "pos": "n.",
+   "meaning": "靶点；目标",
+   "page": 25
+  },
+  {
+   "term": "unwanted",
+   "pos": "adj.",
+   "meaning": "不想要的",
+   "page": 25
+  },
+  {
+   "term": "acquire",
+   "pos": "v.",
+   "meaning": "收购；获得",
+   "page": 26
+  },
+  {
+   "term": "alternative",
+   "pos": "adj.",
+   "meaning": "可供替代的",
+   "page": 26
+  },
+  {
+   "term": "ambition",
+   "pos": "n.",
+   "meaning": "野心；抱负",
+   "page": 26
+  },
+  {
+   "term": "astonishing",
+   "pos": "adj.",
+   "meaning": "令人震惊的",
+   "page": 26
+  },
+  {
+   "term": "commission",
+   "pos": "n.",
+   "meaning": "委员会",
+   "page": 26
+  },
+  {
+   "term": "effect",
+   "pos": "n.",
+   "meaning": "作用；效果",
+   "page": 26
+  },
+  {
+   "term": "enemy",
+   "pos": "n.",
+   "meaning": "对手；政敌；敌人",
+   "page": 26
+  },
+  {
+   "term": "enormously",
+   "pos": "adv.",
+   "meaning": "极大地；非常",
+   "page": 26
+  },
+  {
+   "term": "friendship",
+   "pos": "n.",
+   "meaning": "友好关系",
+   "page": 26
+  },
+  {
+   "term": "group",
+   "pos": "n.",
+   "meaning": "组；群；集团",
+   "page": 26
+  },
+  {
+   "term": "identity",
+   "pos": "n.",
+   "meaning": "身份",
+   "page": 26
+  },
+  {
+   "term": "intricate",
+   "pos": "adj.",
+   "meaning": "错综复杂的",
+   "page": 26
+  },
+  {
+   "term": "makeup",
+   "pos": "n.",
+   "meaning": "构成；组成",
+   "page": 26
+  },
+  {
+   "term": "meaningful",
+   "pos": "adj.",
+   "meaning": "有意义的；实质性的",
+   "page": 26
+  },
+  {
+   "term": "own",
+   "pos": "v.",
+   "meaning": "拥有",
+   "page": 26
+  },
+  {
+   "term": "plot",
+   "pos": "v.",
+   "meaning": "密谋；策划",
+   "page": 26
+  },
+  {
+   "term": "promise",
+   "pos": "v.",
+   "meaning": "许诺；保证；答应；承诺",
+   "page": 26
+  },
+  {
+   "term": "purchase",
+   "pos": "",
+   "meaning": "购买",
+   "page": 26
+  },
+  {
+   "term": "record",
+   "pos": "",
+   "meaning": "记录",
+   "page": 26
+  },
+  {
+   "term": "revealing",
+   "pos": "adj.",
+   "meaning": "揭露信息的；有启发性的",
+   "page": 26
+  },
+  {
+   "term": "slow",
+   "pos": "v.",
+   "meaning": "减缓；使变慢",
+   "page": 26
+  },
+  {
+   "term": "thought",
+   "pos": "n.",
+   "meaning": "观念；思潮",
+   "page": 26
+  },
+  {
+   "term": "upmarket",
+   "pos": "adj.",
+   "meaning": "高端的；高档的",
+   "page": 26
+  },
+  {
+   "term": "washington",
+   "pos": "",
+   "meaning": "指美国联邦政府",
+   "page": 26
+  },
+  {
+   "term": "advise",
+   "pos": "v.",
+   "meaning": "建议；通知；劝告",
+   "page": 27
+  },
+  {
+   "term": "argue",
+   "pos": "v.",
+   "meaning": "主张；认为；争论",
+   "page": 27
+  },
+  {
+   "term": "assume",
+   "pos": "v.",
+   "meaning": "假定；设想",
+   "page": 27
+  },
+  {
+   "term": "craft",
+   "pos": "",
+   "meaning": "精心制定；构思",
+   "page": 27
+  },
+  {
+   "term": "demotivate",
+   "pos": "v.",
+   "meaning": "使丧失积极性；打消动力",
+   "page": 27
+  },
+  {
+   "term": "detailed",
+   "pos": "adj.",
+   "meaning": "详尽的；细致入微的",
+   "page": 27
+  },
+  {
+   "term": "downtime",
+   "pos": "n.",
+   "meaning": "放空休息时间；休整期",
+   "page": 27
+  },
+  {
+   "term": "effective",
+   "pos": "adj.",
+   "meaning": "有效的",
+   "page": 27
+  },
+  {
+   "term": "embrace",
+   "pos": "v.",
+   "meaning": "欣然接受；接纳；拥抱",
+   "page": 27
+  },
+  {
+   "term": "execution",
+   "pos": "n.",
+   "meaning": "执行",
+   "page": 27
+  },
+  {
+   "term": "idleness",
+   "pos": "n.",
+   "meaning": "闲散；放空；无所事事",
+   "page": 27
+  },
+  {
+   "term": "improvisation",
+   "pos": "n.",
+   "meaning": "随机应变；灵活调整",
+   "page": 27
+  },
+  {
+   "term": "indispensable",
+   "pos": "adj.",
+   "meaning": "不可或缺的；必需的",
+   "page": 27
+  },
+  {
+   "term": "indulgence",
+   "pos": "n.",
+   "meaning": "放纵；沉溺",
+   "page": 27
+  },
+  {
+   "term": "ineffective",
+   "pos": "adj.",
+   "meaning": "无效的",
+   "page": 27
+  },
+  {
+   "term": "paradoxically",
+   "pos": "adv.",
+   "meaning": "看似矛盾地；反直觉地",
+   "page": 27
+  },
+  {
+   "term": "psychiatry",
+   "pos": "n.",
+   "meaning": "精神病学",
+   "page": 27
+  },
+  {
+   "term": "render",
+   "pos": "v.",
+   "meaning": "使得；致使",
+   "page": 27
+  },
+  {
+   "term": "undergraduate",
+   "pos": "n.",
+   "meaning": "本科生",
+   "page": 27
+  },
+  {
+   "term": "vice",
+   "pos": "n.",
+   "meaning": "恶习；不良嗜好",
+   "page": 27
+  },
+  {
+   "term": "well-structured",
+   "pos": "adj.",
+   "meaning": "结构完善的",
+   "page": 27
+  },
+  {
+   "term": "adequately",
+   "pos": "adv.",
+   "meaning": "足够地；充分地",
+   "page": 28
+  },
+  {
+   "term": "define",
+   "pos": "v.",
+   "meaning": "定义；标志",
+   "page": 28
+  },
+  {
+   "term": "devalue",
+   "pos": "v.",
+   "meaning": "贬低；贬值",
+   "page": 28
+  },
+  {
+   "term": "diversity",
+   "pos": "n.",
+   "meaning": "多样性",
+   "page": 28
+  },
+  {
+   "term": "equip",
+   "pos": "v.",
+   "meaning": "使具备能力；装备",
+   "page": 28
+  },
+  {
+   "term": "evaporate",
+   "pos": "v.",
+   "meaning": "消失；蒸发",
+   "page": 28
+  },
+  {
+   "term": "frustrated",
+   "pos": "adj.",
+   "meaning": "沮丧的；受挫的",
+   "page": 28
+  },
+  {
+   "term": "gap",
+   "pos": "n.",
+   "meaning": "缺口；差距",
+   "page": 28
+  },
+  {
+   "term": "gift",
+   "pos": "n.",
+   "meaning": "天赋；才能",
+   "page": 28
+  },
+  {
+   "term": "graduate",
+   "pos": "n.",
+   "meaning": "毕业生",
+   "page": 28
+  },
+  {
+   "term": "headlong",
+   "pos": "adj.",
+   "meaning": "贸然的；轻率的",
+   "page": 28
+  },
+  {
+   "term": "middle-skill",
+   "pos": "adj.",
+   "meaning": "中等技能的",
+   "page": 28
+  },
+  {
+   "term": "one-size-fits-all",
+   "pos": "adj.",
+   "meaning": "一刀切",
+   "page": 28
+  },
+  {
+   "term": "opportunity",
+   "pos": "n.",
+   "meaning": "机会；时机",
+   "page": 28
+  },
+  {
+   "term": "overlook",
+   "pos": "v.",
+   "meaning": "忽视；忽略",
+   "page": 28
+  },
+  {
+   "term": "political",
+   "pos": "adj.",
+   "meaning": "政治的",
+   "page": 28
+  },
+  {
+   "term": "principle",
+   "pos": "n.",
+   "meaning": "准则；原则",
+   "page": 28
+  },
+  {
+   "term": "security",
+   "pos": "n.",
+   "meaning": "保障；安全",
+   "page": 28
+  },
+  {
+   "term": "train",
+   "pos": "",
+   "meaning": "培训",
+   "page": 28
+  },
+  {
+   "term": "available",
+   "pos": "adj.",
+   "meaning": "有空的",
+   "page": 29
+  },
+  {
+   "term": "career",
+   "pos": "n.",
+   "meaning": "职业；生涯",
+   "page": 29
+  },
+  {
+   "term": "college",
+   "pos": "n.",
+   "meaning": "大学；学院",
+   "page": 29
+  },
+  {
+   "term": "completely",
+   "pos": "adv.",
+   "meaning": "完全地；完整地；彻底地",
+   "page": 29
+  },
+  {
+   "term": "condemn",
+   "pos": "v.",
+   "meaning": "谴责；否定；批判",
+   "page": 29
+  },
+  {
+   "term": "expectation",
+   "pos": "n.",
+   "meaning": "预期；期望；希望；期待；预料；盼望",
+   "page": 29
+  },
+  {
+   "term": "immediately",
+   "pos": "adv.",
+   "meaning": "立即；马上；即刻",
+   "page": 29
+  },
+  {
+   "term": "lucrative",
+   "pos": "adj.",
+   "meaning": "获利丰厚的；高薪的",
+   "page": 29
+  },
+  {
+   "term": "medical",
+   "pos": "adj.",
+   "meaning": "医学",
+   "page": 29
+  },
+  {
+   "term": "perpetuate",
+   "pos": "v.",
+   "meaning": "使长期存在；固化",
+   "page": 29
+  },
+  {
+   "term": "possibility",
+   "pos": "n.",
+   "meaning": "可能",
+   "page": 29
+  },
+  {
+   "term": "pressure",
+   "pos": "n.",
+   "meaning": "压力；压强；心理压力",
+   "page": 29
+  },
+  {
+   "term": "seem",
+   "pos": "v.",
+   "meaning": "似乎",
+   "page": 29
+  },
+  {
+   "term": "silly",
+   "pos": "adj.",
+   "meaning": "愚蠢的；荒唐的",
+   "page": 29
+  },
+  {
+   "term": "social",
+   "pos": "adj.",
+   "meaning": "社会的；社交的",
+   "page": 29
+  },
+  {
+   "term": "toward",
+   "pos": "prep.",
+   "meaning": "朝向；奔向；以…为目标",
+   "page": 29
+  },
+  {
+   "term": "widespread",
+   "pos": "adj.",
+   "meaning": "广泛的",
+   "page": 29
+  },
+  {
+   "term": "administer",
+   "pos": "v.",
+   "meaning": "施用（药物）；给药；施行",
+   "page": 30
+  },
+  {
+   "term": "cholesterol",
+   "pos": "n.",
+   "meaning": "胆固醇",
+   "page": 30
+  },
+  {
+   "term": "compliance",
+   "pos": "n.",
+   "meaning": "依从；遵守",
+   "page": 30
+  },
+  {
+   "term": "disease",
+   "pos": "n.",
+   "meaning": "疾病",
+   "page": 30
+  },
+  {
+   "term": "ensure",
+   "pos": "v.",
+   "meaning": "确保",
+   "page": 30
+  },
+  {
+   "term": "enzyme",
+   "pos": "n.",
+   "meaning": "酶",
+   "page": 30
+  },
+  {
+   "term": "even",
+   "pos": "adv.",
+   "meaning": "甚至",
+   "page": 30
+  },
+  {
+   "term": "guideline",
+   "pos": "n.",
+   "meaning": "准则；指导规范",
+   "page": 30
+  },
+  {
+   "term": "heart",
+   "pos": "n.",
+   "meaning": "心脏",
+   "page": 30
+  },
+  {
+   "term": "level",
+   "pos": "n.",
+   "meaning": "（数值、浓度）水平；含量；等级；平面；楼层",
+   "page": 30
+  },
+  {
+   "term": "liver",
+   "pos": "n.",
+   "meaning": "肝脏",
+   "page": 30
+  },
+  {
+   "term": "lower",
+   "pos": "v.",
+   "meaning": "降低",
+   "page": 30
+  },
+  {
+   "term": "midazolam",
+   "pos": "n.",
+   "meaning": "咪达唑仑",
+   "page": 30
+  },
+  {
+   "term": "patient",
+   "pos": "n.",
+   "meaning": "患者",
+   "page": 30
+  },
+  {
+   "term": "primarily",
+   "pos": "adv.",
+   "meaning": "主要地",
+   "page": 30
+  },
+  {
+   "term": "protect",
+   "pos": "v.",
+   "meaning": "保护",
+   "page": 30
+  },
+  {
+   "term": "regarding",
+   "pos": "prep.",
+   "meaning": "关于",
+   "page": 30
+  },
+  {
+   "term": "sedative",
+   "pos": "n.",
+   "meaning": "镇静剂",
+   "page": 30
+  },
+  {
+   "term": "simvastatin",
+   "pos": "n.",
+   "meaning": "辛伐他汀",
+   "page": 30
+  },
+  {
+   "term": "therefore",
+   "pos": "adv.",
+   "meaning": "因此",
+   "page": 30
+  },
+  {
+   "term": "timing",
+   "pos": "n.",
+   "meaning": "时机；时间选择",
+   "page": 30
+  },
+  {
+   "term": "treatment",
+   "pos": "n.",
+   "meaning": "治疗；治疗方案",
+   "page": 30
+  },
+  {
+   "term": "absurd",
+   "pos": "adj.",
+   "meaning": "荒谬的；荒唐的",
+   "page": 31
+  },
+  {
+   "term": "aim",
+   "pos": "n.",
+   "meaning": "目标；目的；瞄准",
+   "page": 31
+  },
+  {
+   "term": "association",
+   "pos": "n.",
+   "meaning": "关联；协会；联系；联盟；联合；联想",
+   "page": 31
+  },
+  {
+   "term": "community",
+   "pos": "n.",
+   "meaning": "社区；社会；团体",
+   "page": 31
+  },
+  {
+   "term": "concept",
+   "pos": "n.",
+   "meaning": "概念；观念；思想；发明；创造",
+   "page": 31
+  },
+  {
+   "term": "dual",
+   "pos": "adj.",
+   "meaning": "双的；双重的；二重的；两部分的",
+   "page": 31
+  },
+  {
+   "term": "elite",
+   "pos": "n.",
+   "meaning": "精英；上层人士；掌权人物；出类拔萃的人",
+   "page": 31
+  },
+  {
+   "term": "encourage",
+   "pos": "v.",
+   "meaning": "鼓励；支持；促进；激励；刺激；助长",
+   "page": 31
+  },
+  {
+   "term": "encouraging",
+   "pos": "adj.",
+   "meaning": "令人鼓舞的；振奋人心的",
+   "page": 31
+  },
+  {
+   "term": "field",
+   "pos": "n.",
+   "meaning": "地；田；场地；牧场",
+   "page": 31
+  },
+  {
+   "term": "fundamentally",
+   "pos": "adv.",
+   "meaning": "从根本上说；基本上；完全地",
+   "page": 31
+  },
+  {
+   "term": "goods",
+   "pos": "n.",
+   "meaning": "商品",
+   "page": 31
+  },
+  {
+   "term": "grassroots",
+   "pos": "",
+   "meaning": "普通民众；基层群众；基础；根源；民间自发的",
+   "page": 31
+  },
+  {
+   "term": "indeed",
+   "pos": "adv.",
+   "meaning": "事实上；的确；其实",
+   "page": 31
+  },
+  {
+   "term": "intimidating",
+   "pos": "adj.",
+   "meaning": "吓人的；令人胆怯的",
+   "page": 31
+  },
+  {
+   "term": "involved",
+   "pos": "adj.",
+   "meaning": "参与的；卷入的；关注的；有联系的；复杂难懂的",
+   "page": 31
+  },
+  {
+   "term": "newcomer",
+   "pos": "n.",
+   "meaning": "新手；新来者",
+   "page": 31
+  },
+  {
+   "term": "pave",
+   "pos": "v.",
+   "meaning": "铺路",
+   "page": 31
+  },
+  {
+   "term": "providing",
+   "pos": "conj.",
+   "meaning": "如果；只要；假如",
+   "page": 31
+  },
+  {
+   "term": "space",
+   "pos": "n.",
+   "meaning": "空间；外层空间；空白",
+   "page": 31
+  },
+  {
+   "term": "stress",
+   "pos": "n.",
+   "meaning": "压力；强调；重要性；紧张",
+   "page": 31
+  },
+  {
+   "term": "tennis",
+   "pos": "n.",
+   "meaning": "网球",
+   "page": 31
+  },
+  {
+   "term": "want",
+   "pos": "v.",
+   "meaning": "要；希望；想要；需要；需要…在场",
+   "page": 31
+  },
+  {
+   "term": "expect",
+   "pos": "v.",
+   "meaning": "期待；预料",
+   "page": 32
+  },
+  {
+   "term": "very",
+   "pos": "adv.",
+   "meaning": "非常；恰好的",
+   "page": 32
+  }
+ ]
+}

@@ -1,0 +1,1366 @@
+{
+  "part": 1,
+  "items": [
+    {
+      "term": "an emphasis on",
+      "keep": true,
+      "meaning": "着重于；把重点放在",
+      "reason": "名词搭配，常与 put/place 连用，写作阅读通用"
+    },
+    {
+      "term": "be able to",
+      "keep": true,
+      "meaning": "能够；可以",
+      "reason": "核心情态替代结构"
+    },
+    {
+      "term": "classroom sessions",
+      "keep": false,
+      "reason": "脱离文章语境的具体名词组合，价值低"
+    },
+    {
+      "term": "critical thinking",
+      "keep": true,
+      "meaning": "批判性思维",
+      "reason": "学术高频名词搭配"
+    },
+    {
+      "term": "fail to do",
+      "keep": true,
+      "meaning": "未能做到；没能",
+      "reason": "高频动词模式"
+    },
+    {
+      "term": "in which",
+      "keep": true,
+      "meaning": "在其中；在这…里",
+      "reason": "定语从句高频结构，阅读拆句必备"
+    },
+    {
+      "term": "learning experience",
+      "keep": false,
+      "reason": "含义透明的普通名词组合"
+    },
+    {
+      "term": "not be able to",
+      "keep": false,
+      "reason": "与 be able to 重复"
+    },
+    {
+      "term": "put sb. at a disadvantage",
+      "keep": true,
+      "meaning": "使某人处于不利地位",
+      "reason": "重要固定搭配，写作可用"
+    },
+    {
+      "term": "quality education",
+      "keep": true,
+      "meaning": "优质教育；素质教育",
+      "reason": "教育类高频搭配"
+    },
+    {
+      "term": "rather than",
+      "keep": true,
+      "meaning": "而不是",
+      "reason": "核心连词短语"
+    },
+    {
+      "term": "around their local park",
+      "keep": false,
+      "reason": "依赖具体文章语境的地点碎片"
+    },
+    {
+      "term": "begin with",
+      "keep": true,
+      "meaning": "以…开始；开始于",
+      "reason": "常用搭配（to begin with）"
+    },
+    {
+      "term": "in the run-up to",
+      "keep": true,
+      "meaning": "在…前夕；在…准备阶段",
+      "reason": "高频固定短语"
+    },
+    {
+      "term": "range from",
+      "keep": true,
+      "meaning": "从…到…不等",
+      "reason": "数据描述高频搭配"
+    },
+    {
+      "term": "set off",
+      "keep": true,
+      "meaning": "出发；动身；引起",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "up to",
+      "keep": true,
+      "meaning": "多达；取决于；直到",
+      "reason": "多义高频短语"
+    },
+    {
+      "term": "a kind of",
+      "keep": false,
+      "reason": "过于基础宽泛，独立成卡价值低"
+    },
+    {
+      "term": "a mark of",
+      "keep": true,
+      "meaning": "…的标志",
+      "reason": "常用名词搭配（a mark of respect）"
+    },
+    {
+      "term": "accepted wisdom",
+      "keep": true,
+      "meaning": "公认的看法；普遍共识",
+      "reason": "地道名词搭配，阅读常见"
+    },
+    {
+      "term": "be gained",
+      "keep": false,
+      "reason": "被动形式，无法独立成义"
+    },
+    {
+      "term": "be overwhelmed by",
+      "keep": true,
+      "meaning": "被…压倒；对…不知所措",
+      "reason": "高频被动搭配"
+    },
+    {
+      "term": "be seen as",
+      "keep": true,
+      "meaning": "被看作",
+      "reason": "高频被动句式"
+    },
+    {
+      "term": "be stuck with",
+      "keep": true,
+      "meaning": "摆脱不掉；被迫承受",
+      "reason": "常用搭配（be stuck with）"
+    },
+    {
+      "term": "by doing sth",
+      "keep": false,
+      "reason": "纯语法方式状语结构，非词汇搭配"
+    },
+    {
+      "term": "chew gum",
+      "keep": false,
+      "reason": "具体动作搭配，学习价值低"
+    },
+    {
+      "term": "economic engine",
+      "keep": true,
+      "meaning": "经济引擎",
+      "reason": "经济类阅读常用比喻搭配"
+    },
+    {
+      "term": "force sb to do sth",
+      "keep": true,
+      "meaning": "强迫某人做某事",
+      "reason": "高频动词句型"
+    },
+    {
+      "term": "just about",
+      "keep": true,
+      "meaning": "几乎；差不多",
+      "reason": "常用副词短语"
+    },
+    {
+      "term": "make it academically",
+      "keep": false,
+      "reason": "依赖文章语境的碎片"
+    },
+    {
+      "term": "on one hand",
+      "keep": true,
+      "meaning": "一方面",
+      "reason": "与 on the other hand 配套的写作连接语"
+    },
+    {
+      "term": "once was",
+      "keep": false,
+      "reason": "语法片段，无法独立成义"
+    },
+    {
+      "term": "vocational education",
+      "keep": true,
+      "meaning": "职业教育",
+      "reason": "教育类固定名词搭配"
+    },
+    {
+      "term": "work with one's hands",
+      "keep": true,
+      "meaning": "动手劳作；从事体力活",
+      "reason": "地道表达，阅读常见"
+    },
+    {
+      "term": "a number of",
+      "keep": true,
+      "meaning": "许多；若干",
+      "reason": "高频数量短语"
+    },
+    {
+      "term": "another approach to",
+      "keep": true,
+      "meaning": "…的另一种方法",
+      "reason": "approach to 结构，写作阅读通用"
+    },
+    {
+      "term": "at any given point",
+      "keep": true,
+      "meaning": "在任一时刻；在任何时点",
+      "reason": "常用时间状语短语"
+    },
+    {
+      "term": "be it ... or",
+      "keep": true,
+      "meaning": "不管是…还是…",
+      "reason": "让步倒装句式，考研阅读高频"
+    },
+    {
+      "term": "both sides",
+      "keep": false,
+      "reason": "过于宽泛，无独立学习点"
+    },
+    {
+      "term": "dedicated to",
+      "keep": true,
+      "meaning": "致力于；献身于",
+      "reason": "高频搭配（be dedicated to）"
+    },
+    {
+      "term": "deep scheduling",
+      "keep": false,
+      "reason": "文章自造概念，非通用搭配"
+    },
+    {
+      "term": "deep work",
+      "keep": true,
+      "meaning": "深度工作",
+      "reason": "已有固定译法的术语"
+    },
+    {
+      "term": "doctor's appointment",
+      "keep": false,
+      "reason": "普通生活名词组合，价值低"
+    },
+    {
+      "term": "even if",
+      "keep": true,
+      "meaning": "即使；尽管",
+      "reason": "核心让步连词"
+    },
+    {
+      "term": "focus time",
+      "keep": false,
+      "reason": "文章语境自造短语"
+    },
+    {
+      "term": "get more done",
+      "keep": false,
+      "reason": "口语化碎片，独立成卡价值低"
+    },
+    {
+      "term": "have ... scheduled",
+      "keep": false,
+      "reason": "半截结构，无法独立成义"
+    },
+    {
+      "term": "important meeting",
+      "keep": false,
+      "reason": "过于宽泛的普通组合"
+    },
+    {
+      "term": "in less time",
+      "keep": false,
+      "reason": "普通时间短语，无学习点"
+    },
+    {
+      "term": "less time",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "protect this time",
+      "keep": false,
+      "reason": "含 this 的语境碎片"
+    },
+    {
+      "term": "put a premium on",
+      "keep": true,
+      "meaning": "重视；看重",
+      "reason": "重要固定短语，写作亮点"
+    },
+    {
+      "term": "seize moments",
+      "keep": true,
+      "meaning": "抓住时机",
+      "reason": "常用动名搭配（seize the moment）"
+    },
+    {
+      "term": "stick to",
+      "keep": true,
+      "meaning": "坚持；遵守",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "the art of",
+      "keep": true,
+      "meaning": "…的技艺；…之道",
+      "reason": "常用名词结构（the art of doing sth）"
+    },
+    {
+      "term": "throughout the day",
+      "keep": true,
+      "meaning": "一整天；全天",
+      "reason": "常用时间状语"
+    },
+    {
+      "term": "academic pursuits",
+      "keep": true,
+      "meaning": "学业；学术追求",
+      "reason": "学术类高频名词搭配"
+    },
+    {
+      "term": "adjust to",
+      "keep": true,
+      "meaning": "适应",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "be convinced of",
+      "keep": true,
+      "meaning": "确信；信服",
+      "reason": "常用被动搭配"
+    },
+    {
+      "term": "brand new",
+      "keep": true,
+      "meaning": "全新的；崭新的",
+      "reason": "高频形容词搭配"
+    },
+    {
+      "term": "by preparing",
+      "keep": false,
+      "reason": "语法片段，非独立词义"
+    },
+    {
+      "term": "despite common misconceptions",
+      "keep": true,
+      "meaning": "尽管存在普遍误解",
+      "reason": "阅读写作可复用句式（misconception 高频词）"
+    },
+    {
+      "term": "environmental changes",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    },
+    {
+      "term": "focus on",
+      "keep": true,
+      "meaning": "专注于；集中注意力于",
+      "reason": "核心短语动词"
+    },
+    {
+      "term": "impact on sth",
+      "keep": true,
+      "meaning": "对…的影响",
+      "reason": "高频名词搭配"
+    },
+    {
+      "term": "in fact",
+      "keep": true,
+      "meaning": "事实上；实际上",
+      "reason": "高频话语标记"
+    },
+    {
+      "term": "lessen the blow",
+      "keep": true,
+      "meaning": "减轻冲击；降低打击",
+      "reason": "地道习语，写作可用"
+    },
+    {
+      "term": "pull back",
+      "keep": false,
+      "reason": "原释义为语境义，与常用义（撤退；撤回）不符"
+    },
+    {
+      "term": "push sb ahead",
+      "keep": false,
+      "reason": "依赖语境的临时组合"
+    },
+    {
+      "term": "struggle with",
+      "keep": true,
+      "meaning": "难以应付；纠结于",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "take a year off",
+      "keep": true,
+      "meaning": "休一年假；空档一年",
+      "reason": "常用表达（take time off）"
+    },
+    {
+      "term": "throw sb into sth",
+      "keep": false,
+      "reason": "原义为字面直译，脱离语境价值低"
+    },
+    {
+      "term": "be based on",
+      "keep": true,
+      "meaning": "以…为基础",
+      "reason": "核心被动搭配"
+    },
+    {
+      "term": "be born out of",
+      "keep": true,
+      "meaning": "源于；产生于",
+      "reason": "地道搭配，阅读常见"
+    },
+    {
+      "term": "be concerned that",
+      "keep": true,
+      "meaning": "担心；认为",
+      "reason": "常用从句搭配（表担忧/看法）"
+    },
+    {
+      "term": "be sensitive to",
+      "keep": true,
+      "meaning": "对…敏感；留意",
+      "reason": "高频形容词搭配"
+    },
+    {
+      "term": "capture one's attention",
+      "keep": true,
+      "meaning": "吸引某人的注意",
+      "reason": "常用动名搭配"
+    },
+    {
+      "term": "developmental psychologist",
+      "keep": false,
+      "reason": "职业名词，非通用搭配"
+    },
+    {
+      "term": "devised by",
+      "keep": false,
+      "reason": "被动片段，无法独立成义"
+    },
+    {
+      "term": "expose sb. to sth",
+      "keep": true,
+      "meaning": "使某人接触某物",
+      "reason": "高频动词句型"
+    },
+    {
+      "term": "exquisitely present",
+      "keep": false,
+      "reason": "文章语境的临时表达"
+    },
+    {
+      "term": "have a break from sb",
+      "keep": false,
+      "reason": "依赖具体语境的碎片"
+    },
+    {
+      "term": "just because ... doesn't mean",
+      "keep": true,
+      "meaning": "仅仅因为…并不代表…",
+      "reason": "重要固定句式，写作可用"
+    },
+    {
+      "term": "no value",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "on the other hand",
+      "keep": true,
+      "meaning": "另一方面",
+      "reason": "核心写作连接语"
+    },
+    {
+      "term": "oppressive ideology",
+      "keep": false,
+      "reason": "依赖文章主题的名词组合"
+    },
+    {
+      "term": "put on",
+      "keep": true,
+      "meaning": "穿上；举办；上演；增加（体重）；打开（电器）；装出（神态）",
+      "reason": "多义高频短语动词"
+    },
+    {
+      "term": "still face experiment",
+      "keep": false,
+      "reason": "实验名称，非通用搭配"
+    },
+    {
+      "term": "verbal or nonverbal expressions",
+      "keep": false,
+      "reason": "文章语境长短语"
+    },
+    {
+      "term": "visual social feedback",
+      "keep": false,
+      "reason": "文章语境术语"
+    },
+    {
+      "term": "a commitment to do sth",
+      "keep": true,
+      "meaning": "承诺做某事；致力于某事",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "account for",
+      "keep": true,
+      "meaning": "占（比例）；解释；说明",
+      "reason": "多义高频短语动词"
+    },
+    {
+      "term": "around the world",
+      "keep": true,
+      "meaning": "世界各地；全球",
+      "reason": "常用地点状语"
+    },
+    {
+      "term": "belong to",
+      "keep": true,
+      "meaning": "属于",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "close to",
+      "keep": true,
+      "meaning": "接近；将近",
+      "reason": "常用介词短语"
+    },
+    {
+      "term": "drop by",
+      "keep": false,
+      "reason": "原释义（下降了）为语境义，非短语动词义"
+    },
+    {
+      "term": "enough sth to do sth",
+      "keep": false,
+      "reason": "纯语法结构"
+    },
+    {
+      "term": "for example",
+      "keep": true,
+      "meaning": "例如",
+      "reason": "高频举例标记"
+    },
+    {
+      "term": "for the first time",
+      "keep": true,
+      "meaning": "首次；第一次",
+      "reason": "常用时间短语"
+    },
+    {
+      "term": "fossil fuels",
+      "keep": true,
+      "meaning": "化石燃料",
+      "reason": "环境能源类高频名词搭配"
+    },
+    {
+      "term": "go on line",
+      "keep": false,
+      "reason": "拼写/义项含混，属能源语境用法"
+    },
+    {
+      "term": "in many parts of the world",
+      "keep": false,
+      "reason": "通用但冗长的地点状语，学习价值低"
+    },
+    {
+      "term": "in march",
+      "keep": false,
+      "reason": "纯时间名词，无搭配价值"
+    },
+    {
+      "term": "in the past",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "more than",
+      "keep": true,
+      "meaning": "超过；多于；非常",
+      "reason": "高频比较短语"
+    },
+    {
+      "term": "pick up momentum",
+      "keep": true,
+      "meaning": "势头增强；加快发展",
+      "reason": "地道搭配（gain momentum）"
+    },
+    {
+      "term": "provide sth",
+      "keep": false,
+      "reason": "结构不完整，无法独立成义"
+    },
+    {
+      "term": "renewable sources",
+      "keep": true,
+      "meaning": "可再生能源（=renewable energy sources）",
+      "reason": "环境能源类高频术语"
+    },
+    {
+      "term": "solar panels",
+      "keep": true,
+      "meaning": "太阳能板",
+      "reason": "能源类常用名词"
+    },
+    {
+      "term": "stem from",
+      "keep": true,
+      "meaning": "源于；由…造成",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "take the lead",
+      "keep": true,
+      "meaning": "领先；占主导",
+      "reason": "常用动名搭配"
+    },
+    {
+      "term": "the rest of",
+      "keep": true,
+      "meaning": "剩余的…",
+      "reason": "常用限定短语"
+    },
+    {
+      "term": "the us energy information administration",
+      "keep": false,
+      "reason": "专有机构名，无学习价值"
+    },
+    {
+      "term": "wind and solar power",
+      "keep": false,
+      "reason": "与其它能源词条重复的普通组合"
+    },
+    {
+      "term": "wind turbines",
+      "keep": true,
+      "meaning": "风力发电机",
+      "reason": "能源类常用名词"
+    },
+    {
+      "term": "a few",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "a large number of",
+      "keep": true,
+      "meaning": "大量的",
+      "reason": "高频数量短语"
+    },
+    {
+      "term": "a means to",
+      "keep": true,
+      "meaning": "…的手段；…的途径",
+      "reason": "学术高频结构（a means to an end）"
+    },
+    {
+      "term": "a passing grade",
+      "keep": true,
+      "meaning": "及格分数",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "a way",
+      "keep": false,
+      "reason": "过于宽泛，无法独立成义"
+    },
+    {
+      "term": "at one's own pace",
+      "keep": true,
+      "meaning": "按自己的节奏",
+      "reason": "常用介词短语"
+    },
+    {
+      "term": "be advertised as",
+      "keep": true,
+      "meaning": "被宣传为",
+      "reason": "常用被动搭配"
+    },
+    {
+      "term": "be designed for",
+      "keep": true,
+      "meaning": "为…而设计",
+      "reason": "高频被动搭配"
+    },
+    {
+      "term": "be enrolled in",
+      "keep": true,
+      "meaning": "注册；选修（课程）",
+      "reason": "教育类高频搭配"
+    },
+    {
+      "term": "begin to do",
+      "keep": false,
+      "reason": "纯语法结构"
+    },
+    {
+      "term": "busy schedules",
+      "keep": false,
+      "reason": "普通名词组合"
+    },
+    {
+      "term": "come to realize",
+      "keep": true,
+      "meaning": "逐渐意识到",
+      "reason": "高频动词搭配"
+    },
+    {
+      "term": "course material",
+      "keep": false,
+      "reason": "含义透明的名词组合"
+    },
+    {
+      "term": "course requirements",
+      "keep": false,
+      "reason": "含义透明的名词组合"
+    },
+    {
+      "term": "desire to do sth",
+      "keep": true,
+      "meaning": "渴望做某事",
+      "reason": "常用名词句型（desire 为考研词）"
+    },
+    {
+      "term": "engage with",
+      "keep": true,
+      "meaning": "投入；认真对待；与…互动",
+      "reason": "高频短语动词（学术语境常用）"
+    },
+    {
+      "term": "fall semester",
+      "keep": false,
+      "reason": "时间名词组合，价值低"
+    },
+    {
+      "term": "first of all",
+      "keep": true,
+      "meaning": "首先",
+      "reason": "高频列举连接语"
+    },
+    {
+      "term": "for sb to do",
+      "keep": false,
+      "reason": "纯语法结构"
+    },
+    {
+      "term": "in depth",
+      "keep": true,
+      "meaning": "深入地",
+      "reason": "常用副词短语"
+    },
+    {
+      "term": "interact with",
+      "keep": true,
+      "meaning": "与…互动；与…交往",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "last fall semester",
+      "keep": false,
+      "reason": "依赖具体文章语境的时间碎片"
+    },
+    {
+      "term": "most of",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "online classes",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    },
+    {
+      "term": "short and simple",
+      "keep": false,
+      "reason": "泛化描述，无学习点"
+    },
+    {
+      "term": "tend to do",
+      "keep": false,
+      "reason": "与 tend to 重复"
+    },
+    {
+      "term": "a combination of",
+      "keep": true,
+      "meaning": "…的结合；多种因素叠加",
+      "reason": "高频名词短语"
+    },
+    {
+      "term": "an increase in sth",
+      "keep": true,
+      "meaning": "…方面的增长",
+      "reason": "数据描述高频搭配"
+    },
+    {
+      "term": "bachelor's degree",
+      "keep": true,
+      "meaning": "学士学位",
+      "reason": "教育类常用名词"
+    },
+    {
+      "term": "by category",
+      "keep": true,
+      "meaning": "按类别",
+      "reason": "常用介词短语（by + 分类名词）"
+    },
+    {
+      "term": "chat with",
+      "keep": false,
+      "reason": "过于基础的动词搭配"
+    },
+    {
+      "term": "continue working",
+      "keep": false,
+      "reason": "语法组合，无学习点"
+    },
+    {
+      "term": "contribute to",
+      "keep": true,
+      "meaning": "促成；导致；有助于",
+      "reason": "核心短语动词"
+    },
+    {
+      "term": "delay retirement",
+      "keep": true,
+      "meaning": "推迟退休",
+      "reason": "高频动名搭配"
+    },
+    {
+      "term": "depend on",
+      "keep": true,
+      "meaning": "取决于；依赖",
+      "reason": "核心短语动词"
+    },
+    {
+      "term": "economics professor",
+      "keep": false,
+      "reason": "职业名词组合，价值低"
+    },
+    {
+      "term": "educational attainment",
+      "keep": true,
+      "meaning": "受教育程度",
+      "reason": "社会学高频术语"
+    },
+    {
+      "term": "financial consideration",
+      "keep": true,
+      "meaning": "经济方面的考量",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "for a different reason",
+      "keep": false,
+      "reason": "含 different 的语境碎片"
+    },
+    {
+      "term": "in addition to",
+      "keep": true,
+      "meaning": "除…之外（还）",
+      "reason": "高频介词短语"
+    },
+    {
+      "term": "in the number of",
+      "keep": false,
+      "reason": "结构残缺，无法独立成义"
+    },
+    {
+      "term": "make a decision",
+      "keep": true,
+      "meaning": "做决定",
+      "reason": "核心动名搭配"
+    },
+    {
+      "term": "over the past 20 years",
+      "keep": false,
+      "reason": "具体时间状语，无学习点"
+    },
+    {
+      "term": "plan to do",
+      "keep": false,
+      "reason": "基础语法结构"
+    },
+    {
+      "term": "private sector",
+      "keep": true,
+      "meaning": "私营部门",
+      "reason": "经济类高频名词"
+    },
+    {
+      "term": "real wages",
+      "keep": true,
+      "meaning": "实际工资",
+      "reason": "经济学专业概念，阅读常见"
+    },
+    {
+      "term": "retirement plans",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    },
+    {
+      "term": "rise from ... to",
+      "keep": true,
+      "meaning": "从…上升到…",
+      "reason": "数据描述高频结构"
+    },
+    {
+      "term": "shift away from",
+      "keep": true,
+      "meaning": "从…转向；摆脱",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "traditional pension",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    },
+    {
+      "term": "type of work",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "up until that point",
+      "keep": false,
+      "reason": "含 that 的语境碎片"
+    },
+    {
+      "term": "work into their 70s",
+      "keep": false,
+      "reason": "依赖文章语境的长片段"
+    },
+    {
+      "term": "as sb. puts it",
+      "keep": true,
+      "meaning": "正如某人所说",
+      "reason": "高频引述句式"
+    },
+    {
+      "term": "federal tax dollars",
+      "keep": false,
+      "reason": "文章语境名词组合"
+    },
+    {
+      "term": "fighting fires",
+      "keep": false,
+      "reason": "字面语境搭配，非通用义"
+    },
+    {
+      "term": "fire ecology",
+      "keep": false,
+      "reason": "过于专门的主题术语"
+    },
+    {
+      "term": "go towards sth",
+      "keep": true,
+      "meaning": "（资金）用于；投入到",
+      "reason": "常用动词搭配"
+    },
+    {
+      "term": "going into",
+      "keep": false,
+      "reason": "与 go towards 重复的 -ing 片段"
+    },
+    {
+      "term": "how often",
+      "keep": false,
+      "reason": "过于基础的疑问短语"
+    },
+    {
+      "term": "in effect",
+      "keep": true,
+      "meaning": "实际上；事实上",
+      "reason": "高频副词短语"
+    },
+    {
+      "term": "other work",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "spend ... on sth",
+      "keep": true,
+      "meaning": "在某事上花费（时间/金钱）",
+      "reason": "高频动词句型"
+    },
+    {
+      "term": "spend money (in) doing sth",
+      "keep": false,
+      "reason": "与 spend ... on sth 高度重复"
+    },
+    {
+      "term": "such as",
+      "keep": true,
+      "meaning": "例如",
+      "reason": "核心举例短语"
+    },
+    {
+      "term": "us forest service",
+      "keep": false,
+      "reason": "专有机构名"
+    },
+    {
+      "term": "a shift in",
+      "keep": true,
+      "meaning": "…方面的转变",
+      "reason": "常用名词搭配（a shift in attitude）"
+    },
+    {
+      "term": "at the expense of",
+      "keep": true,
+      "meaning": "以…为代价",
+      "reason": "高频固定短语"
+    },
+    {
+      "term": "be likely to do",
+      "keep": true,
+      "meaning": "有可能做…",
+      "reason": "核心句型，阅读写作通用"
+    },
+    {
+      "term": "be lost to",
+      "keep": true,
+      "meaning": "毁于…；被…夺去",
+      "reason": "常用搭配（be lost to fire）"
+    },
+    {
+      "term": "concentrate on",
+      "keep": true,
+      "meaning": "集中于",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "federal dollars",
+      "keep": false,
+      "reason": "文章语境名词，与 tax dollars 重复"
+    },
+    {
+      "term": "for one thing",
+      "keep": true,
+      "meaning": "一方面；首先",
+      "reason": "高频列举连接语"
+    },
+    {
+      "term": "greenhouse gases",
+      "keep": true,
+      "meaning": "温室气体",
+      "reason": "环境类高频名词"
+    },
+    {
+      "term": "take a magnifying glass to sth",
+      "keep": false,
+      "reason": "过长且依赖文章比喻"
+    },
+    {
+      "term": "wait a minute",
+      "keep": false,
+      "reason": "口语填充语，无学习价值"
+    },
+    {
+      "term": "a view of",
+      "keep": false,
+      "reason": "片段，无法独立成义"
+    },
+    {
+      "term": "as ... as possible",
+      "keep": true,
+      "meaning": "尽可能…",
+      "reason": "高频比较结构"
+    },
+    {
+      "term": "at the same time",
+      "keep": true,
+      "meaning": "同时；与此同时",
+      "reason": "高频时间/转折短语"
+    },
+    {
+      "term": "be crucial to",
+      "keep": true,
+      "meaning": "对…至关重要",
+      "reason": "高频形容词搭配"
+    },
+    {
+      "term": "be linked",
+      "keep": false,
+      "reason": "结构不完整（应为 be linked to）"
+    },
+    {
+      "term": "connection with",
+      "keep": false,
+      "reason": "与 be linked 语义重复且不完整"
+    },
+    {
+      "term": "develop the laws, policies and practices",
+      "keep": false,
+      "reason": "文章语境长句碎片"
+    },
+    {
+      "term": "fail to do sth",
+      "keep": false,
+      "reason": "与 fail to do 重复"
+    },
+    {
+      "term": "go both ways",
+      "keep": true,
+      "meaning": "是双向的；相互都如此",
+      "reason": "地道表达，写作可用"
+    },
+    {
+      "term": "it is important to do",
+      "keep": true,
+      "meaning": "做某事很重要",
+      "reason": "常用句式"
+    },
+    {
+      "term": "lead to",
+      "keep": true,
+      "meaning": "导致；通向",
+      "reason": "核心短语动词"
+    },
+    {
+      "term": "live with",
+      "keep": true,
+      "meaning": "接受；容忍；与…共存",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "out of necessity",
+      "keep": true,
+      "meaning": "出于必要；迫不得已",
+      "reason": "常用介词短语"
+    },
+    {
+      "term": "perception of",
+      "keep": true,
+      "meaning": "对…的看法；对…的认知",
+      "reason": "高频名词搭配"
+    },
+    {
+      "term": "tease out",
+      "keep": true,
+      "meaning": "梳理出；理清",
+      "reason": "高级短语动词，考研阅读可用"
+    },
+    {
+      "term": "treat a as b",
+      "keep": true,
+      "meaning": "把A看作B",
+      "reason": "常用动词句型"
+    },
+    {
+      "term": "financial reasons",
+      "keep": false,
+      "reason": "与 financial consideration 重复且更宽泛"
+    },
+    {
+      "term": "had risen to",
+      "keep": false,
+      "reason": "时态片段，无法独立成义"
+    },
+    {
+      "term": "high school degree",
+      "keep": false,
+      "reason": "含义透明"
+    },
+    {
+      "term": "labor force",
+      "keep": true,
+      "meaning": "劳动力（队伍）",
+      "reason": "经济类高频名词"
+    },
+    {
+      "term": "lead a research project",
+      "keep": false,
+      "reason": "依赖具体语境的长搭配"
+    },
+    {
+      "term": "look forward to",
+      "keep": true,
+      "meaning": "期待；盼望",
+      "reason": "核心固定短语"
+    },
+    {
+      "term": "physical jobs",
+      "keep": true,
+      "meaning": "体力型工作",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "professional occupation",
+      "keep": false,
+      "reason": "含义透明的职业名词"
+    },
+    {
+      "term": "quit a career",
+      "keep": false,
+      "reason": "语境依赖，且 quit a job 更常用"
+    },
+    {
+      "term": "retirement security",
+      "keep": true,
+      "meaning": "退休保障",
+      "reason": "社会政策类高频术语"
+    },
+    {
+      "term": "social benefits",
+      "keep": false,
+      "reason": "释义含混（社交益处/社会福利），脱离语境不明"
+    },
+    {
+      "term": "some college education",
+      "keep": false,
+      "reason": "依赖文章的表述"
+    },
+    {
+      "term": "stay on",
+      "keep": true,
+      "meaning": "继续留下来；继续任职",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "tend to",
+      "keep": true,
+      "meaning": "往往；倾向于",
+      "reason": "核心短语"
+    },
+    {
+      "term": "academic possibilities",
+      "keep": false,
+      "reason": "依赖文章语境的组合"
+    },
+    {
+      "term": "according to",
+      "keep": true,
+      "meaning": "根据；按照",
+      "reason": "核心介词短语"
+    },
+    {
+      "term": "end up",
+      "keep": true,
+      "meaning": "最终；结果",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "figure out",
+      "keep": true,
+      "meaning": "弄清楚；想出",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "find oneself doing sth",
+      "keep": true,
+      "meaning": "不知不觉发现自己正在做某事",
+      "reason": "常用句式"
+    },
+    {
+      "term": "leave sb with sth",
+      "keep": true,
+      "meaning": "给某人留下…（感受、印象）",
+      "reason": "常用动词句型"
+    },
+    {
+      "term": "make credits",
+      "keep": false,
+      "reason": "搭配不地道（应为 earn credits）"
+    },
+    {
+      "term": "nursing school",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    },
+    {
+      "term": "on their college applications",
+      "keep": false,
+      "reason": "依赖具体语境的碎片"
+    },
+    {
+      "term": "poor understanding",
+      "keep": false,
+      "reason": "原释义有误（poor understanding 指理解不足）"
+    },
+    {
+      "term": "prevent stress",
+      "keep": false,
+      "reason": "搭配不自然（通常 reduce/relieve stress）"
+    },
+    {
+      "term": "take class",
+      "keep": false,
+      "reason": "结构不完整（应为 take a class）"
+    },
+    {
+      "term": "viewed as",
+      "keep": false,
+      "reason": "与 be seen as 重复"
+    },
+    {
+      "term": "abuses of power",
+      "keep": true,
+      "meaning": "权力滥用",
+      "reason": "社科类高频名词搭配"
+    },
+    {
+      "term": "appear to be",
+      "keep": true,
+      "meaning": "似乎是；好像",
+      "reason": "高频句型"
+    },
+    {
+      "term": "be replaced by",
+      "keep": true,
+      "meaning": "被…取代",
+      "reason": "高频被动搭配"
+    },
+    {
+      "term": "by the time",
+      "keep": true,
+      "meaning": "到…的时候",
+      "reason": "高频时间状语引导结构"
+    },
+    {
+      "term": "compared to",
+      "keep": true,
+      "meaning": "与…相比",
+      "reason": "高频比较短语"
+    },
+    {
+      "term": "competition law",
+      "keep": false,
+      "reason": "过于专门的法律术语，脱离语境价值低"
+    },
+    {
+      "term": "conceptual problem",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    },
+    {
+      "term": "convert a to b",
+      "keep": true,
+      "meaning": "把A转化为B",
+      "reason": "常用动词句型（convert A into B）"
+    },
+    {
+      "term": "deal with",
+      "keep": true,
+      "meaning": "处理；应对",
+      "reason": "核心短语动词"
+    },
+    {
+      "term": "digital advertising",
+      "keep": false,
+      "reason": "含义透明的普通组合"
+    }
+  ]
+}

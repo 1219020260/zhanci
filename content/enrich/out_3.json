@@ -1,0 +1,1101 @@
+{
+  "batch": 3,
+  "items": [
+    {
+      "term": "society",
+      "phonetic": "/səˈsaɪəti/",
+      "pos": "n.",
+      "example": "Modern society depends on trust between strangers.",
+      "exampleZh": "现代社会依赖陌生人之间的信任。",
+      "emoji": "🏙️"
+    },
+    {
+      "term": "system",
+      "phonetic": "/ˈsɪstəm/",
+      "pos": "n.",
+      "example": "The new grading system is fairer than the old one.",
+      "exampleZh": "新的评分体系比旧的更公平。",
+      "emoji": "⚙️"
+    },
+    {
+      "term": "view",
+      "phonetic": "/vjuː/",
+      "pos": "n.",
+      "example": "In my view, the exam was harder than last year's.",
+      "exampleZh": "在我看来，这次考试比去年的难。",
+      "emoji": "👀"
+    },
+    {
+      "term": "warming",
+      "phonetic": "/ˈwɔːrmɪŋ/",
+      "pos": "n.",
+      "example": "Global warming is changing the weather in many countries.",
+      "exampleZh": "全球变暖正在改变许多国家的天气。",
+      "emoji": "🌡️"
+    },
+    {
+      "term": "worsen",
+      "phonetic": "/ˈwɜːrsən/",
+      "pos": "v.",
+      "example": "Lack of sleep can worsen your health over time.",
+      "exampleZh": "长期睡眠不足会使你的健康恶化。",
+      "emoji": "📉"
+    },
+    {
+      "term": "acknowledge",
+      "phonetic": "/əkˈnɑːlɪdʒ/",
+      "pos": "v.",
+      "example": "She refused to acknowledge her mistake in front of the class.",
+      "exampleZh": "她不肯在全班同学面前承认自己的错误。",
+      "emoji": "✅"
+    },
+    {
+      "term": "attitude",
+      "phonetic": "/ˈætɪtuːd/",
+      "pos": "n.",
+      "example": "Her positive attitude helped her get through the hard semester.",
+      "exampleZh": "她积极的态度帮助她度过了艰难的一学期。",
+      "emoji": "😃"
+    },
+    {
+      "term": "continue",
+      "phonetic": "/kənˈtɪnjuː/",
+      "pos": "v.",
+      "example": "Please continue reading after the ten-minute break.",
+      "exampleZh": "休息十分钟后请继续阅读。",
+      "emoji": "▶️"
+    },
+    {
+      "term": "control",
+      "phonetic": "/kənˈtroʊl/",
+      "pos": "v.",
+      "example": "He tried to control his anger during the argument.",
+      "exampleZh": "争论中他努力控制自己的怒气。",
+      "emoji": "🎮"
+    },
+    {
+      "term": "crucial",
+      "phonetic": "/ˈkruːʃl/",
+      "pos": "adj.",
+      "example": "Sleep is crucial for students before a big exam.",
+      "exampleZh": "大考前睡眠对学生至关重要。",
+      "emoji": "🔑"
+    },
+    {
+      "term": "develop",
+      "phonetic": "/dɪˈveləp/",
+      "pos": "v.",
+      "example": "The school plans to develop a new phone policy.",
+      "exampleZh": "学校计划制定一项新的手机使用政策。",
+      "emoji": "🛠️"
+    },
+    {
+      "term": "disconnect",
+      "phonetic": "/ˌdɪskəˈnekt/",
+      "pos": "v.",
+      "example": "You should disconnect from your phone during dinner.",
+      "exampleZh": "吃饭时你应该和手机断开联系。",
+      "emoji": "🔌"
+    },
+    {
+      "term": "inevitable",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "pos": "adj.",
+      "example": "Traffic jams are inevitable during the holiday season.",
+      "exampleZh": "节假日期间堵车是不可避免的。",
+      "emoji": "😖"
+    },
+    {
+      "term": "interaction",
+      "phonetic": "/ˌɪntərˈækʃn/",
+      "pos": "n.",
+      "example": "Classroom interaction makes lessons more interesting and memorable.",
+      "exampleZh": "课堂互动让课程更有趣、更难忘。",
+      "emoji": "🤝"
+    },
+    {
+      "term": "limited",
+      "phonetic": "/ˈlɪmɪtɪd/",
+      "pos": "adj.",
+      "example": "We have limited time, so let's start the meeting now.",
+      "exampleZh": "我们时间有限，所以现在开始开会吧。",
+      "emoji": "⏱️"
+    },
+    {
+      "term": "link",
+      "phonetic": "/lɪŋk/",
+      "pos": "v.",
+      "example": "Scientists link poor sleep to bad grades.",
+      "exampleZh": "科学家把睡眠不足和成绩差联系起来。",
+      "emoji": "🔗"
+    },
+    {
+      "term": "might",
+      "phonetic": "/maɪt/",
+      "pos": "v.",
+      "example": "I might join the study group tonight.",
+      "exampleZh": "我今晚可能会参加学习小组。",
+      "emoji": "🤔"
+    },
+    {
+      "term": "note",
+      "phonetic": "/noʊt/",
+      "pos": "v.",
+      "example": "The report notes that attendance has improved this term.",
+      "exampleZh": "报告指出这学期的出勤率有所提高。",
+      "emoji": "📝"
+    },
+    {
+      "term": "overly",
+      "phonetic": "/ˈoʊvərli/",
+      "pos": "adv.",
+      "example": "Don't be overly worried about one bad score.",
+      "exampleZh": "不要因为一次糟糕的分数过度担心。",
+      "emoji": "⚠️"
+    },
+    {
+      "term": "perception",
+      "phonetic": "/pərˈsepʃn/",
+      "pos": "n.",
+      "example": "The public's perception of the school has changed.",
+      "exampleZh": "公众对学校的看法已经改变。",
+      "emoji": "👁️"
+    },
+    {
+      "term": "practice",
+      "phonetic": "/ˈpræktɪs/",
+      "pos": "n.",
+      "example": "It is common practice to review notes before class.",
+      "exampleZh": "课前复习笔记是常见的做法。",
+      "emoji": "📋"
+    },
+    {
+      "term": "recognize",
+      "phonetic": "/ˈrekəɡnaɪz/",
+      "pos": "v.",
+      "example": "Many students now recognize the importance of sleep.",
+      "exampleZh": "现在许多学生认识到睡眠的重要性。",
+      "emoji": "🔎"
+    },
+    {
+      "term": "simplified",
+      "phonetic": "/ˈsɪmplɪfaɪd/",
+      "pos": "adj.",
+      "example": "The teacher gave us a simplified version of the story.",
+      "exampleZh": "老师给了我们一个简化版的故事。",
+      "emoji": "🧩"
+    },
+    {
+      "term": "solution",
+      "phonetic": "/səˈluːʃn/",
+      "pos": "n.",
+      "example": "We finally found a solution to the traffic problem.",
+      "exampleZh": "我们终于找到了交通问题的解决方案。",
+      "emoji": "💡"
+    },
+    {
+      "term": "treat",
+      "phonetic": "/triːt/",
+      "pos": "v.",
+      "example": "Teachers treat every student with respect and patience.",
+      "exampleZh": "老师们以尊重和耐心对待每一位学生。",
+      "emoji": "🤗"
+    },
+    {
+      "term": "unleash",
+      "phonetic": "/ʌnˈliːʃ/",
+      "pos": "v.",
+      "example": "The new app unleashed students' creativity in class.",
+      "exampleZh": "这款新应用释放了学生在课堂上的创造力。",
+      "emoji": "🔓"
+    },
+    {
+      "term": "wholly",
+      "phonetic": "/ˈhoʊlli/",
+      "pos": "adv.",
+      "example": "I wholly agree with your plan for the trip.",
+      "exampleZh": "我完全同意你的旅行计划。",
+      "emoji": "💯"
+    },
+    {
+      "term": "college-educated",
+      "phonetic": "/ˈkɑːlɪdʒ ˈedʒukeɪtɪd/",
+      "pos": "adj.",
+      "example": "Many college-educated workers are moving to big cities.",
+      "exampleZh": "许多受过大学教育的劳动者正在搬到大城市。",
+      "emoji": "🎓"
+    },
+    {
+      "term": "enjoy",
+      "phonetic": "/ɪnˈdʒɔɪ/",
+      "pos": "v.",
+      "example": "I enjoy playing basketball with my classmates after school.",
+      "exampleZh": "我喜欢放学后和同学一起打篮球。",
+      "emoji": "😊"
+    },
+    {
+      "term": "isolation",
+      "phonetic": "/ˌaɪsəˈleɪʃn/",
+      "pos": "n.",
+      "example": "Working from home can lead to social isolation.",
+      "exampleZh": "在家工作可能导致社会隔绝。",
+      "emoji": "🏝️"
+    },
+    {
+      "term": "loneliness",
+      "phonetic": "/ˈloʊnlinəs/",
+      "pos": "n.",
+      "example": "Many freshmen feel loneliness in their first month.",
+      "exampleZh": "许多大一新生在第一个月感到孤独。",
+      "emoji": "😔"
+    },
+    {
+      "term": "meanwhile",
+      "phonetic": "/ˈmiːnwaɪl/",
+      "pos": "adv.",
+      "example": "I cooked dinner; meanwhile, she finished her homework.",
+      "exampleZh": "我做了晚饭，与此同时，她完成了作业。",
+      "emoji": "🕰️"
+    },
+    {
+      "term": "suggest",
+      "phonetic": "/səˈdʒest/",
+      "pos": "v.",
+      "example": "The data suggests that students need more sleep.",
+      "exampleZh": "数据表明学生需要更多睡眠。",
+      "emoji": "💭"
+    },
+    {
+      "term": "choice",
+      "phonetic": "/tʃɔɪs/",
+      "pos": "n.",
+      "example": "You have a choice between two elective courses.",
+      "exampleZh": "你可以在两门选修课之间做选择。",
+      "emoji": "🔀"
+    },
+    {
+      "term": "considering",
+      "phonetic": "/kənˈsɪdərɪŋ/",
+      "pos": "prep.",
+      "example": "Considering the weather, the trip was a success.",
+      "exampleZh": "考虑到天气，这次旅行算成功了。",
+      "emoji": "🧮"
+    },
+    {
+      "term": "costly",
+      "phonetic": "/ˈkɔːstli/",
+      "pos": "adj.",
+      "example": "Fixing the old library would be too costly.",
+      "exampleZh": "修缮旧图书馆会花费太大。",
+      "emoji": "💰"
+    },
+    {
+      "term": "curriculum",
+      "phonetic": "/kəˈrɪkjələm/",
+      "pos": "n.",
+      "example": "The school added coding to its curriculum this year.",
+      "exampleZh": "学校今年把编程加入了课程体系。",
+      "emoji": "📚"
+    },
+    {
+      "term": "department",
+      "phonetic": "/dɪˈpɑːrtmənt/",
+      "pos": "n.",
+      "example": "She works in the history department of our university.",
+      "exampleZh": "她在我们大学的历史系工作。",
+      "emoji": "🏢"
+    },
+    {
+      "term": "depending",
+      "phonetic": "/dɪˈpendɪŋ/",
+      "pos": "v.",
+      "example": "Prices change depending on the season and demand.",
+      "exampleZh": "价格随季节和需求而变化。",
+      "emoji": "🔄"
+    },
+    {
+      "term": "extra",
+      "phonetic": "/ˈekstrə/",
+      "pos": "adj.",
+      "example": "I took an extra class to improve my writing.",
+      "exampleZh": "我多选了一门课来提高写作。",
+      "emoji": "➕"
+    },
+    {
+      "term": "frequency",
+      "phonetic": "/ˈfriːkwənsi/",
+      "pos": "n.",
+      "example": "The frequency of buses drops late at night.",
+      "exampleZh": "深夜公交车班次频率会下降。",
+      "emoji": "📶"
+    },
+    {
+      "term": "grow",
+      "phonetic": "/ɡroʊ/",
+      "pos": "v.",
+      "example": "Small businesses grow quickly with good support.",
+      "exampleZh": "有了良好支持，小企业会快速成长。",
+      "emoji": "🌱"
+    },
+    {
+      "term": "initially",
+      "phonetic": "/ɪˈnɪʃəli/",
+      "pos": "adv.",
+      "example": "I initially thought the test was easy.",
+      "exampleZh": "我一开始以为这场考试很简单。",
+      "emoji": "⏮️"
+    },
+    {
+      "term": "least",
+      "phonetic": "/liːst/",
+      "pos": "adj.",
+      "example": "Of all the subjects, math takes the least time.",
+      "exampleZh": "在所有科目中，数学花的时间最少。",
+      "emoji": "🔻"
+    },
+    {
+      "term": "major",
+      "phonetic": "/ˈmeɪdʒər/",
+      "pos": "n.",
+      "example": "Her major is computer science, and she loves it.",
+      "exampleZh": "她的专业是计算机科学，她很喜欢。",
+      "emoji": "📘"
+    },
+    {
+      "term": "mandatory",
+      "phonetic": "/ˈmændətɔːri/",
+      "pos": "adj.",
+      "example": "Wearing a helmet is mandatory on campus.",
+      "exampleZh": "在校园里戴头盔是强制性的。",
+      "emoji": "❗"
+    },
+    {
+      "term": "often",
+      "phonetic": "/ˈɔːfn/",
+      "pos": "adv.",
+      "example": "I often go to the library after class.",
+      "exampleZh": "我下课后经常去图书馆。",
+      "emoji": "🔁"
+    },
+    {
+      "term": "state",
+      "phonetic": "/steɪt/",
+      "pos": "n.",
+      "example": "California is the most populous state in the US.",
+      "exampleZh": "加利福尼亚是美国人口最多的州。",
+      "emoji": "🗺️"
+    },
+    {
+      "term": "statistics",
+      "phonetic": "/stəˈtɪstɪks/",
+      "pos": "n.",
+      "example": "The statistics show a rise in online learning.",
+      "exampleZh": "统计数据显示在线学习有所增加。",
+      "emoji": "📊"
+    },
+    {
+      "term": "surprising",
+      "phonetic": "/sərˈpraɪzɪŋ/",
+      "pos": "adj.",
+      "example": "It is surprising how fast the semester passed.",
+      "exampleZh": "这学期过得这么快，真令人惊讶。",
+      "emoji": "😲"
+    },
+    {
+      "term": "switch",
+      "phonetic": "/swɪtʃ/",
+      "pos": "v.",
+      "example": "I decided to switch from coffee to tea.",
+      "exampleZh": "我决定把咖啡换成茶。",
+      "emoji": "↔️"
+    },
+    {
+      "term": "vast",
+      "phonetic": "/væst/",
+      "pos": "adj.",
+      "example": "The library has a vast collection of novels.",
+      "exampleZh": "图书馆有大量小说藏书。",
+      "emoji": "🌍"
+    },
+    {
+      "term": "wildfire",
+      "phonetic": "/ˈwaɪldfaɪər/",
+      "pos": "n.",
+      "example": "The wildfire spread quickly across the dry hills.",
+      "exampleZh": "野火迅速蔓延过干燥的山丘。",
+      "emoji": "🔥"
+    },
+    {
+      "term": "abuse",
+      "phonetic": "/əˈbjuːs/",
+      "pos": "n.",
+      "example": "Drug abuse among teenagers is a serious problem.",
+      "exampleZh": "青少年滥用药物是一个严重问题。",
+      "emoji": "🚫"
+    },
+    {
+      "term": "address",
+      "phonetic": "/əˈdres/",
+      "pos": "v.",
+      "example": "The school must address the issue of bullying.",
+      "exampleZh": "学校必须处理欺凌问题。",
+      "emoji": "🔧"
+    },
+    {
+      "term": "advertising",
+      "phonetic": "/ˈædvərtaɪzɪŋ/",
+      "pos": "n.",
+      "example": "The company spends millions on online advertising.",
+      "exampleZh": "这家公司在网络广告上花费数百万。",
+      "emoji": "📢"
+    },
+    {
+      "term": "ant",
+      "phonetic": "/ænt/",
+      "pos": "n.",
+      "example": "A tiny ant carried a crumb across the floor.",
+      "exampleZh": "一只小蚂蚁把碎屑搬过地板。",
+      "emoji": "🐜"
+    },
+    {
+      "term": "aphid",
+      "phonetic": "/ˈeɪfɪd/",
+      "pos": "n.",
+      "example": "An aphid feeds on the sap of young leaves.",
+      "exampleZh": "蚜虫以嫩叶的汁液为食。",
+      "emoji": "🐛"
+    },
+    {
+      "term": "bug",
+      "phonetic": "/bʌɡ/",
+      "pos": "n.",
+      "example": "A bug crawled across my notebook during class.",
+      "exampleZh": "上课时一只虫子爬过我的笔记本。",
+      "emoji": "🪲"
+    },
+    {
+      "term": "clumsy",
+      "phonetic": "/ˈklʌmzi/",
+      "pos": "adj.",
+      "example": "He is too clumsy to carry the glass beakers.",
+      "exampleZh": "他太笨手笨脚了，端不了玻璃烧杯。",
+      "emoji": "🤦"
+    },
+    {
+      "term": "conceptual",
+      "phonetic": "/kənˈseptʃuəl/",
+      "pos": "adj.",
+      "example": "The report focuses on the conceptual framework.",
+      "exampleZh": "报告侧重于概念框架。",
+      "emoji": "🧠"
+    },
+    {
+      "term": "consumer",
+      "phonetic": "/kənˈsuːmər/",
+      "pos": "n.",
+      "example": "Consumers are buying more products online than before.",
+      "exampleZh": "消费者现在在网上购买的产品比以前更多。",
+      "emoji": "🛒"
+    },
+    {
+      "term": "convert",
+      "phonetic": "/kənˈvɜːrt/",
+      "pos": "v.",
+      "example": "We can convert the spare room into a study.",
+      "exampleZh": "我们可以把空房间改造成书房。",
+      "emoji": "🔃"
+    },
+    {
+      "term": "customer",
+      "phonetic": "/ˈkʌstəmər/",
+      "pos": "n.",
+      "example": "The shop offers free coffee to every customer.",
+      "exampleZh": "这家店给每位顾客提供免费咖啡。",
+      "emoji": "🛍️"
+    },
+    {
+      "term": "deeper",
+      "phonetic": "/ˈdiːpər/",
+      "pos": "adj.",
+      "example": "The article invites readers to have a deeper discussion.",
+      "exampleZh": "这篇文章邀请读者进行更深入的讨论。",
+      "emoji": "🕳️"
+    },
+    {
+      "term": "democratic",
+      "phonetic": "/ˌdeməˈkrætɪk/",
+      "pos": "adj.",
+      "example": "Students voted in a democratic election for class monitor.",
+      "exampleZh": "学生们通过民主选举选出班长。",
+      "emoji": "🗳️"
+    },
+    {
+      "term": "disadvantage",
+      "phonetic": "/ˌdɪsədˈvæntɪdʒ/",
+      "pos": "n.",
+      "example": "One disadvantage of the plan is its high cost.",
+      "exampleZh": "这个计划的一个缺点是成本很高。",
+      "emoji": "👎"
+    },
+    {
+      "term": "dominate",
+      "phonetic": "/ˈdɑːmɪneɪt/",
+      "pos": "v.",
+      "example": "One company dominates the smartphone market.",
+      "exampleZh": "一家公司支配着智能手机市场。",
+      "emoji": "👑"
+    },
+    {
+      "term": "farm",
+      "phonetic": "/fɑːrm/",
+      "pos": "v.",
+      "example": "My uncle farms two hundred acres of wheat.",
+      "exampleZh": "我叔叔在两百英亩土地上种小麦。",
+      "emoji": "🚜"
+    },
+    {
+      "term": "fee",
+      "phonetic": "/fiː/",
+      "pos": "n.",
+      "example": "The entrance fee for the museum is ten dollars.",
+      "exampleZh": "博物馆的入场费是十美元。",
+      "emoji": "💵"
+    },
+    {
+      "term": "feeding",
+      "phonetic": "/ˈfiːdɪŋ/",
+      "pos": "n.",
+      "example": "Feeding the animals is the best part of the visit.",
+      "exampleZh": "喂动物是这次参观中最棒的部分。",
+      "emoji": "🍼"
+    },
+    {
+      "term": "giant",
+      "phonetic": "/ˈdʒaɪənt/",
+      "pos": "n.",
+      "example": "Tech giants are hiring many software engineers.",
+      "exampleZh": "科技巨头正在招聘许多软件工程师。",
+      "emoji": "🐘"
+    },
+    {
+      "term": "honeydew",
+      "phonetic": "/ˈhʌniduː/",
+      "pos": "n.",
+      "example": "Aphids leave honeydew on the leaves they feed on.",
+      "exampleZh": "蚜虫在它们取食的叶子上留下蜜露。",
+      "emoji": "🍯"
+    },
+    {
+      "term": "imbalance",
+      "phonetic": "/ɪmˈbæləns/",
+      "pos": "n.",
+      "example": "There is a clear imbalance between work and rest.",
+      "exampleZh": "工作与休息之间存在明显失衡。",
+      "emoji": "⚖️"
+    },
+    {
+      "term": "inbox",
+      "phonetic": "/ˈɪnbɑːks/",
+      "pos": "n.",
+      "example": "My inbox was full of emails after the holiday.",
+      "exampleZh": "假期之后我的收件箱里满是邮件。",
+      "emoji": "📥"
+    },
+    {
+      "term": "interpret",
+      "phonetic": "/ɪnˈtɜːrprət/",
+      "pos": "v.",
+      "example": "How we interpret the data matters a lot.",
+      "exampleZh": "我们如何解读这些数据非常重要。",
+      "emoji": "🧐"
+    },
+    {
+      "term": "marketplace",
+      "phonetic": "/ˈmɑːrkɪtpleɪs/",
+      "pos": "n.",
+      "example": "The online marketplace connects small sellers and buyers.",
+      "exampleZh": "这个网络市场把小卖家和买家连接起来。",
+      "emoji": "🏪"
+    },
+    {
+      "term": "obvious",
+      "phonetic": "/ˈɑːbviəs/",
+      "pos": "adj.",
+      "example": "It was obvious that she had not slept.",
+      "exampleZh": "很明显她没有睡好。",
+      "emoji": "🔍"
+    },
+    {
+      "term": "pace",
+      "phonetic": "/peɪs/",
+      "pos": "n.",
+      "example": "He walks at a fast pace to catch the bus.",
+      "exampleZh": "他快步走去赶公交车。",
+      "emoji": "🏃"
+    },
+    {
+      "term": "predatory",
+      "phonetic": "/ˈpredətɔːri/",
+      "pos": "adj.",
+      "example": "Predatory animals hunt smaller creatures for food.",
+      "exampleZh": "捕食性动物捕食较小的生物为食。",
+      "emoji": "🦅"
+    },
+    {
+      "term": "presently",
+      "phonetic": "/ˈprezəntli/",
+      "pos": "adv.",
+      "example": "Presently, the library is closed for repairs.",
+      "exampleZh": "目前图书馆因修缮而关闭。",
+      "emoji": "🕐"
+    },
+    {
+      "term": "relationship",
+      "phonetic": "/rɪˈleɪʃnʃɪp/",
+      "pos": "n.",
+      "example": "A good relationship with teachers helps you learn.",
+      "exampleZh": "与老师关系良好有助于你学习。",
+      "emoji": "👫"
+    },
+    {
+      "term": "remedy",
+      "phonetic": "/ˈremədi/",
+      "pos": "n.",
+      "example": "There is no simple remedy for exam stress.",
+      "exampleZh": "考试压力没有简单的补救办法。",
+      "emoji": "🩹"
+    },
+    {
+      "term": "sell",
+      "phonetic": "/sel/",
+      "pos": "v.",
+      "example": "They sell fresh fruit at the campus market.",
+      "exampleZh": "他们在校园市场上卖新鲜水果。",
+      "emoji": "💸"
+    },
+    {
+      "term": "spammer",
+      "phonetic": "/ˈspæmər/",
+      "pos": "n.",
+      "example": "The spammer sent hundreds of fake messages.",
+      "exampleZh": "垃圾邮件发送者发出了数百条虚假信息。",
+      "emoji": "📧"
+    },
+    {
+      "term": "vanish",
+      "phonetic": "/ˈvænɪʃ/",
+      "pos": "v.",
+      "example": "The fog will vanish once the sun comes up.",
+      "exampleZh": "太阳一出来雾就会消失。",
+      "emoji": "💨"
+    },
+    {
+      "term": "virtual",
+      "phonetic": "/ˈvɜːrtʃuəl/",
+      "pos": "adj.",
+      "example": "Our class took a virtual tour of the museum.",
+      "exampleZh": "我们班进行了一次虚拟博物馆参观。",
+      "emoji": "🖥️"
+    },
+    {
+      "term": "within",
+      "phonetic": "/wɪˈðɪn/",
+      "pos": "prep.",
+      "example": "Please finish the essay within two days.",
+      "exampleZh": "请在两天之内完成这篇论文。",
+      "emoji": "⏳"
+    },
+    {
+      "term": "yield",
+      "phonetic": "/jiːld/",
+      "pos": "v.",
+      "example": "The new method yields better results in less time.",
+      "exampleZh": "新方法在更短时间内产出更好的结果。",
+      "emoji": "🌾"
+    },
+    {
+      "term": "among",
+      "phonetic": "/əˈmʌŋ/",
+      "pos": "prep.",
+      "example": "She is the most popular among her classmates.",
+      "exampleZh": "她在同学中是最受欢迎的。",
+      "emoji": "👥"
+    },
+    {
+      "term": "answer",
+      "phonetic": "/ˈænsər/",
+      "pos": "v.",
+      "example": "Could you answer the last question for us?",
+      "exampleZh": "你能为我们回答最后一个问题吗？",
+      "emoji": "💬"
+    },
+    {
+      "term": "bidder",
+      "phonetic": "/ˈbɪdər/",
+      "pos": "n.",
+      "example": "The highest bidder will win the old piano.",
+      "exampleZh": "出价最高者将赢得这架旧钢琴。",
+      "emoji": "🔨"
+    },
+    {
+      "term": "claim",
+      "phonetic": "/kleɪm/",
+      "pos": "v.",
+      "example": "The ad claims that the drink improves memory.",
+      "exampleZh": "广告声称这种饮料能提高记忆力。",
+      "emoji": "📣"
+    },
+    {
+      "term": "clap",
+      "phonetic": "/klæp/",
+      "pos": "v.",
+      "example": "The audience clapped loudly after the speech.",
+      "exampleZh": "演讲结束后观众热烈鼓掌。",
+      "emoji": "👏"
+    },
+    {
+      "term": "competitor",
+      "phonetic": "/kəmˈpetɪtər/",
+      "pos": "n.",
+      "example": "Our main competitor lowered its prices last week.",
+      "exampleZh": "我们的主要竞争对手上周降价了。",
+      "emoji": "🥊"
+    },
+    {
+      "term": "ethos",
+      "phonetic": "/ˈiːθɑːs/",
+      "pos": "n.",
+      "example": "The school's ethos emphasizes kindness and hard work.",
+      "exampleZh": "这所学校的理念强调友善与勤奋。",
+      "emoji": "🧭"
+    },
+    {
+      "term": "first-timer",
+      "phonetic": "/ˌfɜːrst ˈtaɪmər/",
+      "pos": "n.",
+      "example": "As a first-timer, she asked the coach many questions.",
+      "exampleZh": "作为初次参加的人，她问了教练很多问题。",
+      "emoji": "🐣"
+    },
+    {
+      "term": "halve",
+      "phonetic": "/hæv/",
+      "pos": "v.",
+      "example": "The company plans to halve its carbon emissions.",
+      "exampleZh": "公司计划将碳排放量减半。",
+      "emoji": "➗"
+    },
+    {
+      "term": "inspire",
+      "phonetic": "/ɪnˈspaɪər/",
+      "pos": "v.",
+      "example": "Her story inspired me to keep studying hard.",
+      "exampleZh": "她的故事激励我继续努力学习。",
+      "emoji": "✨"
+    },
+    {
+      "term": "joy",
+      "phonetic": "/dʒɔɪ/",
+      "pos": "n.",
+      "example": "The children jumped with joy when school ended.",
+      "exampleZh": "放学时孩子们高兴得跳了起来。",
+      "emoji": "😄"
+    },
+    {
+      "term": "long-timer",
+      "phonetic": "/ˌlɔːŋ ˈtaɪmər/",
+      "pos": "n.",
+      "example": "As a long-timer, he knows every corner of the campus.",
+      "exampleZh": "作为老手，他对校园的每个角落都很熟悉。",
+      "emoji": "🧓"
+    },
+    {
+      "term": "obesity",
+      "phonetic": "/oʊˈbiːsəti/",
+      "pos": "n.",
+      "example": "Doctors warn that obesity is rising among children.",
+      "exampleZh": "医生警告说儿童肥胖率正在上升。",
+      "emoji": "🍔"
+    },
+    {
+      "term": "official",
+      "phonetic": "/əˈfɪʃl/",
+      "pos": "adj.",
+      "example": "The official results will be posted on Friday.",
+      "exampleZh": "官方结果将于周五公布。",
+      "emoji": "🏛️"
+    },
+    {
+      "term": "primary",
+      "phonetic": "/ˈpraɪmeri/",
+      "pos": "adj.",
+      "example": "Reading is a primary skill for young learners.",
+      "exampleZh": "阅读是年幼学习者的基本技能。",
+      "emoji": "🥇"
+    },
+    {
+      "term": "puffed-out",
+      "phonetic": "/ˌpʌft ˈaʊt/",
+      "pos": "adj.",
+      "example": "He was puffed-out after running up the stairs.",
+      "exampleZh": "他跑上楼后气喘吁吁。",
+      "emoji": "😮‍💨"
+    },
+    {
+      "term": "pupil",
+      "phonetic": "/ˈpjuːpl/",
+      "pos": "n.",
+      "example": "Each pupil received a new textbook this term.",
+      "exampleZh": "这学期每个学生都领到一本新课本。",
+      "emoji": "🎒"
+    },
+    {
+      "term": "race",
+      "phonetic": "/reɪs/",
+      "pos": "n.",
+      "example": "She won the 100-meter race at the sports meeting.",
+      "exampleZh": "她在运动会上赢得了100米比赛。",
+      "emoji": "🏁"
+    },
+    {
+      "term": "retrospection",
+      "phonetic": "/ˌretrəˈspekʃn/",
+      "pos": "n.",
+      "example": "In retrospection, I should have started earlier.",
+      "exampleZh": "回顾起来，我本应该早点开始。",
+      "emoji": "⏪"
+    },
+    {
+      "term": "shining",
+      "phonetic": "/ˈʃaɪnɪŋ/",
+      "pos": "adj.",
+      "example": "She was the shining star of the school play.",
+      "exampleZh": "她是学校戏剧中闪耀的明星。",
+      "emoji": "💫"
+    },
+    {
+      "term": "talent",
+      "phonetic": "/ˈtælənt/",
+      "pos": "n.",
+      "example": "She has a real talent for drawing cartoons.",
+      "exampleZh": "她画画真有天赋。",
+      "emoji": "🎨"
+    },
+    {
+      "term": "trial",
+      "phonetic": "/ˈtraɪəl/",
+      "pos": "n.",
+      "example": "The new software is free during the trial period.",
+      "exampleZh": "新软件在试用期内免费。",
+      "emoji": "🧪"
+    },
+    {
+      "term": "brain",
+      "phonetic": "/breɪn/",
+      "pos": "n.",
+      "example": "Reading every day keeps your brain active.",
+      "exampleZh": "每天阅读能让你的大脑保持活跃。",
+      "emoji": "🧠"
+    },
+    {
+      "term": "circuit",
+      "phonetic": "/ˈsɜːrkɪt/",
+      "pos": "n.",
+      "example": "The circuit broke, so the lamp went out.",
+      "exampleZh": "电路断了，所以灯灭了。",
+      "emoji": "⚡"
+    },
+    {
+      "term": "counter-intuitive",
+      "phonetic": "/ˌkaʊntər ɪnˈtuːɪtɪv/",
+      "pos": "adj.",
+      "example": "The result is counter-intuitive but scientifically sound.",
+      "exampleZh": "这个结果反直觉，但科学上站得住脚。",
+      "emoji": "🤯"
+    },
+    {
+      "term": "efficient",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "pos": "adj.",
+      "example": "This study method is efficient and saves a lot of time.",
+      "exampleZh": "这种学习方法高效，还能节省很多时间。",
+      "emoji": "⚡"
+    },
+    {
+      "term": "focused",
+      "phonetic": "/ˈfoʊkəst/",
+      "pos": "adj.",
+      "example": "She stayed focused on her homework all evening.",
+      "exampleZh": "她整个晚上都专注于作业。",
+      "emoji": "🎯"
+    },
+    {
+      "term": "operate",
+      "phonetic": "/ˈɑːpəreɪt/",
+      "pos": "v.",
+      "example": "These machines operate day and night in the factory.",
+      "exampleZh": "这些机器在工厂里昼夜运转。",
+      "emoji": "🏭"
+    },
+    {
+      "term": "productivity",
+      "phonetic": "/ˌproʊdʌkˈtɪvəti/",
+      "pos": "n.",
+      "example": "Quiet study rooms increase students' productivity.",
+      "exampleZh": "安静的自习室能提高学生的学习效率。",
+      "emoji": "📈"
+    },
+    {
+      "term": "realise",
+      "phonetic": "/ˈriːəlaɪz/",
+      "pos": "v.",
+      "example": "I only realised my mistake after the test.",
+      "exampleZh": "考试之后我才意识到自己的错误。",
+      "emoji": "💡"
+    },
+    {
+      "term": "unfocused",
+      "phonetic": "/ˌʌnˈfoʊkəst/",
+      "pos": "adj.",
+      "example": "I felt unfocused after a sleepless night.",
+      "exampleZh": "失眠一夜之后我感到注意力不集中。",
+      "emoji": "🌀"
+    },
+    {
+      "term": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "pos": "adj.",
+      "example": "The lecture on abstract art confused many students.",
+      "exampleZh": "关于抽象艺术的讲座让许多学生困惑。",
+      "emoji": "🎭"
+    },
+    {
+      "term": "assign",
+      "phonetic": "/əˈsaɪn/",
+      "pos": "v.",
+      "example": "The teacher will assign each group a different topic.",
+      "exampleZh": "老师将给每个小组分配不同的主题。",
+      "emoji": "📌"
+    },
+    {
+      "term": "behavior",
+      "phonetic": "/bɪˈheɪvjər/",
+      "pos": "n.",
+      "example": "Good behavior in class earns extra points.",
+      "exampleZh": "课堂上行为良好可以获得加分。",
+      "emoji": "🧍"
+    },
+    {
+      "term": "boardroom",
+      "phonetic": "/ˈbɔːrdruːm/",
+      "pos": "n.",
+      "example": "The managers met in the boardroom to discuss sales.",
+      "exampleZh": "经理们在会议室讨论销售情况。",
+      "emoji": "🏢"
+    },
+    {
+      "term": "conduct",
+      "phonetic": "/kənˈdʌkt/",
+      "pos": "v.",
+      "example": "The university will conduct a survey on student stress.",
+      "exampleZh": "大学将对学生压力进行调查。",
+      "emoji": "🗂️"
+    },
+    {
+      "term": "confident",
+      "phonetic": "/ˈkɑːnfɪdənt/",
+      "pos": "adj.",
+      "example": "She feels confident about passing the final exam.",
+      "exampleZh": "她对通过期末考试很有信心。",
+      "emoji": "😎"
+    },
+    {
+      "term": "conflicting",
+      "phonetic": "/kənˈflɪktɪŋ/",
+      "pos": "adj.",
+      "example": "We received conflicting advice from two teachers.",
+      "exampleZh": "我们从两位老师那里得到了相互矛盾的建议。",
+      "emoji": "🆚"
+    },
+    {
+      "term": "display",
+      "phonetic": "/dɪˈspleɪ/",
+      "pos": "v.",
+      "example": "The museum will display students' paintings this month.",
+      "exampleZh": "博物馆本月将展出学生们的画作。",
+      "emoji": "🖼️"
+    },
+    {
+      "term": "dominance",
+      "phonetic": "/ˈdɑːmɪnəns/",
+      "pos": "n.",
+      "example": "The team showed its dominance in the second half.",
+      "exampleZh": "这支球队在下半场展现了统治力。",
+      "emoji": "👑"
+    },
+    {
+      "term": "evaluate",
+      "phonetic": "/ɪˈvæljueɪt/",
+      "pos": "v.",
+      "example": "Teachers evaluate our progress at the end of term.",
+      "exampleZh": "老师在学期末评估我们的进步。",
+      "emoji": "📊"
+    },
+    {
+      "term": "formal",
+      "phonetic": "/ˈfɔːrml/",
+      "pos": "adj.",
+      "example": "Please write a formal email to the professor.",
+      "exampleZh": "请给教授写一封正式的邮件。",
+      "emoji": "👔"
+    },
+    {
+      "term": "hormone",
+      "phonetic": "/ˈhɔːrmoʊn/",
+      "pos": "n.",
+      "example": "Stress hormones can affect your sleep and mood.",
+      "exampleZh": "压力激素会影响你的睡眠和情绪。",
+      "emoji": "🧬"
+    },
+    {
+      "term": "mood",
+      "phonetic": "/muːd/",
+      "pos": "n.",
+      "example": "Music can change my mood in a minute.",
+      "exampleZh": "音乐能在一分钟内改变我的情绪。",
+      "emoji": "😌"
+    },
+    {
+      "term": "negotiator",
+      "phonetic": "/nɪˈɡoʊʃieɪtər/",
+      "pos": "n.",
+      "example": "A skilled negotiator can calm an angry customer.",
+      "exampleZh": "熟练的谈判者能安抚愤怒的顾客。",
+      "emoji": "🤝"
+    },
+    {
+      "term": "performance",
+      "phonetic": "/pərˈfɔːrməns/",
+      "pos": "n.",
+      "example": "Her performance in the exam impressed the teacher.",
+      "exampleZh": "她在考试中的表现给老师留下了深刻印象。",
+      "emoji": "🎤"
+    },
+    {
+      "term": "personal",
+      "phonetic": "/ˈpɜːrsənl/",
+      "pos": "adj.",
+      "example": "Please keep your personal opinions out of the report.",
+      "exampleZh": "请不要把个人意见写进报告。",
+      "emoji": "🪪"
+    },
+    {
+      "term": "powerful",
+      "phonetic": "/ˈpaʊərfl/",
+      "pos": "adj.",
+      "example": "A powerful speech can change people's minds.",
+      "exampleZh": "一场有力量的演讲能改变人们的想法。",
+      "emoji": "💪"
+    }
+  ]
+}

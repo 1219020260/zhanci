@@ -1,0 +1,280 @@
+# OPPO / ColorOS 兼容性与上架适配调研（离线背单词 App「斩词」）
+
+- 调研时间：2026-12-07；调研对象：OPPO 开放平台文档中心 https://open.oppomobile.com/documentation/page/center
+- App 现状：原生 Java，包名 com.zhanci.app，应用名「斩词」1.0.0，minSdk 23 / targetSdk 35，纯离线、无 uses-permission、无第三方 SDK；含选词 / 拼写（自绘键盘）/ 复习（SRS）/ 统计。
+- 取数方式（该站是 Vue SPA，直接抓 HTML 只有空壳）：① 无头 Chrome 渲染真实页面取正文；② 站内 JSON 接口取目录 / 检索结果：/wiki/new-doc/index.json、/wiki/new-doc/room-list.json?doc_id=...、/newsearch/wiki/index.json?keyword=...；③ 必要时用 web 搜索交叉验证 Android 侧行为（Google/OPPO 双源）。
+- 可信度标注：★=关键项；【原文】=逐字读到文档正文；【推断】=基于文档/平台机制的合理推断，OPPO 文档未逐字说明。
+
+## 0. 结论摘要（先看这 5 条）
+
+1. ★targetSdk 35 在 Android 15 / ColorOS 15 起强制 edge-to-edge；OPPO 明确要求 targetSdk 35+ 的非浮窗在挖孔屏必须使用 LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS，否则可能黑边甚至 IllegalArgumentException 崩溃。我们已在 Ui.edgeToEdge 中 API 30+ 动态设置 ALWAYS（主题 shortEdges 仅作旧系统兜底），Android 15 模拟器已验证 edge-to-edge，待 OPPO 真机复核。
+2. 包体要求：审核规范「不支持仅 32 位包」；targetSdk≥30 必须 v2 签名。本 App 纯 Java、无 .so（APK 已确认无 lib/），v1+v2+v3 签名已验证，因此 64 位与 16KB page size 天然满足；今后不得引入未做 16KB 对齐的三方 native 库。
+3. ★折叠屏/平板/分屏：OPPO 要求 resizeable + 响应式（breakpoint）布局、应用连续性；当前四个 Activity 仍锁定 screenOrientation=portrait（targetSdk 35，作为已知限制记录），大屏展开/分屏/平行视窗下的显示与操作待 OPPO 真机复核；targetSdk 升到 36 后系统将直接忽略方向锁。
+4. ★隐私合规：首启必须主动提示阅读隐私政策，不得默认勾选、必须有拒绝选项；平台填写的隐私政策链接必须是公开静态 HTML（不能放博客/云文档/GitHub，不能是 PDF/Word/图片）。App 内已有勾选弹窗 + 内置隐私页 + docs/privacy-policy.html 静态 HTML（待托管公网 URL），并新增「暂不同意，仅浏览（不保存记录）」访客模式。
+5. ★上架路径（离线 App 特有）：可走「单机资源验证」——通过后免 APP 核准（备案），否则商店详情会显示「未核准」；个人开发者仍需电子版权证书 + 免责承诺函 + 单机承诺函；图标 512×512 PNG、3~5 张 1080×1920 截图、审核 1~3 个工作日。
+
+> 其他已核对、不适用：13771/13772（View 无缝动画能力介绍 / 接入指引，见 1.1、1.6）、12168（接口鉴权接入，见 1.2）、13271（设计规范，见 1.3）、13258（意图框架接入说明，见 1.4）、10797（微信分享SDK策略更新，见 1.5）、13210/13211/13212（系统资源服务三篇，见 1.7）、12811（安第斯大模型，见 1.8）、10749/10767/10744/10746（Hyper Boost 系列，见 1.9、1.10）——均为可选能力或与离线 App 无关，不构成上架阻塞项。
+
+## 1. 用户指定的三篇文档分别是什么
+
+> 结论先说：这三篇都**不是**应用兼容性 / 上架审核文档，与离线背单词 App 的核心适配关系不大（详见各条「与本 App 关系」）。
+
+### 1.1 《View 无缝动画接入指引》—— id=13772【原文】
+- 分类：移动服务 > 系统能力 > 动效能力（服务名：无缝过渡能力）；原文 h1 为「view无缝动画接入指引」。
+- 核心内容：三方应用通过 SDK 实现卡片 View ⇄ 全屏 Activity 的无缝过渡动画。介绍了两种接入方式（金标联盟 SharedViewDemo；OPPO 侧 SDK com.oplus.animation:viewseamless:1.0.0@aar）、规格限制（ColorOS 16.1+、动效等级 B+ 及以上机型；浮窗/兼容模式/平行视窗/分屏不支持）、接口（OplusViewSeamless.setSeamlessView、AnimationCallback、VIEW_SEAMLESS_OPEN 等 Bundle 参数）、常见问题、异常处理与 Demo。
+- 与背单词 App 的关系：纯体验增强项，与兼容性/审核无关；不接入不影响上架。若接入需 compileOnly 引入 aar、按 SDK_INT/ColorOS 版本降级，且会引入 OPPO 专属依赖。
+
+### 1.2 《接口鉴权接入》—— id=12168【原文】
+- 分类：移动服务 > 接口鉴权 > 接口鉴权接入；服务名：开放平台公共技术服务。
+- 核心内容：调用 OPPO 开放平台 OpenAPI 的鉴权规范：用户操作时序图、正式环境域名 https://openapi.heytapmobi.com、获取 access_token、发起接口调用的两种 X-Api-Sign 签名方式（表单参数排序签名 / JSON Content-MD5 签名）、Header 签名计算方法、错误码枚举、Agent Skill 等。
+- 与背单词 App 的关系：属于**服务端**调用 OPPO 开放能力（推送/统计/支付等）的鉴权协议；离线 App 不联网、无服务端，完全用不到。只有未来做云同步/推送时才需要。
+
+### 1.3 《设计规范》—— id=13271【原文】
+- 分类：移动服务 > 智慧服务 > 设计规范。
+- 核心内容：这是一个**目录页**，正文只有 7 个二级标题：介绍、设计原则、桌面服务卡规范、状态栏服务卡规范、通知中心服务卡规范、锁屏服务卡规范、AOD 服务卡规范（面向 ColorOS 智慧服务卡 / 负一屏 / 桌面卡片的设计规范总入口）。
+- 与背单词 App 的关系：普通 App 图标、界面设计不受此规范约束；只有计划做负一屏/桌面卡片/小布建议时才需要读它的子文档。
+
+### 1.4 补充调研：id=13258 ——《接入说明》（意图框架 / 智慧服务）
+- 链接：https://open.oppomobile.com/documentation/page/info?id=13258 ；分类：移动服务 > 智慧服务 > 服务接入指南（服务名「服务接入指南」，path_prefix=intention_frame）；正文 h1 为「接入说明」（room-list 中该 id 显示为「简介」目录页，属同一组意图框架接入文档组）。
+- 核心内容：提供基于「意图共享」的接入方案——应用通过共享意图接入 OPPO 意图框架，即可在 OPPO 系统多入口获得服务推荐和触达，适用于：①流体云（事实活动全局触达、跨设备流动）；②小布建议（场景感知的服务分发）；③跨端多设备（一次开发、多入口适应）。同组文档还有接入准备、接入流程、环境搭建、账号关联（云侧）、接口认证（client_id/client_secret/accessToken）、意图共享（云侧/端侧）、意图数据结构、卡片模板（进度可视化/赛事/强调信息/大图形/对称/出行等）、代码示例与常见问题；需要云侧账号、接口认证并按模板提交服务数据。
+- 与本 App 的关系：**不相关**（不属于兼容性/上架/隐私硬性要求）。它是 ColorOS 智慧服务（负一屏 / 小布建议 / 流体云）的服务接入开发指南，依赖意图框架、云侧账号与网络，与「斩词」纯离线、无网络、无账号的定位冲突。若未来要做「复习提醒 / 打卡进度卡片」，再单独立项评估（需引入网络权限与账号体系，会改变当前隐私与权限现状）。
+- 结论：作为「已核对、不适用」记录；不加入第 3 节检查清单。
+
+### 1.5 补充调研：id=10797 ——《微信分享SDK策略更新》
+- 链接：https://open.oppomobile.com/documentation/page/info?id=10797 ；分类：移动服务 > 手机适配服务（path_prefix=phoneadaptation）；标题「微信分享SDK策略更新」。
+- 核心内容：Android 11 的「软件包可见性」变更会使集成微信 OpenSDK 的应用无法通过 OpenSDK 拉起微信（分享消息、拉起小程序等），仅影响 targetSdkVersion=30+ 的应用。官方适配方案：①AndroidManifest.xml 增加 <queries><package android:name="com.tencent.mm" /></queries>；②升级 Android Studio 3.3+（建议 4.0+）、SDK Build-Tools 30+、AGP 3.6.0+；③Android 11+ 分享文件需改用 FileProvider。
+- 与本 App 的关系：**不相关**。斩词未集成微信 OpenSDK、无分享、无三方 SDK、无网络；现有 <queries> 仅声明 TTS_SERVICE，与微信无关。若未来增加「分享到微信」功能，需按该文档补 com.tencent.mm 的 queries 声明与 FileProvider 配置。
+- 结论：作为「已核对、不适用」记录；不加入第 3 节检查清单。
+
+### 1.6 补充调研：id=13771 ——《View无缝动画能力介绍》
+- 链接：https://open.oppomobile.com/documentation/page/info?id=13771 ；分类：移动服务 > 系统能力 > 动效能力（服务名「无缝过渡能力」，path_prefix=viewseamless）；正文 h1 为「View无缝动画能力介绍」，与 1.1 的 13772《View 无缝动画接入指引》是同一服务的「能力介绍 + 接入指引」两篇文档（13772 已见 1.1，不重复）。
+- 核心内容：ColorOS 全场景无缝过渡动画能力介绍——实现应用内页面跳转、返回、转屏切换的顺滑过渡，画面随操作轨迹精准联动、无卡顿断层；三方应用可通过 SDK 实现「卡片 View → 全屏 Activity」的无缝过渡，用于提升交互体验与产品口碑。正文以设计说明为主，「建议适配场景」小节在页面上以图示/表格呈现，本次文本抓取未取到完整列表（需打开原页查看）。
+- 与本 App 的关系：**不相关（可选体验增强）**。斩词是普通多 Activity 应用（首页/选词/拼写/复习），不依赖该动画能力即可正常适配与上架；接入需引入 OPPO 专属 aar（com.oplus.animation:viewseamless:1.0.0）且仅 ColorOS 16.1+/动效等级 B+ 生效，与「无第三方 SDK」的现状冲突、收益有限，暂不接入。
+- 结论：作为「已核对、不适用」记录；不加入第 3 节检查清单。
+
+### 1.7 补充调研：id=13210 / 13211 / 13212 ——《系统资源服务》三篇
+- 链接：[13210 系统资源服务介绍](https://open.oppomobile.com/documentation/page/info?id=13210)、[13211 系统资源服务能力接入指南](https://open.oppomobile.com/documentation/page/info?id=13211)、[13212 系统资源服务能力接口指导](https://open.oppomobile.com/documentation/page/info?id=13212)。分类：移动服务 > 系统能力 > 系统资源服务（服务名「系统资源服务」，path_prefix=sysresource）；同组还有 13213 版本更新说明、13214 FAQ、13215 联系我们。
+- 核心内容：
+  - **13210《系统资源服务介绍》**：向三方应用开放「查询系统 CPU / 内存 / 温度是否处于高负载状态」的能力（ColorOS 支持 OS14.0.1 与 OS15.0 以上）；工作原理为 APP 在开放平台申请能力 → 通过系统资源能力 SDK 向 OCS 鉴权 → 鉴权通过后调用 API；页末为 OPPO 开发者服务协议相关的隐私说明条款。
+  - **13211《系统资源服务能力接入指南》**：需注册为 OPPO **企业开发者** → 创建应用 → 在「应用分发 > 开发服务 > 系统资源服务能力」申请长期授权码（填应用名、包名、SHA1、功能、申请理由，7 个工作日内审核）→ 配置 OPPO maven 仓库与凭证，依赖 com.oplus.ocs:base:1.0.16 与 com.oplus.ocs:sysres:1.0.0 → AndroidManifest 写入 com.oplus.ocs.sysresource.AUTH_CODE → 调 SysResUnit 鉴权。
+  - **13212《系统资源服务能力接口指导》**：初始化 SysResUnitClient；调用 getSysResource(String res)，res 取 res_cpu_pressure / res_mem_pressure / res_thermal_pressure，返回 boolean 表示该系统资源是否高负载。
+- 与本 App 的关系：**不相关**。① 它是给游戏/重负载应用做性能感知与画质/降级策略的可选能力，斩词是轻量离线单词工具，无此需求；② 接入要求企业开发者、OPPO 专属 SDK + maven 凭证 + 授权码审批 + OCS 在线鉴权，与「无第三方 SDK / 纯离线」定位直接冲突；③ 其「隐私说明」是能力使用条款，不构成普通应用新增的隐私合规义务。若未来做「高温/低电量时自动降级动效」可再评估，收益很小。
+- 结论：作为「已核对、不适用」记录；不加入第 3 节检查清单。
+
+### 1.8 补充调研：id=12811 ——《安第斯大模型》
+- 链接：https://open.oppomobile.com/documentation/page/info?id=12811 ；分类：移动服务 > 大模型 > 安第斯大模型（服务名「安第斯大模型」，path_prefix=andesgpt）；正文 h1 为「安第斯大模型」。
+- 核心内容：OPPO 自研大模型 AndesGPT 的技术/能力介绍页——定位为个性专属大模型与智能体、驱动 OPPO AI 战略；规格分 AndesGPT-Tiny / Turbo / Titan（十亿至千亿以上参数，按场景调度）；核心能力聚焦知识、记忆、工具、创作，具备对话增强、个性专属、端云协同三大特征；介绍了 Swapped Attention 算法（KV 缓存、多层级缓存及落地规划）、应用价值（用户/开发者/生态）、落地应用（新小布智能助理）与典型场景（端云协同的超级用机助手、内容创作、旅游攻略隐私数据端侧处理）。该页为技术介绍，**未提供面向三方 App 的接入流程、API 参数或申请入口**。
+- 与本 App 的关系：**不相关**。它不构成应用兼容性/上架/隐私合规要求；斩词完全离线、无网络、无三方 SDK，不需要也不应接入云端大模型。若未来做「AI 例句/释义生成」等联网功能，应另查「端侧AI / AI能力开放服务」（11630）等接入文档，并重新评估网络权限、隐私政策与个人信息合规。
+- 结论：作为「已核对、不适用」记录；不加入第 3 节检查清单。
+
+### 1.9 补充调研：id=10767 / 10749 ——《HyperBoost 接入指南》/《HyperBoost 介绍》
+- 链接：[10767 接入指南](https://open.oppomobile.com/documentation/page/info?id=10767)、[10749 介绍](https://open.oppomobile.com/documentation/page/info?id=10749)；分类：移动服务 > 系统能力 > Hyper Boost（服务名「Hyper Boost」，path_prefix=hyperboost）。
+- 核心内容：HyperBoost 是 OPPO 自研的全场景系统级资源调度优化工具——介绍篇含三大能力（系统资源调度、4D 振感、智能帧率）、支持设备（Find X2+/Reno/A/K 系列等）、工作原理（SDK → ColorOS 应用增强服务 → Framework → 内核）与隐私说明；接入篇要求企业开发者，在「应用服务 > 移动服务 > Hyper Boost」申请长期授权码（包名+SHA1，7 个工作日），配置 OPPO maven 凭证，依赖 com.oplus.ocs:hyperboost:1.0.6 + base:1.0.13，Manifest 写 AUTH_CODE 并初始化 HyperBoostUnit 鉴权。**与本 App 关系：不相关（可选性能增强）**——它面向游戏/重负载应用提频、绑核，斩词是轻量离线单词工具，无此性能诉求；接入需企业开发者 + OPPO 专属 SDK/maven 凭证/授权码 + 在线鉴权，与「无第三方 SDK / 纯离线」定位冲突（4D 振感虽可用于拼写反馈，但收益小）。**结论：已核对、不适用，不加入第 3 节检查清单。**
+
+### 1.10 补充调研：id=10744 / 10746 ——《HyperBoost 接口指导》/《HyperBoost 常见问题（FAQ）》
+- 链接：[10744 接口指导](https://open.oppomobile.com/documentation/page/info?id=10744)、[10746 FAQ](https://open.oppomobile.com/documentation/page/info?id=10746)；分类：移动服务 > 系统能力 > Hyper Boost。
+- 核心内容：接口指导定义普通应用/游戏应用两套系统资源调度 API（appActionLoading 提频≤10 秒且间隔≥30 秒、appActionBurst/Ddr/Gpu、appActionEnd、appActionBind 绑大核、温控回调 registerNotifier；游戏侧 gameSceneStart/End 等）与 4D 振感接口；FAQ 说明授权码默认有效期 5 年、鉴权失败错误码 1001–1008、提频未生效原因（频率限制、后台自动取消、前台总时长 20% 上限、机型/包名/业务开关）及 SDK 底层由 OPPO 自研 APK 提供服务。**与本 App 关系：不相关**——轻量离线应用无提频/绑核/游戏场景需求，且接入必须依赖 OPPO SDK 与在线鉴权；FAQ 的授权码/错误码仅对已接入 HyperBoost 的应用有意义。**结论：已核对、不适用，不加入第 3 节检查清单。**
+
+## 2. 与背单词 App 相关的 ColorOS / OPPO 要求对照
+
+| # | 要求（依据文档 id） | 我们的现状 / 影响 | 结论 |
+|---|---|---|---|
+| 2.1 | **可安装的 targetSdk 下限**：Android 15 设备不能安装 targetSdk<24 的应用（13047）；平台上传校验 targetSdk<30 直接拒绝，要求升级到 30+（13238）；targetSdk≥30 必须带 v2 签名（12097、13237）。 | minSdk 23 / targetSdk 35，满足；v1+v2+v3 签名已实测通过。 | 已满足 |
+| 2.2 | **Android 16/17 前瞻**：targetSdk 36 起大屏忽略 screenOrientation/resizeable/宽高比等限制（Adaptive Apps），Android 17 取消 opt-out；Android 16 提供 16KB 兼容模式（13346、13789）。 | targetSdk 35 暂不受 Adaptive Apps 强制；但大屏体验已受影响。 | 列入升级任务（待规划） |
+| 2.3 | ★**Edge-to-edge（Android 15+）**：targetSdk 35+ 默认边到边，状态栏/导航栏透明、setStatusBarColor/setNavigationBarColor 失效，必须按 insets 布局（13047）。 | Ui.edgeToEdge + padTop/padBottom/padVertical 已用 WindowInsets/DisplayCutout 处理；theme 也设置透明状态栏并随日夜切换图标颜色。 | 已做，需真机复核 |
+| 2.4 | ★**挖孔/凹形屏**：用 DisplayCutout 安全区避让，关键内容/控件不进凹口区（10667、10159）；Android 15 起 targetSdk 35+ 非浮窗必须 ALWAYS 模式，否则黑边/崩溃（13047；Google 文档同口径）。 | 已在 Ui.edgeToEdge 中 API 30+ 动态设置 LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS（主题 shortEdges 仅作旧系统兜底），已用 Android 15 模拟器验证 edge-to-edge，待 OPPO 真机复核。 | 已改（模拟器已验证，待真机复核） |
+| 2.5 | **曲面屏 / 全面屏误触**：OPPO 无独立「曲面屏」适配文档，按凹形屏+沉浸式要求处理（10159、10161）。 | 关键按钮多居中/卡片内，边缘留白需实测。 | 待验证【推断】 |
+| 2.6 | **分屏 / 多窗口**：resizeableActivity=true 时支持分屏；要测 3:7 / 7:3 布局、横屏、多级菜单（10160）。 | targetSdk≥24 默认 resizeable=true，但全部 Activity 锁竖屏且用固定布局。 | 待验证 |
+| 2.7 | ★**折叠屏 / 平板 / 大屏**：建议 resizeable + 响应式布局（相对拉伸/断点/栅格）、分屏与平行视窗、应用连续性；平板发布需填「兼容设备 + 适配方式（横竖屏自适应 / 平行视窗）」（11815、11170、11174、11967）。 | 当前仍锁定竖屏（targetSdk 35），作为已知限制记录；展开态/平行视窗表现待 OPPO 真机复核。 | 已知限制（targetSdk 35） |
+| 2.8 | **状态栏 / 导航栏沉浸式**：透明状态栏 + 图标亮暗反色；ColorOS 老版本另有私有 flag（10161）。 | Ui.edgeToEdge 已按 Android 30+/26+/23+ 分支处理；values-night 设 windowLightStatusBar=false。 | 已满足（真机复核） |
+| 2.9 | **深色模式**：优先 values-night 主题适配，Force Dark 仅作兜底，需核查视图反色异常（10658）。 | values-night/values-night-v27/31 全套颜色 + android:forceDarkAllowed=false + Ui.isNight；Onboarding/Privacy/统计等页面均用主题色。 | 已做，需逐页复核 |
+| 2.10 | **字体缩放 / 显示大小**：大屏规范要求按放大倍率适配、文本折行；Android 侧用 sp 跟随 fontScale（11815、11170）。 | 字号基本用 sp，但存在固定高度容器、38sp 超大标题、自绘键盘/槽位。 | 待验证（最大字号） |
+| 2.11 | **分辨率 / 花屏 / 多图标**：审核规范禁止花屏、分辨率不匹配、桌面多图标（12131）。 | 单 launcher Activity；图标有 adaptive 版本；纯 vector + 多密度位图。 | 已满足 |
+| 2.12 | **64 位**：审核规范「不支持仅 32 位包上传，支持 64+32 双包」；仅含 native 代码才需适配，纯 Java/Kotlin 自动 64 位（12131、10948）。 | 纯 Java、无 jniLibs、无三方 SDK；APK 已解包确认无 lib/ 目录。 | 已满足 |
+| 2.13 | **16KB page size**：Android 15 引入 16KB 内存页，Android 16 增加兼容模式；仅影响含 4KB 对齐 native 库的应用（13346、13047）。 | APK 无 .so，不受影响；未来若引入 native 库/三方 SDK 需按 16KB 重新编译。 | 已满足（需守住） |
+| 2.14 | **签名**：apksigner 打 v1+v2+v3；Android 11+ 必须 v2；不可频繁更改签名（13237、12097、12131）。 | 已实测 v1+v2+v3 签名通过（apksigner verify --verbose），包名 com.zhanci.app。 | 已满足 |
+| 2.15 | **权限最小化**：按需申请、运行时申请、拒绝后 48 小时内不得重复索权；敏感权限需在平台填写用途与截图（13653、13449、13264）。 | 零 uses-permission；仅有 <queries> TTS_SERVICE（查询声明，非权限）。 | 已满足（优势项） |
+| 2.16 | ★**隐私弹窗**：首次启动主动提醒阅读、不得默认勾选、必须有拒绝选项、不得因拒绝而强制退出；隐私政策与用户协议独立成文（12131 第六章、13663 参考）。 | Onboarding 有 cb_privacy 复选框（默认未勾选）+「我已阅读并同意《隐私政策》」+ 未勾选时提示；已增加「暂不同意，仅浏览（不保存记录）」访客模式，不再强制退出，同意后可开启本地记录；隐私政策有内置页 + docs/privacy-policy.html 静态 HTML（待托管公网 URL）。 | 已满足（隐私链接待托管） |
+| 2.17 | ★**隐私政策链接**：必须在平台填写；要求静态 HTML、中文、免登录、可自动分析，禁止博客/云文档/GitHub/PDF/Word/图片（13064、10035）。 | 目前只有 App 内置文本与「关于与隐私」入口，无公网 URL。 | **待处理（上架阻塞项）** |
+| 2.18 | **隐私检测**：上架前可用 OPPO「隐私安全检测服务」自测，报告可下载（12127、13063）。 | 不采集个人信息，预期无问题；建议仍跑一次自测留档。 | 待执行 |
+| 2.19 | **OAID / 设备标识**：OAID 受应用级开关管控，需接 MSA SDK（12344）。 | 不联网、不采集设备标识。 | 不适用 |
+| 2.20 | **上架流程与材料**：创建应用→上传 APK→基础资料（分类/简介/隐私链接/兼容设备/敏感权限）→图标 512×512 PNG 直角不透明→3~5 张 1080×1920 截图→电子版权证书/资质→提交审核 1~3 个工作日（10035、12131、13798）。 | 512×512 直角不透明图标已生成（dist/icon-512.png，adaptive foreground 已备）；截图与其余上架资料待补。 | 部分完成（截图待补） |
+| 2.21 | ★**单机资源验证**：单机 App 且无自营推广/广告域名可申请「单机资源」认证，通过后无需 APP 核准；不申请则商店详情展示「未核准」（12975、13803）。 | 完全离线、无广告 SDK，符合单机特征。 | **建议申请** |
+| 2.22 | **个人开发者资质**：实名认证；电子版权证书、免责承诺函必填；单机应用无需备案但需上传单机承诺函；个人账号暂不支持广告推广（13797、13798、13803）。 | 若以个人开发者上架需准备上述材料。 | 待办 |
+| 2.23 | **分类与行业资质**：教育学习类若含在线教育/付费课程需相应资质（在线教育、网络出版服务许可证等）；实用工具类适用安全权限检测标准（12133、13264）。 | 建议按「教育工具/实用工具（非在线教育、无付费课程、无广告）」申报，需与平台确认。 | 待确认 |
+| 2.24 | **兼容性问题处理规定**：新 Android/新机型适配问题逾期未处理，可能被下架并公告（11006）。 | 需要建立 ColorOS 版本回归机制。 | 待建立 |
+| 2.25 | **审核禁止项**：不得无法安装/启动崩溃/花屏；不得强制更新、热更新；不得常驻通知栏；不得依赖第三方程序才能使用主功能（12131、13264）。 | 无自更新、无通知栏；发音依赖系统 TTS，Speaker 已有失败降级（isFailed），但 UI 需在不可用时给出提示。 | 待验证 |
+| 2.26 | **公平运行内存**：高内存应用会收到预警/查杀广播，需 3 秒内保存现场（13825）。 | 单进程、纯 Java、无大图长驻，预期内存低；可不接入。 | 低优先 |
+| 2.27 | **权限受阻跳转优化**：拒绝 2 次后引导到权限管理页并高亮（12983）。 | 无运行时权限。 | 不适用 |
+
+## 3. 可直接执行的适配检查清单
+
+### A. 代码与资源（ColorOS 兼容性）
+- [x] ★已在 Ui.edgeToEdge 中 API 30+ 动态设置 LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS（主题 shortEdges 仅作旧系统兜底）；Android 15 模拟器已验证 edge-to-edge，待 OPPO 真机复核。
+- [ ] ColorOS 15/16 真机逐页检查 edge-to-edge：状态栏、导航栏、挖孔区、手势条不遮挡首页/选词/拼写/复习/统计/关于页。
+- [ ] 检查 MaxAspectRatio / resizeableActivity：评估移除 screenOrientation="portrait" 或在 sw600dp+ 提供横屏/双栏布局，避免折叠屏展开、平板、平行视窗下内容被拉伸或大面积留白。
+- [ ] 折叠屏（折叠态/展开态/半折态）+ 平板 + 分屏 3:7 / 7:3 回归：布局不断裂、不闪退、状态不丢。
+- [ ] 暗色模式逐页回归（系统开关 + 快捷开关 + 自动切换）：dialog、Toast、自绘键盘、状态栏图标反色、闪屏页。
+- [ ] 字体最大 + 显示大小最大 + 粗体：检查 38sp 标题、按钮、单词卡、键盘按键不截断不重叠。
+- [ ] 挖孔/曲面屏：关键按钮距屏幕边缘 ≥16dp，拼写键盘不被导航条/挖孔遮挡（拼写页 adjustNothing）。
+- [ ] TTS 不可用场景：关闭/卸载系统 TTS 引擎、删除英文语音数据时，发音按钮提示且主流程可用、不崩溃。
+- [ ] 多窗口 / 分屏切换、横竖屏切换（若支持）后复习进度、当前单词、输入状态不丢（现 configChanges 已声明，注意不会重建）。
+- [ ] 低内存设备（2GB、ColorOS 老版本）启动、词库加载、连续复习 100 词的流畅度与 ANR。
+- [ ] 桌面只显示一个图标；圆形/方形/水滴形遮罩下自适应图标显示正常。
+
+### B. 隐私与数据
+- [x] ★首启隐私弹窗：默认未勾选、同意/拒绝双按钮；已增加「暂不同意，仅浏览（不保存记录）」访客模式，拒绝不再强制退出、可再次进入阅读。
+- [ ] 隐私政策单独成文，含主体、收集范围（本 App 为「不收集」）、投诉渠道、生效/更新日期。
+- [ ] ★在公网托管隐私政策静态 HTML（本地已备 docs/privacy-policy.html，待托管；中文、免登录、非博客/云文档/GitHub/PDF），链接填入平台。
+- [ ] 「关于与隐私」入口 ≤4 步可到达隐私政策；文本与平台提交链接内容一致。
+- [ ] 用 OPPO 隐私安全检测服务自测并保存报告（截图/PDF 留档）。
+- [ ] 复核 APK 仍为零敏感权限、无三方 SDK、不采集 IMEI/OAID/MAC/软件安装列表。
+- [ ] 确认 <queries> TTS_SERVICE 不会被平台识别为敏感权限（只是查询声明）。
+
+### C. 构建与签名
+- [x] 构建后解压 APK 确认无 lib/ 目录（已实测：APK 无 lib/ → 64 位 / 16KB 免适配）。
+- [x] 使用 apksigner 打 v1+v2+v3 签名并 apksigner verify --verbose 校验（已实测：v1/v2/v3 均通过，包名 com.zhanci.app）。
+- [ ] 固定签名密钥并备份；后续版本不得更换（审核规范：不可频繁更改签名）。
+- [ ] aapt dump badging 核对包名 com.zhanci.app、minSdk 23、targetSdk 35、versionCode 递增、versionName 1.0.0。
+- [ ] targetSdk 36/37 升级单独排期：Adaptive Apps、预测性返回 onBackInvokedCallback、16KB 等。
+
+### D. 上架材料（OPPO 开放平台）
+- [ ] 注册欢太账号 → 个人开发者实名认证（或企业认证）。
+- [ ] 软著 / APP 电子版权证书（个人开发者必备）。
+- [ ] 下载并上传免责承诺函、单机承诺函（个人开发者通用模板）。
+- [ ] ★提交「单机资源验证」，关注 1~3 个工作日结果（通过后免 APP 核准）。
+- [x] 512×512 PNG 直角图标（dist/icon-512.png 已生成，与安装包图标一致、不透明、无黑边、无角标）；截图待补。
+- [ ] 3~5 张 1080×1920 截图（与功能一致、无其他品牌水印、去掉状态栏通知图标）。
+- [ ] 应用名称「斩词」查重并与核准名称一致；一句话简介 / 软件介绍 / 版本说明 / 年龄分级。
+- [ ] 隐私政策链接、敏感权限说明（无权限也需按页面提示填写）、兼容设备与适配方式（手机/平板）。
+- [ ] 提交审核（1~3 个工作日）；备注「纯离线、无登录、无需测试账号」。
+
+### E. 真机回归矩阵（建议）
+- [ ] ColorOS 14（Android 14）直板机。
+- [ ] ColorOS 15 / 16（Android 15 / 16）挖孔直板机。
+- [ ] Find N 系列折叠屏（折叠/展开/半折/悬停）。
+- [ ] OPPO Pad / 平板 + 平行视窗 + 分屏。
+- [ ] 暗色模式 + 最大字体 + 最大显示大小组合。
+- [ ] 安装 → 首启隐私 → 选词 → 拼写 → 复习 → 统计 → 卸载 → 重装全流程。
+- [ ] 低内存 / 后台被查杀后重新打开，复习进度与连续天数不丢。
+
+## 4. 来源、文档 id 与可信度说明
+
+### 4.1 直接读取到原文的 OPPO 文档（无头浏览器渲染正文）
+| id | 标题 | 用途 |
+|---|---|---|
+| [13772](https://open.oppomobile.com/documentation/page/info?id=13772) | View 无缝动画接入指引 | 用户指定文档① |
+| [12168](https://open.oppomobile.com/documentation/page/info?id=12168) | 接口鉴权接入 | 用户指定文档② |
+| [13271](https://open.oppomobile.com/documentation/page/info?id=13271) | 设计规范 | 用户指定文档③ |
+| [13258](https://open.oppomobile.com/documentation/page/info?id=13258) | 接入说明（智慧服务·服务接入指南 / 意图框架） | 补充调研（不适用） |
+| [10797](https://open.oppomobile.com/documentation/page/info?id=10797) | 微信分享SDK策略更新（手机适配服务） | 补充调研（不适用） |
+| [13771](https://open.oppomobile.com/documentation/page/info?id=13771) | View无缝动画能力介绍（无缝过渡能力） | 补充调研（不适用） |
+| [13210](https://open.oppomobile.com/documentation/page/info?id=13210) | 系统资源服务介绍 | 补充调研（不适用） |
+| [13211](https://open.oppomobile.com/documentation/page/info?id=13211) | 系统资源服务能力接入指南 | 补充调研（不适用） |
+| [13212](https://open.oppomobile.com/documentation/page/info?id=13212) | 系统资源服务能力接口指导 | 补充调研（不适用） |
+| [12811](https://open.oppomobile.com/documentation/page/info?id=12811) | 安第斯大模型（大模型） | 补充调研（不适用） |
+| [10749](https://open.oppomobile.com/documentation/page/info?id=10749)、[10767](https://open.oppomobile.com/documentation/page/info?id=10767) | HyperBoost 介绍 / 接入指南（Hyper Boost） | 补充调研（不适用） |
+| [10744](https://open.oppomobile.com/documentation/page/info?id=10744)、[10746](https://open.oppomobile.com/documentation/page/info?id=10746) | HyperBoost 接口指导 / 常见问题（FAQ） | 补充调研（不适用） |
+| [13556](https://open.oppomobile.com/documentation/page/info?id=13556)、[13572](https://open.oppomobile.com/documentation/page/info?id=13572)、[13573](https://open.oppomobile.com/documentation/page/info?id=13573)、[13558](https://open.oppomobile.com/documentation/page/info?id=13558)、[13570](https://open.oppomobile.com/documentation/page/info?id=13570) | 意图框架：接入说明 / 接入准备 / 接入流程 / 意图共享（端侧）/ FAQ | 小布建议可行性（第 6 节依据） |
+| [10165](https://open.oppomobile.com/documentation/page/info?id=10165)、[13707](https://open.oppomobile.com/documentation/page/info?id=13707)、[13712](https://open.oppomobile.com/documentation/page/info?id=13712) | 应用自启动管理说明 / 日历权限使用及申请标准 / 日历Picker适配指南 | 提醒与本地替代（第 6 节依据） |
+| [12131](https://open.oppomobile.com/documentation/page/info?id=12131) | OPPO 应用审核规范（2026-12-06 更新） | 审核/图标/截图/隐私/包体 |
+| [10948](https://open.oppomobile.com/documentation/page/info?id=10948) | 应用升级64位架构 | 64 位 |
+| [13346](https://open.oppomobile.com/documentation/page/info?id=13346) | Android 16 应用兼容性适配指导 | 16KB/Adaptive Apps |
+| [13047](https://open.oppomobile.com/documentation/page/info?id=13047) | Android 15 应用兼容性适配指导 | edge-to-edge/挖孔/targetSdk 下限 |
+| [13789](https://open.oppomobile.com/documentation/page/info?id=13789) | Android 17 应用兼容性适配指导 | 前瞻（id=11814 同题页面为较旧版本） |
+| [11006](https://open.oppomobile.com/documentation/page/info?id=11006) | 应用兼容性问题处理规定 | 未适配处罚 |
+| [10658](https://open.oppomobile.com/documentation/page/info?id=10658) | 暗色模式适配指导 | 深色模式 |
+| [10667](https://open.oppomobile.com/documentation/page/info?id=10667) | 挖孔屏适配指导 | 挖孔/DisplayCutout |
+| [10159](https://open.oppomobile.com/documentation/page/info?id=10159) | OPPO凹形屏适配说明 | 凹口/全面屏 |
+| [10160](https://open.oppomobile.com/documentation/page/info?id=10160) | OPPO手机应用分屏适配说明 | 分屏 |
+| [10161](https://open.oppomobile.com/documentation/page/info?id=10161) | OPPO沉浸式状态栏适配说明 | 状态栏 |
+| [11815](https://open.oppomobile.com/documentation/page/info?id=11815) | 三方应用开发适配指导书（折叠屏） | 大屏/连续性 |
+| [11170](https://open.oppomobile.com/documentation/page/info?id=11170) | 响应式UI框架指导 | 断点/栅格 |
+| [11174](https://open.oppomobile.com/documentation/page/info?id=11174) | 平板应用上传指南 | 兼容设备/适配方式 |
+| [11967](https://open.oppomobile.com/documentation/page/info?id=11967) | ITGSA大屏设备应用适配白皮书（索引页） | 大屏 |
+| [13653](https://open.oppomobile.com/documentation/page/info?id=13653) | 权限使用及申请标准 | 权限最小化 |
+| [13449](https://open.oppomobile.com/documentation/page/info?id=13449) | 权限申请说明填写指引 | 权限填写 |
+| [13264](https://open.oppomobile.com/documentation/page/info?id=13264) | 应用上架安全权限检测标准 | 实用工具安全检测 |
+| [12127](https://open.oppomobile.com/documentation/page/info?id=12127) | 隐私安全检测服务操作指引 | 隐私自测 |
+| [13063](https://open.oppomobile.com/documentation/page/info?id=13063) | APP隐私安全检测常见问题合规指引 | 隐私违规示例 |
+| [13064](https://open.oppomobile.com/documentation/page/info?id=13064) | 隐私政策文本规范及链接要求FAQ | 隐私政策链接 |
+| [13663](https://open.oppomobile.com/documentation/page/info?id=13663) | 用户隐私保护（隐私弹窗，小游戏文档） | 弹窗要求参考 |
+| [12975](https://open.oppomobile.com/documentation/page/info?id=12975) | 应用/游戏单机资源验证流程 | 单机免核准 |
+| [12983](https://open.oppomobile.com/documentation/page/info?id=12983) | 应用权限受阻跳转优化适配 | 权限（不适用） |
+| [13825](https://open.oppomobile.com/documentation/page/info?id=13825) | 公平运行内存适配 | 内存（低优先） |
+| [12344](https://open.oppomobile.com/documentation/page/info?id=12344) | OAID 应用级管控功能适配方案 | 设备标识（不适用） |
+| [10035](https://open.oppomobile.com/documentation/page/info?id=10035) | 移动应用发布上架软件商店 | 上架流程 |
+| [11441](https://open.oppomobile.com/documentation/page/info?id=11441) | 软件商店介绍 | 渠道背景 |
+| [13797](https://open.oppomobile.com/documentation/page/info?id=13797) | 个人开发者认证 | 个人上架 |
+| [13798](https://open.oppomobile.com/documentation/page/info?id=13798) | 个人开发者发布移动应用 | 个人上架 |
+| [13803](https://open.oppomobile.com/documentation/page/info?id=13803) | 个人开发者发布应用常见问题 | 资质/单机承诺函 |
+| [12133](https://open.oppomobile.com/documentation/page/info?id=12133) | OPPO 应用从业资质规范 | 分类资质 |
+| [12097](https://open.oppomobile.com/documentation/page/info?id=12097) | 应用上传FAQ | v2 签名 |
+| [13237](https://open.oppomobile.com/documentation/page/info?id=13237) | 应用签名使用指导 | v1/v2/v3 签名 |
+| [13238](https://open.oppomobile.com/documentation/page/info?id=13238) | 传包解析常见报错FAQ | targetSdk<30 被拒 |
+| [13701](https://open.oppomobile.com/documentation/page/info?id=13701) | OPPO 通讯录权限使用及申请标准 | 权限标准示例 |
+
+### 4.2 通过站内 JSON 接口获得（目录 / 检索摘要，非逐字全文）
+- /wiki/new-doc/index.json：文档树，含 12129/10948/11814/11815/11819/10797 等 id 与标题（证实 13271、12168 的目录归属）。
+- /wiki/new-doc/room-list.json?doc_id=...：确认 13772「View 无缝动画接入指引」、12168「接口鉴权接入」、13271「设计规范」及服务分类；同时取得「手机适配服务」「Android适配服务」「审核规范」「软件商店」等分组下的完整文档清单。
+- /newsearch/wiki/index.json?keyword=...：检索到 13047、13346、13789、12131、13264、13653、13064、13825、12983、12344、13803 等文档的 id、标题与正文摘要（用于补齐未逐页渲染的条目；与渲染正文交叉一致）。
+
+### 4.3 间接推断 / 待确认（非 OPPO 原文逐字）
+- 曲面屏防误触边距、字体缩放逐项检查：OPPO 无专门文档，按凹形屏/沉浸式/大屏放大倍率要求推导。【推断】
+- 「纯 Java 无 .so ⇒ 64 位与 16KB 不受影响」：基于 Android 平台机制与 OPPO 64 位文档的「只有原生代码才需要适配」推导；仍建议构建后解包确认无 lib/。【推断】
+- 应用分类与资质（教育学习 vs 实用工具）：需以后台实际分类选项与审核反馈为准。【待确认】
+- 平台最新 targetSdk 门槛：检索到的明确要求为 ≥30（13238/12097），2026 年是否会提高以实际上传校验为准。【待确认】
+- 站内文档 id 偶有映射不一致（如 11814 在目录/room-list 中标题与正文不一致），本文尽量以「渲染正文 + 检索接口」双重确认后引用。
+
+## 5. 本次交付实测与产物（2026-12-07 更新）
+
+### 5.1 构建与签名实测
+- APK：`dist/zhanci-1.0.0.apk`（239,657 bytes，包名 com.zhanci.app，versionName 1.0.0，minSdk 23 / targetSdk 35）。
+- 签名：apksigner verify 通过 v1 / v2 / v3，证书 CN=ZhanCi；SHA-256（证书）064bab40…6fa6。
+- APK 解包：无 `lib/`、无 `.so`，仅 `classes.dex` + `assets/deck.json`；aapt2 确认无 uses-permission，仅 `<queries>` 声明 TTS_SERVICE。
+- 词库：965 个词条（681 个单词 + 284 个精选短语），来自 32 页手写笔记；assets/deck.json ≈ 238 KB。
+
+### 5.2 已在 Android 15 模拟器验证
+- 首启隐私：默认不勾选；勾选并同意 → 首页；「暂不同意」→ 访客模式，可浏览/学习但学习记录不写入，首页横幅可随时同意并开启记录。
+- 主流程：首页 → 学习卡（音标/发音/例句/emoji）→ 选词 → 反馈 → 拼写（自绘键盘、提示、自动判分、错误重答）→ 结果页（含彩带）→ 统计/我的/词表。
+- 适配：深色模式、fontScale 1.3、1080×1920、1080×2400、720×1280 小屏、edge-to-edge + Insets、切后台返回。
+- 结果：无崩溃、无 ANR、无权限弹窗；三键/手势导航下内容可正常操作。
+
+### 5.3 商店材料
+- 图标：`dist/icon-512.png`（512×512、直角、不透明）。
+- 截图：`dist/screenshots/01-onboarding.png` ~ `06-stats.png`，均为 1080×1920，可从中挑选 3–5 张。
+- 隐私政策静态页：`docs/privacy-policy.html`，**待托管到公网后**填入 OPPO 后台；内容与 App 内版本一致。
+- 源码归档：`dist/zhanci-1.0.0-source.zip`（App 源码 + 最终词库 + 转录/精选/补充数据 + 构建脚本 + 文档 + 截图，不含手写原图和工具链）。
+
+### 5.4 仍需 OPPO 真机/后台完成
+- ColorOS 15/16 挖孔屏、曲面屏、折叠屏、分屏/平行视窗回归（当前竖屏锁定，大屏双栏未做）。
+- 系统 TTS 英文发音可用性（工程内已做引擎不可用降级，不阻塞拼写）。
+- 公网隐私政策 URL、软著/电子版权证书、个人开发者认证、单机承诺函、单机资源验证、商店审核。
+
+## 6. 小布建议 / 提醒接入可行性（2026-12-07 补充）
+- **结论先行**：在没有 OPPO **企业资质** + 云侧服务的情况下，**不能**真正接入小布建议/意图卡片；**能**做的是纯本地提醒（AppWidget、Shortcut、通知 + 定时任务），且不得对外宣称「已接入小布建议」。
+- **接入条件（原文依据）**：三方应用只能通过「意图共享」接入 OPPO 意图框架（覆盖小布建议卡片、流体云、负一屏、跨端设备），不存在「只改 APK 清单即可」的本地声明方式（[13258](https://open.oppomobile.com/documentation/page/info?id=13258)、[13556](https://open.oppomobile.com/documentation/page/info?id=13556)）；首次接入需注册开放平台账号并**完成企业认证**，接入前要与 OPPO 确认服务形态/QPS/包名等（[13572](https://open.oppomobile.com/documentation/page/info?id=13572)）；云侧方案需 accessToken、账号关联与 AppID（13573、13570）；端侧方案虽在本地用 ContentProviderClient 调 IntelligentIntentProvider.shareIntent，但需 OPPO 配置白名单/授权（无权限报 10101001/10101002），且必须经 OPPO 联调、验收、**OPPO 发版并把卡片上架正式环境**（[13558](https://open.oppomobile.com/documentation/page/info?id=13558)、[13573](https://open.oppomobile.com/documentation/page/info?id=13573)）。
+- **轻量替代/本地可实现**：① AppWidget 桌面小组件（Android 标准，零权限、零网络、无 OPPO SDK）展示「今日待复习 N 词」，点击进 App；② manifest 静态 Shortcut 一键开始复习；③ 通知渠道（[11252](https://open.oppomobile.com/documentation/page/info?id=11252)）+ WorkManager/JobScheduler 每日提醒（Android 13+ 需 POST_NOTIFICATIONS；**不要用精确闹钟**——SCHEDULE_EXACT_ALARM 在 targetSdk 33+/Android 13+ 默认关闭，见 12262）；④ 日历提醒传统上需 READ/WRITE_CALENDAR（属权限合规审核，平台推荐日历 Picker 替代，见 [13707](https://open.oppomobile.com/documentation/page/info?id=13707)、[13712](https://open.oppomobile.com/documentation/page/info?id=13712)），为提醒申请日历权限对离线 App 不划算。
+- **ColorOS 限制**：OPPO 手机默认禁止应用自启动、需用户自行允许（[10165](https://open.oppomobile.com/documentation/page/info?id=10165)），审核规范亦禁止频繁自启动/关联启动（11106）；未开通知/自启动/后台白名单时，每日提醒可能延迟或漏发 → 产品应引导用户开启通知与自启动，并在打开 App 时补提醒兜底。
+- **能做 / 不能做**：能做 = AppWidget、静态 Shortcut、通知 + WorkManager 每日提醒、App 内「今日复习」提醒入口（全部本地、无需 OPPO 资质与云服务）；不能做 = 小布建议卡片、流体云、负一屏服务推荐、意图共享出卡/销卡、跨端设备卡片（需企业资质 + 平台服务开通 + 与 OPPO 联调发版）。**禁止在商店描述或 App 内宣称「已接入小布建议」；待取得企业资质并按 13573 完成联调发版后，再更新本文件与宣传口径。**
+
+## 7. v1.1.0 更新与端侧能力边界（2026-12-07）
+
+### 7.1 v1.1.0 新增
+- **桌面小组件（AppWidget）**：4×2 今日计划卡片，显示学习进度、打卡、待复习；点击可直接开始学习/复习。零权限、零联网。
+- **每日学习提醒**：通知渠道 + AlarmManager（setAndAllowWhileIdle，不申请精确闹钟权限）；Android 13+ 动态申请 POST_NOTIFICATIONS；BOOT_COMPLETED 恢复提醒；ColorOS 需用户允许自启动才能稳定到达。
+- **线性马达适配**：API 29+ 优先 VibrationEffect 预置 click/tick/heavy-click，旧系统降级短震动；VIBRATE 普通权限，可在设置中关闭。
+- **OPPO 风格视觉**：绿色主色、薄荷底色、大圆角、胶囊按钮；仅视觉参考 ColorOS 风格，不接入 OPPO 私有 UI/动效 SDK。
+- **端侧记忆模型**：简化的本地贝叶斯知识追踪，按答题对错动态调整复习间隔并优先薄弱词；不需要网络、模型或第三方 SDK。系统 TTS 负责本地英文发音。
+- **选词发音**：选词页新增「听发音」并在自动发音开启时朗读单词。
+
+### 7.2 小布建议 / 端侧大模型：没有接入
+- 小布建议、流体云、意图框架需要 OPPO 企业开发者认证 + 平台服务开通 + 云侧/白名单端侧意图共享 + OPPO 联调发版；没有「只打包一个本地 APK 就能出现在小布建议」的公开方式（见第 6 节）。
+- OPPO AndesGPT / 端侧大模型能力没有面向本应用的公开接入渠道；本 App 不联网、不引入第三方 SDK，因此**没有接入**，也不在文案中宣称接入。
+- 已用本地能力替代：桌面小组件、每日通知提醒、端侧贝叶斯记忆模型、系统 TTS 发音。
+- 若未来完成企业认证并拿到意图框架接入资质，可按 13556/13572/13573/13558/13570 与 OPPO 联调后，再把「小布建议」作为正式接入项。
+
+### 7.3 公开仓库说明
+- 公开仓库不包含：签名密钥（keystore）、32 页手写原图。两者属于安全/隐私敏感文件，仅保留在本地。
+- 仓库包含：App 源码、词库转录/精选/补充数据、构建脚本、OPPO 调研文档、隐私政策、安装包与截图。
+- APK 使用开发签名，正式分发请换用自有密钥并妥善保管。

@@ -1,0 +1,828 @@
+{
+ "batch": 1,
+ "count": 137,
+ "items": [
+  {
+   "term": "actually",
+   "pos": "adv.",
+   "meaning": "真正地；实际上",
+   "page": 1
+  },
+  {
+   "term": "attend",
+   "pos": "v.",
+   "meaning": "出席；参加；参与",
+   "page": 1
+  },
+  {
+   "term": "certainly",
+   "pos": "adv.",
+   "meaning": "无疑地；确实",
+   "page": 1
+  },
+  {
+   "term": "convenience",
+   "pos": "n.",
+   "meaning": "便利；方便",
+   "page": 1
+  },
+  {
+   "term": "genuine",
+   "pos": "adj.",
+   "meaning": "真正的；真实的",
+   "page": 1
+  },
+  {
+   "term": "however",
+   "pos": "adv.",
+   "meaning": "然而",
+   "page": 1
+  },
+  {
+   "term": "offer",
+   "pos": "v.",
+   "meaning": "提供；开设；供应；主动提出；奉献；建议；报价；出价；特价；主动提议",
+   "page": 1
+  },
+  {
+   "term": "otherwise",
+   "pos": "adv.",
+   "meaning": "否则；要不然",
+   "page": 1
+  },
+  {
+   "term": "provide",
+   "pos": "v.",
+   "meaning": "提供；供给；规定；供应；给予",
+   "page": 1
+  },
+  {
+   "term": "reason",
+   "pos": "n.",
+   "meaning": "原因；理由；解释；理性",
+   "page": 1
+  },
+  {
+   "term": "restructured",
+   "pos": "adj.",
+   "meaning": "重新构建的；调整改版的",
+   "page": 1
+  },
+  {
+   "term": "abroad",
+   "pos": "adv.",
+   "meaning": "到国外",
+   "page": 2
+  },
+  {
+   "term": "accelerate",
+   "pos": "v.",
+   "meaning": "加速；加快",
+   "page": 2
+  },
+  {
+   "term": "adult",
+   "pos": "n.",
+   "meaning": "成年人；成年动物",
+   "page": 2
+  },
+  {
+   "term": "announce",
+   "pos": "v.",
+   "meaning": "宣布；通知；宣告；播音；广播",
+   "page": 2
+  },
+  {
+   "term": "away",
+   "pos": "adv.",
+   "meaning": "离开；向远处",
+   "page": 2
+  },
+  {
+   "term": "begin",
+   "pos": "v.",
+   "meaning": "开始；着手",
+   "page": 2
+  },
+  {
+   "term": "couch",
+   "pos": "n.",
+   "meaning": "沙发",
+   "page": 2
+  },
+  {
+   "term": "document",
+   "pos": "n.",
+   "meaning": "文件；文档；文献；证件；记录",
+   "page": 2
+  },
+  {
+   "term": "dozen",
+   "pos": "n.",
+   "meaning": "一打（十二个）",
+   "page": 2
+  },
+  {
+   "term": "event",
+   "pos": "n.",
+   "meaning": "事件；公开活动；比赛项目",
+   "page": 2
+  },
+  {
+   "term": "failing",
+   "pos": "n.",
+   "meaning": "弱点；失败；失败的",
+   "page": 2
+  },
+  {
+   "term": "fall",
+   "pos": "n.",
+   "meaning": "落下；跌倒；掉落；秋天",
+   "page": 2
+  },
+  {
+   "term": "fit",
+   "pos": "adj.",
+   "meaning": "健康的",
+   "page": 2
+  },
+  {
+   "term": "general",
+   "pos": "adj.",
+   "meaning": "一般的；总的；普遍的",
+   "page": 2
+  },
+  {
+   "term": "growing",
+   "pos": "adj.",
+   "meaning": "增长的；增加的",
+   "page": 2
+  },
+  {
+   "term": "inspired",
+   "pos": "adj.",
+   "meaning": "激励；鼓舞；品质优秀的；受…影响的",
+   "page": 2
+  },
+  {
+   "term": "legacy",
+   "pos": "n.",
+   "meaning": "遗产；遗留",
+   "page": 2
+  },
+  {
+   "term": "lover",
+   "pos": "n.",
+   "meaning": "爱好者",
+   "page": 2
+  },
+  {
+   "term": "nation",
+   "pos": "n.",
+   "meaning": "国家；民族",
+   "page": 2
+  },
+  {
+   "term": "nearly",
+   "pos": "adv.",
+   "meaning": "几乎；将近；差不多",
+   "page": 2
+  },
+  {
+   "term": "opposition",
+   "pos": "n.",
+   "meaning": "反对；对立；对抗；竞争者",
+   "page": 2
+  },
+  {
+   "term": "parkrun",
+   "pos": "n.",
+   "meaning": "公园跑",
+   "page": 2
+  },
+  {
+   "term": "phenomenon",
+   "pos": "n.",
+   "meaning": "现象；杰出的人",
+   "page": 2
+  },
+  {
+   "term": "planning",
+   "pos": "n.",
+   "meaning": "规划过程；计划；规划订计划；设计；组织",
+   "page": 2
+  },
+  {
+   "term": "pledge",
+   "pos": "v.",
+   "meaning": "保证；抵押",
+   "page": 2
+  },
+  {
+   "term": "population",
+   "pos": "n.",
+   "meaning": "人口",
+   "page": 2
+  },
+  {
+   "term": "produce",
+   "pos": "v.",
+   "meaning": "生产；栽培；繁育；制造；制作；造出；引起；出示；产生",
+   "page": 2
+  },
+  {
+   "term": "range",
+   "pos": "n.",
+   "meaning": "范围；界限；变化；变动；排列",
+   "page": 2
+  },
+  {
+   "term": "rate",
+   "pos": "n.",
+   "meaning": "率；速度；价格；比率；费用；进度；税；评价；评估；分等；估价；值得；认为…是好的",
+   "page": 2
+  },
+  {
+   "term": "rise",
+   "pos": "v.",
+   "meaning": "上升；数量增加；增长；提高；上涨；增加；兴起",
+   "page": 2
+  },
+  {
+   "term": "staff",
+   "pos": "n.",
+   "meaning": "全体员工；全体职员",
+   "page": 2
+  },
+  {
+   "term": "succeeding",
+   "pos": "",
+   "meaning": "成功",
+   "page": 2
+  },
+  {
+   "term": "thousands",
+   "pos": "num.",
+   "meaning": "数千；成千上万的",
+   "page": 2
+  },
+  {
+   "term": "weekly",
+   "pos": "adj.",
+   "meaning": "每周的",
+   "page": 2
+  },
+  {
+   "term": "winner",
+   "pos": "n.",
+   "meaning": "成功者",
+   "page": 2
+  },
+  {
+   "term": "worse",
+   "pos": "adj.",
+   "meaning": "更糟的；更差；更坏的；更差的",
+   "page": 2
+  },
+  {
+   "term": "almost",
+   "pos": "adv.",
+   "meaning": "几乎；差不多",
+   "page": 3
+  },
+  {
+   "term": "assemble",
+   "pos": "v.",
+   "meaning": "组装；装配",
+   "page": 3
+  },
+  {
+   "term": "break",
+   "pos": "",
+   "meaning": "损坏；打破；开始；打断；终止；断绝；休息；改变；中断；机会",
+   "page": 3
+  },
+  {
+   "term": "chain",
+   "pos": "n.",
+   "meaning": "链子；链条；锁链；一系列；约束",
+   "page": 3
+  },
+  {
+   "term": "chew",
+   "pos": "v.",
+   "meaning": "咀嚼",
+   "page": 3
+  },
+  {
+   "term": "curious",
+   "pos": "adj.",
+   "meaning": "奇怪的；耐人寻味的",
+   "page": 3
+  },
+  {
+   "term": "discard",
+   "pos": "v.",
+   "meaning": "丢弃；抛弃",
+   "page": 3
+  },
+  {
+   "term": "effort",
+   "pos": "n.",
+   "meaning": "努力；尽力；试图",
+   "page": 3
+  },
+  {
+   "term": "evolution",
+   "pos": "n.",
+   "meaning": "演变；发展；进化",
+   "page": 3
+  },
+  {
+   "term": "feel",
+   "pos": "v.",
+   "meaning": "觉得；感到；体会到",
+   "page": 3
+  },
+  {
+   "term": "force",
+   "pos": "v.",
+   "meaning": "强迫；迫使",
+   "page": 3
+  },
+  {
+   "term": "gain",
+   "pos": "v.",
+   "meaning": "获得；得到；收获",
+   "page": 3
+  },
+  {
+   "term": "generation",
+   "pos": "n.",
+   "meaning": "一代；代；产生；一批；一届；同辈人",
+   "page": 3
+  },
+  {
+   "term": "geometry",
+   "pos": "n.",
+   "meaning": "几何学",
+   "page": 3
+  },
+  {
+   "term": "graffitied",
+   "pos": "adj.",
+   "meaning": "布满涂鸦的",
+   "page": 3
+  },
+  {
+   "term": "gum",
+   "pos": "n.",
+   "meaning": "树胶；口香糖；牙龈",
+   "page": 3
+  },
+  {
+   "term": "inferiority",
+   "pos": "n.",
+   "meaning": "低等；自卑",
+   "page": 3
+  },
+  {
+   "term": "insidious",
+   "pos": "adj.",
+   "meaning": "潜伏的；暗中滋生的",
+   "page": 3
+  },
+  {
+   "term": "justify",
+   "pos": "v.",
+   "meaning": "证明…合理；为…辩护",
+   "page": 3
+  },
+  {
+   "term": "logical",
+   "pos": "adj.",
+   "meaning": "合乎逻辑的",
+   "page": 3
+  },
+  {
+   "term": "manufacturing",
+   "pos": "n.",
+   "meaning": "制造业",
+   "page": 3
+  },
+  {
+   "term": "mechanical",
+   "pos": "adj.",
+   "meaning": "机械的；呆板的",
+   "page": 3
+  },
+  {
+   "term": "memorization",
+   "pos": "n.",
+   "meaning": "记忆；背诵",
+   "page": 3
+  },
+  {
+   "term": "necessarily",
+   "pos": "adv.",
+   "meaning": "必要地；必然的；不可避免的",
+   "page": 3
+  },
+  {
+   "term": "overwhelmed",
+   "pos": "adj.",
+   "meaning": "不知所措的",
+   "page": 3
+  },
+  {
+   "term": "pioneering",
+   "pos": "adj.",
+   "meaning": "开拓性的；首创的",
+   "page": 3
+  },
+  {
+   "term": "practical",
+   "pos": "adj.",
+   "meaning": "实用的；实践性的",
+   "page": 3
+  },
+  {
+   "term": "prejudice",
+   "pos": "n.",
+   "meaning": "偏见；成见",
+   "page": 3
+  },
+  {
+   "term": "president",
+   "pos": "n.",
+   "meaning": "总统；会长；院长；主席；总裁",
+   "page": 3
+  },
+  {
+   "term": "product",
+   "pos": "n.",
+   "meaning": "产品；产物；生成物；制品；结果",
+   "page": 3
+  },
+  {
+   "term": "stereotype",
+   "pos": "n.",
+   "meaning": "刻板印象",
+   "page": 3
+  },
+  {
+   "term": "though",
+   "pos": "conj.",
+   "meaning": "虽然；尽管；即使",
+   "page": 3
+  },
+  {
+   "term": "utterly",
+   "pos": "adv.",
+   "meaning": "完全地；彻底地",
+   "page": 3
+  },
+  {
+   "term": "viewpoint",
+   "pos": "n.",
+   "meaning": "观点；看法",
+   "page": 3
+  },
+  {
+   "term": "vocational",
+   "pos": "adj.",
+   "meaning": "职业的",
+   "page": 3
+  },
+  {
+   "term": "ability",
+   "pos": "n.",
+   "meaning": "能力；才能；本领",
+   "page": 4
+  },
+  {
+   "term": "also",
+   "pos": "adv.",
+   "meaning": "此外；还；也",
+   "page": 4
+  },
+  {
+   "term": "approach",
+   "pos": "n.",
+   "meaning": "方法；途径",
+   "page": 4
+  },
+  {
+   "term": "benefit",
+   "pos": "n.",
+   "meaning": "收益；益处",
+   "page": 4
+  },
+  {
+   "term": "calendar",
+   "pos": "n.",
+   "meaning": "日程表；日历",
+   "page": 4
+  },
+  {
+   "term": "combat",
+   "pos": "v.",
+   "meaning": "对抗；摆脱；应对；抵御",
+   "page": 4
+  },
+  {
+   "term": "constant",
+   "pos": "adj.",
+   "meaning": "持续不断的；一直存在的",
+   "page": 4
+  },
+  {
+   "term": "determine",
+   "pos": "v.",
+   "meaning": "确定；敲定；查明",
+   "page": 4
+  },
+  {
+   "term": "distraction",
+   "pos": "n.",
+   "meaning": "干扰；分心",
+   "page": 4
+  },
+  {
+   "term": "habit",
+   "pos": "n.",
+   "meaning": "习惯；习性",
+   "page": 4
+  },
+  {
+   "term": "interruption",
+   "pos": "n.",
+   "meaning": "干扰；打断",
+   "page": 4
+  },
+  {
+   "term": "journalistic",
+   "pos": "adj.",
+   "meaning": "新闻式的",
+   "page": 4
+  },
+  {
+   "term": "key",
+   "pos": "n.",
+   "meaning": "关键；要点",
+   "page": 4
+  },
+  {
+   "term": "length",
+   "pos": "n.",
+   "meaning": "长度",
+   "page": 4
+  },
+  {
+   "term": "lengthy",
+   "pos": "adj.",
+   "meaning": "漫长的",
+   "page": 4
+  },
+  {
+   "term": "master",
+   "pos": "v.",
+   "meaning": "掌握；精通",
+   "page": 4
+  },
+  {
+   "term": "once",
+   "pos": "conj.",
+   "meaning": "一旦",
+   "page": 4
+  },
+  {
+   "term": "prioritise",
+   "pos": "v.",
+   "meaning": "确定优先级；优先处理",
+   "page": 4
+  },
+  {
+   "term": "recommend",
+   "pos": "v.",
+   "meaning": "推荐；建议",
+   "page": 4
+  },
+  {
+   "term": "rethink",
+   "pos": "v.",
+   "meaning": "重新思考",
+   "page": 4
+  },
+  {
+   "term": "retreat",
+   "pos": "n.",
+   "meaning": "静修；闭关",
+   "page": 4
+  },
+  {
+   "term": "ritual",
+   "pos": "n.",
+   "meaning": "惯例；固定仪式",
+   "page": 4
+  },
+  {
+   "term": "roughly",
+   "pos": "adv.",
+   "meaning": "大约；差不多",
+   "page": 4
+  },
+  {
+   "term": "seize",
+   "pos": "v.",
+   "meaning": "抓住",
+   "page": 4
+  },
+  {
+   "term": "specific",
+   "pos": "adj.",
+   "meaning": "特定的；具体的",
+   "page": 4
+  },
+  {
+   "term": "task",
+   "pos": "n.",
+   "meaning": "任务；要完成的工作事项",
+   "page": 4
+  },
+  {
+   "term": "trap",
+   "pos": "n.",
+   "meaning": "陷阱；误区",
+   "page": 4
+  },
+  {
+   "term": "whichever",
+   "pos": "pron.",
+   "meaning": "无论哪一个",
+   "page": 4
+  },
+  {
+   "term": "academic",
+   "pos": "adj.",
+   "meaning": "学术的；学业的",
+   "page": 5
+  },
+  {
+   "term": "academics",
+   "pos": "",
+   "meaning": "学术的",
+   "page": 5
+  },
+  {
+   "term": "acclimation",
+   "pos": "n.",
+   "meaning": "适应",
+   "page": 5
+  },
+  {
+   "term": "ahead",
+   "pos": "adv.",
+   "meaning": "向前；在前面",
+   "page": 5
+  },
+  {
+   "term": "blunder",
+   "pos": "n.",
+   "meaning": "低级错误；失误",
+   "page": 5
+  },
+  {
+   "term": "common",
+   "pos": "adj.",
+   "meaning": "普遍的；常见的；共同的；普通的",
+   "page": 5
+  },
+  {
+   "term": "consider",
+   "pos": "v.",
+   "meaning": "考虑；认为；觉得",
+   "page": 5
+  },
+  {
+   "term": "despite",
+   "pos": "prep.",
+   "meaning": "尽管；虽然",
+   "page": 5
+  },
+  {
+   "term": "easy",
+   "pos": "adj.",
+   "meaning": "更容易的；较容易的",
+   "page": 5
+  },
+  {
+   "term": "enhance",
+   "pos": "v.",
+   "meaning": "提升；促进",
+   "page": 5
+  },
+  {
+   "term": "experience",
+   "pos": "n.",
+   "meaning": "经验；体验；经历",
+   "page": 5
+  },
+  {
+   "term": "explore",
+   "pos": "v.",
+   "meaning": "探索；勘探；考察",
+   "page": 5
+  },
+  {
+   "term": "financial",
+   "pos": "adj.",
+   "meaning": "经济上的；金融的；经济的；财务的",
+   "page": 5
+  },
+  {
+   "term": "generally",
+   "pos": "adv.",
+   "meaning": "通常；一般地",
+   "page": 5
+  },
+  {
+   "term": "hinder",
+   "pos": "v.",
+   "meaning": "阻碍",
+   "page": 5
+  },
+  {
+   "term": "impact",
+   "pos": "n.",
+   "meaning": "影响；撞击；冲击力；对某事物有影响",
+   "page": 5
+  },
+  {
+   "term": "independence",
+   "pos": "n.",
+   "meaning": "自主；独立",
+   "page": 5
+  },
+  {
+   "term": "inherent",
+   "pos": "adj.",
+   "meaning": "内在的；本身固有的",
+   "page": 5
+  },
+  {
+   "term": "misconception",
+   "pos": "n.",
+   "meaning": "误解；错误的想法",
+   "page": 5
+  },
+  {
+   "term": "perform",
+   "pos": "v.",
+   "meaning": "表现",
+   "page": 5
+  },
+  {
+   "term": "prepare",
+   "pos": "v.",
+   "meaning": "准备；把…准备好；调制",
+   "page": 5
+  },
+  {
+   "term": "probably",
+   "pos": "adv.",
+   "meaning": "可能；大概；几乎肯定",
+   "page": 5
+  },
+  {
+   "term": "pursuit",
+   "pos": "n.",
+   "meaning": "追求；事业",
+   "page": 5
+  },
+  {
+   "term": "push",
+   "pos": "v.",
+   "meaning": "推动",
+   "page": 5
+  },
+  {
+   "term": "responsibility",
+   "pos": "n.",
+   "meaning": "责任",
+   "page": 5
+  },
+  {
+   "term": "value",
+   "pos": "n.",
+   "meaning": "价值",
+   "page": 5
+  },
+  {
+   "term": "balance",
+   "pos": "n.",
+   "meaning": "平衡；余额；权衡；天平",
+   "page": 6
+  }
+ ]
+}

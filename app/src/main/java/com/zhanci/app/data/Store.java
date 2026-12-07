@@ -1,0 +1,670 @@
+package com.zhanci.app.data;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+
+import com.zhanci.app.model.Deck;
+import com.zhanci.app.model.Word;
+import com.zhanci.app.model.WordState;
+
+import org.json.JSONException;
+import org.json.JSONObject;
+
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Calendar;
+import java.util.Collections;
+import java.util.Date;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Random;
+import java.util.Set;
+import java.util.TreeMap;
+
+public class Store {
+
+    public static final int MAX_LEVEL = 6;
+    private static final String PREFS = "zhanci";
+
+    public static class DayStat {
+        public int newWords;
+        public int reviews;
+        public int correct;
+        public int total;
+        public int seconds;
+
+        public int answered() {
+            return total;
+        }
+    }
+
+    private final SharedPreferences sp;
+    private final Map<String, WordState> states = new HashMap<>();
+    private final Map<String, DayStat> days = new TreeMap<>();
+
+    private int goal = 20;
+    private String nickname = "单词猎人";
+    private boolean autoSpeak = true;
+    private boolean haptic = true;
+    private boolean onboarded = false;
+    private boolean consent = false;
+    private boolean guest = false;
+    private long consentAt = 0L;
+    private String selectedDeck = "notes";
+    private int streak = 0;
+    private int bestStreak = 0;
+    private int lastGoalDay = 0;
+    private boolean reminderEnabled = false;
+    private int reminderHour = 20;
+    private int reminderMinute = 0;
+
+    public Store(Context context) {
+        sp = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        load();
+    }
+
+    private void load() {
+        goal = sp.getInt("goal", 20);
+        nickname = sp.getString("nickname", "单词猎人");
+        autoSpeak = sp.getBoolean("auto_speak", true);
+        haptic = sp.getBoolean("haptic", true);
+        onboarded = sp.getBoolean("onboarded", false);
+        consent = sp.getBoolean("consent", false);
+        guest = sp.getBoolean("guest", false);
+        consentAt = sp.getLong("consent_at", 0L);
+        selectedDeck = sp.getString("deck", "notes");
+        streak = sp.getInt("streak", 0);
+        bestStreak = sp.getInt("best_streak", 0);
+        lastGoalDay = sp.getInt("last_goal_day", 0);
+        reminderEnabled = sp.getBoolean("reminder_enabled", false);
+        reminderHour = sp.getInt("reminder_hour", 20);
+        reminderMinute = sp.getInt("reminder_minute", 0);
+        try {
+            JSONObject st = new JSONObject(sp.getString("states", "{}"));
+            Iterator<String> keys = st.keys();
+            while (keys.hasNext()) {
+                String key = keys.next();
+                states.put(key, WordState.fromJson(st.getJSONObject(key)));
+            }
+        } catch (JSONException ignored) {
+        }
+        try {
+            JSONObject d = new JSONObject(sp.getString("days", "{}"));
+            Iterator<String> keys = d.keys();
+            while (keys.hasNext()) {
+                String key = keys.next();
+                JSONObject o = d.getJSONObject(key);
+                DayStat ds = new DayStat();
+                ds.newWords = o.optInt("n", 0);
+                ds.reviews = o.optInt("r", 0);
+                ds.correct = o.optInt("c", 0);
+                ds.total = o.optInt("t", 0);
+                ds.seconds = o.optInt("s", 0);
+                days.put(key, ds);
+            }
+        } catch (JSONException ignored) {
+        }
+    }
+
+    private void saveMeta() {
+        if (guest) {
+            return;
+        }
+        sp.edit()
+                .putInt("goal", goal)
+                .putString("nickname", nickname)
+                .putBoolean("auto_speak", autoSpeak)
+                .putBoolean("haptic", haptic)
+                .putBoolean("onboarded", onboarded)
+                .putBoolean("consent", consent)
+                .putLong("consent_at", consentAt)
+                .putString("deck", selectedDeck)
+                .putInt("streak", streak)
+                .putInt("best_streak", bestStreak)
+                .putInt("last_goal_day", lastGoalDay)
+                .putBoolean("reminder_enabled", reminderEnabled)
+                .putInt("reminder_hour", reminderHour)
+                .putInt("reminder_minute", reminderMinute)
+                .apply();
+    }
+
+    private void saveStates() {
+        if (guest) {
+            return;
+        }
+        JSONObject o = new JSONObject();
+        for (Map.Entry<String, WordState> e : states.entrySet()) {
+            try {
+                o.put(e.getKey(), e.getValue().toJson());
+            } catch (JSONException ignored) {
+            }
+        }
+        sp.edit().putString("states", o.toString()).apply();
+    }
+
+    private void saveDays() {
+        if (guest) {
+            return;
+        }
+        JSONObject o = new JSONObject();
+        for (Map.Entry<String, DayStat> e : days.entrySet()) {
+            JSONObject d = new JSONObject();
+            DayStat ds = e.getValue();
+            try {
+                d.put("n", ds.newWords);
+                d.put("r", ds.reviews);
+                d.put("c", ds.correct);
+                d.put("t", ds.total);
+                d.put("s", ds.seconds);
+            } catch (JSONException ignored) {
+            }
+            try {
+                o.put(e.getKey(), d);
+            } catch (JSONException ignored) {
+            }
+        }
+        sp.edit().putString("days", o.toString()).apply();
+    }
+
+    public int goal() {
+        return goal;
+    }
+
+    public void setGoal(int value) {
+        goal = Math.max(5, Math.min(100, value));
+        saveMeta();
+    }
+
+    public String nickname() {
+        return nickname;
+    }
+
+    public void setNickname(String name) {
+        if (name != null && !name.trim().isEmpty()) {
+            nickname = name.trim();
+            saveMeta();
+        }
+    }
+
+    public boolean autoSpeak() {
+        return autoSpeak;
+    }
+
+    public void setAutoSpeak(boolean value) {
+        autoSpeak = value;
+        saveMeta();
+    }
+
+    public boolean haptic() {
+        return haptic;
+    }
+
+    public void setHaptic(boolean value) {
+        haptic = value;
+        saveMeta();
+    }
+
+    public boolean onboarded() {
+        return onboarded;
+    }
+
+    public boolean consentGiven() {
+        return consent;
+    }
+
+    public boolean isGuest() {
+        return guest;
+    }
+
+    /** 拒绝隐私政策后的只读体验模式：可学习，但不写入任何学习记录 */
+    public void startGuestMode() {
+        guest = true;
+        onboarded = true;
+        consent = false;
+        sp.edit().putBoolean("guest", true).putBoolean("onboarded", true)
+                .putBoolean("consent", false).apply();
+    }
+
+    /** 在访客模式下同意隐私政策：开启本地记录保存 */
+    public void acceptPrivacy() {
+        guest = false;
+        consent = true;
+        onboarded = true;
+        consentAt = System.currentTimeMillis();
+        saveMeta();
+        saveStates();
+        saveDays();
+    }
+
+    public void completeOnboarding(int goal, boolean agreed) {
+        this.goal = goal;
+        this.onboarded = true;
+        this.consent = agreed;
+        this.guest = false;
+        this.consentAt = System.currentTimeMillis();
+        saveMeta();
+    }
+
+    public String selectedDeck() {
+        return selectedDeck;
+    }
+
+    public void setSelectedDeck(String id) {
+        selectedDeck = id;
+        saveMeta();
+    }
+
+    public boolean reminderEnabled() {
+        return reminderEnabled;
+    }
+
+    public void setReminderEnabled(boolean enabled) {
+        reminderEnabled = enabled;
+        saveMeta();
+    }
+
+    public int reminderHour() {
+        return reminderHour;
+    }
+
+    public int reminderMinute() {
+        return reminderMinute;
+    }
+
+    public void setReminderTime(int hour, int minute) {
+        reminderHour = Math.max(0, Math.min(23, hour));
+        reminderMinute = Math.max(0, Math.min(59, minute));
+        saveMeta();
+    }
+
+    public int currentStreak() {
+        int t = today();
+        if (lastGoalDay == t || lastGoalDay == t - 1) {
+            return streak;
+        }
+        return 0;
+    }
+
+    public int bestStreak() {
+        return Math.max(bestStreak, currentStreak());
+    }
+
+    public WordState state(String term) {
+        return states.get(term);
+    }
+
+    public boolean isLearned(String term) {
+        WordState s = states.get(term);
+        return s != null && s.isLearned();
+    }
+
+    public int learnedCount(Deck deck) {
+        int count = 0;
+        for (Word w : deck.words) {
+            if (isLearned(w.term)) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public int masteredCount(Deck deck) {
+        int count = 0;
+        for (Word w : deck.words) {
+            WordState s = states.get(w.term);
+            if (s != null && s.isMastered()) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public int learningCount(Deck deck) {
+        int count = 0;
+        for (Word w : deck.words) {
+            WordState s = states.get(w.term);
+            if (s != null && s.isLearned() && !s.isMastered()) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public int dueCount(Deck deck) {
+        int t = today();
+        int count = 0;
+        for (Word w : deck.words) {
+            WordState s = states.get(w.term);
+            if (s != null && s.isLearned() && s.due <= t) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public List<Word> dueWords(Deck deck, int limit) {
+        int t = today();
+        List<Word> list = new ArrayList<>();
+        for (Word w : deck.words) {
+            WordState s = states.get(w.term);
+            if (s != null && s.isLearned() && s.due <= t) {
+                list.add(w);
+            }
+        }
+        Collections.sort(list, new java.util.Comparator<Word>() {
+            @Override
+            public int compare(Word a, Word b) {
+                int sa = Srs.memoryStrength(states.get(a.term));
+                int sb = Srs.memoryStrength(states.get(b.term));
+                if (sa != sb) {
+                    return sa - sb;
+                }
+                return a.term.compareTo(b.term);
+            }
+        });
+        if (limit > 0 && list.size() > limit) {
+            return new ArrayList<>(list.subList(0, limit));
+        }
+        return list;
+    }
+
+    public List<Word> newWordsForToday(Deck deck, int limit) {
+        int quota = Math.max(0, goal - todayStat().newWords);
+        if (limit > 0) {
+            quota = Math.min(quota, limit);
+        }
+        List<Word> list = new ArrayList<>();
+        for (Word w : deck.words) {
+            if (!isLearned(w.term)) {
+                list.add(w);
+            }
+        }
+        Collections.shuffle(list, new Random(today() * 1000003L + goal));
+        if (quota <= 0 || list.isEmpty()) {
+            return new ArrayList<>();
+        }
+        return new ArrayList<>(list.subList(0, Math.min(quota, list.size())));
+    }
+
+    public List<Word> learnedWords(Deck deck) {
+        List<Word> list = new ArrayList<>();
+        for (Word w : deck.words) {
+            if (isLearned(w.term)) {
+                list.add(w);
+            }
+        }
+        return list;
+    }
+
+    public List<Word> practiceWords(Deck deck, int count, boolean spellOnly) {
+        List<Word> pool = new ArrayList<>();
+        for (Word w : learnedWords(deck)) {
+            if (!spellOnly || w.isSpellable()) {
+                pool.add(w);
+            }
+        }
+        Collections.shuffle(pool, new Random(System.nanoTime()));
+        if (pool.size() > count) {
+            return new ArrayList<>(pool.subList(0, count));
+        }
+        return pool;
+    }
+
+    public DayStat todayStat() {
+        String key = todayKey();
+        DayStat ds = days.get(key);
+        if (ds == null) {
+            ds = new DayStat();
+            days.put(key, ds);
+        }
+        return ds;
+    }
+
+    private DayStat statOf(String key) {
+        DayStat ds = days.get(key);
+        return ds == null ? new DayStat() : ds;
+    }
+
+    public int learnedToday() {
+        return todayStat().newWords;
+    }
+
+    public int reviewedToday() {
+        return todayStat().reviews;
+    }
+
+    public int answeredToday() {
+        return todayStat().total;
+    }
+
+    public int correctToday() {
+        return todayStat().correct;
+    }
+
+    public int dueTodayCount(Deck deck) {
+        return dueCount(deck);
+    }
+
+    public int studyDayCount() {
+        int n = 0;
+        for (DayStat ds : days.values()) {
+            if (ds.total > 0) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    public int totalLearned() {
+        int n = 0;
+        for (WordState s : states.values()) {
+            if (s.isLearned()) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    public int totalMastered() {
+        int n = 0;
+        for (WordState s : states.values()) {
+            if (s.isMastered()) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    public int totalAnswers() {
+        int n = 0;
+        for (WordState s : states.values()) {
+            n += s.correct + s.wrong;
+        }
+        return n;
+    }
+
+    public int totalCorrect() {
+        int n = 0;
+        for (WordState s : states.values()) {
+            n += s.correct;
+        }
+        return n;
+    }
+
+    public int weakCount(Deck deck) {
+        int count = 0;
+        for (Word w : deck.words) {
+            WordState s = states.get(w.term);
+            if (s != null && s.isLearned() && Srs.memoryStrength(s) < 50) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public int averageMemoryStrength(Deck deck) {
+        int sum = 0;
+        int count = 0;
+        for (Word w : deck.words) {
+            WordState s = states.get(w.term);
+            if (s != null && s.isLearned()) {
+                sum += Srs.memoryStrength(s);
+                count++;
+            }
+        }
+        return count == 0 ? 0 : Math.round(sum / (float) count);
+    }
+
+    public int accuracyPercent() {
+        int total = totalAnswers();
+        if (total == 0) {
+            return 0;
+        }
+        return Math.round(totalCorrect() * 100f / total);
+    }
+
+    public int todayGoalPercent() {
+        if (goal <= 0) {
+            return 0;
+        }
+        return Math.min(100, Math.round(learnedToday() * 100f / goal));
+    }
+
+    /** 最近 n 天的答题数，按时间从旧到新 */
+    public int[] recentCounts(int n) {
+        int[] out = new int[n];
+        Calendar c = Calendar.getInstance();
+        c.set(Calendar.HOUR_OF_DAY, 0);
+        c.set(Calendar.MINUTE, 0);
+        c.set(Calendar.SECOND, 0);
+        c.set(Calendar.MILLISECOND, 0);
+        SimpleDateFormat fmt = new SimpleDateFormat("yyyy-MM-dd", Locale.US);
+        for (int i = n - 1; i >= 0; i--) {
+            String key = fmt.format(c.getTime());
+            out[i] = statOf(key).total;
+            c.add(Calendar.DAY_OF_YEAR, -1);
+        }
+        return out;
+    }
+
+    public int[] recentNewCounts(int n) {
+        int[] out = new int[n];
+        Calendar c = Calendar.getInstance();
+        c.set(Calendar.HOUR_OF_DAY, 0);
+        c.set(Calendar.MINUTE, 0);
+        c.set(Calendar.SECOND, 0);
+        c.set(Calendar.MILLISECOND, 0);
+        SimpleDateFormat fmt = new SimpleDateFormat("yyyy-MM-dd", Locale.US);
+        for (int i = n - 1; i >= 0; i--) {
+            String key = fmt.format(c.getTime());
+            out[i] = statOf(key).newWords;
+            c.add(Calendar.DAY_OF_YEAR, -1);
+        }
+        return out;
+    }
+
+    public void recordAnswer(Word word, boolean correct) {
+        WordState st = states.get(word.term);
+        if (st == null) {
+            st = new WordState();
+            states.put(word.term, st);
+        }
+        int t = today();
+        if (correct) {
+            st.correct++;
+            st.level = Srs.nextLevel(st.level, true);
+            if (st.level < 1) {
+                st.level = 1;
+            }
+            st.due = t + Srs.adaptiveInterval(st, st.level);
+        } else {
+            st.wrong++;
+            st.level = Srs.nextLevel(st.level, false);
+            st.due = t + 1;
+        }
+        st.seen++;
+        st.last = System.currentTimeMillis();
+        DayStat ds = todayStat();
+        ds.total++;
+        if (correct) {
+            ds.correct++;
+        }
+        saveStates();
+        saveDays();
+    }
+
+    public void countNewWord() {
+        todayStat().newWords++;
+        saveDays();
+        checkStreak();
+    }
+
+    public void countReview() {
+        todayStat().reviews++;
+        saveDays();
+    }
+
+    public void addStudySeconds(int seconds) {
+        if (seconds <= 0) {
+            return;
+        }
+        todayStat().seconds += seconds;
+        saveDays();
+    }
+
+    private void checkStreak() {
+        int t = today();
+        if (todayStat().newWords >= goal && lastGoalDay != t) {
+            if (lastGoalDay == t - 1) {
+                streak++;
+            } else {
+                streak = 1;
+            }
+            lastGoalDay = t;
+            bestStreak = Math.max(bestStreak, streak);
+            saveMeta();
+        }
+    }
+
+    public void resetLearning() {
+        states.clear();
+        days.clear();
+        streak = 0;
+        bestStreak = 0;
+        lastGoalDay = 0;
+        saveStates();
+        saveDays();
+        saveMeta();
+    }
+
+    public int today() {
+        return currentDay();
+    }
+
+    public static int currentDay() {
+        Calendar c = Calendar.getInstance();
+        c.set(Calendar.HOUR_OF_DAY, 0);
+        c.set(Calendar.MINUTE, 0);
+        c.set(Calendar.SECOND, 0);
+        c.set(Calendar.MILLISECOND, 0);
+        return (int) (c.getTimeInMillis() / 86400000L);
+    }
+
+    public static String todayKey() {
+        return new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date());
+    }
+
+    public Set<Integer> studiedPages(Deck deck) {
+        Set<Integer> pages = new HashSet<>();
+        for (Word w : deck.words) {
+            if (isLearned(w.term)) {
+                pages.add(w.page);
+            }
+        }
+        return pages;
+    }
+}

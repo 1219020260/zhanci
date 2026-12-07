@@ -1,0 +1,1368 @@
+{
+  "part": 2,
+  "items": [
+    {
+      "term": "digital economy",
+      "keep": true,
+      "meaning": "数字经济",
+      "reason": "经济类核心名词搭配"
+    },
+    {
+      "term": "digital giant",
+      "keep": true,
+      "meaning": "数字（科技）巨头",
+      "reason": "科技经济类常见搭配"
+    },
+    {
+      "term": "financial disadvantage",
+      "keep": true,
+      "meaning": "经济上的不利处境；经济劣势",
+      "reason": "可复用名词搭配，释义已修正"
+    },
+    {
+      "term": "for the benefit of",
+      "keep": true,
+      "meaning": "为了…的利益；造福于",
+      "reason": "高频介词短语"
+    },
+    {
+      "term": "imbalances of power",
+      "keep": true,
+      "meaning": "权力失衡",
+      "reason": "可复用名词搭配 imbalance of power"
+    },
+    {
+      "term": "just as ... , so",
+      "keep": true,
+      "meaning": "正如…，…也…",
+      "reason": "阅读常见句式 just as..., so..."
+    },
+    {
+      "term": "keep ... out of",
+      "keep": true,
+      "meaning": "把…挡在…之外",
+      "reason": "可复用短语搭配"
+    },
+    {
+      "term": "keep a away from b",
+      "keep": true,
+      "meaning": "使A远离B",
+      "reason": "常用搭配 keep A away from B"
+    },
+    {
+      "term": "not so much ... but",
+      "keep": true,
+      "meaning": "与其说是…不如说是…",
+      "reason": "考研阅读高频句式"
+    },
+    {
+      "term": "predatory insect",
+      "keep": false,
+      "reason": "文章语境名词，学习价值低"
+    },
+    {
+      "term": "the pace of change",
+      "keep": true,
+      "meaning": "变化的速度",
+      "reason": "常用名词搭配 the pace of change"
+    },
+    {
+      "term": "to the disadvantage of sb",
+      "keep": true,
+      "meaning": "对某人不利",
+      "reason": "常用短语"
+    },
+    {
+      "term": "by contrast",
+      "keep": true,
+      "meaning": "相比之下",
+      "reason": "阅读高频过渡短语"
+    },
+    {
+      "term": "inspire a generation",
+      "keep": false,
+      "reason": "语境化口号，非固定搭配"
+    },
+    {
+      "term": "the line",
+      "keep": false,
+      "reason": "脱离语境无独立词义"
+    },
+    {
+      "term": "be due to",
+      "keep": true,
+      "meaning": "归因于；由于",
+      "reason": "高频短语"
+    },
+    {
+      "term": "both a and b",
+      "keep": false,
+      "reason": "纯语法模板"
+    },
+    {
+      "term": "tend to do sth",
+      "keep": true,
+      "meaning": "往往；倾向于做某事",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "a grain of truth",
+      "keep": true,
+      "meaning": "一点道理；几分真实性",
+      "reason": "常用习语"
+    },
+    {
+      "term": "and so on",
+      "keep": false,
+      "reason": "过于基础且宽泛"
+    },
+    {
+      "term": "based on",
+      "keep": true,
+      "meaning": "基于；以…为基础",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "based on sth",
+      "keep": false,
+      "reason": "与 based on 重复"
+    },
+    {
+      "term": "be associated with",
+      "keep": true,
+      "meaning": "与…相关联",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "believe in",
+      "keep": true,
+      "meaning": "相信；信奉",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "consider a to be b",
+      "keep": true,
+      "meaning": "认为A是B",
+      "reason": "常用句式 consider A (to be) B"
+    },
+    {
+      "term": "dress for",
+      "keep": false,
+      "reason": "语境化搭配，可复用性低"
+    },
+    {
+      "term": "dress up",
+      "keep": true,
+      "meaning": "盛装打扮",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "dressed for success",
+      "keep": false,
+      "reason": "文章标题式表达"
+    },
+    {
+      "term": "evaluate oneself",
+      "keep": false,
+      "reason": "组合式表达，非固定搭配"
+    },
+    {
+      "term": "feel guilty about",
+      "keep": true,
+      "meaning": "对…感到愧疚",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "formal wear",
+      "keep": true,
+      "meaning": "正装",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "frame of mind",
+      "keep": true,
+      "meaning": "心态；心境",
+      "reason": "常用习语"
+    },
+    {
+      "term": "help sb.(to) do sth",
+      "keep": false,
+      "reason": "基础语法模板"
+    },
+    {
+      "term": "in turn",
+      "keep": true,
+      "meaning": "反过来；继而",
+      "reason": "阅读高频"
+    },
+    {
+      "term": "it seems that",
+      "keep": true,
+      "meaning": "看起来；似乎",
+      "reason": "常用句式，阅读高频"
+    },
+    {
+      "term": "office wear",
+      "keep": false,
+      "reason": "语境化表述，学习价值低"
+    },
+    {
+      "term": "power clothing",
+      "keep": false,
+      "reason": "语境化说法，非固定搭配"
+    },
+    {
+      "term": "research into",
+      "keep": true,
+      "meaning": "对…的研究",
+      "reason": "常用名词搭配 research into"
+    },
+    {
+      "term": "special occasions",
+      "keep": true,
+      "meaning": "特殊场合",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "take effort",
+      "keep": true,
+      "meaning": "需要付出努力",
+      "reason": "常用搭配 it takes effort"
+    },
+    {
+      "term": "the impact of a on b",
+      "keep": true,
+      "meaning": "A对B的影响",
+      "reason": "高频名词搭配 the impact of A on B"
+    },
+    {
+      "term": "the right dress",
+      "keep": false,
+      "reason": "语境化表述"
+    },
+    {
+      "term": "there's a reason (that)",
+      "keep": true,
+      "meaning": "…是有原因的",
+      "reason": "常用句式"
+    },
+    {
+      "term": "work wonders",
+      "keep": true,
+      "meaning": "产生奇效；效果很好",
+      "reason": "常用习语"
+    },
+    {
+      "term": "business casual",
+      "keep": true,
+      "meaning": "商务休闲装",
+      "reason": "常用服饰类名词搭配"
+    },
+    {
+      "term": "hang out",
+      "keep": true,
+      "meaning": "闲逛；与朋友消磨时间",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "take out time",
+      "keep": false,
+      "reason": "非标准表达（应为 take time out）"
+    },
+    {
+      "term": "a boost in sth",
+      "keep": true,
+      "meaning": "某方面的提升；增长",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "appear to do sth",
+      "keep": true,
+      "meaning": "似乎做某事",
+      "reason": "阅读高频搭配"
+    },
+    {
+      "term": "around the clock",
+      "keep": true,
+      "meaning": "全天候；昼夜不停",
+      "reason": "常用习语"
+    },
+    {
+      "term": "be attracted by",
+      "keep": true,
+      "meaning": "被…吸引",
+      "reason": "常用被动搭配"
+    },
+    {
+      "term": "be driven in part by",
+      "keep": false,
+      "reason": "长被动片段，语境依赖"
+    },
+    {
+      "term": "change the picture",
+      "keep": false,
+      "reason": "语境化表达，含义不稳"
+    },
+    {
+      "term": "data centers",
+      "keep": true,
+      "meaning": "数据中心",
+      "reason": "科技类阅读常见"
+    },
+    {
+      "term": "dot the fields",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "economic growth",
+      "keep": true,
+      "meaning": "经济增长",
+      "reason": "经济类核心搭配"
+    },
+    {
+      "term": "electricity generation",
+      "keep": true,
+      "meaning": "发电；发电量",
+      "reason": "能源类常用搭配"
+    },
+    {
+      "term": "in coming years",
+      "keep": true,
+      "meaning": "在未来几年",
+      "reason": "常用时间短语"
+    },
+    {
+      "term": "keep sth doing",
+      "keep": false,
+      "reason": "语法模板，非固定搭配"
+    },
+    {
+      "term": "make advances",
+      "keep": true,
+      "meaning": "取得进展",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "more likely",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "on roads",
+      "keep": false,
+      "reason": "脱离语境无意义"
+    },
+    {
+      "term": "place big bets on",
+      "keep": true,
+      "meaning": "大举押注于",
+      "reason": "常用搭配 place bets on"
+    },
+    {
+      "term": "play well with sb",
+      "keep": true,
+      "meaning": "与…配合得好；受…认同",
+      "reason": "可复用短语搭配"
+    },
+    {
+      "term": "speed up",
+      "keep": true,
+      "meaning": "加快；加速",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "spike sharply",
+      "keep": true,
+      "meaning": "急剧飙升",
+      "reason": "描述数据的常用搭配"
+    },
+    {
+      "term": "storage capacity",
+      "keep": true,
+      "meaning": "储存容量",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "tech giants",
+      "keep": true,
+      "meaning": "科技巨头",
+      "reason": "科技类阅读高频"
+    },
+    {
+      "term": "the ability to do sth",
+      "keep": true,
+      "meaning": "做某事的能力",
+      "reason": "高频句式搭配"
+    },
+    {
+      "term": "the availability of sth",
+      "keep": true,
+      "meaning": "某物的可获得性；供应",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "the pace of",
+      "keep": false,
+      "reason": "过于宽泛，与 the pace of change 重复"
+    },
+    {
+      "term": "the path to",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "there's a long way to go",
+      "keep": false,
+      "reason": "超过5词的长句片段"
+    },
+    {
+      "term": "trend for",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "trend line",
+      "keep": false,
+      "reason": "专业术语，学习价值低"
+    },
+    {
+      "term": "underline a as b",
+      "keep": false,
+      "reason": "非标准搭配"
+    },
+    {
+      "term": "wind power",
+      "keep": true,
+      "meaning": "风能；风电",
+      "reason": "能源类常用搭配"
+    },
+    {
+      "term": "background music",
+      "keep": false,
+      "reason": "基础名词组合，学习价值低"
+    },
+    {
+      "term": "be based upon sth",
+      "keep": false,
+      "reason": "与 based on 重复"
+    },
+    {
+      "term": "be relevant to",
+      "keep": true,
+      "meaning": "与…有关",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "be well received",
+      "keep": true,
+      "meaning": "广受好评",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "classical music",
+      "keep": false,
+      "reason": "基础名词组合"
+    },
+    {
+      "term": "come as no surprise",
+      "keep": true,
+      "meaning": "不足为奇",
+      "reason": "常用习语"
+    },
+    {
+      "term": "electronic music",
+      "keep": false,
+      "reason": "基础名词组合"
+    },
+    {
+      "term": "even so",
+      "keep": true,
+      "meaning": "即便如此",
+      "reason": "阅读高频过渡词"
+    },
+    {
+      "term": "fade away",
+      "keep": true,
+      "meaning": "逐渐消失；淡出",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "few types of",
+      "keep": false,
+      "reason": "语法片段，无独立词义"
+    },
+    {
+      "term": "for the purpose of",
+      "keep": true,
+      "meaning": "为了…目的",
+      "reason": "常用短语"
+    },
+    {
+      "term": "greatest hits",
+      "keep": false,
+      "reason": "文章语境用语"
+    },
+    {
+      "term": "in its simplest definition",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "in the least bit",
+      "keep": true,
+      "meaning": "丝毫；一点也不",
+      "reason": "常用习语，多用于否定句"
+    },
+    {
+      "term": "lend one's ears to",
+      "keep": false,
+      "reason": "非标准表达"
+    },
+    {
+      "term": "motion picture",
+      "keep": true,
+      "meaning": "电影",
+      "reason": "常用名词 motion picture"
+    },
+    {
+      "term": "music theory",
+      "keep": false,
+      "reason": "专业名词，学习价值低"
+    },
+    {
+      "term": "pop music",
+      "keep": false,
+      "reason": "基础名词组合"
+    },
+    {
+      "term": "public eye",
+      "keep": true,
+      "meaning": "公众视野",
+      "reason": "常用搭配 in the public eye"
+    },
+    {
+      "term": "rock opera",
+      "keep": false,
+      "reason": "语境专有表达"
+    },
+    {
+      "term": "see sb. doing",
+      "keep": false,
+      "reason": "基础语法模板"
+    },
+    {
+      "term": "a source of tension",
+      "keep": true,
+      "meaning": "紧张的来源；矛盾根源",
+      "reason": "常用搭配 a source of sth"
+    },
+    {
+      "term": "absorbed in a device",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "at mealtimes",
+      "keep": false,
+      "reason": "情境副词，学习价值低"
+    },
+    {
+      "term": "be designed to do",
+      "keep": true,
+      "meaning": "旨在做某事；被设计用来",
+      "reason": "高频被动搭配"
+    },
+    {
+      "term": "be there to do",
+      "keep": false,
+      "reason": "语法讲解式释义"
+    },
+    {
+      "term": "be wired to do",
+      "keep": true,
+      "meaning": "天生倾向于做某事",
+      "reason": "常用表达 be wired to do"
+    },
+    {
+      "term": "blank and unresponsive",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "by doing",
+      "keep": false,
+      "reason": "语法模板"
+    },
+    {
+      "term": "digital play",
+      "keep": false,
+      "reason": "语境化表述"
+    },
+    {
+      "term": "digital products",
+      "keep": true,
+      "meaning": "数字产品",
+      "reason": "科技经济类常用名词搭配"
+    },
+    {
+      "term": "family routine",
+      "keep": false,
+      "reason": "语境化表述"
+    },
+    {
+      "term": "feel wired",
+      "keep": false,
+      "reason": "义项零散，学习价值低"
+    },
+    {
+      "term": "forget about",
+      "keep": true,
+      "meaning": "忘记；不再考虑",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "in her study of",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "leads to",
+      "keep": true,
+      "meaning": "导致；通向",
+      "reason": "高频短语动词 lead to"
+    },
+    {
+      "term": "makes it hard to do",
+      "keep": true,
+      "meaning": "使做某事变得困难",
+      "reason": "常用句式 make it hard to do"
+    },
+    {
+      "term": "mother-child pairs",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "suck you in",
+      "keep": true,
+      "meaning": "把…卷入；使人沉迷",
+      "reason": "常用短语动词 suck sb in"
+    },
+    {
+      "term": "a little",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "as well",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "attend other classes",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "be during",
+      "keep": false,
+      "reason": "语法片段，无独立词义"
+    },
+    {
+      "term": "be scheduled",
+      "keep": false,
+      "reason": "语法片段，学习价值低"
+    },
+    {
+      "term": "between a and b",
+      "keep": false,
+      "reason": "纯语法模板"
+    },
+    {
+      "term": "build a relationship with sb",
+      "keep": true,
+      "meaning": "与某人建立关系",
+      "reason": "常用搭配 build a relationship with"
+    },
+    {
+      "term": "during the middle of the day",
+      "keep": false,
+      "reason": "文章语境时间片段"
+    },
+    {
+      "term": "face-to-face interaction",
+      "keep": true,
+      "meaning": "面对面交流",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "form relationships with sb",
+      "keep": false,
+      "reason": "与 build a relationship with 重复"
+    },
+    {
+      "term": "has to be",
+      "keep": false,
+      "reason": "语法片段"
+    },
+    {
+      "term": "have access to",
+      "keep": true,
+      "meaning": "可以使用；能够获得",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "in inconvenient times",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "interaction with sb",
+      "keep": true,
+      "meaning": "与…的互动；交流",
+      "reason": "常用名词搭配 interaction with"
+    },
+    {
+      "term": "internet connection",
+      "keep": false,
+      "reason": "基础名词组合"
+    },
+    {
+      "term": "live session",
+      "keep": false,
+      "reason": "语境化表述"
+    },
+    {
+      "term": "not all",
+      "keep": false,
+      "reason": "语法片段"
+    },
+    {
+      "term": "office hours",
+      "keep": true,
+      "meaning": "办公时间；（教授的）答疑时间",
+      "reason": "常用名词短语"
+    },
+    {
+      "term": "take an online class",
+      "keep": true,
+      "meaning": "上网课",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "there is little",
+      "keep": false,
+      "reason": "语法片段"
+    },
+    {
+      "term": "instead of",
+      "keep": true,
+      "meaning": "而不是；代替",
+      "reason": "高频短语"
+    },
+    {
+      "term": "a period of the cycle",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "a period of time",
+      "keep": true,
+      "meaning": "一段时间",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "at specific times",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "be aware that",
+      "keep": true,
+      "meaning": "意识到；注意到",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "be designed to",
+      "keep": false,
+      "reason": "与 be designed to do 重复"
+    },
+    {
+      "term": "be exposed to",
+      "keep": true,
+      "meaning": "暴露于；接触到",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "drug target",
+      "keep": false,
+      "reason": "专业术语，语境依赖"
+    },
+    {
+      "term": "fat storage",
+      "keep": false,
+      "reason": "专业术语，学习价值低"
+    },
+    {
+      "term": "over the course of",
+      "keep": true,
+      "meaning": "在…期间；在…过程中",
+      "reason": "常用短语"
+    },
+    {
+      "term": "over time",
+      "keep": true,
+      "meaning": "随着时间推移",
+      "reason": "常用短语"
+    },
+    {
+      "term": "react to",
+      "keep": true,
+      "meaning": "对…作出反应",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "reason for sth",
+      "keep": true,
+      "meaning": "…的原因",
+      "reason": "常用搭配 the reason for sth"
+    },
+    {
+      "term": "respond to",
+      "keep": true,
+      "meaning": "对…作出反应；回应",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "rest at night",
+      "keep": false,
+      "reason": "组合式表达，非固定搭配"
+    },
+    {
+      "term": "rest well",
+      "keep": false,
+      "reason": "组合式表达，学习价值低"
+    },
+    {
+      "term": "side effect",
+      "keep": true,
+      "meaning": "副作用",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "take a rest",
+      "keep": true,
+      "meaning": "休息一下",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "take medicine",
+      "keep": true,
+      "meaning": "服药",
+      "reason": "常用搭配，服药常用 take"
+    },
+    {
+      "term": "this means that",
+      "keep": true,
+      "meaning": "这意味着",
+      "reason": "常用句式，阅读写作高频"
+    },
+    {
+      "term": "weight gain",
+      "keep": true,
+      "meaning": "体重增加",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "alternative energy",
+      "keep": true,
+      "meaning": "替代能源",
+      "reason": "能源类常用搭配"
+    },
+    {
+      "term": "at a time of",
+      "keep": true,
+      "meaning": "在…的时期；在…背景下",
+      "reason": "常用介词短语 at a time of"
+    },
+    {
+      "term": "break the promise",
+      "keep": true,
+      "meaning": "违背承诺",
+      "reason": "常用搭配 break a promise"
+    },
+    {
+      "term": "climate change",
+      "keep": true,
+      "meaning": "气候变化",
+      "reason": "高频搭配"
+    },
+    {
+      "term": "finely detailed",
+      "keep": false,
+      "reason": "组合式形容词，学习价值低"
+    },
+    {
+      "term": "go through",
+      "keep": true,
+      "meaning": "通过；（协议等）生效",
+      "reason": "常用短语动词，此处取通过、生效义"
+    },
+    {
+      "term": "grocery chain",
+      "keep": false,
+      "reason": "文章语境用语"
+    },
+    {
+      "term": "have a meaningful effect in doing sth",
+      "keep": false,
+      "reason": "长句片段，且标准搭配为 effect on"
+    },
+    {
+      "term": "in time",
+      "keep": true,
+      "meaning": "及时；最终",
+      "reason": "常用短语"
+    },
+    {
+      "term": "in time to do sth",
+      "keep": false,
+      "reason": "与 in time 重复"
+    },
+    {
+      "term": "less and less",
+      "keep": true,
+      "meaning": "越来越少",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "link a to b",
+      "keep": true,
+      "meaning": "把A与B联系起来",
+      "reason": "常用搭配 link A to B"
+    },
+    {
+      "term": "messaging service",
+      "keep": false,
+      "reason": "语境化表述，学习价值低"
+    },
+    {
+      "term": "party whip",
+      "keep": false,
+      "reason": "专有政治术语，语境依赖"
+    },
+    {
+      "term": "physical product",
+      "keep": true,
+      "meaning": "实体产品",
+      "reason": "可复用名词搭配（与数字产品相对）"
+    },
+    {
+      "term": "political journalist",
+      "keep": false,
+      "reason": "文章语境用语"
+    },
+    {
+      "term": "social lives",
+      "keep": true,
+      "meaning": "社交生活",
+      "reason": "常用名词搭配 social life"
+    },
+    {
+      "term": "assistant professor",
+      "keep": true,
+      "meaning": "助理教授",
+      "reason": "学术类阅读常见职称"
+    },
+    {
+      "term": "be necessary to doing sth",
+      "keep": false,
+      "reason": "搭配有误，且非高频"
+    },
+    {
+      "term": "day by day",
+      "keep": true,
+      "meaning": "一天天地；逐日",
+      "reason": "常用短语"
+    },
+    {
+      "term": "divide into",
+      "keep": true,
+      "meaning": "把…分成",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "embrace an idea",
+      "keep": true,
+      "meaning": "接受某种观点",
+      "reason": "常用搭配 embrace an idea"
+    },
+    {
+      "term": "in detail",
+      "keep": true,
+      "meaning": "详细地",
+      "reason": "高频短语"
+    },
+    {
+      "term": "in order to do",
+      "keep": true,
+      "meaning": "为了做某事",
+      "reason": "高频短语"
+    },
+    {
+      "term": "in particular",
+      "keep": true,
+      "meaning": "尤其；特别是",
+      "reason": "高频短语"
+    },
+    {
+      "term": "in the early 1980s",
+      "keep": false,
+      "reason": "文章语境时间片段"
+    },
+    {
+      "term": "leave room for",
+      "keep": true,
+      "meaning": "为…留出空间",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "make the most of",
+      "keep": true,
+      "meaning": "充分利用",
+      "reason": "常用短语"
+    },
+    {
+      "term": "point to",
+      "keep": true,
+      "meaning": "表明；指向",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "reap results",
+      "keep": true,
+      "meaning": "收获成果",
+      "reason": "常用搭配 reap the benefits/results"
+    },
+    {
+      "term": "set out goals",
+      "keep": false,
+      "reason": "非标准搭配（应为 set goals）"
+    },
+    {
+      "term": "to-do list",
+      "keep": true,
+      "meaning": "待办清单",
+      "reason": "常用名词"
+    },
+    {
+      "term": "when it comes to",
+      "keep": true,
+      "meaning": "谈及；就…而言",
+      "reason": "高频句式"
+    },
+    {
+      "term": "be adequately trained",
+      "keep": false,
+      "reason": "语境化被动片段"
+    },
+    {
+      "term": "be equipped to do sth",
+      "keep": true,
+      "meaning": "具备做某事的能力",
+      "reason": "常用搭配 be equipped to do"
+    },
+    {
+      "term": "fill the gap",
+      "keep": true,
+      "meaning": "填补空白",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "high school graduate",
+      "keep": false,
+      "reason": "语境化表述，学习价值低"
+    },
+    {
+      "term": "high-skill manufacturing",
+      "keep": false,
+      "reason": "语境化表述，学习价值低"
+    },
+    {
+      "term": "in other words",
+      "keep": true,
+      "meaning": "换句话说",
+      "reason": "高频短语"
+    },
+    {
+      "term": "job security",
+      "keep": true,
+      "meaning": "工作保障",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "largely evaporated",
+      "keep": false,
+      "reason": "文章语境被动片段"
+    },
+    {
+      "term": "miss an important point",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "open doors",
+      "keep": true,
+      "meaning": "打开门路；创造机会",
+      "reason": "常用表达"
+    },
+    {
+      "term": "push into",
+      "keep": true,
+      "meaning": "推进；打入（市场等）",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "rightfully so",
+      "keep": true,
+      "meaning": "理应如此",
+      "reason": "常用表达 and rightfully so"
+    },
+    {
+      "term": "risk doing sth",
+      "keep": true,
+      "meaning": "冒险做某事",
+      "reason": "常用句式 risk doing sth"
+    },
+    {
+      "term": "stare sb in the face",
+      "keep": true,
+      "meaning": "明摆在某人面前",
+      "reason": "常用习语"
+    },
+    {
+      "term": "turn sth on its head",
+      "keep": true,
+      "meaning": "彻底颠覆",
+      "reason": "常用习语"
+    },
+    {
+      "term": "wake-up call",
+      "keep": true,
+      "meaning": "警钟；警示",
+      "reason": "常用名词"
+    },
+    {
+      "term": "want more for sb",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "working class",
+      "keep": true,
+      "meaning": "工人阶级；工薪阶层",
+      "reason": "常用名词"
+    },
+    {
+      "term": "after all",
+      "keep": true,
+      "meaning": "毕竟；终究",
+      "reason": "高频短语"
+    },
+    {
+      "term": "but while",
+      "keep": false,
+      "reason": "语法片段"
+    },
+    {
+      "term": "cause sb to do sth",
+      "keep": true,
+      "meaning": "使某人做某事",
+      "reason": "常用句式 cause sb to do"
+    },
+    {
+      "term": "fall behind",
+      "keep": true,
+      "meaning": "落后；掉队",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "fast-moving world",
+      "keep": true,
+      "meaning": "瞬息万变的世界",
+      "reason": "常用写作表达 fast-moving world"
+    },
+    {
+      "term": "fear of sth",
+      "keep": true,
+      "meaning": "对…的恐惧；担忧",
+      "reason": "常用搭配 fear of failure"
+    },
+    {
+      "term": "feel natural",
+      "keep": false,
+      "reason": "组合式表达，学习价值低"
+    },
+    {
+      "term": "gap year",
+      "keep": true,
+      "meaning": "间隔年",
+      "reason": "常用文化词汇"
+    },
+    {
+      "term": "get a lot out of sth",
+      "keep": true,
+      "meaning": "从…中收获很多",
+      "reason": "常用搭配 get sth out of"
+    },
+    {
+      "term": "get sth out of the way",
+      "keep": true,
+      "meaning": "把某事处理掉；完成",
+      "reason": "常用习语"
+    },
+    {
+      "term": "graduate school",
+      "keep": true,
+      "meaning": "研究生院",
+      "reason": "常用名词"
+    },
+    {
+      "term": "in conjunction with",
+      "keep": true,
+      "meaning": "与…一起；连同",
+      "reason": "常用正式短语，考研常见"
+    },
+    {
+      "term": "race to the finish line",
+      "keep": false,
+      "reason": "文章语境句子片段"
+    },
+    {
+      "term": "the rest of time",
+      "keep": false,
+      "reason": "语境化片段，含义不清"
+    },
+    {
+      "term": "whether that be",
+      "keep": false,
+      "reason": "语法片段，无法独立成义"
+    },
+    {
+      "term": "at night",
+      "keep": false,
+      "reason": "过于基础"
+    },
+    {
+      "term": "at the wrong time",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "be directed to do",
+      "keep": false,
+      "reason": "语境化被动片段"
+    },
+    {
+      "term": "carry out research",
+      "keep": true,
+      "meaning": "开展研究",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "cause harm",
+      "keep": true,
+      "meaning": "造成伤害",
+      "reason": "常用搭配"
+    },
+    {
+      "term": "do research",
+      "keep": false,
+      "reason": "与 carry out research 重复"
+    },
+    {
+      "term": "during the morning or evening",
+      "keep": false,
+      "reason": "文章语境时间片段"
+    },
+    {
+      "term": "interfere with",
+      "keep": true,
+      "meaning": "干扰；妨碍",
+      "reason": "高频短语动词"
+    },
+    {
+      "term": "internal clock",
+      "keep": true,
+      "meaning": "生物钟",
+      "reason": "常用名词搭配"
+    },
+    {
+      "term": "more effective",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "scientific research",
+      "keep": true,
+      "meaning": "科学研究",
+      "reason": "核心名词组合，科普类阅读常见"
+    },
+    {
+      "term": "surgical procedure",
+      "keep": true,
+      "meaning": "外科手术",
+      "reason": "医学类阅读常用"
+    },
+    {
+      "term": "take into account",
+      "keep": true,
+      "meaning": "把…考虑在内",
+      "reason": "高频短语"
+    },
+    {
+      "term": "take most drugs",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "the most common",
+      "keep": false,
+      "reason": "过于宽泛"
+    },
+    {
+      "term": "to ensure compliance",
+      "keep": false,
+      "reason": "语境化目的片段"
+    },
+    {
+      "term": "mixed up",
+      "keep": true,
+      "meaning": "混淆；弄混",
+      "reason": "常用短语 be/get mixed up"
+    },
+    {
+      "term": "netball courts",
+      "keep": false,
+      "reason": "专有语境词，且释义有误"
+    },
+    {
+      "term": "take up",
+      "keep": true,
+      "meaning": "开始从事；占用（时间）",
+      "reason": "常用短语动词"
+    },
+    {
+      "term": "centuries to come",
+      "keep": false,
+      "reason": "文章语境句子碎片"
+    },
+    {
+      "term": "without doubt",
+      "keep": true,
+      "meaning": "毫无疑问",
+      "reason": "常用短语"
+    }
+  ]
+}

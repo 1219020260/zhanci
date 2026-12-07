@@ -1,0 +1,2660 @@
+{
+  "pages": [
+    {
+      "page": 25,
+      "header": "CET-4 2025.12-1 仔细阅读 Passage One",
+      "entries": [
+        {
+          "term": "organism",
+          "pos": "n.",
+          "meaning": "有机体；生物",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be exposed to",
+          "pos": "phr.",
+          "meaning": "暴露于；接触",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "cycle",
+          "pos": "n.",
+          "meaning": "循环；周期",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "reason",
+          "pos": "n.",
+          "meaning": "原因；理由",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "rest at night",
+          "pos": "n.",
+          "meaning": "休息；歇息",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "rest",
+          "pos": "n.",
+          "meaning": "休息",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "rest well",
+          "pos": "phr.",
+          "meaning": "好好休息",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "take a rest",
+          "pos": "phr.",
+          "meaning": "休息",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "active",
+          "pos": "adj.",
+          "meaning": "活跃的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "during",
+          "pos": "prep.",
+          "meaning": "在…期间",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "consequently",
+          "pos": "adv.",
+          "meaning": "因此；所以",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "function",
+          "pos": "n.",
+          "meaning": "机能；功能",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "rhythm",
+          "pos": "n.",
+          "meaning": "节律；节奏",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "intake",
+          "pos": "n.",
+          "meaning": "摄入",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "significantly",
+          "pos": "adv.",
+          "meaning": "显著地",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "behavior",
+          "pos": "n.",
+          "meaning": "行为；举动",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "exercise",
+          "pos": "n.",
+          "meaning": "运动；锻炼",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "influence",
+          "pos": "v.",
+          "meaning": "影响",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "for example",
+          "pos": "phr.",
+          "meaning": "例如",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "lead to",
+          "pos": "phr.",
+          "meaning": "导致",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "weight gain",
+          "pos": "phr.",
+          "meaning": "体重增加",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "over time",
+          "pos": "phr.",
+          "meaning": "随着时间推移；久而久之",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "increased",
+          "pos": "adj.",
+          "meaning": "增加的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "fat storage",
+          "pos": "phr.",
+          "meaning": "脂肪储存",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "fat",
+          "pos": "n.",
+          "meaning": "脂肪；肥肉",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "storage",
+          "pos": "n.",
+          "meaning": "存储；保管",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "drug target",
+          "pos": "phr.",
+          "meaning": "药物靶点",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "drug",
+          "pos": "n.",
+          "meaning": "药物；毒品",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "target",
+          "pos": "n.",
+          "meaning": "靶点；目标",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "follow",
+          "pos": "v.",
+          "meaning": "遵循；依照；跟随；听从；接受",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "specific",
+          "pos": "adj.",
+          "meaning": "特定的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "protein",
+          "pos": "n.",
+          "meaning": "蛋白质",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be designed to",
+          "pos": "phr.",
+          "meaning": "旨在；被设计用来",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "modify",
+          "pos": "v.",
+          "meaning": "修改；改变",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "react to",
+          "pos": "phr.",
+          "meaning": "对…作出反应",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "over the course of",
+          "pos": "phr.",
+          "meaning": "在…过程中",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "this means that",
+          "pos": "phr.",
+          "meaning": "这意味着",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "mean",
+          "pos": "v.",
+          "meaning": "意思是；意味着",
+          "note": "笔记写作 means",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "medicine",
+          "pos": "n.",
+          "meaning": "药物；药品",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "take medicine",
+          "pos": "phr.",
+          "meaning": "吃药",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "a period of time",
+          "pos": "phr.",
+          "meaning": "一段时间",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "a period of the cycle",
+          "pos": "phr.",
+          "meaning": "周期",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "respond to",
+          "pos": "phr.",
+          "meaning": "对…作出反应",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "differ",
+          "pos": "v.",
+          "meaning": "有差异；不同",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "depend on",
+          "pos": "phr.",
+          "meaning": "取决于",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "logically",
+          "pos": "adv.",
+          "meaning": "逻辑上",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "effectiveness",
+          "pos": "n.",
+          "meaning": "有效性；药效",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "unwanted",
+          "pos": "adj.",
+          "meaning": "不想要的",
+          "note": "",
+          "kind": "word",
+          "confidence": "medium"
+        },
+        {
+          "term": "side effect",
+          "pos": "phr.",
+          "meaning": "副作用",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "at specific times",
+          "pos": "phr.",
+          "meaning": "在特定的时间",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "prescribe",
+          "pos": "v.",
+          "meaning": "开药",
+          "note": "笔记作 开(药)",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "rarely",
+          "pos": "adv.",
+          "meaning": "很少；几乎不",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "consider",
+          "pos": "v.",
+          "meaning": "考虑",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "best",
+          "pos": "adj.",
+          "meaning": "最好的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "reason for sth",
+          "pos": "phr.",
+          "meaning": "…的原因",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "oversight",
+          "pos": "n.",
+          "meaning": "疏忽；疏漏",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "physician",
+          "pos": "n.",
+          "meaning": "内科医生",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be aware that",
+          "pos": "phr.",
+          "meaning": "意识到；知道",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "header": "2018(二) Section II Part A Text 3",
+      "entries": [
+        {
+          "term": "perhaps",
+          "pos": "adv.",
+          "meaning": "也许；或许",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "just",
+          "pos": "adv.",
+          "meaning": "正好；刚好",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "in time",
+          "pos": "phr.",
+          "meaning": "及时",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "meaningful",
+          "pos": "adj.",
+          "meaning": "有意义的；实质性的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "effect",
+          "pos": "n.",
+          "meaning": "作用；效果",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "slow",
+          "pos": "v.",
+          "meaning": "减缓；使变慢",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "climate change",
+          "pos": "phr.",
+          "meaning": "气候变化",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "in time to do sth",
+          "pos": "phr.",
+          "meaning": "及时做某事",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "have a meaningful effect in doing sth",
+          "pos": "phr.",
+          "meaning": "在做某事上产生实质性效果",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "Washington",
+          "pos": "",
+          "meaning": "指美国联邦政府",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "promote",
+          "pos": "v.",
+          "meaning": "推广；促进",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "alternative",
+          "pos": "adj.",
+          "meaning": "可供替代的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "alternative energy",
+          "pos": "phr.",
+          "meaning": "替代能源",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "mean",
+          "pos": "adj.",
+          "meaning": "有重要性的",
+          "note": "",
+          "kind": "word",
+          "confidence": "medium"
+        },
+        {
+          "term": "less and less",
+          "pos": "phr.",
+          "meaning": "越来越少",
+          "note": "后半释义字迹不清",
+          "kind": "phrase",
+          "confidence": "medium"
+        },
+        {
+          "term": "at a time of",
+          "pos": "phr.",
+          "meaning": "在…的时期；在…的背景下",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "shift",
+          "pos": "n.",
+          "meaning": "转变；变化",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "thought",
+          "pos": "n.",
+          "meaning": "观念；思潮",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "ambition",
+          "pos": "n.",
+          "meaning": "野心；抱负",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "giant",
+          "pos": "n.",
+          "meaning": "巨头；大企业",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "astonishing",
+          "pos": "adj.",
+          "meaning": "令人震惊的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "digital economy",
+          "pos": "phr.",
+          "meaning": "数字经济",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "purchase",
+          "pos": "",
+          "meaning": "购买",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "upmarket",
+          "pos": "adj.",
+          "meaning": "高端的；高档的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "grocery chain",
+          "pos": "phr.",
+          "meaning": "连锁超市",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "acquire",
+          "pos": "v.",
+          "meaning": "收购；获得",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "messaging service",
+          "pos": "phr.",
+          "meaning": "通讯服务",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "intricate",
+          "pos": "adj.",
+          "meaning": "错综复杂的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "finely detailed",
+          "pos": "adj.",
+          "meaning": "详尽细致的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "physical product",
+          "pos": "phr.",
+          "meaning": "实体产品",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "friendship",
+          "pos": "n.",
+          "meaning": "友好关系",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "social lives",
+          "pos": "phr.",
+          "meaning": "社交生活",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "promise",
+          "pos": "v.",
+          "meaning": "许诺；保证；答应；承诺",
+          "note": "笔记作 promised",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "commission",
+          "pos": "n.",
+          "meaning": "委员会",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "identity",
+          "pos": "n.",
+          "meaning": "身份",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "link A to B",
+          "pos": "phr.",
+          "meaning": "将A与B绑定关系",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "almost",
+          "pos": "adv.",
+          "meaning": "几乎；差不多",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "break the promise",
+          "pos": "phr.",
+          "meaning": "违背承诺",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "go through",
+          "pos": "phr.",
+          "meaning": "（交易、协议）通过；生效",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "enormously",
+          "pos": "adv.",
+          "meaning": "极大地；非常",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "revealing",
+          "pos": "adj.",
+          "meaning": "揭露信息的；有启发性的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "political journalist",
+          "pos": "phr.",
+          "meaning": "政治新闻记者",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "party whip",
+          "pos": "phr.",
+          "meaning": "党鞭（政党纪律主管）",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "makeup",
+          "pos": "n.",
+          "meaning": "构成；组成",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "group",
+          "pos": "n.",
+          "meaning": "组；群；集团",
+          "note": "笔记作 groups",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "enemy",
+          "pos": "n.",
+          "meaning": "对手；政敌；敌人",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "currently",
+          "pos": "adv.",
+          "meaning": "当前；目前；现时；时下",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "plot",
+          "pos": "v.",
+          "meaning": "密谋；策划",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "value",
+          "pos": "n.",
+          "meaning": "价值",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "own",
+          "pos": "v.",
+          "meaning": "拥有",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "record",
+          "pos": "",
+          "meaning": "记录",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "header": "",
+      "entries": [
+        {
+          "term": "in particular",
+          "pos": "phr.",
+          "meaning": "尤其；特别",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "craft",
+          "pos": "",
+          "meaning": "精心制定；构思",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "to-do list",
+          "pos": "phr.",
+          "meaning": "待办清单",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "point to",
+          "pos": "phr.",
+          "meaning": "提示；指出",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "in the early 1980s",
+          "pos": "phr.",
+          "meaning": "在20世纪80年代初",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "divide into",
+          "pos": "phr.",
+          "meaning": "把…划分为…",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "undergraduate",
+          "pos": "n.",
+          "meaning": "本科生",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "group",
+          "pos": "n.",
+          "meaning": "组；群；集团",
+          "note": "笔记作 groups",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "advise",
+          "pos": "v.",
+          "meaning": "建议；通知；劝告",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "set out goals",
+          "pos": "phr.",
+          "meaning": "制定目标",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "medium"
+        },
+        {
+          "term": "activity",
+          "pos": "n.",
+          "meaning": "活动；安排要做的事情；任务",
+          "note": "笔记作 activities",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "in detail",
+          "pos": "phr.",
+          "meaning": "详细地",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "day by day",
+          "pos": "phr.",
+          "meaning": "渐渐地；逐日；一天接着一天",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "while",
+          "pos": "conj.",
+          "meaning": "虽然；尽管",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "researcher",
+          "pos": "n.",
+          "meaning": "研究员；科研工作者",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "assume",
+          "pos": "v.",
+          "meaning": "假定；设想",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "well-structured",
+          "pos": "adj.",
+          "meaning": "结构完善的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "effective",
+          "pos": "adj.",
+          "meaning": "有效的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "when it comes to",
+          "pos": "phr.",
+          "meaning": "谈及；在…方面",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "execution",
+          "pos": "n.",
+          "meaning": "执行",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "task",
+          "pos": "n.",
+          "meaning": "任务；要完成的工作事项",
+          "note": "笔记作 tasks",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "detailed",
+          "pos": "adj.",
+          "meaning": "详尽的；细致入微的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "demotivate",
+          "pos": "v.",
+          "meaning": "使丧失积极性；打消动力",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "argue",
+          "pos": "v.",
+          "meaning": "主张；认为；争论",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "inevitable",
+          "pos": "adj.",
+          "meaning": "不可避免的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "distraction",
+          "pos": "n.",
+          "meaning": "干扰",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "render",
+          "pos": "v.",
+          "meaning": "使得；致使",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "ineffective",
+          "pos": "adj.",
+          "meaning": "无效的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "leave room for",
+          "pos": "phr.",
+          "meaning": "为…留出空间",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "improvisation",
+          "pos": "n.",
+          "meaning": "随机应变；灵活调整",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "reap results",
+          "pos": "phr.",
+          "meaning": "收获成果",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "make the most of",
+          "pos": "phr.",
+          "meaning": "充分利用；最大限度利用",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "focus",
+          "pos": "n.",
+          "meaning": "专注力；注意力；焦点",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "focus on",
+          "pos": "phr.",
+          "meaning": "集中（于）",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "energy",
+          "pos": "n.",
+          "meaning": "精力；能量",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "embrace",
+          "pos": "v.",
+          "meaning": "欣然接受；接纳；拥抱",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "embrace an idea",
+          "pos": "phr.",
+          "meaning": "接受一种观点",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "downtime",
+          "pos": "n.",
+          "meaning": "放空休息时间；休整期",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "suggest",
+          "pos": "v.",
+          "meaning": "提出；认为",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "in order to do",
+          "pos": "phr.",
+          "meaning": "为了…",
+          "note": "笔记标注：目的状语",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "idleness",
+          "pos": "n.",
+          "meaning": "闲散；放空；无所事事",
+          "note": "笔记注 idle 为形容词 闲散的",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "just",
+          "pos": "adv.",
+          "meaning": "只是；仅仅；可能",
+          "note": "",
+          "kind": "word",
+          "confidence": "medium"
+        },
+        {
+          "term": "indulgence",
+          "pos": "n.",
+          "meaning": "放纵；沉溺",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "vice",
+          "pos": "n.",
+          "meaning": "恶习；不良嗜好",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "indispensable",
+          "pos": "adj.",
+          "meaning": "不可或缺的；必需的",
+          "note": "搭配：indispensable to sth",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "paradoxically",
+          "pos": "adv.",
+          "meaning": "看似矛盾地；反直觉地",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be necessary to doing sth",
+          "pos": "phr.",
+          "meaning": "对做某事是必需的",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "assistant professor",
+          "pos": "phr.",
+          "meaning": "助理教授",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "psychiatry",
+          "pos": "n.",
+          "meaning": "精神病学",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "header": "",
+      "entries": [
+        {
+          "term": "security",
+          "pos": "n.",
+          "meaning": "保障；安全",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "offer",
+          "pos": "v.",
+          "meaning": "提供；供应；主动提出；奉献",
+          "note": "笔记作 offered",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "job security",
+          "pos": "phr.",
+          "meaning": "就业保障",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "high school graduate",
+          "pos": "phr.",
+          "meaning": "高中毕业生",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "graduate",
+          "pos": "n.",
+          "meaning": "毕业生",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "evaporate",
+          "pos": "v.",
+          "meaning": "消失；蒸发",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "largely evaporated",
+          "pos": "phr.",
+          "meaning": "基本消失",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "principle",
+          "pos": "n.",
+          "meaning": "准则；原则",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "want more for sb",
+          "pos": "phr.",
+          "meaning": "期望某人得到更好的发展",
+          "note": "原文：We want more for our kids",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "rightfully so",
+          "pos": "phr.",
+          "meaning": "理应如此；无可厚非",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "headlong",
+          "pos": "adj.",
+          "meaning": "贸然的；轻率的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "bachelor's degree",
+          "pos": "phr.",
+          "meaning": "学士学位",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "subtle",
+          "pos": "adj.",
+          "meaning": "微妙的；不易察觉的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "devalue",
+          "pos": "v.",
+          "meaning": "贬低；贬值",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "push into",
+          "pos": "phr.",
+          "meaning": "强行推进；大力推行",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "miss an important point",
+          "pos": "phr.",
+          "meaning": "忽略了关键点",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "open doors",
+          "pos": "phr.",
+          "meaning": "创造机会；打开门路",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "middle-skill",
+          "pos": "adj.",
+          "meaning": "中等技能的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "construction",
+          "pos": "n.",
+          "meaning": "建筑业；建筑",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "such as",
+          "pos": "phr.",
+          "meaning": "例如",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "high-skill manufacturing",
+          "pos": "phr.",
+          "meaning": "高技能制造业",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "adequately",
+          "pos": "adv.",
+          "meaning": "足够地；充分地",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "train",
+          "pos": "",
+          "meaning": "培训",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be adequately trained",
+          "pos": "phr.",
+          "meaning": "得到充分培训",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "in other words",
+          "pos": "phr.",
+          "meaning": "换句话说",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "working class",
+          "pos": "phr.",
+          "meaning": "工人阶级；工薪阶层",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "turn sth on its head",
+          "pos": "phr.",
+          "meaning": "彻底改变；颠覆",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "political",
+          "pos": "adj.",
+          "meaning": "政治的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "frustrated",
+          "pos": "adj.",
+          "meaning": "沮丧的；受挫的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "opportunity",
+          "pos": "n.",
+          "meaning": "机会；时机",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "define",
+          "pos": "v.",
+          "meaning": "定义；标志",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "vanish",
+          "pos": "v.",
+          "meaning": "消失",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "obvious",
+          "pos": "adj.",
+          "meaning": "明显的；显然的；当然的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "solution",
+          "pos": "n.",
+          "meaning": "解决方案",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "stare sb in the face",
+          "pos": "phr.",
+          "meaning": "明摆在某人面前；显而易见",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "gap",
+          "pos": "n.",
+          "meaning": "缺口；差距",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "equip",
+          "pos": "v.",
+          "meaning": "使具备能力；装备",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be equipped to do sth",
+          "pos": "phr.",
+          "meaning": "具备做某事的能力",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "fill the gap",
+          "pos": "phr.",
+          "meaning": "填补缺口",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "wake-up call",
+          "pos": "phr.",
+          "meaning": "警钟；警示信号",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "one-size-fits-all",
+          "pos": "adj.",
+          "meaning": "一刀切",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "overlook",
+          "pos": "v.",
+          "meaning": "忽视；忽略",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "risk doing sth",
+          "pos": "phr.",
+          "meaning": "冒着…的风险",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "diversity",
+          "pos": "n.",
+          "meaning": "多样性",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "gift",
+          "pos": "n.",
+          "meaning": "天赋；才能",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "header": "2017(二) Section II Part A Text 3",
+      "entries": [
+        {
+          "term": "get a lot out of sth",
+          "pos": "phr.",
+          "meaning": "从某事中获益很多",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "available",
+          "pos": "adj.",
+          "meaning": "有空的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "get sth out of the way",
+          "pos": "phr.",
+          "meaning": "把某事做完",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "the rest of time",
+          "pos": "phr.",
+          "meaning": "其余时间",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "widespread",
+          "pos": "adj.",
+          "meaning": "广泛的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "social",
+          "pos": "adj.",
+          "meaning": "社会的；社交的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "pressure",
+          "pos": "n.",
+          "meaning": "压力；压强；心理压力",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "immediately",
+          "pos": "adv.",
+          "meaning": "立即；马上；即刻",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "college",
+          "pos": "n.",
+          "meaning": "大学；学院",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "in conjunction with",
+          "pos": "phr.",
+          "meaning": "连同；加",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "increasingly",
+          "pos": "adv.",
+          "meaning": "越来越；越来越多地；不断增加地",
+          "note": "",
+          "kind": "word",
+          "confidence": "medium"
+        },
+        {
+          "term": "expectation",
+          "pos": "n.",
+          "meaning": "预期；期望；希望；期待；预料；盼望",
+          "note": "笔记作 expectations",
+          "kind": "word",
+          "confidence": "medium"
+        },
+        {
+          "term": "fast-moving world",
+          "pos": "phr.",
+          "meaning": "瞬息万变的世界",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "cause sb to do sth",
+          "pos": "phr.",
+          "meaning": "使某人做某事",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "completely",
+          "pos": "adv.",
+          "meaning": "完全地；完整地；彻底地",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "overlook",
+          "pos": "v.",
+          "meaning": "忽视；忽略",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "possibility",
+          "pos": "n.",
+          "meaning": "可能",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "gap year",
+          "pos": "phr.",
+          "meaning": "间隔年",
+          "note": "take+一段假期/空档，表示度过",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "after all",
+          "pos": "adv.",
+          "meaning": "毕竟",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "fall",
+          "pos": "n.",
+          "meaning": "秋天",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "seem",
+          "pos": "v.",
+          "meaning": "似乎",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "silly",
+          "pos": "adj.",
+          "meaning": "愚蠢的；荒唐的",
+          "note": "原文：it seems silly 看起来似乎很荒唐",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "feel natural",
+          "pos": "phr.",
+          "meaning": "感觉自然；顺理成章",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "academic",
+          "pos": "adj.",
+          "meaning": "学业的；学术的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "but while",
+          "pos": "phr.",
+          "meaning": "但是尽管",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "enough",
+          "pos": "adj.",
+          "meaning": "足够的；充足的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "reason",
+          "pos": "n.",
+          "meaning": "原因；理由；解释；理性",
+          "note": "另作 v.：推理；理解；思考；推断",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "condemn",
+          "pos": "v.",
+          "meaning": "谴责；否定；批判",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "constant",
+          "pos": "adj.",
+          "meaning": "持续不断的；一直存在的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "fear of sth",
+          "pos": "phr.",
+          "meaning": "对…的恐惧；担忧",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "fall behind",
+          "pos": "phr.",
+          "meaning": "落后；掉队；落后于某人",
+          "note": "笔记作 falling behind",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "perpetuate",
+          "pos": "v.",
+          "meaning": "使长期存在；固化",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "toward",
+          "pos": "prep.",
+          "meaning": "朝向；奔向；以…为目标",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "race to the finish line",
+          "pos": "phr.",
+          "meaning": "冲向终点线",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "whether that be",
+          "pos": "phr.",
+          "meaning": "无论是…",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "graduate school",
+          "pos": "phr.",
+          "meaning": "研究生院",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "medical",
+          "pos": "adj.",
+          "meaning": "医学",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "lucrative",
+          "pos": "adj.",
+          "meaning": "获利丰厚的；高薪的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "career",
+          "pos": "n.",
+          "meaning": "职业；生涯",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "header": "",
+      "entries": [
+        {
+          "term": "effect",
+          "pos": "n.",
+          "meaning": "效果；作用",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "therefore",
+          "pos": "adv.",
+          "meaning": "因此",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "patient",
+          "pos": "n.",
+          "meaning": "患者",
+          "note": "笔记作 patients",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "be directed to do",
+          "pos": "phr.",
+          "meaning": "被指示；被嘱咐去做",
+          "note": "笔记作 are directed to do",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "take most drugs",
+          "pos": "phr.",
+          "meaning": "服用大部分药物",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "during the morning or evening",
+          "pos": "phr.",
+          "meaning": "在早上或者晚上",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "primarily",
+          "pos": "adv.",
+          "meaning": "主要地",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "to ensure compliance",
+          "pos": "phr.",
+          "meaning": "为了确保依从性",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "ensure",
+          "pos": "v.",
+          "meaning": "确保",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "compliance",
+          "pos": "n.",
+          "meaning": "依从；遵守",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "researcher",
+          "pos": "n.",
+          "meaning": "研究者",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "cholesterol",
+          "pos": "n.",
+          "meaning": "胆固醇",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "simvastatin",
+          "pos": "n.",
+          "meaning": "辛伐他汀",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "effective",
+          "pos": "adj.",
+          "meaning": "有效的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "lower",
+          "pos": "v.",
+          "meaning": "降低",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "level",
+          "pos": "n.",
+          "meaning": "（数值、浓度）水平；含量；等级；平面；楼层",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "rather than",
+          "pos": "phr.",
+          "meaning": "而不是",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "liver",
+          "pos": "n.",
+          "meaning": "肝脏",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "enzyme",
+          "pos": "n.",
+          "meaning": "酶",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "active",
+          "pos": "adj.",
+          "meaning": "积极的；活跃的；起作用的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "take medicine",
+          "pos": "phr.",
+          "meaning": "服药",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "at the wrong time",
+          "pos": "phr.",
+          "meaning": "在错误的时间",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "even",
+          "pos": "adv.",
+          "meaning": "甚至",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "cause harm",
+          "pos": "phr.",
+          "meaning": "造成伤害",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "colleague",
+          "pos": "n.",
+          "meaning": "同事",
+          "note": "笔记作 colleagues",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "wonder",
+          "pos": "v.",
+          "meaning": "想知道；探究",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "midazolam",
+          "pos": "n.",
+          "meaning": "咪达唑仑",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "sedative",
+          "pos": "n.",
+          "meaning": "镇静剂",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "surgical procedure",
+          "pos": "phr.",
+          "meaning": "外科手术",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "interfere with",
+          "pos": "phr.",
+          "meaning": "干扰；妨碍",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "internal clock",
+          "pos": "phr.",
+          "meaning": "生物钟",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "the most common",
+          "pos": "phr.",
+          "meaning": "最常用的",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "protect",
+          "pos": "v.",
+          "meaning": "保护",
+          "note": "笔记作 protects",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "heart",
+          "pos": "n.",
+          "meaning": "心脏",
+          "note": "笔记作 the heart",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "at night",
+          "pos": "phr.",
+          "meaning": "在夜间",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "currently",
+          "pos": "adv.",
+          "meaning": "当前；目前",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "guideline",
+          "pos": "n.",
+          "meaning": "准则；指导规范",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "regarding",
+          "pos": "prep.",
+          "meaning": "关于",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "administer",
+          "pos": "v.",
+          "meaning": "施用（药物）；给药；施行",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "research",
+          "pos": "n.",
+          "meaning": "研究；调查",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "do research",
+          "pos": "phr.",
+          "meaning": "做研究",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "carry out research",
+          "pos": "phr.",
+          "meaning": "开展研究",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "scientific research",
+          "pos": "phr.",
+          "meaning": "科学研究",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "determine",
+          "pos": "v.",
+          "meaning": "确定；查明",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "treatment",
+          "pos": "n.",
+          "meaning": "治疗；治疗方案",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "disease",
+          "pos": "n.",
+          "meaning": "疾病",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "take into account",
+          "pos": "phr.",
+          "meaning": "把…考虑在内",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "timing",
+          "pos": "n.",
+          "meaning": "时机；时间选择",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "more effective",
+          "pos": "phr.",
+          "meaning": "更有效的",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "header": "",
+      "entries": [
+        {
+          "term": "want",
+          "pos": "v.",
+          "meaning": "要；希望；想要；需要；需要…在场",
+          "note": "另作 adj.：受通缉的；笔记作 wanted",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "produce",
+          "pos": "v.",
+          "meaning": "生产；制造；制作；造出；引起；出示；产生",
+          "note": "",
+          "kind": "word",
+          "confidence": "medium"
+        },
+        {
+          "term": "elite",
+          "pos": "n.",
+          "meaning": "精英；上层人士；掌权人物；出类拔萃的人",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "dual",
+          "pos": "adj.",
+          "meaning": "双的；双重的；二重的；两部分的",
+          "note": "另作 n.：双数",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "aim",
+          "pos": "n.",
+          "meaning": "目标；目的；瞄准",
+          "note": "另作 v.：旨在；目的是；针对；指向；对准",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "mixed up",
+          "pos": "phr.",
+          "meaning": "混淆；搅在一起；纠缠不清",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "stress",
+          "pos": "n.",
+          "meaning": "压力；强调；重要性；紧张",
+          "note": "另作 v.：强调；着重；重读；原文：看重输赢胜过参与",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "take up",
+          "pos": "phr.",
+          "meaning": "参与；参加",
+          "note": "笔记作 taking up",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "intimidating",
+          "pos": "adj.",
+          "meaning": "吓人的；令人胆怯的",
+          "note": "对应动词 intimidate：恐吓；威胁",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "newcomer",
+          "pos": "n.",
+          "meaning": "新手；新来者",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "indeed",
+          "pos": "adv.",
+          "meaning": "事实上；的确；其实",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "absurd",
+          "pos": "adj.",
+          "meaning": "荒谬的；荒唐的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "state",
+          "pos": "n.",
+          "meaning": "状态；国家；政府；情况",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "involved",
+          "pos": "adj.",
+          "meaning": "参与的；卷入的；关注的；有联系的；复杂难懂的",
+          "note": "另作 v.（involve）：需要；影响；(使)参加；加入；包含；牵涉；牵连",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "fundamentally",
+          "pos": "adv.",
+          "meaning": "从根本上说；基本上；完全地",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "grassroots",
+          "pos": "",
+          "meaning": "普通民众；基层群众；基础；根源；民间自发的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "concept",
+          "pos": "n.",
+          "meaning": "概念；观念；思想；发明；创造",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "community",
+          "pos": "n.",
+          "meaning": "社区；社会；团体",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "association",
+          "pos": "n.",
+          "meaning": "关联；协会；联系；联盟；联合；联想",
+          "note": "笔记作 associations",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "providing",
+          "pos": "conj.",
+          "meaning": "如果；只要；假如",
+          "note": "另作 v.（provide）：提供；规定；供应；给予",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "common",
+          "pos": "adj.",
+          "meaning": "常见的；共同的；普通的",
+          "note": "另作 n.：公共的",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "goods",
+          "pos": "n.",
+          "meaning": "商品",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "space",
+          "pos": "n.",
+          "meaning": "空间；外层空间；空白",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "field",
+          "pos": "n.",
+          "meaning": "地；田；场地；牧场",
+          "note": "另作 v.：接；截；使参加比赛；笔记作 fields",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "pave",
+          "pos": "v.",
+          "meaning": "铺路",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "tennis",
+          "pos": "n.",
+          "meaning": "网球",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "netball courts",
+          "pos": "phr.",
+          "meaning": "篮球场",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "encouraging",
+          "pos": "adj.",
+          "meaning": "令人鼓舞的；振奋人心的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "encourage",
+          "pos": "v.",
+          "meaning": "鼓励；支持；促进；激励；刺激；助长",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "header": "",
+      "entries": [
+        {
+          "term": "very",
+          "pos": "adv.",
+          "meaning": "非常；恰好的",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "consider",
+          "pos": "v.",
+          "meaning": "考虑",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "impact",
+          "pos": "",
+          "meaning": "影响",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "without doubt",
+          "pos": "phr.",
+          "meaning": "毫无疑问",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        },
+        {
+          "term": "expect",
+          "pos": "v.",
+          "meaning": "期待；预料",
+          "note": "",
+          "kind": "word",
+          "confidence": "high"
+        },
+        {
+          "term": "centuries to come",
+          "pos": "phr.",
+          "meaning": "未来的数个世纪",
+          "note": "",
+          "kind": "phrase",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

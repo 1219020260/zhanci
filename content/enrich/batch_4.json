@@ -1,0 +1,828 @@
+{
+ "batch": 4,
+ "count": 137,
+ "items": [
+  {
+   "term": "professional",
+   "pos": "",
+   "meaning": "职业的",
+   "page": 18
+  },
+  {
+   "term": "saying",
+   "pos": "",
+   "meaning": "谚语；说法",
+   "page": 18
+  },
+  {
+   "term": "socialize",
+   "pos": "",
+   "meaning": "社交；交际",
+   "page": 18
+  },
+  {
+   "term": "symbolic",
+   "pos": "",
+   "meaning": "象征的",
+   "page": 18
+  },
+  {
+   "term": "tailored",
+   "pos": "",
+   "meaning": "剪裁合身的",
+   "page": 18
+  },
+  {
+   "term": "casual",
+   "pos": "",
+   "meaning": "休闲的",
+   "page": 19
+  },
+  {
+   "term": "colleague",
+   "pos": "n.",
+   "meaning": "同事",
+   "page": 19
+  },
+  {
+   "term": "creative",
+   "pos": "",
+   "meaning": "有创造力的",
+   "page": 19
+  },
+  {
+   "term": "finding",
+   "pos": "",
+   "meaning": "（研究）发现；结果",
+   "page": 19
+  },
+  {
+   "term": "open",
+   "pos": "",
+   "meaning": "放得开的；坦诚的",
+   "page": 19
+  },
+  {
+   "term": "relax",
+   "pos": "v.",
+   "meaning": "放松",
+   "page": 19
+  },
+  {
+   "term": "suit",
+   "pos": "",
+   "meaning": "西装",
+   "page": 19
+  },
+  {
+   "term": "support",
+   "pos": "",
+   "meaning": "支持",
+   "page": 19
+  },
+  {
+   "term": "advance",
+   "pos": "",
+   "meaning": "进步；进展",
+   "page": 20
+  },
+  {
+   "term": "availability",
+   "pos": "",
+   "meaning": "可获得性；充足供应",
+   "page": 20
+  },
+  {
+   "term": "battery",
+   "pos": "",
+   "meaning": "电池",
+   "page": 20
+  },
+  {
+   "term": "battery-powered",
+   "pos": "",
+   "meaning": "电池驱动的",
+   "page": 20
+  },
+  {
+   "term": "boost",
+   "pos": "",
+   "meaning": "提升；增加",
+   "page": 20
+  },
+  {
+   "term": "dismiss",
+   "pos": "",
+   "meaning": "不予考虑",
+   "page": 20
+  },
+  {
+   "term": "dot",
+   "pos": "",
+   "meaning": "遍布",
+   "page": 20
+  },
+  {
+   "term": "especially",
+   "pos": "",
+   "meaning": "尤其；特别",
+   "page": 20
+  },
+  {
+   "term": "investment",
+   "pos": "",
+   "meaning": "投资；投入",
+   "page": 20
+  },
+  {
+   "term": "manufacturer",
+   "pos": "",
+   "meaning": "制造商；生产厂商",
+   "page": 20
+  },
+  {
+   "term": "massive",
+   "pos": "",
+   "meaning": "大规模的",
+   "page": 20
+  },
+  {
+   "term": "message",
+   "pos": "",
+   "meaning": "说法；观点",
+   "page": 20
+  },
+  {
+   "term": "path",
+   "pos": "",
+   "meaning": "道路；途径",
+   "page": 20
+  },
+  {
+   "term": "provided",
+   "pos": "",
+   "meaning": "假如；如果",
+   "page": 20
+  },
+  {
+   "term": "put-down",
+   "pos": "",
+   "meaning": "反驳",
+   "page": 20
+  },
+  {
+   "term": "rapidly",
+   "pos": "",
+   "meaning": "迅速地",
+   "page": 20
+  },
+  {
+   "term": "rarity",
+   "pos": "",
+   "meaning": "稀罕事物",
+   "page": 20
+  },
+  {
+   "term": "recent",
+   "pos": "",
+   "meaning": "最近的；近期的",
+   "page": 20
+  },
+  {
+   "term": "renewables",
+   "pos": "",
+   "meaning": "可再生能源",
+   "page": 20
+  },
+  {
+   "term": "skeptic",
+   "pos": "",
+   "meaning": "怀疑者",
+   "page": 20
+  },
+  {
+   "term": "speech",
+   "pos": "",
+   "meaning": "演讲；讲话",
+   "page": 20
+  },
+  {
+   "term": "still",
+   "pos": "",
+   "meaning": "仍然；还",
+   "page": 20
+  },
+  {
+   "term": "underline",
+   "pos": "",
+   "meaning": "强调",
+   "page": 20
+  },
+  {
+   "term": "unreliable",
+   "pos": "",
+   "meaning": "不可靠的",
+   "page": 20
+  },
+  {
+   "term": "vehicle",
+   "pos": "",
+   "meaning": "车辆；交通工具",
+   "page": 20
+  },
+  {
+   "term": "actual",
+   "pos": "",
+   "meaning": "真实的；实际的",
+   "page": 21
+  },
+  {
+   "term": "amongst",
+   "pos": "",
+   "meaning": "在…之中",
+   "page": 21
+  },
+  {
+   "term": "beat",
+   "pos": "",
+   "meaning": "节拍",
+   "page": 21
+  },
+  {
+   "term": "composition",
+   "pos": "",
+   "meaning": "（音乐）作品；乐曲",
+   "page": 21
+  },
+  {
+   "term": "currently",
+   "pos": "adv.",
+   "meaning": "当前；目前；现时；时下",
+   "page": 21
+  },
+  {
+   "term": "definition",
+   "pos": "",
+   "meaning": "定义",
+   "page": 21
+  },
+  {
+   "term": "expressive",
+   "pos": "",
+   "meaning": "富有表现力的",
+   "page": 21
+  },
+  {
+   "term": "fade",
+   "pos": "",
+   "meaning": "消退；消失",
+   "page": 21
+  },
+  {
+   "term": "few",
+   "pos": "",
+   "meaning": "几乎没有",
+   "page": 21
+  },
+  {
+   "term": "foundation",
+   "pos": "",
+   "meaning": "基础；根基",
+   "page": 21
+  },
+  {
+   "term": "granted",
+   "pos": "",
+   "meaning": "诚然",
+   "page": 21
+  },
+  {
+   "term": "harmony",
+   "pos": "",
+   "meaning": "和声",
+   "page": 21
+  },
+  {
+   "term": "indicator",
+   "pos": "",
+   "meaning": "标志；迹象",
+   "page": 21
+  },
+  {
+   "term": "invention",
+   "pos": "",
+   "meaning": "发明；创造",
+   "page": 21
+  },
+  {
+   "term": "jazz",
+   "pos": "",
+   "meaning": "爵士乐",
+   "page": 21
+  },
+  {
+   "term": "mainstream",
+   "pos": "",
+   "meaning": "主流的",
+   "page": 21
+  },
+  {
+   "term": "melody",
+   "pos": "",
+   "meaning": "旋律",
+   "page": 21
+  },
+  {
+   "term": "opera",
+   "pos": "",
+   "meaning": "歌剧",
+   "page": 21
+  },
+  {
+   "term": "orchestra",
+   "pos": "",
+   "meaning": "管弦乐团；管弦乐队",
+   "page": 21
+  },
+  {
+   "term": "piece",
+   "pos": "",
+   "meaning": "（音乐）曲目；作品",
+   "page": 21
+  },
+  {
+   "term": "relevance",
+   "pos": "",
+   "meaning": "相关性；现实意义",
+   "page": 21
+  },
+  {
+   "term": "relevant",
+   "pos": "",
+   "meaning": "相关的；有意义的",
+   "page": 21
+  },
+  {
+   "term": "solely",
+   "pos": "",
+   "meaning": "仅仅；单独地",
+   "page": 21
+  },
+  {
+   "term": "subtle",
+   "pos": "adj.",
+   "meaning": "微妙的；不易察觉的",
+   "page": 21
+  },
+  {
+   "term": "symphonic",
+   "pos": "",
+   "meaning": "交响乐的",
+   "page": 21
+  },
+  {
+   "term": "taste",
+   "pos": "",
+   "meaning": "品味",
+   "page": 21
+  },
+  {
+   "term": "type",
+   "pos": "",
+   "meaning": "种类；类型",
+   "page": 21
+  },
+  {
+   "term": "typically",
+   "pos": "",
+   "meaning": "通常；一般",
+   "page": 21
+  },
+  {
+   "term": "wonder",
+   "pos": "v.",
+   "meaning": "想知道；疑惑；探究",
+   "page": 21
+  },
+  {
+   "term": "become",
+   "pos": "",
+   "meaning": "变成；适合（某人）",
+   "page": 22
+  },
+  {
+   "term": "bid",
+   "pos": "n.",
+   "meaning": "争取；试图；投标；出价；吩咐",
+   "page": 22
+  },
+  {
+   "term": "bleed-over",
+   "pos": "",
+   "meaning": "蔓延；渗透；波及",
+   "page": 22
+  },
+  {
+   "term": "device",
+   "pos": "",
+   "meaning": "装置；设备；仪器",
+   "page": 22
+  },
+  {
+   "term": "disengage",
+   "pos": "",
+   "meaning": "脱离；抽身；停止使用",
+   "page": 22
+  },
+  {
+   "term": "during",
+   "pos": "prep.",
+   "meaning": "在…期间",
+   "page": 22
+  },
+  {
+   "term": "engagement",
+   "pos": "",
+   "meaning": "投入；参与；沉浸",
+   "page": 22
+  },
+  {
+   "term": "exercise",
+   "pos": "n.",
+   "meaning": "运动；行使；练习；运用；实验；测试活动；锻炼",
+   "page": 22
+  },
+  {
+   "term": "infant",
+   "pos": "",
+   "meaning": "婴儿；幼儿",
+   "page": 22
+  },
+  {
+   "term": "maximal",
+   "pos": "",
+   "meaning": "最大限度的",
+   "page": 22
+  },
+  {
+   "term": "nonverbal",
+   "pos": "",
+   "meaning": "非语言",
+   "page": 22
+  },
+  {
+   "term": "observation",
+   "pos": "",
+   "meaning": "观察；观测；遵守；奉行；注意",
+   "page": 22
+  },
+  {
+   "term": "promote",
+   "pos": "v.",
+   "meaning": "促进；推广",
+   "page": 22
+  },
+  {
+   "term": "saw",
+   "pos": "v.",
+   "meaning": "看见；见到；锯",
+   "page": 22
+  },
+  {
+   "term": "separate",
+   "pos": "",
+   "meaning": "单独的；另一项",
+   "page": 22
+  },
+  {
+   "term": "start",
+   "pos": "",
+   "meaning": "开始",
+   "page": 22
+  },
+  {
+   "term": "tension",
+   "pos": "",
+   "meaning": "紧张；拉伸；矛盾；对立；烦躁",
+   "page": 22
+  },
+  {
+   "term": "verbal",
+   "pos": "",
+   "meaning": "口头的；文字的；动词的",
+   "page": 22
+  },
+  {
+   "term": "absence",
+   "pos": "",
+   "meaning": "缺乏；缺少；缺席",
+   "page": 23
+  },
+  {
+   "term": "create",
+   "pos": "",
+   "meaning": "组建；创建",
+   "page": 23
+  },
+  {
+   "term": "either...or",
+   "pos": "",
+   "meaning": "要么…要么",
+   "page": 23
+  },
+  {
+   "term": "hard",
+   "pos": "",
+   "meaning": "费力地；艰难地",
+   "page": 23
+  },
+  {
+   "term": "impersonal",
+   "pos": "",
+   "meaning": "冷淡的；缺乏人情味的",
+   "page": 23
+  },
+  {
+   "term": "impossible",
+   "pos": "",
+   "meaning": "不可能的",
+   "page": 23
+  },
+  {
+   "term": "infrequent",
+   "pos": "",
+   "meaning": "不常发生的；稀少的",
+   "page": 23
+  },
+  {
+   "term": "laptop",
+   "pos": "",
+   "meaning": "笔记本电脑",
+   "page": 23
+  },
+  {
+   "term": "little",
+   "pos": "",
+   "meaning": "几乎没有（表否定）",
+   "page": 23
+  },
+  {
+   "term": "may",
+   "pos": "",
+   "meaning": "可能；也许",
+   "page": 23
+  },
+  {
+   "term": "middle",
+   "pos": "",
+   "meaning": "中间的",
+   "page": 23
+  },
+  {
+   "term": "most",
+   "pos": "",
+   "meaning": "大部分；大多数",
+   "page": 23
+  },
+  {
+   "term": "other",
+   "pos": "",
+   "meaning": "另外的；不同的",
+   "page": 23
+  },
+  {
+   "term": "peer",
+   "pos": "",
+   "meaning": "同龄人；同学；同伴",
+   "page": 23
+  },
+  {
+   "term": "perhaps",
+   "pos": "adv.",
+   "meaning": "也许；或许",
+   "page": 23
+  },
+  {
+   "term": "professor",
+   "pos": "",
+   "meaning": "教授",
+   "page": 23
+  },
+  {
+   "term": "reliable",
+   "pos": "",
+   "meaning": "可靠的；稳定的",
+   "page": 23
+  },
+  {
+   "term": "through",
+   "pos": "",
+   "meaning": "通过",
+   "page": 23
+  },
+  {
+   "term": "activity",
+   "pos": "n.",
+   "meaning": "活动；活跃；热闹状况；安排要做的事情；任务",
+   "page": 24
+  },
+  {
+   "term": "attention",
+   "pos": "n.",
+   "meaning": "注意；关注；注意力；关心；兴趣；专心",
+   "page": 24
+  },
+  {
+   "term": "authority",
+   "pos": "",
+   "meaning": "授权；权力；批准",
+   "page": 24
+  },
+  {
+   "term": "preside",
+   "pos": "",
+   "meaning": "主持；担任（会议）主席",
+   "page": 24
+  },
+  {
+   "term": "provision",
+   "pos": "n.",
+   "meaning": "提供；规定；条款；准备；供给；粮食；给养",
+   "page": 24
+  },
+  {
+   "term": "squeeze",
+   "pos": "",
+   "meaning": "挤压",
+   "page": 24
+  },
+  {
+   "term": "strategy",
+   "pos": "",
+   "meaning": "战略；策略；规划；行动计划",
+   "page": 24
+  },
+  {
+   "term": "successive",
+   "pos": "",
+   "meaning": "连续的；相继的；接连的",
+   "page": 24
+  },
+  {
+   "term": "wordy",
+   "pos": "",
+   "meaning": "冗长的；话多的",
+   "page": 24
+  },
+  {
+   "term": "worthy",
+   "pos": "",
+   "meaning": "值得的；有价值的；值得注意的；值得尊敬的",
+   "page": 24
+  },
+  {
+   "term": "active",
+   "pos": "adj.",
+   "meaning": "活跃的；积极的；起作用的",
+   "page": 25
+  },
+  {
+   "term": "best",
+   "pos": "adj.",
+   "meaning": "最好的",
+   "page": 25
+  },
+  {
+   "term": "consequently",
+   "pos": "adv.",
+   "meaning": "因此；所以",
+   "page": 25
+  },
+  {
+   "term": "cycle",
+   "pos": "n.",
+   "meaning": "循环；周期",
+   "page": 25
+  },
+  {
+   "term": "differ",
+   "pos": "v.",
+   "meaning": "有差异；不同",
+   "page": 25
+  },
+  {
+   "term": "drug",
+   "pos": "n.",
+   "meaning": "药物；毒品",
+   "page": 25
+  },
+  {
+   "term": "effectiveness",
+   "pos": "n.",
+   "meaning": "有效性；药效",
+   "page": 25
+  },
+  {
+   "term": "fat",
+   "pos": "n.",
+   "meaning": "脂肪；肥肉",
+   "page": 25
+  },
+  {
+   "term": "follow",
+   "pos": "v.",
+   "meaning": "遵循；依照；跟随；听从；接受",
+   "page": 25
+  },
+  {
+   "term": "function",
+   "pos": "n.",
+   "meaning": "机能；功能",
+   "page": 25
+  },
+  {
+   "term": "increased",
+   "pos": "adj.",
+   "meaning": "增加的",
+   "page": 25
+  },
+  {
+   "term": "influence",
+   "pos": "v.",
+   "meaning": "影响",
+   "page": 25
+  },
+  {
+   "term": "intake",
+   "pos": "n.",
+   "meaning": "摄入",
+   "page": 25
+  },
+  {
+   "term": "logically",
+   "pos": "adv.",
+   "meaning": "逻辑上",
+   "page": 25
+  },
+  {
+   "term": "mean",
+   "pos": "v.",
+   "meaning": "意思是；意味着；有重要性的",
+   "page": 25
+  },
+  {
+   "term": "medicine",
+   "pos": "n.",
+   "meaning": "药物；药品",
+   "page": 25
+  },
+  {
+   "term": "modify",
+   "pos": "v.",
+   "meaning": "修改；改变",
+   "page": 25
+  },
+  {
+   "term": "organism",
+   "pos": "n.",
+   "meaning": "有机体；生物",
+   "page": 25
+  },
+  {
+   "term": "oversight",
+   "pos": "n.",
+   "meaning": "疏忽；疏漏",
+   "page": 25
+  },
+  {
+   "term": "physician",
+   "pos": "n.",
+   "meaning": "内科医生",
+   "page": 25
+  },
+  {
+   "term": "prescribe",
+   "pos": "v.",
+   "meaning": "开药",
+   "page": 25
+  },
+  {
+   "term": "protein",
+   "pos": "n.",
+   "meaning": "蛋白质",
+   "page": 25
+  },
+  {
+   "term": "rarely",
+   "pos": "adv.",
+   "meaning": "很少；几乎不",
+   "page": 25
+  },
+  {
+   "term": "rest",
+   "pos": "n.",
+   "meaning": "休息",
+   "page": 25
+  }
+ ]
+}

@@ -1,0 +1,1470 @@
+{
+ "part": 1,
+ "count": 244,
+ "items": [
+  {
+   "term": "an emphasis on",
+   "pos": "phr.",
+   "meaning": "着重于；把重点放在",
+   "page": 1
+  },
+  {
+   "term": "be able to",
+   "pos": "phr.",
+   "meaning": "能够；可以…的；能够做到…的",
+   "page": 1
+  },
+  {
+   "term": "classroom sessions",
+   "pos": "phr.",
+   "meaning": "线下课堂；面授课程",
+   "page": 1
+  },
+  {
+   "term": "critical thinking",
+   "pos": "phr.",
+   "meaning": "批判性思维",
+   "page": 1
+  },
+  {
+   "term": "fail to do",
+   "pos": "phr.",
+   "meaning": "没能做到；未能",
+   "page": 1
+  },
+  {
+   "term": "in which",
+   "pos": "phr.",
+   "meaning": "在其中",
+   "page": 1
+  },
+  {
+   "term": "learning experience",
+   "pos": "phr.",
+   "meaning": "学习体验",
+   "page": 1
+  },
+  {
+   "term": "not be able to",
+   "pos": "phr.",
+   "meaning": "不能够；没法",
+   "page": 1
+  },
+  {
+   "term": "put sb. at a disadvantage",
+   "pos": "phr.",
+   "meaning": "使某人处于不利地位",
+   "page": 1
+  },
+  {
+   "term": "quality education",
+   "pos": "phr.",
+   "meaning": "高质量教育",
+   "page": 1
+  },
+  {
+   "term": "rather than",
+   "pos": "phr.",
+   "meaning": "而不是",
+   "page": 1
+  },
+  {
+   "term": "around their local park",
+   "pos": "phr.",
+   "meaning": "在她们当地的公园周围",
+   "page": 2
+  },
+  {
+   "term": "begin with",
+   "pos": "phr.",
+   "meaning": "以…开始；开始于…",
+   "page": 2
+  },
+  {
+   "term": "in the run-up to",
+   "pos": "phr.",
+   "meaning": "在…前夕",
+   "page": 2
+  },
+  {
+   "term": "range from",
+   "pos": "phr.",
+   "meaning": "从…到…不等",
+   "page": 2
+  },
+  {
+   "term": "set off",
+   "pos": "v.",
+   "meaning": "出发；动身；启程",
+   "page": 2
+  },
+  {
+   "term": "up to",
+   "pos": "phr.",
+   "meaning": "多达；长达",
+   "page": 2
+  },
+  {
+   "term": "a kind of",
+   "pos": "phr.",
+   "meaning": "一种；某种",
+   "page": 3
+  },
+  {
+   "term": "a mark of",
+   "pos": "phr.",
+   "meaning": "…的标志",
+   "page": 3
+  },
+  {
+   "term": "accepted wisdom",
+   "pos": "phr.",
+   "meaning": "公认的看法；普遍共识",
+   "page": 3
+  },
+  {
+   "term": "be gained",
+   "pos": "phr.",
+   "meaning": "被获得；收获；获益",
+   "page": 3
+  },
+  {
+   "term": "be overwhelmed by",
+   "pos": "phr.",
+   "meaning": "被…难住；对…不知所措",
+   "page": 3
+  },
+  {
+   "term": "be seen as",
+   "pos": "phr.",
+   "meaning": "被看作",
+   "page": 3
+  },
+  {
+   "term": "be stuck with",
+   "pos": "phr.",
+   "meaning": "粘着；摆脱不掉",
+   "page": 3
+  },
+  {
+   "term": "by doing sth",
+   "pos": "phr.",
+   "meaning": "通过做某事",
+   "page": 3
+  },
+  {
+   "term": "chew gum",
+   "pos": "phr.",
+   "meaning": "口香糖；嚼口香糖",
+   "page": 3
+  },
+  {
+   "term": "economic engine",
+   "pos": "phr.",
+   "meaning": "经济引擎",
+   "page": 3
+  },
+  {
+   "term": "force sb to do sth",
+   "pos": "phr.",
+   "meaning": "强迫某人做某事",
+   "page": 3
+  },
+  {
+   "term": "just about",
+   "pos": "phr.",
+   "meaning": "几乎；差不多",
+   "page": 3
+  },
+  {
+   "term": "make it academically",
+   "pos": "phr.",
+   "meaning": "在学业上取得成功",
+   "page": 3
+  },
+  {
+   "term": "on one hand",
+   "pos": "phr.",
+   "meaning": "一方面",
+   "page": 3
+  },
+  {
+   "term": "once was",
+   "pos": "phr.",
+   "meaning": "曾经的样子",
+   "page": 3
+  },
+  {
+   "term": "vocational education",
+   "pos": "phr.",
+   "meaning": "职业教育",
+   "page": 3
+  },
+  {
+   "term": "work with one's hands",
+   "pos": "phr.",
+   "meaning": "动手劳作；干体力活",
+   "page": 3
+  },
+  {
+   "term": "a number of",
+   "pos": "phr.",
+   "meaning": "许多；不少",
+   "page": 4
+  },
+  {
+   "term": "another approach to",
+   "pos": "phr.",
+   "meaning": "另一种…的方法",
+   "page": 4
+  },
+  {
+   "term": "at any given point",
+   "pos": "phr.",
+   "meaning": "在任意时刻",
+   "page": 4
+  },
+  {
+   "term": "be it ... or",
+   "pos": "phr.",
+   "meaning": "不管是…还是…",
+   "page": 4
+  },
+  {
+   "term": "both sides",
+   "pos": "phr.",
+   "meaning": "双方；两方",
+   "page": 4
+  },
+  {
+   "term": "dedicated to",
+   "pos": "phr.",
+   "meaning": "专注于；致力于",
+   "page": 4
+  },
+  {
+   "term": "deep scheduling",
+   "pos": "phr.",
+   "meaning": "深度排期",
+   "page": 4
+  },
+  {
+   "term": "deep work",
+   "pos": "phr.",
+   "meaning": "深度工作",
+   "page": 4
+  },
+  {
+   "term": "doctor's appointment",
+   "pos": "phr.",
+   "meaning": "医生预约；问诊",
+   "page": 4
+  },
+  {
+   "term": "even if",
+   "pos": "conj.",
+   "meaning": "即使；尽管",
+   "page": 4
+  },
+  {
+   "term": "focus time",
+   "pos": "phr.",
+   "meaning": "专注时间",
+   "page": 4
+  },
+  {
+   "term": "get more done",
+   "pos": "phr.",
+   "meaning": "完成更多任务；完成更多的工作",
+   "page": 4
+  },
+  {
+   "term": "have ... scheduled",
+   "pos": "phr.",
+   "meaning": "安排好",
+   "page": 4
+  },
+  {
+   "term": "important meeting",
+   "pos": "phr.",
+   "meaning": "重要会议",
+   "page": 4
+  },
+  {
+   "term": "in less time",
+   "pos": "phr.",
+   "meaning": "在更短时间内",
+   "page": 4
+  },
+  {
+   "term": "less time",
+   "pos": "phr.",
+   "meaning": "更少的时间",
+   "page": 4
+  },
+  {
+   "term": "protect this time",
+   "pos": "phr.",
+   "meaning": "守住、保护好这段时间",
+   "page": 4
+  },
+  {
+   "term": "put a premium on",
+   "pos": "phr.",
+   "meaning": "重视；推崇",
+   "page": 4
+  },
+  {
+   "term": "seize moments",
+   "pos": "phr.",
+   "meaning": "抓住时机",
+   "page": 4
+  },
+  {
+   "term": "stick to",
+   "pos": "phr.",
+   "meaning": "坚持",
+   "page": 4
+  },
+  {
+   "term": "the art of",
+   "pos": "phr.",
+   "meaning": "…的技艺/门道",
+   "page": 4
+  },
+  {
+   "term": "throughout the day",
+   "pos": "phr.",
+   "meaning": "一整天",
+   "page": 4
+  },
+  {
+   "term": "academic pursuits",
+   "pos": "phr.",
+   "meaning": "学业；求学",
+   "page": 5
+  },
+  {
+   "term": "adjust to",
+   "pos": "phr.",
+   "meaning": "适应",
+   "page": 5
+  },
+  {
+   "term": "be convinced of",
+   "pos": "phr.",
+   "meaning": "信服",
+   "page": 5
+  },
+  {
+   "term": "brand new",
+   "pos": "phr.",
+   "meaning": "全新的；崭新的",
+   "page": 5
+  },
+  {
+   "term": "by preparing",
+   "pos": "phr.",
+   "meaning": "通过准备",
+   "page": 5
+  },
+  {
+   "term": "despite common misconceptions",
+   "pos": "phr.",
+   "meaning": "尽管存在这些普遍的误解",
+   "page": 5
+  },
+  {
+   "term": "environmental changes",
+   "pos": "phr.",
+   "meaning": "环境变化",
+   "page": 5
+  },
+  {
+   "term": "focus on",
+   "pos": "phr.",
+   "meaning": "专注于；集中注意力于…；聚焦；关注；集中（于）",
+   "page": 5
+  },
+  {
+   "term": "impact on sth",
+   "pos": "phr.",
+   "meaning": "对…的影响",
+   "page": 5
+  },
+  {
+   "term": "in fact",
+   "pos": "phr.",
+   "meaning": "事实上；实际上",
+   "page": 5
+  },
+  {
+   "term": "lessen the blow",
+   "pos": "phr.",
+   "meaning": "减轻冲击；降低打击",
+   "page": 5
+  },
+  {
+   "term": "pull back",
+   "pos": "phr.",
+   "meaning": "拖后腿",
+   "page": 5
+  },
+  {
+   "term": "push sb ahead",
+   "pos": "phr.",
+   "meaning": "推动某人进步",
+   "page": 5
+  },
+  {
+   "term": "struggle with",
+   "pos": "phr.",
+   "meaning": "难以应付；纠结",
+   "page": 5
+  },
+  {
+   "term": "take a year off",
+   "pos": "phr.",
+   "meaning": "休一年假；空档一年",
+   "page": 5
+  },
+  {
+   "term": "throw sb into sth",
+   "pos": "phr.",
+   "meaning": "把某人扔进",
+   "page": 5
+  },
+  {
+   "term": "be based on",
+   "pos": "phr.",
+   "meaning": "以…为基础；建立在…之上",
+   "page": 6
+  },
+  {
+   "term": "be born out of",
+   "pos": "phr.",
+   "meaning": "源于；产生于",
+   "page": 6
+  },
+  {
+   "term": "be concerned that",
+   "pos": "phr.",
+   "meaning": "认为；觉得",
+   "page": 6
+  },
+  {
+   "term": "be sensitive to",
+   "pos": "phr.",
+   "meaning": "对…敏感；留意",
+   "page": 6
+  },
+  {
+   "term": "capture one's attention",
+   "pos": "phr.",
+   "meaning": "获取某人关注",
+   "page": 6
+  },
+  {
+   "term": "developmental psychologist",
+   "pos": "phr.",
+   "meaning": "发展心理学",
+   "page": 6
+  },
+  {
+   "term": "devised by",
+   "pos": "phr.",
+   "meaning": "由…设计",
+   "page": 6
+  },
+  {
+   "term": "expose sb. to sth",
+   "pos": "phr.",
+   "meaning": "使某人接触某物",
+   "page": 6
+  },
+  {
+   "term": "exquisitely present",
+   "pos": "phr.",
+   "meaning": "全身心在场；全然投入陪伴",
+   "page": 6
+  },
+  {
+   "term": "have a break from sb",
+   "pos": "phr.",
+   "meaning": "暂时离开某人歇一歇",
+   "page": 6
+  },
+  {
+   "term": "just because ... doesn't mean",
+   "pos": "phr.",
+   "meaning": "仅仅因为…不代表",
+   "page": 6
+  },
+  {
+   "term": "no value",
+   "pos": "phr.",
+   "meaning": "没有价值的",
+   "page": 6
+  },
+  {
+   "term": "on the other hand",
+   "pos": "phr.",
+   "meaning": "另一方面",
+   "page": 6
+  },
+  {
+   "term": "oppressive ideology",
+   "pos": "phr.",
+   "meaning": "压抑的观念",
+   "page": 6
+  },
+  {
+   "term": "put on",
+   "pos": "phr.",
+   "meaning": "提出（表情、神态）；穿上（衣服）；上演；举办；增加（体重）；打开（电器）",
+   "page": 6
+  },
+  {
+   "term": "still face experiment",
+   "pos": "phr.",
+   "meaning": "面无表情实验",
+   "page": 6
+  },
+  {
+   "term": "verbal or nonverbal expressions",
+   "pos": "phr.",
+   "meaning": "语言或非语言的表达",
+   "page": 6
+  },
+  {
+   "term": "visual social feedback",
+   "pos": "phr.",
+   "meaning": "视觉社交反馈",
+   "page": 6
+  },
+  {
+   "term": "a commitment to do sth",
+   "pos": "phr.",
+   "meaning": "承诺做某事；投入做某事",
+   "page": 7
+  },
+  {
+   "term": "account for",
+   "pos": "phr.",
+   "meaning": "（数量、比例）占；解释",
+   "page": 7
+  },
+  {
+   "term": "around the world",
+   "pos": "phr.",
+   "meaning": "全球范围内",
+   "page": 7
+  },
+  {
+   "term": "belong to",
+   "pos": "phr.",
+   "meaning": "属于",
+   "page": 7
+  },
+  {
+   "term": "close to",
+   "pos": "phr.",
+   "meaning": "接近；将近",
+   "page": 7
+  },
+  {
+   "term": "drop by",
+   "pos": "phr.",
+   "meaning": "下降了…",
+   "page": 7
+  },
+  {
+   "term": "enough sth to do sth",
+   "pos": "phr.",
+   "meaning": "足够的某物用来做某事",
+   "page": 7
+  },
+  {
+   "term": "for example",
+   "pos": "phr.",
+   "meaning": "例如",
+   "page": 7
+  },
+  {
+   "term": "for the first time",
+   "pos": "phr.",
+   "meaning": "首次；第一次",
+   "page": 7
+  },
+  {
+   "term": "fossil fuels",
+   "pos": "phr.",
+   "meaning": "化石燃料",
+   "page": 7
+  },
+  {
+   "term": "go on line",
+   "pos": "phr.",
+   "meaning": "并网；投入使用",
+   "page": 7
+  },
+  {
+   "term": "in many parts of the world",
+   "pos": "phr.",
+   "meaning": "在世界上很多地区",
+   "page": 7
+  },
+  {
+   "term": "in march",
+   "pos": "phr.",
+   "meaning": "在三月",
+   "page": 7
+  },
+  {
+   "term": "in the past",
+   "pos": "phr.",
+   "meaning": "在过去…时间里",
+   "page": 7
+  },
+  {
+   "term": "more than",
+   "pos": "phr.",
+   "meaning": "超过；多于；超出；非常；极其；超出需要",
+   "page": 7
+  },
+  {
+   "term": "pick up momentum",
+   "pos": "phr.",
+   "meaning": "势头增加；加快发展",
+   "page": 7
+  },
+  {
+   "term": "provide sth",
+   "pos": "phr.",
+   "meaning": "提供某物",
+   "page": 7
+  },
+  {
+   "term": "renewable sources",
+   "pos": "phr.",
+   "meaning": "可再生能源",
+   "page": 7
+  },
+  {
+   "term": "solar panels",
+   "pos": "phr.",
+   "meaning": "太阳能板",
+   "page": 7
+  },
+  {
+   "term": "stem from",
+   "pos": "phr.",
+   "meaning": "源于；由…造成",
+   "page": 7
+  },
+  {
+   "term": "take the lead",
+   "pos": "phr.",
+   "meaning": "领先；占据主导",
+   "page": 7
+  },
+  {
+   "term": "the rest of",
+   "pos": "phr.",
+   "meaning": "剩余的部分",
+   "page": 7
+  },
+  {
+   "term": "the us energy information administration",
+   "pos": "phr.",
+   "meaning": "美国能源信息署",
+   "page": 7
+  },
+  {
+   "term": "wind and solar power",
+   "pos": "phr.",
+   "meaning": "风能与太阳能发电",
+   "page": 7
+  },
+  {
+   "term": "wind turbines",
+   "pos": "phr.",
+   "meaning": "风力发电机",
+   "page": 7
+  },
+  {
+   "term": "a few",
+   "pos": "phr.",
+   "meaning": "几个",
+   "page": 8
+  },
+  {
+   "term": "a large number of",
+   "pos": "phr.",
+   "meaning": "大量的",
+   "page": 8
+  },
+  {
+   "term": "a means to",
+   "pos": "phr.",
+   "meaning": "…的手段；方式",
+   "page": 8
+  },
+  {
+   "term": "a passing grade",
+   "pos": "phr.",
+   "meaning": "及格分数",
+   "page": 8
+  },
+  {
+   "term": "a way",
+   "pos": "phr.",
+   "meaning": "一种方式；办法",
+   "page": 8
+  },
+  {
+   "term": "at one's own pace",
+   "pos": "phr.",
+   "meaning": "按照某人自己的节奏",
+   "page": 8
+  },
+  {
+   "term": "be advertised as",
+   "pos": "phr.",
+   "meaning": "被宣传为",
+   "page": 8
+  },
+  {
+   "term": "be designed for",
+   "pos": "phr.",
+   "meaning": "为…而设计",
+   "page": 8
+  },
+  {
+   "term": "be enrolled in",
+   "pos": "phr.",
+   "meaning": "选修；注册（课程）",
+   "page": 8
+  },
+  {
+   "term": "begin to do",
+   "pos": "phr.",
+   "meaning": "开始做…",
+   "page": 8
+  },
+  {
+   "term": "busy schedules",
+   "pos": "phr.",
+   "meaning": "繁忙的日程",
+   "page": 8
+  },
+  {
+   "term": "come to realize",
+   "pos": "phr.",
+   "meaning": "逐渐意识到",
+   "page": 8
+  },
+  {
+   "term": "course material",
+   "pos": "phr.",
+   "meaning": "课程内容；教材",
+   "page": 8
+  },
+  {
+   "term": "course requirements",
+   "pos": "phr.",
+   "meaning": "课程要求",
+   "page": 8
+  },
+  {
+   "term": "desire to do sth",
+   "pos": "phr.",
+   "meaning": "做某事的意愿；渴望",
+   "page": 8
+  },
+  {
+   "term": "engage with",
+   "pos": "phr.",
+   "meaning": "投入；认真钻研；积极理解",
+   "page": 8
+  },
+  {
+   "term": "fall semester",
+   "pos": "phr.",
+   "meaning": "秋季学期",
+   "page": 8
+  },
+  {
+   "term": "first of all",
+   "pos": "phr.",
+   "meaning": "首先",
+   "page": 8
+  },
+  {
+   "term": "for sb to do",
+   "pos": "phr.",
+   "meaning": "供某人去做某事",
+   "page": 8
+  },
+  {
+   "term": "in depth",
+   "pos": "phr.",
+   "meaning": "深入地",
+   "page": 8
+  },
+  {
+   "term": "interact with",
+   "pos": "phr.",
+   "meaning": "钻研；深入理解；接触；与…互动；交往",
+   "page": 8
+  },
+  {
+   "term": "last fall semester",
+   "pos": "phr.",
+   "meaning": "去年秋季学期",
+   "page": 8
+  },
+  {
+   "term": "most of",
+   "pos": "phr.",
+   "meaning": "…中的大多数",
+   "page": 8
+  },
+  {
+   "term": "online classes",
+   "pos": "phr.",
+   "meaning": "网课；线上课程",
+   "page": 8
+  },
+  {
+   "term": "short and simple",
+   "pos": "phr.",
+   "meaning": "简短简单",
+   "page": 8
+  },
+  {
+   "term": "tend to do",
+   "pos": "phr.",
+   "meaning": "往往；倾向于；倾向于做",
+   "page": 8
+  },
+  {
+   "term": "a combination of",
+   "pos": "phr.",
+   "meaning": "…的结合；多种因素叠加",
+   "page": 9
+  },
+  {
+   "term": "an increase in sth",
+   "pos": "phr.",
+   "meaning": "…方面的增长",
+   "page": 9
+  },
+  {
+   "term": "bachelor's degree",
+   "pos": "phr.",
+   "meaning": "学士学位",
+   "page": 9
+  },
+  {
+   "term": "by category",
+   "pos": "phr.",
+   "meaning": "按类别",
+   "page": 9
+  },
+  {
+   "term": "chat with",
+   "pos": "phr.",
+   "meaning": "和…聊天",
+   "page": 9
+  },
+  {
+   "term": "continue working",
+   "pos": "phr.",
+   "meaning": "继续工作",
+   "page": 9
+  },
+  {
+   "term": "contribute to",
+   "pos": "phr.",
+   "meaning": "促成；导致；推动",
+   "page": 9
+  },
+  {
+   "term": "delay retirement",
+   "pos": "phr.",
+   "meaning": "推迟退休",
+   "page": 9
+  },
+  {
+   "term": "depend on",
+   "pos": "phr.",
+   "meaning": "取决于",
+   "page": 9
+  },
+  {
+   "term": "economics professor",
+   "pos": "phr.",
+   "meaning": "经济学教授",
+   "page": 9
+  },
+  {
+   "term": "educational attainment",
+   "pos": "phr.",
+   "meaning": "受教育程度",
+   "page": 9
+  },
+  {
+   "term": "financial consideration",
+   "pos": "phr.",
+   "meaning": "经济方面的考量",
+   "page": 9
+  },
+  {
+   "term": "for a different reason",
+   "pos": "phr.",
+   "meaning": "由于不同的原因",
+   "page": 9
+  },
+  {
+   "term": "in addition to",
+   "pos": "phr.",
+   "meaning": "除…之外",
+   "page": 9
+  },
+  {
+   "term": "in the number of",
+   "pos": "phr.",
+   "meaning": "…的数量",
+   "page": 9
+  },
+  {
+   "term": "make a decision",
+   "pos": "phr.",
+   "meaning": "做决定",
+   "page": 9
+  },
+  {
+   "term": "over the past 20 years",
+   "pos": "phr.",
+   "meaning": "在过去20年间",
+   "page": 9
+  },
+  {
+   "term": "plan to do",
+   "pos": "phr.",
+   "meaning": "计划做",
+   "page": 9
+  },
+  {
+   "term": "private sector",
+   "pos": "phr.",
+   "meaning": "私营部门",
+   "page": 9
+  },
+  {
+   "term": "real wages",
+   "pos": "phr.",
+   "meaning": "实际工资",
+   "page": 9
+  },
+  {
+   "term": "retirement plans",
+   "pos": "phr.",
+   "meaning": "退休计划",
+   "page": 9
+  },
+  {
+   "term": "rise from ... to",
+   "pos": "phr.",
+   "meaning": "从…上升到…",
+   "page": 9
+  },
+  {
+   "term": "shift away from",
+   "pos": "phr.",
+   "meaning": "从…转向；脱离",
+   "page": 9
+  },
+  {
+   "term": "traditional pension",
+   "pos": "phr.",
+   "meaning": "传统养老金",
+   "page": 9
+  },
+  {
+   "term": "type of work",
+   "pos": "phr.",
+   "meaning": "工作类型",
+   "page": 9
+  },
+  {
+   "term": "up until that point",
+   "pos": "phr.",
+   "meaning": "直到那个时候",
+   "page": 9
+  },
+  {
+   "term": "work into their 70s",
+   "pos": "phr.",
+   "meaning": "七十多岁仍继续工作",
+   "page": 9
+  },
+  {
+   "term": "as sb. puts it",
+   "pos": "phr.",
+   "meaning": "正如某人所说",
+   "page": 10
+  },
+  {
+   "term": "federal tax dollars",
+   "pos": "phr.",
+   "meaning": "联邦税款",
+   "page": 10
+  },
+  {
+   "term": "fighting fires",
+   "pos": "phr.",
+   "meaning": "扑灭火灾",
+   "page": 10
+  },
+  {
+   "term": "fire ecology",
+   "pos": "phr.",
+   "meaning": "火灾生态学",
+   "page": 10
+  },
+  {
+   "term": "go towards sth",
+   "pos": "phr.",
+   "meaning": "（资金）用于；投入到某事",
+   "page": 10
+  },
+  {
+   "term": "going into",
+   "pos": "phr.",
+   "meaning": "投入（资金）",
+   "page": 10
+  },
+  {
+   "term": "how often",
+   "pos": "phr.",
+   "meaning": "多久一次；有多频繁",
+   "page": 10
+  },
+  {
+   "term": "in effect",
+   "pos": "phr.",
+   "meaning": "实际上",
+   "page": 10
+  },
+  {
+   "term": "other work",
+   "pos": "phr.",
+   "meaning": "其他工作",
+   "page": 10
+  },
+  {
+   "term": "spend ... on sth",
+   "pos": "phr.",
+   "meaning": "在某事上花费",
+   "page": 10
+  },
+  {
+   "term": "spend money (in) doing sth",
+   "pos": "phr.",
+   "meaning": "花（钱）做某事",
+   "page": 10
+  },
+  {
+   "term": "such as",
+   "pos": "phr.",
+   "meaning": "例如",
+   "page": 10
+  },
+  {
+   "term": "us forest service",
+   "pos": "phr.",
+   "meaning": "美国林务局",
+   "page": 10
+  },
+  {
+   "term": "a shift in",
+   "pos": "phr.",
+   "meaning": "…方面的转变",
+   "page": 11
+  },
+  {
+   "term": "at the expense of",
+   "pos": "phr.",
+   "meaning": "以…为代价",
+   "page": 11
+  },
+  {
+   "term": "be likely to do",
+   "pos": "phr.",
+   "meaning": "有可能做；有可能做…；有可能做某事",
+   "page": 11
+  },
+  {
+   "term": "be lost to",
+   "pos": "phr.",
+   "meaning": "毁于…",
+   "page": 11
+  },
+  {
+   "term": "concentrate on",
+   "pos": "phr.",
+   "meaning": "集中于",
+   "page": 11
+  },
+  {
+   "term": "federal dollars",
+   "pos": "phr.",
+   "meaning": "联邦资金；文中代指政府经费",
+   "page": 11
+  },
+  {
+   "term": "for one thing",
+   "pos": "phr.",
+   "meaning": "一方面",
+   "page": 11
+  },
+  {
+   "term": "greenhouse gases",
+   "pos": "phr.",
+   "meaning": "温室气体",
+   "page": 11
+  },
+  {
+   "term": "take a magnifying glass to sth",
+   "pos": "phr.",
+   "meaning": "仔细审视；放大检视某事",
+   "page": 11
+  },
+  {
+   "term": "wait a minute",
+   "pos": "phr.",
+   "meaning": "等一下",
+   "page": 11
+  },
+  {
+   "term": "a view of",
+   "pos": "phr.",
+   "meaning": "对…的看法",
+   "page": 12
+  },
+  {
+   "term": "as ... as possible",
+   "pos": "phr.",
+   "meaning": "尽可能…",
+   "page": 12
+  },
+  {
+   "term": "at the same time",
+   "pos": "phr.",
+   "meaning": "与此同时",
+   "page": 12
+  },
+  {
+   "term": "be crucial to",
+   "pos": "phr.",
+   "meaning": "对…至关重要",
+   "page": 12
+  },
+  {
+   "term": "be linked",
+   "pos": "phr.",
+   "meaning": "相互关联",
+   "page": 12
+  },
+  {
+   "term": "connection with",
+   "pos": "phr.",
+   "meaning": "与…的联系",
+   "page": 12
+  },
+  {
+   "term": "develop the laws, policies and practices",
+   "pos": "phr.",
+   "meaning": "制定法律法规、政策及实践方案",
+   "page": 12
+  },
+  {
+   "term": "fail to do sth",
+   "pos": "phr.",
+   "meaning": "没能做某事",
+   "page": 12
+  },
+  {
+   "term": "go both ways",
+   "pos": "phr.",
+   "meaning": "双向的；互相影响",
+   "page": 12
+  },
+  {
+   "term": "it is important to do",
+   "pos": "phr.",
+   "meaning": "做某事很重要",
+   "page": 12
+  },
+  {
+   "term": "lead to",
+   "pos": "phr.",
+   "meaning": "导致",
+   "page": 12
+  },
+  {
+   "term": "live with",
+   "pos": "phr.",
+   "meaning": "与…共存",
+   "page": 12
+  },
+  {
+   "term": "out of necessity",
+   "pos": "phr.",
+   "meaning": "迫不得已；出于必要",
+   "page": 12
+  },
+  {
+   "term": "perception of",
+   "pos": "phr.",
+   "meaning": "对…的认知",
+   "page": 12
+  },
+  {
+   "term": "tease out",
+   "pos": "phr.",
+   "meaning": "梳理；理清",
+   "page": 12
+  },
+  {
+   "term": "treat a as b",
+   "pos": "phr.",
+   "meaning": "把A看作B",
+   "page": 12
+  },
+  {
+   "term": "financial reasons",
+   "pos": "phr.",
+   "meaning": "经济原因",
+   "page": 13
+  },
+  {
+   "term": "had risen to",
+   "pos": "phr.",
+   "meaning": "已经上升到……",
+   "page": 13
+  },
+  {
+   "term": "high school degree",
+   "pos": "phr.",
+   "meaning": "高中毕业",
+   "page": 13
+  },
+  {
+   "term": "labor force",
+   "pos": "phr.",
+   "meaning": "劳动力队伍",
+   "page": 13
+  },
+  {
+   "term": "lead a research project",
+   "pos": "phr.",
+   "meaning": "主持一项研究项目",
+   "page": 13
+  },
+  {
+   "term": "look forward to",
+   "pos": "phr.",
+   "meaning": "期待",
+   "page": 13
+  },
+  {
+   "term": "physical jobs",
+   "pos": "phr.",
+   "meaning": "体力型工作",
+   "page": 13
+  },
+  {
+   "term": "professional occupation",
+   "pos": "phr.",
+   "meaning": "专业性职业",
+   "page": 13
+  },
+  {
+   "term": "quit a career",
+   "pos": "phr.",
+   "meaning": "结束职业生涯",
+   "page": 13
+  },
+  {
+   "term": "retirement security",
+   "pos": "phr.",
+   "meaning": "退休保障",
+   "page": 13
+  },
+  {
+   "term": "social benefits",
+   "pos": "phr.",
+   "meaning": "社交方面的益处",
+   "page": 13
+  },
+  {
+   "term": "some college education",
+   "pos": "phr.",
+   "meaning": "受过一些大学教育",
+   "page": 13
+  },
+  {
+   "term": "stay on",
+   "pos": "phr.",
+   "meaning": "继续留下来",
+   "page": 13
+  },
+  {
+   "term": "tend to",
+   "pos": "phr.",
+   "meaning": "往往；倾向于",
+   "page": 13
+  },
+  {
+   "term": "academic possibilities",
+   "pos": "phr.",
+   "meaning": "学业上的各种可能性；可供选择的专业方向",
+   "page": 14
+  },
+  {
+   "term": "according to",
+   "pos": "phr.",
+   "meaning": "根据",
+   "page": 14
+  },
+  {
+   "term": "end up",
+   "pos": "phr.",
+   "meaning": "最终",
+   "page": 14
+  },
+  {
+   "term": "figure out",
+   "pos": "phr.",
+   "meaning": "弄清楚",
+   "page": 14
+  },
+  {
+   "term": "find oneself doing sth",
+   "pos": "phr.",
+   "meaning": "不知不觉发现自己正在做某事",
+   "page": 14
+  },
+  {
+   "term": "leave sb with sth",
+   "pos": "phr.",
+   "meaning": "给某人留下…（状态、感受）",
+   "page": 14
+  },
+  {
+   "term": "make credits",
+   "pos": "phr.",
+   "meaning": "修学分",
+   "page": 14
+  },
+  {
+   "term": "nursing school",
+   "pos": "phr.",
+   "meaning": "护理学院",
+   "page": 14
+  },
+  {
+   "term": "on their college applications",
+   "pos": "phr.",
+   "meaning": "在大学申请表格上",
+   "page": 14
+  },
+  {
+   "term": "poor understanding",
+   "pos": "phr.",
+   "meaning": "难理解的",
+   "page": 14
+  },
+  {
+   "term": "prevent stress",
+   "pos": "phr.",
+   "meaning": "避免压力",
+   "page": 14
+  },
+  {
+   "term": "take class",
+   "pos": "phr.",
+   "meaning": "修课程",
+   "page": 14
+  },
+  {
+   "term": "viewed as",
+   "pos": "phr.",
+   "meaning": "被视作",
+   "page": 14
+  },
+  {
+   "term": "abuses of power",
+   "pos": "phr.",
+   "meaning": "权力滥用",
+   "page": 15
+  },
+  {
+   "term": "appear to be",
+   "pos": "phr.",
+   "meaning": "似乎；好像",
+   "page": 15
+  },
+  {
+   "term": "be replaced by",
+   "pos": "phr.",
+   "meaning": "被…取代",
+   "page": 15
+  },
+  {
+   "term": "by the time",
+   "pos": "phr.",
+   "meaning": "到…的时候",
+   "page": 15
+  },
+  {
+   "term": "compared to",
+   "pos": "phr.",
+   "meaning": "与…相比",
+   "page": 15
+  },
+  {
+   "term": "competition law",
+   "pos": "phr.",
+   "meaning": "竞争法",
+   "page": 15
+  },
+  {
+   "term": "conceptual problem",
+   "pos": "phr.",
+   "meaning": "概念性问题",
+   "page": 15
+  },
+  {
+   "term": "convert a to b",
+   "pos": "phr.",
+   "meaning": "把A转化为B",
+   "page": 15
+  },
+  {
+   "term": "deal with",
+   "pos": "phr.",
+   "meaning": "处理；针对",
+   "page": 15
+  },
+  {
+   "term": "digital advertising",
+   "pos": "phr.",
+   "meaning": "数字广告",
+   "page": 15
+  }
+ ]
+}

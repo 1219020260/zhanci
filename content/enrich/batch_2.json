@@ -1,0 +1,828 @@
+{
+ "batch": 2,
+ "count": 137,
+ "items": [
+  {
+   "term": "blank",
+   "pos": "adj.",
+   "meaning": "面无表情；空白的；空白处",
+   "page": 6
+  },
+  {
+   "term": "cite",
+   "pos": "v.",
+   "meaning": "引用",
+   "page": 6
+  },
+  {
+   "term": "demand",
+   "pos": "n.",
+   "meaning": "需要；需求",
+   "page": 6
+  },
+  {
+   "term": "disconcerting",
+   "pos": "adj.",
+   "meaning": "令人不安；让人慌乱",
+   "page": 6
+  },
+  {
+   "term": "distressed",
+   "pos": "adj.",
+   "meaning": "难过；痛苦",
+   "page": 6
+  },
+  {
+   "term": "emotional",
+   "pos": "adj.",
+   "meaning": "情感的；情绪的；感情的；激动人心的",
+   "page": 6
+  },
+  {
+   "term": "expression",
+   "pos": "n.",
+   "meaning": "表达；表示；感情；表情",
+   "page": 6
+  },
+  {
+   "term": "extremely",
+   "pos": "adv.",
+   "meaning": "极其；非常；极端",
+   "page": 6
+  },
+  {
+   "term": "fantasized",
+   "pos": "adj.",
+   "meaning": "幻想出来的；不切实际的",
+   "page": 6
+  },
+  {
+   "term": "ideology",
+   "pos": "n.",
+   "meaning": "观念；思想",
+   "page": 6
+  },
+  {
+   "term": "increasingly",
+   "pos": "adv.",
+   "meaning": "越来越多；不断增加地；越来越多地；越来越",
+   "page": 6
+  },
+  {
+   "term": "interact",
+   "pos": "v.",
+   "meaning": "互动；相互作用；合作",
+   "page": 6
+  },
+  {
+   "term": "neglect",
+   "pos": "v.",
+   "meaning": "忽视",
+   "page": 6
+  },
+  {
+   "term": "particularly",
+   "pos": "adv.",
+   "meaning": "尤其；特别",
+   "page": 6
+  },
+  {
+   "term": "responsive",
+   "pos": "adj.",
+   "meaning": "愿意回应的",
+   "page": 6
+  },
+  {
+   "term": "screen",
+   "pos": "n.",
+   "meaning": "屏幕；电视；筛查；检查；保护；电子屏幕",
+   "page": 6
+  },
+  {
+   "term": "simply",
+   "pos": "adv.",
+   "meaning": "只不过；只是；仅仅",
+   "page": 6
+  },
+  {
+   "term": "somewhat",
+   "pos": "adv.",
+   "meaning": "有一些",
+   "page": 6
+  },
+  {
+   "term": "try",
+   "pos": "v.",
+   "meaning": "试图；努力；设法；想要；试验",
+   "page": 6
+  },
+  {
+   "term": "upper-middle-class",
+   "pos": "adj.",
+   "meaning": "中上阶层",
+   "page": 6
+  },
+  {
+   "term": "worry",
+   "pos": "v.",
+   "meaning": "担心；使担心；担忧",
+   "page": 6
+  },
+  {
+   "term": "business",
+   "pos": "n.",
+   "meaning": "企业；公司",
+   "page": 7
+  },
+  {
+   "term": "clear",
+   "pos": "adj.",
+   "meaning": "明确的；清楚的",
+   "page": 7
+  },
+  {
+   "term": "coal",
+   "pos": "n.",
+   "meaning": "煤炭",
+   "page": 7
+  },
+  {
+   "term": "electricity",
+   "pos": "n.",
+   "meaning": "电；电力",
+   "page": 7
+  },
+  {
+   "term": "energy",
+   "pos": "n.",
+   "meaning": "能量；能源；精力",
+   "page": 7
+  },
+  {
+   "term": "enough",
+   "pos": "adj.",
+   "meaning": "足够的；充足的",
+   "page": 7
+  },
+  {
+   "term": "farsighted",
+   "pos": "adj.",
+   "meaning": "有远见的",
+   "page": 7
+  },
+  {
+   "term": "gas",
+   "pos": "n.",
+   "meaning": "天然气",
+   "page": 7
+  },
+  {
+   "term": "generate",
+   "pos": "v.",
+   "meaning": "产生；供应；发电",
+   "page": 7
+  },
+  {
+   "term": "growth",
+   "pos": "n.",
+   "meaning": "增长；发展",
+   "page": 7
+  },
+  {
+   "term": "notably",
+   "pos": "adv.",
+   "meaning": "尤其；特别",
+   "page": 7
+  },
+  {
+   "term": "oil",
+   "pos": "n.",
+   "meaning": "石油",
+   "page": 7
+  },
+  {
+   "term": "percent",
+   "pos": "n.",
+   "meaning": "百分比",
+   "page": 7
+  },
+  {
+   "term": "plummeting",
+   "pos": "adj.",
+   "meaning": "暴跌的",
+   "page": 7
+  },
+  {
+   "term": "power",
+   "pos": "v.",
+   "meaning": "为…供电",
+   "page": 7
+  },
+  {
+   "term": "principal",
+   "pos": "adj.",
+   "meaning": "主要的；首要的",
+   "page": 7
+  },
+  {
+   "term": "remarkable",
+   "pos": "adj.",
+   "meaning": "显著的；引人注目的",
+   "page": 7
+  },
+  {
+   "term": "renewable",
+   "pos": "adj.",
+   "meaning": "可再生的",
+   "page": 7
+  },
+  {
+   "term": "shift",
+   "pos": "n.",
+   "meaning": "转变；变化",
+   "page": 7
+  },
+  {
+   "term": "source",
+   "pos": "n.",
+   "meaning": "来源；资源；能源",
+   "page": 7
+  },
+  {
+   "term": "story",
+   "pos": "n.",
+   "meaning": "情况；实情；趋势；核心观点",
+   "page": 7
+  },
+  {
+   "term": "supply",
+   "pos": "v.",
+   "meaning": "供应；供给",
+   "page": 7
+  },
+  {
+   "term": "while",
+   "pos": "conj.",
+   "meaning": "虽然；尽管；而…",
+   "page": 7
+  },
+  {
+   "term": "accommodate",
+   "pos": "v.",
+   "meaning": "容纳；应对；适应",
+   "page": 8
+  },
+  {
+   "term": "advertise",
+   "pos": "v.",
+   "meaning": "宣传；推广",
+   "page": 8
+  },
+  {
+   "term": "after",
+   "pos": "",
+   "meaning": "之后",
+   "page": 8
+  },
+  {
+   "term": "ago",
+   "pos": "adv.",
+   "meaning": "…以前",
+   "page": 8
+  },
+  {
+   "term": "as",
+   "pos": "conj.",
+   "meaning": "因为",
+   "page": 8
+  },
+  {
+   "term": "assignment",
+   "pos": "n.",
+   "meaning": "作业；任务",
+   "page": 8
+  },
+  {
+   "term": "compatible",
+   "pos": "adj.",
+   "meaning": "适合的；兼容的；适配的",
+   "page": 8
+  },
+  {
+   "term": "complete",
+   "pos": "v.",
+   "meaning": "完成；修完（课程）；完整的",
+   "page": 8
+  },
+  {
+   "term": "course",
+   "pos": "n.",
+   "meaning": "课程",
+   "page": 8
+  },
+  {
+   "term": "credit",
+   "pos": "n.",
+   "meaning": "学分",
+   "page": 8
+  },
+  {
+   "term": "decade",
+   "pos": "n.",
+   "meaning": "十年",
+   "page": 8
+  },
+  {
+   "term": "far",
+   "pos": "adv.",
+   "meaning": "…得多",
+   "page": 8
+  },
+  {
+   "term": "fulfil",
+   "pos": "v.",
+   "meaning": "完成；满足",
+   "page": 8
+  },
+  {
+   "term": "genuinely",
+   "pos": "adv.",
+   "meaning": "真正地",
+   "page": 8
+  },
+  {
+   "term": "grade",
+   "pos": "v.",
+   "meaning": "批改；打分",
+   "page": 8
+  },
+  {
+   "term": "just",
+   "pos": "adv.",
+   "meaning": "仅仅；才；正好；刚好；只是；可能",
+   "page": 8
+  },
+  {
+   "term": "lack",
+   "pos": "v.",
+   "meaning": "缺乏；缺少",
+   "page": 8
+  },
+  {
+   "term": "last",
+   "pos": "adj.",
+   "meaning": "刚过去的；最后的；持续",
+   "page": 8
+  },
+  {
+   "term": "learn",
+   "pos": "v.",
+   "meaning": "学习",
+   "page": 8
+  },
+  {
+   "term": "material",
+   "pos": "n.",
+   "meaning": "学习内容；教材",
+   "page": 8
+  },
+  {
+   "term": "merely",
+   "pos": "adv.",
+   "meaning": "仅仅；只不过",
+   "page": 8
+  },
+  {
+   "term": "popularize",
+   "pos": "v.",
+   "meaning": "普及；推广",
+   "page": 8
+  },
+  {
+   "term": "receive",
+   "pos": "v.",
+   "meaning": "接收；拿到",
+   "page": 8
+  },
+  {
+   "term": "agree",
+   "pos": "v.",
+   "meaning": "同意；认同",
+   "page": 9
+  },
+  {
+   "term": "consideration",
+   "pos": "n.",
+   "meaning": "考虑；顾及；报酬",
+   "page": 9
+  },
+  {
+   "term": "decision",
+   "pos": "n.",
+   "meaning": "决定",
+   "page": 9
+  },
+  {
+   "term": "decline",
+   "pos": "n.",
+   "meaning": "下降；衰退；减少；谢绝；下降的；衰退的；倾斜的",
+   "page": 9
+  },
+  {
+   "term": "decrease",
+   "pos": "n.",
+   "meaning": "减少",
+   "page": 9
+  },
+  {
+   "term": "economist",
+   "pos": "n.",
+   "meaning": "经济学家",
+   "page": 9
+  },
+  {
+   "term": "hairdresser",
+   "pos": "n.",
+   "meaning": "理发师",
+   "page": 9
+  },
+  {
+   "term": "history",
+   "pos": "n.",
+   "meaning": "经历；过往情况",
+   "page": 9
+  },
+  {
+   "term": "hit",
+   "pos": "v.",
+   "meaning": "波及；影响；热门作品；爆款单曲",
+   "page": 9
+  },
+  {
+   "term": "increase",
+   "pos": "n.",
+   "meaning": "增长；增加",
+   "page": 9
+  },
+  {
+   "term": "labor-intensive",
+   "pos": "adj.",
+   "meaning": "劳动密集型",
+   "page": 9
+  },
+  {
+   "term": "matter",
+   "pos": "v.",
+   "meaning": "重要；要紧",
+   "page": 9
+  },
+  {
+   "term": "occupation",
+   "pos": "n.",
+   "meaning": "职业",
+   "page": 9
+  },
+  {
+   "term": "overall",
+   "pos": "adj.",
+   "meaning": "总体的",
+   "page": 9
+  },
+  {
+   "term": "percentage",
+   "pos": "n.",
+   "meaning": "百分比；占比",
+   "page": 9
+  },
+  {
+   "term": "proportion",
+   "pos": "n.",
+   "meaning": "比例",
+   "page": 9
+  },
+  {
+   "term": "reach",
+   "pos": "v.",
+   "meaning": "达到（数值）",
+   "page": 9
+  },
+  {
+   "term": "research",
+   "pos": "n.",
+   "meaning": "研究；调查",
+   "page": 9
+  },
+  {
+   "term": "scenario",
+   "pos": "n.",
+   "meaning": "情形；情况",
+   "page": 9
+  },
+  {
+   "term": "share",
+   "pos": "n.",
+   "meaning": "占比；份额",
+   "page": 9
+  },
+  {
+   "term": "trend",
+   "pos": "n.",
+   "meaning": "趋势",
+   "page": 9
+  },
+  {
+   "term": "vary",
+   "pos": "v.",
+   "meaning": "各不相同；有差异",
+   "page": 9
+  },
+  {
+   "term": "affect",
+   "pos": "v.",
+   "meaning": "影响；使感染",
+   "page": 10
+  },
+  {
+   "term": "agency",
+   "pos": "n.",
+   "meaning": "机构；政府的专门机构",
+   "page": 10
+  },
+  {
+   "term": "annual",
+   "pos": "adj.",
+   "meaning": "年度的",
+   "page": 10
+  },
+  {
+   "term": "another",
+   "pos": "pron.",
+   "meaning": "另一个；又一个；再一个；同样的",
+   "page": 10
+  },
+  {
+   "term": "budget",
+   "pos": "n.",
+   "meaning": "预算",
+   "page": 10
+  },
+  {
+   "term": "concern",
+   "pos": "v.",
+   "meaning": "与…有关；涉及；影响；牵涉；认为（做某事）重要；担心；忧虑；关心；关爱",
+   "page": 10
+  },
+  {
+   "term": "conservation",
+   "pos": "n.",
+   "meaning": "保护；保持；文物保护",
+   "page": 10
+  },
+  {
+   "term": "construction",
+   "pos": "n.",
+   "meaning": "建设；建筑工程；建筑业；建筑",
+   "page": 10
+  },
+  {
+   "term": "cultural",
+   "pos": "adj.",
+   "meaning": "文化的；与文化有关的",
+   "page": 10
+  },
+  {
+   "term": "district",
+   "pos": "n.",
+   "meaning": "区域；地区",
+   "page": 10
+  },
+  {
+   "term": "federal",
+   "pos": "adj.",
+   "meaning": "联邦的",
+   "page": 10
+  },
+  {
+   "term": "fewer",
+   "pos": "adj.",
+   "meaning": "更少的",
+   "page": 10
+  },
+  {
+   "term": "fire-prone",
+   "pos": "adj.",
+   "meaning": "易发生火灾的",
+   "page": 10
+  },
+  {
+   "term": "forest",
+   "pos": "n.",
+   "meaning": "森林；林区",
+   "page": 10
+  },
+  {
+   "term": "fund",
+   "pos": "n.",
+   "meaning": "资金；经费",
+   "page": 10
+  },
+  {
+   "term": "half",
+   "pos": "",
+   "meaning": "一半；一半的",
+   "page": 10
+  },
+  {
+   "term": "infrastructure",
+   "pos": "n.",
+   "meaning": "基础设施",
+   "page": 10
+  },
+  {
+   "term": "management",
+   "pos": "n.",
+   "meaning": "管理；经营；管理部门；经营者",
+   "page": 10
+  },
+  {
+   "term": "national",
+   "pos": "adj.",
+   "meaning": "全国的；国家的；民族的；公民；国家；民族",
+   "page": 10
+  },
+  {
+   "term": "nationwide",
+   "pos": "adj.",
+   "meaning": "全国范围的；全国性的",
+   "page": 10
+  },
+  {
+   "term": "public",
+   "pos": "adj.",
+   "meaning": "公共的；公众的；政府的；大众的",
+   "page": 10
+  },
+  {
+   "term": "resource",
+   "pos": "n.",
+   "meaning": "资源；资料；财力；勇气；才智；谋略",
+   "page": 10
+  },
+  {
+   "term": "specialist",
+   "pos": "n.",
+   "meaning": "专家",
+   "page": 10
+  },
+  {
+   "term": "upkeep",
+   "pos": "n.",
+   "meaning": "维护",
+   "page": 10
+  },
+  {
+   "term": "watershed",
+   "pos": "n.",
+   "meaning": "流域",
+   "page": 10
+  },
+  {
+   "term": "already",
+   "pos": "adv.",
+   "meaning": "已经；都；早",
+   "page": 11
+  },
+  {
+   "term": "climate",
+   "pos": "n.",
+   "meaning": "气候；风气；倾向；思潮",
+   "page": 11
+  },
+  {
+   "term": "concentrate",
+   "pos": "v.",
+   "meaning": "集中；使…集中；浓缩；聚精会神",
+   "page": 11
+  },
+  {
+   "term": "condition",
+   "pos": "n.",
+   "meaning": "条件；状态；状况；影响；使适应；兴旺发达",
+   "page": 11
+  },
+  {
+   "term": "conversation",
+   "pos": "n.",
+   "meaning": "讨论；交谈",
+   "page": 11
+  },
+  {
+   "term": "corresponding",
+   "pos": "adj.",
+   "meaning": "相应的",
+   "page": 11
+  },
+  {
+   "term": "element",
+   "pos": "n.",
+   "meaning": "要素；元素；基本原理",
+   "page": 11
+  },
+  {
+   "term": "equation",
+   "pos": "n.",
+   "meaning": "整套影响因素；等式",
+   "page": 11
+  },
+  {
+   "term": "expenditure",
+   "pos": "n.",
+   "meaning": "开支；支出",
+   "page": 11
+  },
+  {
+   "term": "focus",
+   "pos": "n.",
+   "meaning": "中心点；焦点；聚焦于；集中；聚焦；调焦；专注力；注意力",
+   "page": 11
+  },
+  {
+   "term": "glass",
+   "pos": "n.",
+   "meaning": "玻璃；眼镜；酒杯；玻璃制品",
+   "page": 11
+  },
+  {
+   "term": "hazard",
+   "pos": "n.",
+   "meaning": "风险；危害",
+   "page": 11
+  },
+  {
+   "term": "huge",
+   "pos": "adj.",
+   "meaning": "巨大的；非常成功的",
+   "page": 11
+  },
+  {
+   "term": "inclusive",
+   "pos": "adj.",
+   "meaning": "全面的；包容的",
+   "page": 11
+  },
+  {
+   "term": "instead",
+   "pos": "adv.",
+   "meaning": "代替；相反；反而；顶替",
+   "page": 11
+  },
+  {
+   "term": "landscape",
+   "pos": "n.",
+   "meaning": "地域；地貌；风景；自然风光；地表；自然环境",
+   "page": 11
+  },
+  {
+   "term": "leading",
+   "pos": "adj.",
+   "meaning": "主要的；领先的；最前的；引领；通向；通往",
+   "page": 11
+  },
+  {
+   "term": "likely",
+   "pos": "adj.",
+   "meaning": "可能的",
+   "page": 11
+  },
+  {
+   "term": "magnifying",
+   "pos": "adj.",
+   "meaning": "放大的",
+   "page": 11
+  },
+  {
+   "term": "perspective",
+   "pos": "n.",
+   "meaning": "角度；视角",
+   "page": 11
+  },
+  {
+   "term": "redirect",
+   "pos": "v.",
+   "meaning": "调转；转移",
+   "page": 11
+  },
+  {
+   "term": "require",
+   "pos": "v.",
+   "meaning": "要求；需要；规定；依靠；依赖",
+   "page": 11
+  },
+  {
+   "term": "researcher",
+   "pos": "n.",
+   "meaning": "研究人员；研究员；科研工作者；研究者",
+   "page": 11
+  }
+ ]
+}

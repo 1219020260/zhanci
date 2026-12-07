@@ -1,0 +1,99 @@
+# build.ps1 - manual Android APK build (no Gradle)
+$ErrorActionPreference = 'Continue'
+if ($PSScriptRoot) { $ROOT = $PSScriptRoot } else { $ROOT = (Get-Location).Path }
+$TOOLCHAIN = Join-Path $ROOT '.toolchain'
+$SDK = Join-Path $TOOLCHAIN 'sdk'
+$JDK = (Get-ChildItem -Path $TOOLCHAIN -Directory -Filter 'jdk-17*' | Select-Object -First 1).FullName
+$BT = Join-Path $SDK 'build-tools\35.0.0'
+$PLATFORM = Join-Path $SDK 'platforms\android-35\android.jar'
+$PY = $env:PYTHON
+if (-not $PY) { $PY = 'python' }
+$APP = Join-Path $ROOT 'app'
+$BUILD = Join-Path $ROOT 'build'
+$DIST = Join-Path $ROOT 'dist'
+$NL = [Environment]::NewLine
+
+Write-Host "JDK: $JDK"
+Write-Host "SDK: $SDK"
+
+$finalDeck = Join-Path $ROOT 'content\final\deck.json'
+if (Test-Path $finalDeck) {
+    Copy-Item $finalDeck (Join-Path $APP 'src\main\assets\deck.json') -Force
+    Write-Host 'deck.json: using content/final/deck.json'
+} else {
+    Write-Host 'deck.json: using sample assets/deck.json'
+}
+
+if (Test-Path $BUILD) { Remove-Item $BUILD -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $BUILD, (Join-Path $BUILD 'gen'), (Join-Path $BUILD 'classes'), (Join-Path $BUILD 'dex'), $DIST | Out-Null
+
+$aapt2 = Join-Path $BT 'aapt2.exe'
+$resDir = Join-Path $APP 'src\main\res'
+$resZip = Join-Path $BUILD 'res.zip'
+$unsigned = Join-Path $BUILD 'app-unsigned.apk'
+$manifest = Join-Path $APP 'src\main\AndroidManifest.xml'
+$gen = Join-Path $BUILD 'gen'
+$assets = Join-Path $APP 'src\main\assets'
+
+Write-Host '== aapt2 compile =='
+& $aapt2 compile --dir $resDir -o $resZip
+if ($LASTEXITCODE -ne 0) { throw 'aapt2 compile failed' }
+
+Write-Host '== aapt2 link =='
+$linkArgs = @('link', '-o', $unsigned, '-I', $PLATFORM, '--manifest', $manifest, '--java', $gen,
+    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '2',
+    '--version-name', '1.1.0', '-A', $assets, '--auto-add-overlay', $resZip)
+& $aapt2 @linkArgs
+if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
+
+Write-Host '== javac =='
+$sources = @()
+$sources += Get-ChildItem (Join-Path $APP 'src\main\java') -Recurse -Filter *.java | ForEach-Object { $_.FullName }
+$sources += Get-ChildItem $gen -Recurse -Filter *.java | ForEach-Object { $_.FullName }
+Set-Content -Path (Join-Path $BUILD 'sources.txt') -Value ([string]::Join($NL, $sources)) -Encoding Ascii
+$classesDir = Join-Path $BUILD 'classes'
+& (Join-Path $JDK 'bin\javac.exe') -encoding UTF-8 -source 8 -target 8 -bootclasspath $PLATFORM -d $classesDir ("@" + (Join-Path $BUILD 'sources.txt')) 2>&1 | Tee-Object -FilePath (Join-Path $BUILD 'javac.log')
+if ($LASTEXITCODE -ne 0) { throw 'javac failed' }
+
+Write-Host '== d8 =='
+$classFiles = Get-ChildItem $classesDir -Recurse -Filter *.class | ForEach-Object { $_.FullName }
+Set-Content -Path (Join-Path $BUILD 'classes.txt') -Value ([string]::Join($NL, $classFiles)) -Encoding Ascii
+$dexDir = Join-Path $BUILD 'dex'
+$d8Args = @('--release', '--min-api', '23', '--lib', $PLATFORM, '--output', $dexDir, ('@' + (Join-Path $BUILD 'classes.txt')))
+& (Join-Path $BT 'd8.bat') @d8Args 2>&1 | Tee-Object -FilePath (Join-Path $BUILD 'd8.log')
+if ($LASTEXITCODE -ne 0) { throw 'd8 failed' }
+
+Write-Host '== package dex =='
+& $PY (Join-Path $ROOT 'tools\add_dex.py') $unsigned (Join-Path $dexDir 'classes.dex') (Join-Path $BUILD 'app-unaligned.apk')
+if ($LASTEXITCODE -ne 0) { throw 'add dex failed' }
+
+Write-Host '== zipalign =='
+& (Join-Path $BT 'zipalign.exe') -p -f 4 (Join-Path $BUILD 'app-unaligned.apk') (Join-Path $BUILD 'app-aligned.apk')
+if ($LASTEXITCODE -ne 0) { throw 'zipalign failed' }
+
+# 签名密钥不进入仓库：默认放在 .toolchain/keystore/zhanci.jks（已在 .gitignore 中忽略）
+$ksPass = $env:ZHANCI_KS_PASS
+if (-not $ksPass) { throw 'Set env:ZHANCI_KS_PASS before building (keystore password)' }
+$keystoreDir = Join-Path $TOOLCHAIN 'keystore'
+New-Item -ItemType Directory -Force -Path $keystoreDir | Out-Null
+$ks = Join-Path $keystoreDir 'zhanci.jks'
+if (-not (Test-Path $ks)) {
+    Write-Host '== generate signing key =='
+    & (Join-Path $JDK 'bin\keytool.exe') -genkeypair -keystore $ks -storepass $ksPass -keypass $ksPass -alias 'zhanci' -keyalg RSA -keysize 2048 -validity 10000 -dname 'CN=ZhanCi, OU=Study, O=ZhanCi, L=Beijing, ST=Beijing, C=CN' 2>&1
+    if ($LASTEXITCODE -ne 0) { throw 'keytool failed' }
+}
+
+$outApk = Join-Path $DIST 'zhanci-1.1.0.apk'
+Write-Host '== apksigner =='
+& (Join-Path $BT 'apksigner.bat') sign --ks $ks --ks-key-alias 'zhanci' --ks-pass "pass:$ksPass" --key-pass "pass:$ksPass" --out $outApk (Join-Path $BUILD 'app-aligned.apk')
+if ($LASTEXITCODE -ne 0) { throw 'apksigner failed' }
+
+Write-Host '== verify =='
+& (Join-Path $BT 'apksigner.bat') verify --verbose $outApk
+if ($LASTEXITCODE -ne 0) { throw 'apksigner verify failed' }
+& $aapt2 dump badging $outApk | Select-Object -First 8
+
+Copy-Item $outApk (Join-Path $DIST '斩词-1.1.0.apk') -Force
+Write-Host ''
+Write-Host "APK: $outApk"
+Write-Host "SIZE: $((Get-Item $outApk).Length) bytes"
