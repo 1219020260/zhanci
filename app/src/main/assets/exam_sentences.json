@@ -135,12 +135,21 @@
      ]
     },
     {
-     "en": "But Edward Dolman, Christie’s chief executive, says: “I’m pretty confident we’re at the bottom.”\n\nWhat makes this slump different from the last, he says, is that there are still buyers in the market.",
-     "correct": "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”他表示，这轮低迷与上一轮的不同之处在于，市场上仍然有买家。",
+     "en": "But Edward Dolman, Christie’s chief executive, says: “I’m pretty confident we’re at the bottom.”",
+     "correct": "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”",
      "distractors": [
-      "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们尚未触底。”他表示，这轮低迷与上一轮的不同之处在于，市场上仍然有买家。",
-      "但苏富比首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”他表示，这轮低迷与上一轮并无不同，因为市场上仍然有买家。",
-      "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”他表示，这轮低迷与上一轮的不同之处在于，市场上已经没有买家。"
+      "但苏富比首席执行官爱德华·多尔曼说：“我相当确信我们已经触底。”",
+      "但佳士得首席执行官爱德华·多尔曼说：“我相当确信我们尚未触底。”",
+      "但佳士得董事长爱德华·多尔曼说：“我相当确信我们已经触底。”"
+     ]
+    },
+    {
+     "en": "What makes this slump different from the last, he says, is that there are still buyers in the market.",
+     "correct": "他表示，这轮低迷与上一轮的不同之处在于，市场上仍然有买家。",
+     "distractors": [
+      "他表示，这轮低迷与上一轮相同，因为市场上仍然有买家。",
+      "他表示，这轮低迷与上一轮的不同之处在于，市场上已经没有买家。",
+      "她表示，这轮繁荣与上一轮的不同之处在于，市场上仍然有买家。"
      ]
     },
     {
@@ -216,12 +225,21 @@
      ]
     },
     {
-     "en": "He gestured toward his wife and said, “She’s the talker in our family.” The room burst into laughter; the man looked puzzled and hurt.",
-     "correct": "他朝妻子比划了一下，说：“在我们家，她才是那个爱说话的人。”满屋子人哄堂大笑；这位男士却显得困惑又受伤。",
+     "en": "He gestured toward his wife and said, “She’s the talker in our family.”",
+     "correct": "他朝妻子比划了一下，说：“在我们家，她才是那个爱说话的人。”",
      "distractors": [
-      "他朝妻子比划了一下，说：“在我们家，我才是那个爱说话的人。”满屋子人哄堂大笑；这位男士却显得困惑又受伤。",
-      "他朝妻子比划了一下，说：“在我们家，她才是那个不爱说话的人。”满屋子人鸦雀无声；这位男士显得得意洋洋。",
-      "他朝妻子比划了一下，说：“在我们家，她才是那个爱说话的人。”满屋子人哄堂大笑；他的妻子却显得困惑又受伤。"
+      "他朝妻子比划了一下，说：“在我们家，我才是那个爱说话的人。”",
+      "他朝妻子比划了一下，说：“在我们家，她才是那个不爱说话的人。”",
+      "他朝妻子比划了一下，说：“在我们家，孩子才是那个爱说话的人。”"
+     ]
+    },
+    {
+     "en": "The room burst into laughter; the man looked puzzled and hurt.",
+     "correct": "满屋子人哄堂大笑；这位男士却显得困惑又受伤。",
+     "distractors": [
+      "满屋子人鸦雀无声；这位男士却显得困惑又受伤。",
+      "满屋子人哄堂大笑；他的妻子却显得困惑又受伤。",
+      "满屋子人哄堂大笑；这位男士显得得意洋洋。"
      ]
     },
     {
@@ -243,12 +261,21 @@
      ]
     },
     {
-     "en": "If she didn't keep the conversation going, we’d spend the whole evening in silence.”\n\nThis episode crystallizes the irony that although American men tend to talk more than women in public situations, they often talk less at home.",
-     "correct": "“要不是她一直找话头，我们整晚都会在沉默中度过。”这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更健谈，在家里却常常更沉默。",
+     "en": "If she didn't keep the conversation going, we’d spend the whole evening in silence.”",
+     "correct": "“要不是她一直找话头，我们整晚都会在沉默中度过。”",
      "distractors": [
-      "“如果她一直找话头，我们整晚都会在沉默中度过。”这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更健谈，在家里却常常更沉默。",
-      "“要不是她一直找话头，我们整晚都会聊个不停。”这一幕集中体现了这样一种讽刺：美国女性在公共场合往往比男性更健谈，在家里却常常更沉默。",
-      "“要不是她一直找话头，我们整晚都会在沉默中度过。”这一幕掩盖了这样一个事实：美国男性在公共场合和家里都比女性更健谈。"
+      "“如果她一直找话头，我们整晚都会在沉默中度过。”",
+      "“要不是她一直找话头，我们整晚都会聊个不停。”",
+      "“即使她一直找话头，我们整晚还是会在沉默中度过。”"
+     ]
+    },
+    {
+     "en": "This episode crystallizes the irony that although American men tend to talk more than women in public situations, they often talk less at home.",
+     "correct": "这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更健谈，在家里却常常更沉默。",
+     "distractors": [
+      "这一幕集中体现了这样一种讽刺：美国男性在公共场合往往比女性更沉默，在家里却常常更健谈。",
+      "这一幕集中体现了这样一种现象：美国女性在公共场合往往比男性更健谈，在家里也常常更健谈。",
+      "这一幕掩盖了这样一个事实：美国男性在公共场合和家里都比女性更健谈。"
      ]
     },
     {
@@ -297,12 +324,30 @@
      ]
     },
     {
-     "en": "Instead, they focused on communication: “He doesn't listen to me.” “He doesn't talk to me.” I found, as Hacker observed years before, that most wives want their husbands to be, first and foremost, conversational partners, but few husbands share this expectation of their wives.",
-     "correct": "相反，她们的抱怨集中在沟通上：“他不听我说话。”“他不跟我说话。”我发现，正如哈克多年前观察到的那样，大多数妻子希望丈夫首先成为谈话伙伴，但很少有丈夫对妻子抱有同样的期待。",
+     "en": "Instead, they focused on communication: “He doesn't listen to me.”",
+     "correct": "相反，她们的抱怨集中在沟通上：“他不听我说话。”",
      "distractors": [
-      "相反，她们的抱怨集中在沟通上：“他不听我说话。”“他不跟我说话。”我发现，正如哈克多年前观察到的那样，大多数丈夫希望妻子首先成为谈话伙伴，但很少有妻子对丈夫抱有同样的期待。",
-      "相反，她们的抱怨集中在沟通上：“她不听我说话。”“她不跟我说话。”我发现，大多数妻子希望丈夫首先成为经济支柱，但很少有丈夫对妻子抱有同样的期待。",
-      "不过，她们并不在意沟通问题：“他从不听我说话。”调查发现，几乎所有丈夫都希望妻子成为谈话伙伴。"
+      "相反，她们的抱怨集中在沟通上：“她不听我说话。”",
+      "不过，她们并不在意沟通问题：“他不听我说话。”",
+      "相反，她们的抱怨集中在财务上：“他不听我说话。”"
+     ]
+    },
+    {
+     "en": "“He doesn't talk to me.”",
+     "correct": "“他不跟我说话。”",
+     "distractors": [
+      "“他不听我说话。”",
+      "“她不跟我说话。”",
+      "“他总是跟我说话。”"
+     ]
+    },
+    {
+     "en": "I found, as Hacker observed years before, that most wives want their husbands to be, first and foremost, conversational partners, but few husbands share this expectation of their wives.",
+     "correct": "我发现，正如哈克多年前观察到的那样，大多数妻子希望丈夫首先成为谈话伙伴，但很少有丈夫对妻子抱有同样的期待。",
+     "distractors": [
+      "我发现，正如哈克多年前观察到的那样，大多数丈夫希望妻子首先成为谈话伙伴，但很少有妻子对丈夫抱有同样的期待。",
+      "我发现，大多数妻子希望丈夫首先成为经济支柱，但很少有丈夫对妻子抱有同样的期待。",
+      "我发现，正如哈克多年前观察到的那样，大多数妻子希望丈夫首先成为谈话伙伴，而且大多数丈夫也对妻子抱有同样的期待。"
      ]
     },
     {
@@ -351,21 +396,21 @@
      ]
     },
     {
-     "en": "“We wanted to learn from private industry how to create new behaviors that happen automatically.”\n\nThe companies that Dr.",
-     "correct": "“我们想向私营企业学习，弄清如何创造会自动发生的新行为。”……这位博士所求助的公司。",
+     "en": "“We wanted to learn from private industry how to create new behaviors that happen automatically.”",
+     "correct": "“我们想向私营企业学习，弄清如何创造会自动发生的新行为。”",
      "distractors": [
-      "“我们想向公共部门学习，弄清如何创造会自动发生的新行为。”……这位博士所求助的公司。",
-      "“我们想向私营企业学习，弄清如何阻止自动发生的新行为。”……这位博士所求助的公司。",
-      "“我们想向私营企业学习，弄清如何创造会自动发生的新行为。”……其他研究人员所求助的公司。"
+      "“我们想向公共部门学习，弄清如何创造会自动发生的新行为。”",
+      "“我们想向私营企业学习，弄清如何阻止自动发生的新行为。”",
+      "“我们想向私营企业学习，弄清如何创造会自动消失的新行为。”"
      ]
     },
     {
-     "en": "Curtis turned to – Procter & Gamble, Colgate- Palmolive and Unilever – had invested hundreds of millions of dollars finding the subtle cues in consumers’ lives that corporations could use to introduce new routines.",
-     "correct": "柯蒂斯求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
+     "en": "The companies that Dr. Curtis turned to – Procter & Gamble, Colgate- Palmolive and Unilever – had invested hundreds of millions of dollars finding the subtle cues in consumers’ lives that corporations could use to introduce new routines.",
+     "correct": "柯蒂斯博士求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
      "distractors": [
-      "柯蒂斯求助的公司——宝洁、高露洁-棕榄和联合利华——只投入了数百万美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
-      "柯蒂斯求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来消除新日常习惯的明显信号。",
-      "柯蒂斯拒绝了宝洁、高露洁-棕榄和联合利华，因为这几家公司已投入数亿美元寻找消费者生活中的细微线索，用来引入新的日常习惯。"
+      "柯蒂斯博士求助的公司——宝洁、高露洁-棕榄和联合利华——只投入了数百万美元，寻找消费者生活中可供企业用来引入新日常习惯的细微线索。",
+      "柯蒂斯博士求助的公司——宝洁、高露洁-棕榄和联合利华——已经投入数亿美元，寻找消费者生活中可供企业用来消除新日常习惯的明显信号。",
+      "柯蒂斯博士拒绝了宝洁、高露洁-棕榄和联合利华，因为这几家公司已投入数亿美元寻找消费者生活中的细微线索，用来引入新的日常习惯。"
      ]
     },
     {
@@ -441,12 +486,21 @@
      ]
     },
     {
-     "en": "“Creating positive habits is a huge part of improving our consumers’ lives, and it’s essential to making new products commercially viable.”\n\nThrough experiments and observation, social scientists like Dr. Berning have learned that there is power in tying certain behaviors to habitual cues through ruthless advertising.",
-     "correct": "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，会产生力量。",
+     "en": "“Creating positive habits is a huge part of improving our consumers’ lives, and it’s essential to making new products commercially viable.”",
+     "correct": "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”",
      "distractors": [
-      "“培养积极的习惯是改善消费者生活的次要一环，对新产品能否在商业上成功无关紧要。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，会产生力量。",
-      "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示割裂开来，会产生力量。",
-      "“培养积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过温和的广告把某些行为与习惯性提示联系起来，并不会有任何作用。"
+      "“培养积极的习惯是改善消费者生活的次要一环，对新产品能否在商业上成功无关紧要。”",
+      "“打破积极的习惯是改善消费者生活的重要一环，也是让新产品在商业上可行的关键。”",
+      "“培养积极的习惯是改善消费者生活的重要一环，但无助于新产品在商业上获得成功。”"
+     ]
+    },
+    {
+     "en": "Through experiments and observation, social scientists like Dr. Berning have learned that there is power in tying certain behaviors to habitual cues through ruthless advertising.",
+     "correct": "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，会产生力量。",
+     "distractors": [
+      "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示割裂开来，会产生力量。",
+      "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过温和的广告把某些行为与习惯性提示联系起来，并不会有任何作用。",
+      "通过实验和观察，像伯宁博士这样的社会科学家已经认识到，通过无情的广告把某些行为与习惯性提示联系起来，只会带来危害。"
      ]
     },
     {
@@ -1845,12 +1899,21 @@
      ]
     },
     {
-     "en": "In October the Department of Justice filed a brief in the Myriad case, arguing that an isolated DNA molecule “is no less a product of nature…than are cotton fibres that have been separated from cotton seeds.”\n\nDespite the appeals court’s decision, big questions remain unanswered.",
-     "correct": "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
+     "en": "In October the Department of Justice filed a brief in the Myriad case, arguing that an isolated DNA molecule “is no less a product of nature…than are cotton fibres that have been separated from cotton seeds.”",
+     "correct": "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。",
      "distractors": [
-      "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维不同，并非自然的产物”。尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
-      "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“是自然的产物”。由于上诉法院已作出裁决，所有重大疑问都已得到解答。",
-      "12月，卫生部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“是自然的产物”。尽管上诉法院已作出裁决，重大疑问仍未得到解答。"
+      "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维不同，并非自然的产物”。",
+      "12月，卫生部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是自然的产物”。",
+      "10月，司法部在万基遗传案中提交了一份意见书，主张分离出的DNA分子“与从棉籽中分离出来的棉纤维一样，都是人造的产物”。"
+     ]
+    },
+    {
+     "en": "Despite the appeals court’s decision, big questions remain unanswered.",
+     "correct": "尽管上诉法院已作出裁决，重大疑问仍未得到解答。",
+     "distractors": [
+      "尽管上诉法院尚未作出裁决，重大疑问仍未得到解答。",
+      "由于上诉法院已作出裁决，所有重大疑问都已得到解答。",
+      "尽管上诉法院已作出裁决，重大疑问已经全部澄清。"
      ]
     },
     {
@@ -4626,12 +4689,21 @@
      ]
     },
     {
-     "en": "The web’s full of articles offering tips on making time to read: “Give up TV” or “Carry a book with you at all times.” But in my experience, using such methods to free up the odd 30 minutes doesn't work.",
-     "correct": "网上到处都是教你挤出时间读书的文章：“放弃看电视”或“随身带本书”。但以我的经验，用这类方法挤出零碎的30分钟并不奏效。",
+     "en": "The web’s full of articles offering tips on making time to read: “Give up TV” or “Carry a book with you at all times.”",
+     "correct": "网上到处都是教你挤出时间读书的文章：“放弃看电视”或“随身带本书”。",
      "distractors": [
-      "网上有不少文章建议：放弃看电视、随身带书。但据我观察，这些方法能有效挤出零散的30分钟。",
-      "网络上充斥着劝人少读书的文章，比如放弃电视或随身带书；不过这些方法对我很有效。",
-      "网上文章建议放弃看电视、随身带书，但我的经验是，只有整天读书才能挤出时间。"
+      "网上少有文章介绍挤出时间读书的技巧，比如“放弃看电视”或“随身带本书”。",
+      "网上文章建议人们放弃看电视、随身带本书，这些建议来自我自己的经验。",
+      "网上充斥着教人如何打发时间的文章，比如“放弃看电视”或“随身带本书”。"
+     ]
+    },
+    {
+     "en": "But in my experience, using such methods to free up the odd 30 minutes doesn't work.",
+     "correct": "但以我的经验，用这类方法挤出零碎的30分钟并不奏效。",
+     "distractors": [
+      "但据我观察，这些方法确实能挤出零散的30分钟。",
+      "但我的经验是，只有放弃这类方法才能腾出30分钟。",
+      "不过，用这类方法挤出整天的时间倒是很有效。"
      ]
     },
     {
@@ -4653,12 +4725,21 @@
      ]
     },
     {
-     "en": "It is not simply that one is interrupted; it is that one is actually inclined to interruption.” Deep reading requires not just time, but a special kind of time which can’t be obtained merely by becoming more efficient.",
-     "correct": "这不仅仅是被打断的问题，而是人本身就倾向于被打断。”深度阅读不仅需要时间，还需要一种特殊的时间，而这种时间并非单纯提高效率就能获得。",
+     "en": "It is not simply that one is interrupted; it is that one is actually inclined to interruption.”",
+     "correct": "这不仅仅是被打断的问题；而是人本身就倾向于被打断。”",
      "distractors": [
-      "问题只在于外界的打断，人本身并不想被打断。”深度阅读只需足够时间，提高效率即可获得。",
-      "人之所以被打断，完全是因为自己渴望中断。”深度阅读所需要的特殊时间，正可以通过提高效率获得。",
-      "被打断并非问题，人也不会主动寻求中断。”深度阅读需要的时间比普通时间更少，效率越高越好。"
+      "问题只在于外界的打断，人本身并不想被打断。”",
+      "这既不是被打断的问题，也不是人倾向于被打断。”",
+      "人之所以被打断，完全是因为自己渴望长时间中断。”"
+     ]
+    },
+    {
+     "en": "Deep reading requires not just time, but a special kind of time which can’t be obtained merely by becoming more efficient.",
+     "correct": "深度阅读不仅需要时间，还需要一种特殊的时间，而这种时间并非单纯提高效率就能获得。",
+     "distractors": [
+      "深度阅读只需足够时间，提高效率即可获得。",
+      "深度阅读所需要的时间比普通时间更少，效率越高越好。",
+      "深度阅读不需要时间，只需要提高效率。"
      ]
     },
     {
@@ -4698,12 +4779,21 @@
      ]
     },
     {
-     "en": "“The future comes at us like empty bottles along an unstoppable and nearly infinite conveyor belt,” writes Gary Eberle in his book Sacred Time, and “we feel a pressure to fill these different-sized bottles (days, hours, minutes) as they pass, for if they get by without being filled, we will have wasted them.” No mind-set could be worse for losing yourself in a book.",
-     "correct": "加里·埃伯利在《神圣时间》一书中写道：“未来像一只只空瓶子，沿着一条无法阻挡、近乎无限的传送带朝我们涌来”，而且“看着这些大小不一的瓶子（日、时、分）经过，我们感到一种必须把它们填满的压力，因为如果它们空着过去，我们就浪费了它们。”对于沉浸在书中而言，再没有比这更糟的心态了。",
+     "en": "“The future comes at us like empty bottles along an unstoppable and nearly infinite conveyor belt,” writes Gary Eberle in his book Sacred Time, and “we feel a pressure to fill these different-sized bottles (days, hours, minutes) as they pass, for if they get by without being filled, we will have wasted them.”",
+     "correct": "加里·埃伯利在《神圣时间》一书中写道：“未来像一只只空瓶子，沿着一条无法阻挡、近乎无限的传送带朝我们涌来”，而且“看着这些大小不一的瓶子（日、时、分）经过，我们感到一种必须把它们填满的压力，因为如果它们空着过去，我们就浪费了它们。”",
      "distractors": [
-      "埃伯利在《神圣时间》中写道，未来像传送带上的空瓶子，我们并无填满它们的压力，因为空着过去也无妨；这种心态最适合沉浸读书。",
-      "埃伯利写道，未来像一条无法阻挡的传送带，我们感到压力要清空这些瓶子；这种心态对读书最为有利。",
-      "加里·埃伯利在书中说，未来像传送带上的瓶子，我们必须填满它们，否则就会浪费；这种心态有助于我们在书中迷失自我。"
+      "埃伯利在《神圣时间》中写道，未来像传送带上的空瓶子，我们并无填满它们的压力，因为空着过去也无妨。",
+      "埃伯利写道，未来像一条无法阻挡的传送带，我们感到压力要清空这些瓶子。",
+      "加里·埃伯利在书中说，未来像传送带上的瓶子，我们必须填满它们，否则就会浪费，而这些瓶子的大小完全相同。"
+     ]
+    },
+    {
+     "en": "No mind-set could be worse for losing yourself in a book.",
+     "correct": "对于沉浸在书中而言，再没有比这更糟的心态了。",
+     "distractors": [
+      "这种心态最适合在书中迷失自我。",
+      "对于读书而言，没有比这更好的心态了。",
+      "这种心态对读书毫无影响。"
      ]
     },
     {
@@ -4725,12 +4815,21 @@
      ]
     },
     {
-     "en": "You’d think this might fuel the efficiency mind-set, but in fact, Eberle notes, such ritualistic behaviour helps us “step outside time’s flow” into “soul time.” You could limit distractions by reading only physical books, or on single-purpose e-readers.",
-     "correct": "你可能会以为这会助长效率至上的心态，但埃伯利指出，这种仪式化的行为实际上帮助我们“走出时间之流”，进入“灵魂时间”。你可以只读纸质书或使用单一用途的电子阅读器来减少干扰。",
+     "en": "You’d think this might fuel the efficiency mind-set, but in fact, Eberle notes, such ritualistic behaviour helps us “step outside time’s flow” into “soul time.”",
+     "correct": "你可能会以为这会助长效率至上的心态，但埃伯利指出，这种仪式化的行为实际上帮助我们“走出时间之流”，进入“灵魂时间”。",
      "distractors": [
-      "你也许会认为这会抑制效率心态，但埃伯利说，仪式化行为反而让我们困在时间之流中，难以进入灵魂时间；而且只有多任务电子设备才能减少干扰。",
-      "你会觉得这会助长效率心态，埃伯利也证实如此；这种仪式让我们进入灵魂时间，而阅读纸质书会增加干扰。",
-      "你可能以为这会助长效率心态，但事实上埃伯利认为这种仪式只会浪费时间；要减少干扰，应尽量用多功能设备阅读。"
+      "你也许会认为这会抑制效率心态，但埃伯利说，仪式化行为反而让我们困在时间之流中，难以进入灵魂时间。",
+      "你会觉得这会助长效率心态，埃伯利也证实如此；这种仪式让我们进入灵魂时间，但会降低效率。",
+      "你可能以为这会助长效率心态，但事实上埃伯利认为这种仪式只会浪费时间，无法进入灵魂时间。"
+     ]
+    },
+    {
+     "en": "You could limit distractions by reading only physical books, or on single-purpose e-readers.",
+     "correct": "你可以只读纸质书或使用单一用途的电子阅读器来减少干扰。",
+     "distractors": [
+      "你可以通过读电子书或多功能设备来增加干扰。",
+      "只有读纸质书才能完全消除干扰，电子阅读器只会带来干扰。",
+      "你可以用单一用途的电子阅读器来增加干扰，而不必读纸质书。"
      ]
     },
     {
@@ -4842,12 +4941,21 @@
      ]
     },
     {
-     "en": "Even now that he is working steadily, he said, “I can’t afford to pay my monthly mortgage payments on my own, so I have to rent rooms out to people to make that happen.” Looking back, he is struck that his parents could provide a comfortable life for their children even though neither had completed college when he was young.",
-     "correct": "他说，即使现在工作稳定，他也“无力独自偿还每月的房贷，所以不得不把房间出租给别人才能付得起”。回顾过去，他感到震惊：尽管他小时候父母都没有读完大学，他们却能给子女提供舒适的生活。",
+     "en": "Even now that he is working steadily, he said, “I can’t afford to pay my monthly mortgage payments on my own, so I have to rent rooms out to people to make that happen.”",
+     "correct": "他说，即使现在工作稳定，他也“无力独自偿还每月的房贷，所以不得不把房间出租给别人才能付得起”。",
      "distractors": [
-      "他说，如今工作稳定，他完全能独自偿还房贷，无需出租房间；回想往事，他惊讶于父母都没上过大学却能过上舒适生活。",
-      "他说，即使工作稳定，他也无力独自还房贷，只能租房子住；他感叹父母当年都大学毕业，却没能给孩子舒适生活。",
-      "他说自己工作不稳定，无法偿还房贷，只能把房子卖掉；他惊讶地发现父母没读完大学却生活舒适。"
+      "他说，如今工作稳定，他完全能独自偿还房贷，无需出租房间。",
+      "他说，即使工作稳定，他也无力独自还房贷，只能租房子住。",
+      "他说自己工作不稳定，无法偿还房贷，只能把房子卖掉。"
+     ]
+    },
+    {
+     "en": "Looking back, he is struck that his parents could provide a comfortable life for their children even though neither had completed college when he was young.",
+     "correct": "回顾过去，他感到震惊：尽管他小时候父母都没有读完大学，他们却能给子女提供舒适的生活。",
+     "distractors": [
+      "回想往事，他惊讶于父母都没上过大学却能过上舒适生活，而不是给子女提供舒适生活。",
+      "回顾过去，他感叹父母当年都大学毕业，却没能给孩子舒适生活。",
+      "他回顾说，父母没读完大学，所以没能给孩子提供舒适的生活。"
      ]
     },
     {
@@ -4995,12 +5103,21 @@
      ]
     },
     {
-     "en": "Official retrospections continue as to why London 2012 failed to “inspire a generation.” The success of Parkrun offers answers.",
-     "correct": "官方仍在反思2012年伦敦奥运会为何未能“激励一代人”。Parkrun的成功提供了答案。",
+     "en": "Official retrospections continue as to why London 2012 failed to “inspire a generation.”",
+     "correct": "官方仍在反思2012年伦敦奥运会为何未能“激励一代人”。",
      "distractors": [
-      "官方已停止反思2012年伦敦奥运会为何未能激励一代人；Parkrun的成功也回答不了什么。",
-      "官方持续回顾2012年伦敦奥运会如何成功“激励一代人”，Parkrun的成功正是其功劳。",
-      "官方仍在追问2012年伦敦奥运会为何未能激励一代人，而Parkrun对此毫无借鉴意义。"
+      "官方已停止反思2012年伦敦奥运会为何未能激励一代人。",
+      "官方持续回顾2012年伦敦奥运会如何成功“激励一代人”。",
+      "官方仍在追问2012年伦敦奥运会为何能够“激励一代人”。"
+     ]
+    },
+    {
+     "en": "The success of Parkrun offers answers.",
+     "correct": "Parkrun的成功提供了答案。",
+     "distractors": [
+      "Parkrun的成功回答不了这些问题。",
+      "Parkrun的失败提供了答案。",
+      "Parkrun的成功提出了新的问题。"
      ]
     },
     {
@@ -5121,12 +5238,21 @@
      ]
     },
     {
-     "en": "It makes it hard to disengage, and leads to a lot of bleed-over into the family routine.” Radesky has studied the use of mobile phones and tablets at mealtimes by giving mother-child pairs a food-testing exercise.",
-     "correct": "这让人很难抽身，并大量渗入家庭日常。”拉德斯基通过让母子配对完成一项食物测试练习，研究了用餐时使用手机和平板电脑的情况。",
+     "en": "It makes it hard to disengage, and leads to a lot of bleed-over into the family routine.”",
+     "correct": "这让人很难抽身，并大量渗入家庭日常。”",
      "distractors": [
-      "这让人容易抽身，也不会影响家庭日常。”拉德斯基通过让母子各自进食，研究了儿童用餐时使用手机的情况。",
-      "它难以摆脱，并会大量渗入家庭日常。”拉德斯基研究了母亲在做饭时使用手机和平板电脑的情况。",
-      "这使人沉迷其中，却很少影响家庭日常。”拉德斯基让母子配对进行食物测试，以研究孩子用餐时的屏幕使用。"
+      "这让人容易抽身，也不会影响家庭日常。”",
+      "它难以摆脱，却很少影响家庭日常。”",
+      "这使人沉迷其中，因此完全不会进入家庭日常。”"
+     ]
+    },
+    {
+     "en": "Radesky has studied the use of mobile phones and tablets at mealtimes by giving mother-child pairs a food-testing exercise.",
+     "correct": "拉德斯基通过让母子配对完成一项食物测试练习，研究了用餐时使用手机和平板电脑的情况。",
+     "distractors": [
+      "拉德斯基通过让母子各自进食，研究了儿童用餐时使用手机的情况。",
+      "拉德斯基研究了母亲在做饭时使用手机和平板电脑的情况。",
+      "拉德斯基让母子配对进行食物测试，以研究孩子用餐时的屏幕使用。"
      ]
     },
     {
@@ -5193,12 +5319,21 @@
      ]
     },
     {
-     "en": "On the other hand, Tronick himself is concerned that the worries about kids’ use of screens are born out of an “oppressive ideology that demands that parents should always be interacting” with their children: “It’s based on a somewhat fantasised, very white, very upper-middle-class ideology that says if you’re failing to expose your child to 30,000 words you are neglecting them.” Tronick believes that just because a child isn't learning from the screen doesn't mean there’s no value to it – particularly if it gives parents time to have a shower, do housework or simply have a break from their child.",
-     "correct": "另一方面，特罗尼克本人担心，对儿童使用屏幕的担忧源自一种“压迫性意识形态，它要求父母必须始终与孩子互动”：它基于某种幻想化的、白人且中上阶层的观念——如果你没能让孩子接触3万个词，你就是在忽视他们。特罗尼克认为，孩子没有从屏幕中学到东西，并不意味着屏幕没有价值——尤其是当它能让父母有时间洗澡、做家务，或仅仅是从孩子身边稍作休息时。",
+     "en": "On the other hand, Tronick himself is concerned that the worries about kids’ use of screens are born out of an “oppressive ideology that demands that parents should always be interacting” with their children: “It’s based on a somewhat fantasised, very white, very upper-middle-class ideology that says if you’re failing to expose your child to 30,000 words you are neglecting them.”",
+     "correct": "另一方面，特罗尼克本人担心，对儿童使用屏幕的担忧源自一种“压迫性意识形态，它要求父母必须始终与孩子互动”：它基于某种幻想化的、白人且中上阶层的观念——如果你没能让孩子接触3万个词，你就是在忽视他们。",
      "distractors": [
-      "另一方面，特罗尼克认为对屏幕的担忧完全合理，这种担忧基于一种要求父母时刻互动的进步观念；他认为屏幕毫无价值，除非孩子能从中学习。",
-      "特罗尼克担心，这种担忧来自一种要求父母始终互动的压迫性意识形态，因为孩子没从屏幕中学到东西，所以屏幕毫无价值，即使父母需要休息。",
-      "特罗尼克相信，只要孩子从屏幕中学到东西，屏幕就有价值；如果父母借机休息，则说明他们在忽视孩子。"
+      "另一方面，特罗尼克认为对屏幕的担忧完全合理，这种担忧基于一种要求父母时刻互动的进步观念。",
+      "特罗尼克担心，这种担忧来自一种要求父母放任孩子的压迫性意识形态，因为它幻想白人中上阶层都在忽视孩子。",
+      "特罗尼克认为，对屏幕的担忧源于一种要求父母始终互动的压迫性意识形态，但它与阶层和种族观念无关。"
+     ]
+    },
+    {
+     "en": "Tronick believes that just because a child isn't learning from the screen doesn't mean there’s no value to it – particularly if it gives parents time to have a shower, do housework or simply have a break from their child.",
+     "correct": "特罗尼克认为，孩子没有从屏幕中学到东西，并不意味着屏幕没有价值——尤其是当它能让父母有时间洗澡、做家务，或仅仅是从孩子身边稍作休息时。",
+     "distractors": [
+      "特罗尼克认为，孩子没从屏幕学到东西，就说明屏幕毫无价值，即使父母需要休息。",
+      "特罗尼克相信，只要孩子从屏幕学到东西，屏幕才有价值；父母借机休息就是在忽视孩子。",
+      "特罗尼克认为屏幕的价值只在于让孩子学习，与父母能否休息无关。"
      ]
     },
     {
@@ -5445,12 +5580,30 @@
      ]
     },
     {
-     "en": "Like, ‘Wait a minute, is this OK?’ Do we want instead to redirect those funds to concentrate on lower-hazard parts of the landscape?” Such a view would require a corresponding shift in the way US society today views fire, researchers say.",
-     "correct": "比如，‘等等，这样真的没问题吗？’我们是否反而应该把这些资金转向景观中风险较低的区域？”研究人员说，这种观点将要求当今美国社会相应地转变看待火灾的方式。",
+     "en": "Like, ‘Wait a minute, is this OK?’",
+     "correct": "比如，‘等等，这样真的没问题吗？’",
      "distractors": [
-      "比如，‘等等，这样真的不行吗？’我们是否应该把资金集中在高风险区域？”研究人员认为，这种观点无需改变社会看待火灾的方式。",
-      "比如，‘等等，这没问题吧？’我们是否应该削减对这些资金的监管？”研究者说，社会已完全接受这一观点。",
-      "比如，‘等等，这样行吗？’难道我们要把资金转移到风险最高的地区吗？”研究人员称，社会看待火灾的方式无需改变。"
+      "比如，‘等等，这样真的不行吗？’",
+      "比如，‘快看，这样也可以吗？’",
+      "比如，‘等等，这难道不危险吗？’"
+     ]
+    },
+    {
+     "en": "Do we want instead to redirect those funds to concentrate on lower-hazard parts of the landscape?”",
+     "correct": "我们是否反而应该把这些资金转向景观中风险较低的区域？”",
+     "distractors": [
+      "我们是否应该把资金转移到风险最高的地区？”",
+      "我们是否反而应该削减这些资金，不再关注低风险区域？”",
+      "我们是否应该把这些资金集中用于高风险景观的保护？”"
+     ]
+    },
+    {
+     "en": "Such a view would require a corresponding shift in the way US society today views fire, researchers say.",
+     "correct": "研究人员说，这种观点将要求当今美国社会相应地转变看待火灾的方式。",
+     "distractors": [
+      "研究人员认为，这种观点无需改变社会看待火灾的方式。",
+      "研究者说，社会已完全接受这一观点，看待火灾的方式无需转变。",
+      "研究人员称，这一观点只会让美国社会更加固守原有的火灾观念。"
      ]
     },
     {
@@ -5499,12 +5652,21 @@
      ]
     },
     {
-     "en": "Our perception of the problem and of what the solution is becomes very limited.” At the same time, people continue to treat fire as an event that needs to be wholly controlled and unleashed only out of necessity, says Professor Balch at the University of Colorado.",
-     "correct": "我们对问题以及解决方案的认知会变得非常有限。”科罗拉多大学的巴尔奇教授说，与此同时，人们仍把火视为一种需要被完全控制、只在必要时才释放的事件。",
+     "en": "Our perception of the problem and of what the solution is becomes very limited.”",
+     "correct": "我们对问题以及解决方案的认知会变得非常有限。”",
      "distractors": [
-      "我们对问题的认知会变得非常有限。”巴尔奇教授表示，如今人们已不再试图控制火，而是任其燃烧。",
-      "我们对问题的认知将变得更全面。”科罗拉多大学的巴尔奇教授说，人们应随时释放火，无需控制。",
-      "我们对问题与解决办法的认知会非常有限。”巴尔奇教授说，人们认为火无需被控制，也不该在必要时使用。"
+      "我们对问题的认知会变得非常有限。”",
+      "我们对问题的认知将变得更全面。”",
+      "我们对问题与解决办法的认知会非常有限，但这对行动毫无影响。”"
+     ]
+    },
+    {
+     "en": "At the same time, people continue to treat fire as an event that needs to be wholly controlled and unleashed only out of necessity, says Professor Balch at the University of Colorado.",
+     "correct": "科罗拉多大学的巴尔奇教授说，与此同时，人们仍把火视为一种需要被完全控制、只在必要时才释放的事件。",
+     "distractors": [
+      "巴尔奇教授表示，如今人们已不再试图控制火，而是任其燃烧。",
+      "科罗拉多大学的巴尔奇教授说，人们应随时释放火，无需控制。",
+      "巴尔奇教授说，人们认为火无需被控制，也不该在必要时使用。"
      ]
     },
     {
@@ -6705,21 +6867,12 @@
      ]
     },
     {
-     "en": "Congress has obstructed efforts to create a more straightforward visa for agricultural workers that would let foreign workers stay longer in the U.S.",
-     "correct": "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。",
+     "en": "Congress has obstructed efforts to create a more straightforward visa for agricultural workers that would let foreign workers stay longer in the U.S. and change jobs within the industry.",
+     "correct": "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间，并在该行业内部更换工作。",
      "distractors": [
-      "国会一直支持为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。",
-      "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以阻止外国工人在美国停留更长时间。",
-      "国会一直阻挠为科技工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。"
-     ]
-    },
-    {
-     "en": "and change jobs within the industry.",
-     "correct": "并在该行业内部更换工作。",
-     "distractors": [
-      "并离开该行业去其他行业工作。",
-      "且不得在该行业内部更换工作。",
-      "并在该行业内部晋升职位。"
+      "国会一直支持为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间，并在该行业内部更换工作。",
+      "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以阻止外国工人在美国停留更长时间，并禁止他们在该行业内部更换工作。",
+      "国会一直阻挠为科技工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间，并在该行业内部更换工作。"
      ]
     },
     {
@@ -6732,21 +6885,12 @@
      ]
     },
     {
-     "en": "Perhaps half of U.S.",
-     "correct": "也许有一半美国……",
+     "en": "Perhaps half of U.S. farm laborers are undocumented immigrants.",
+     "correct": "也许有一半美国农场劳工是无证移民。",
      "distractors": [
-      "也许有绝大多数美国……",
-      "也许没有一半美国……",
-      "也许有一半外国……"
-     ]
-    },
-    {
-     "en": "farm laborers are undocumented immigrants.",
-     "correct": "农场劳工是无证移民。",
-     "distractors": [
-      "农场劳工是合法移民。",
-      "农场劳工并非移民。",
-      "农场主是无证移民。"
+      "也许有近一半美国农场劳工是合法移民。",
+      "也许有一小半美国农场主是无证移民。",
+      "也许有一半美国农场劳工是季节性合法客工。"
      ]
     },
     {
@@ -6804,21 +6948,12 @@
      ]
     },
     {
-     "en": "One oft-debated cure for this labor shortage remains as implausible as it’s been all along: Native U.S.",
-     "correct": "针对这种劳动力短缺，一个经常被讨论的解决办法一如既往地不切实际：美国本土的……",
+     "en": "One oft-debated cure for this labor shortage remains as implausible as it’s been all along: Native U.S. workers won’t be returning to the farm.",
+     "correct": "针对这种劳动力短缺，一个经常被讨论的解决办法一如既往地不切实际：美国本土工人不会回到农场了。",
      "distractors": [
-      "针对这种劳动力短缺，一个经常被讨论的解决办法终于变得切实可行：美国本土的……",
-      "针对这种劳动力短缺，一个从未被讨论的解决办法一如既往地不切实际：美国本土的……",
-      "针对这种劳动力过剩，一个经常被讨论的解决办法一如既往地不切实际：美国本土的……"
-     ]
-    },
-    {
-     "en": "workers won’t be returning to the farm.",
-     "correct": "工人不会回到农场了。",
-     "distractors": [
-      "工人将会回到农场。",
-      "农场主不会回到农场了。",
-      "工人不愿离开农场。"
+      "针对这种劳动力短缺，一个经常被讨论的解决办法终于变得切实可行：美国本土工人不会回到农场了。",
+      "针对这种劳动力短缺，一个从未被讨论的解决办法一如既往地不切实际：美国本土工人将回到农场。",
+      "针对这种劳动力过剩，一个经常被讨论的解决办法一如既往地不切实际：美国本土工人不会回到农场了。"
      ]
     },
     {
@@ -6948,21 +7083,12 @@
      ]
     },
     {
-     "en": "In effect, the U.S.",
-     "correct": "实际上，美国……",
+     "en": "In effect, the U.S. can import food or it can import the workers who pick it.",
+     "correct": "实际上，美国既可以进口食物，也可以进口采摘食物的工人。",
      "distractors": [
-      "相反，美国……",
-      "实际上，中国……",
-      "总之，美国……"
-     ]
-    },
-    {
-     "en": "can import food or it can import the workers who pick it.",
-     "correct": "可以进口食物，也可以进口采摘食物的工人。",
-     "distractors": [
-      "可以进口食物，但不能进口采摘食物的工人。",
-      "可以出口食物，也可以出口采摘食物的工人。",
-      "只能进口食物，无法进口采摘食物的工人。"
+      "实际上，美国可以进口食物，但不能进口采摘食物的工人。",
+      "实际上，美国可以出口食物，也可以出口采摘食物的工人。",
+      "实际上，美国只能进口食物，无法进口采摘食物的工人。"
      ]
     }
    ]
@@ -7065,21 +7191,12 @@
      ]
     },
     {
-     "en": "In her latest book, Why Good People Do Bad Environmental Things, Wellesley College professor Elizabeth R.",
-     "correct": "韦尔斯利学院教授伊丽莎白·R. 在她最新的著作《为什么好人会做对环境不利的事》中……",
+     "en": "In her latest book, Why Good People Do Bad Environmental Things, Wellesley College professor Elizabeth R. DeSombre argues that the best way to collectively change the behavior of large numbers of people is for the change to be structural.",
+     "correct": "韦尔斯利学院教授伊丽莎白·R. 德松布尔在其最新著作《为什么好人会做对环境不利的事》中认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
      "distractors": [
-      "韦尔斯利学院教授伊丽莎白·R. 在她最新的著作《为什么坏人会做对环境有利的事》中……",
-      "韦尔斯利学院教授伊丽莎白·R. 的旧作《为什么好人会做对环境不利的事》中……",
-      "哈佛大学教授伊丽莎白·R. 在她最新的著作《为什么好人会做对环境不利的事》中……"
-     ]
-    },
-    {
-     "en": "DeSombre argues that the best way to collectively change the behavior of large numbers of people is for the change to be structural.",
-     "correct": "德松布尔认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
-     "distractors": [
-      "德松布尔认为，要集体改变大量民众的行为，最好的办法是依赖个人自觉。",
-      "德松布尔否认，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
-      "德松布尔认为，要改变少数人的行为，最好的办法是让这种改变成为结构性的。"
+      "韦尔斯利学院教授伊丽莎白·R. 德松布尔在其最新著作《为什么坏人会做对环境有利的事》中认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
+      "韦尔斯利学院教授伊丽莎白·R. 德松布尔在其旧作《为什么好人会做对环境不利的事》中认为，要改变少数人的行为，最好的办法是让这种改变成为结构性的。",
+      "哈佛大学教授伊丽莎白·R. 德松布尔在其最新著作《为什么好人会做对环境不利的事》中认为，要集体改变大量民众的行为，最好的办法是依赖个人自觉。"
      ]
     },
     {
@@ -7092,12 +7209,21 @@
      ]
     },
     {
-     "en": "India has just announced it will “eliminate all single-use plastic in the country by 2022.” There are also incentive-based ways of making better environmental choices easier, such as ensuring recycling is at least as easy as trash disposal.",
-     "correct": "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
+     "en": "India has just announced it will “eliminate all single-use plastic in the country by 2022.”",
+     "correct": "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。",
      "distractors": [
-      "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。此外，还有一些以惩罚为基础的方式，可以让更环保的选择变得更困难，例如确保回收比丢弃垃圾更麻烦。",
-      "印度刚刚宣布，将“在2022年前推广国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
-      "印度刚刚宣布，将“在2032年前消除国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收比丢弃垃圾更麻烦。"
+      "印度刚刚宣布，将“在2032年前消除国内所有一次性塑料制品”。",
+      "印度刚刚宣布，将“在2022年前推广国内所有一次性塑料制品”。",
+      "印度尼西亚刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。"
+     ]
+    },
+    {
+     "en": "There are also incentive-based ways of making better environmental choices easier, such as ensuring recycling is at least as easy as trash disposal.",
+     "correct": "此外，还有一些以激励为基础的方式可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
+     "distractors": [
+      "此外，还有一些以惩罚为基础的方式可以让更环保的选择变得更困难，例如确保回收比丢弃垃圾更麻烦。",
+      "此外，还有一些以激励为基础的方式可以让更环保的选择变得更容易，例如确保回收比丢弃垃圾更麻烦。",
+      "此外，还有一些以激励为基础的方式可以让更环保的选择变得更容易，例如确保回收远不如丢弃垃圾方便。"
      ]
     },
     {
@@ -7299,21 +7425,12 @@
      ]
     },
     {
-     "en": "The finding shows how sensitive rats are to social cues, even when they come from basic robots.",
-     "correct": "这一发现表明，老鼠对社会线索非常敏感，即使这些线索来自简单的机器人。",
+     "en": "The finding shows how sensitive rats are to social cues, even when they come from basic robots. says Wiles.",
+     "correct": "这一发现表明，老鼠对社会线索非常敏感，即使这些线索来自简单的机器人。怀尔斯说。",
      "distractors": [
-      "这一发现表明，老鼠对社会线索并不敏感，尤其是当线索来自简单的机器人时。",
-      "这一发现表明，老鼠只对来自真实老鼠的社会线索敏感，对来自机器人的线索则不敏感。",
-      "这一发现表明，只有机器人才对社会线索敏感，老鼠则不然。"
-     ]
-    },
-    {
-     "en": "says Wiles.",
-     "correct": "怀尔斯说。",
-     "distractors": [
-      "奎因说。",
-      "怀尔斯问道。",
-      "怀尔斯否认。"
+      "这一发现表明，老鼠对社会线索并不敏感，即使这些线索来自简单的机器人。怀尔斯说。",
+      "这一发现表明，只有机器人才对社会线索敏感，老鼠则不然。怀尔斯说。",
+      "这一发现表明，老鼠对社会线索非常敏感，但前提是线索来自真实的同类。怀尔斯说。"
      ]
     },
     {
@@ -7380,39 +7497,39 @@
      ]
     },
     {
-     "en": "It’s not popular to say.",
-     "correct": "这么说并不受欢迎。",
+     "en": "It’s not popular to say. but one reason their pay has gone up so much is that CEOs really have upped their game relative to many other workers in the U.S. economy.",
+     "correct": "这么说并不受欢迎。但他们的薪酬大幅上涨的一个原因是，相对于美国经济中的许多其他劳动者，首席执行官们确实提升了自身水平。",
      "distractors": [
-      "这么说很受欢迎。",
-      "这样说并不准确。",
-      "这样做并不受欢迎。"
+      "这么说很受欢迎。但他们的薪酬大幅上涨的一个原因是，相对于美国经济中的许多其他劳动者，首席执行官们确实提升了自身水平。",
+      "这么说并不受欢迎。但他们的薪酬大幅上涨的一个原因是，相对于美国经济中的许多其他劳动者，首席执行官们其实降低了自身水平。",
+      "这么说并不受欢迎。但他们的薪酬大幅上涨的唯一原因是，美国经济中许多其他劳动者的水平下降了。"
      ]
     },
     {
-     "en": "but one reason their pay has gone up so much is that CEOs really have upped their game relative to many other workers in the U.S.",
-     "correct": "但他们的薪酬大幅上涨的一个原因是，相对于美国许多其他劳动者，首席执行官们确实提升了自身水平。",
+     "en": "Today’ s CEO, at least for major American firms, must have many more skills than simply being able to “run the company.”",
+     "correct": "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”多得多的技能。",
      "distractors": [
-      "但他们的薪酬大幅上涨的一个原因是，相对于美国许多其他劳动者，首席执行官们其实降低了自身水平。",
-      "他们薪酬大幅上涨的唯一原因是，美国许多其他劳动者的水平下降了。",
-      "但他们的薪酬大幅下降的一个原因是，相对于美国许多其他劳动者，首席执行官们确实提升了自身水平。"
+      "如今的首席执行官，至少对美国大公司而言，只需具备“管理公司”这一项技能。",
+      "如今的首席执行官，至少对美国小公司而言，必须具备比仅仅“管理公司”多得多的技能。",
+      "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”更少的技能。"
      ]
     },
     {
-     "en": "economy.",
-     "correct": "美国经济。",
+     "en": "CEOs must have a good sense of financial markets and maybe even how the company should trade in them.",
+     "correct": "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。",
      "distractors": [
-      "美国政坛。",
-      "美国社会。",
-      "中国经济。"
+      "首席执行官不必了解金融市场，但必须懂得公司应如何在这些市场中交易。",
+      "首席执行官必须对金融市场有良好的判断力，但不必懂得公司应如何在这些市场中交易。",
+      "首席执行官必须对商品市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。"
      ]
     },
     {
-     "en": "Today’ s CEO, at least for major American firms, must have many more skills than simply being able to “run the company.” CEOs must have a good sense of financial markets and maybe even how the company should trade in them.They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
-     "correct": "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”多得多的技能。首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在其中进行交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+     "en": "They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
+     "correct": "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
      "distractors": [
-      "如今的首席执行官，至少对美国大公司而言，只需具备“管理公司”这一项技能。首席执行官不必了解金融市场，但需要比前任更好的公关技能。",
-      "如今的首席执行官必须具备比“管理公司”多得多的技能，但即使出现小的失误，代价也微不足道。",
-      "如今的首席执行官需要比前任更差的公关技能，因为小失误的代价十分重大。"
+      "他们还需要比前任更差的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+      "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也微不足道。",
+      "他们还需要比前任更好的公关技能，因为只有重大失误的代价才可能十分重大。"
      ]
     },
     {
@@ -7722,21 +7839,12 @@
      ]
     },
     {
-     "en": "And employers are planning on hiring about 17 percent more new graduates for jobs in the U.S.",
-     "correct": "而且，雇主计划在美国的岗位上多招聘约17%的新毕业生。",
+     "en": "And employers are planning on hiring about 17 percent more new graduates for jobs in the U.S. this year than last, according to a survey conducted by the National Association of Colleges and Employers.",
+     "correct": "据美国大学与雇主协会进行的一项调查，雇主计划今年在美国的岗位上多招聘约17%的新毕业生，这一数字高于去年。",
      "distractors": [
-      "而且，雇主计划在美国的岗位上少招聘约17%的新毕业生。",
-      "而且，雇主计划在美国的岗位上多招聘约71%的新毕业生。",
-      "而且，雇员计划在美国的岗位上多招聘约17%的新毕业生。"
-     ]
-    },
-    {
-     "en": "this year than last, according to a survey conducted by the National Association of Colleges and Employers.",
-     "correct": "据美国大学与雇主协会进行的一项调查，这一数字今年高于去年。",
-     "distractors": [
-      "据美国大学与雇主协会进行的一项调查，这一数字今年低于去年。",
-      "据美国劳工部进行的一项调查，这一数字今年高于去年。",
-      "据美国大学与雇主协会进行的一项调查，这一数字去年高于今年。"
+      "据美国大学与雇主协会进行的一项调查，雇主计划今年在美国的岗位上少招聘约17%的新毕业生，这一数字低于去年。",
+      "据美国劳工部进行的一项调查，雇主计划今年在美国的岗位上多招聘约17%的新毕业生，这一数字高于去年。",
+      "据美国大学与雇主协会进行的一项调查，雇主计划明年在美国的岗位上多招聘约17%的新毕业生，这一数字高于去年。"
      ]
     },
     {
@@ -7803,21 +7911,12 @@
      ]
     },
     {
-     "en": "College loan balances in the U.S.",
-     "correct": "美国的大学贷款余额……",
+     "en": "College loan balances in the U.S. now stand at a record $1.5 trillion, according to the Federal Reserve.",
+     "correct": "据美联储数据，美国的大学贷款余额目前达到创纪录的1.5万亿美元。",
      "distractors": [
-      "英国的大学贷款余额……",
-      "美国的大学学费收入……",
-      "美国的学生信用卡余额……"
-     ]
-    },
-    {
-     "en": "now stand at a record $1.5 trillion, according to the Federal Reserve.",
-     "correct": "据美联储数据，目前达到创纪录的1.5万亿美元。",
-     "distractors": [
-      "据美联储数据，目前达到创纪录的1.5亿美元。",
-      "据美国教育部数据，目前达到创纪录的1.5万亿美元。",
-      "据美联储数据，目前降至1.5万亿美元。"
+      "据美联储数据，美国的大学贷款余额目前达到创纪录的1.5亿美元。",
+      "据美国教育部数据，美国的大学贷款余额目前达到创纪录的1.5万亿美元。",
+      "据美联储数据，美国的大学贷款余额目前降至1.5万亿美元。"
      ]
     },
     {
@@ -8289,21 +8388,12 @@
      ]
     },
     {
-     "en": "Like other start-up investors, Mr.",
-     "correct": "与其他初创企业投资者一样，……先生",
+     "en": "Like other start-up investors, Mr. Arnold’s own business often depends on selling start-ups to larger tech companies, though he admits to mixed feelings about the result: “I think these things are good for me, if I put my selfish hat on.",
+     "correct": "与其他初创企业投资者一样，阿诺德先生的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
      "distractors": [
-      "与其他初创企业投资者不同，……先生",
-      "与其他科技巨头一样，……先生",
-      "与许多普通员工一样，……先生"
-     ]
-    },
-    {
-     "en": "Arnold’s own business often depends on selling start-ups to larger tech companies, though he admits to mixed feelings about the result: “I think these things are good for me, if I put my selfish hat on.",
-     "correct": "阿诺德自己的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
-     "distractors": [
-      "阿诺德自己的生意从不依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
-      "阿诺德自己的生意常常依赖把大型科技公司卖给初创企业，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
-      "阿诺德自己的生意常常依赖把初创企业卖给大型科技公司，而且他毫不犹豫地认为：“这些事对社会有好处。"
+      "与其他初创企业投资者不同，阿诺德先生的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+      "与其他初创企业投资者一样，阿诺德先生的生意常常依赖把大型科技公司卖给初创企业，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+      "与其他初创企业投资者一样，阿诺德先生的生意常常依赖把初创企业卖给大型科技公司，而且他毫不犹豫地认为：“如果我站在自私的角度看，我认为这些事对社会有好处。"
      ]
     },
     {
@@ -8316,12 +8406,21 @@
      ]
     },
     {
-     "en": "I don’t know.”\n\nThe US Federal Trade Commission says it wants to find the answer to that question.",
-     "correct": "我不知道。”\n\n美国联邦贸易委员会表示，它希望找到这个问题的答案。",
+     "en": "I don’t know.”",
+     "correct": "我不知道。”",
      "distractors": [
-      "我知道。”\n\n美国联邦贸易委员会表示，它希望找到这个问题的答案。",
-      "我不知道。”\n\n美国联邦贸易委员会表示，它不想找到这个问题的答案。",
-      "我不知道。”\n\n美国联邦通信委员会表示，它希望找到这个问题的答案。"
+      "我知道。”",
+      "我不想知道。”",
+      "我不确定。”"
+     ]
+    },
+    {
+     "en": "The US Federal Trade Commission says it wants to find the answer to that question.",
+     "correct": "美国联邦贸易委员会表示，它希望找到这个问题的答案。",
+     "distractors": [
+      "美国联邦贸易委员会表示，它不想找到这个问题的答案。",
+      "美国联邦通信委员会表示，它希望找到这个问题的答案。",
+      "美国联邦贸易委员会已经找到了这个问题的答案。"
      ]
     },
     {
@@ -8487,12 +8586,21 @@
      ]
     },
     {
-     "en": "Much of our social life is like that.”\n\nThinking too much can also harm our ability to form preferences.",
-     "correct": "我们的社交生活大多如此。”\n\n思考过多也会损害我们形成偏好的能力。",
+     "en": "Much of our social life is like that.”",
+     "correct": "我们的社交生活大多如此。”",
      "distractors": [
-      "我们的社交生活大多如此。”\n\n思考过多会增强我们形成偏好的能力。",
-      "我们的社交生活完全不同。”\n\n思考过多也会损害我们形成偏好的能力。",
-      "我们的社交生活大多如此。”\n\n思考过少也会损害我们形成偏好的能力。"
+      "我们的社交生活完全不同。”",
+      "我们的社交生活大多不是这样。”",
+      "我们的家庭生活大多如此。”"
+     ]
+    },
+    {
+     "en": "Thinking too much can also harm our ability to form preferences.",
+     "correct": "思考过多也会损害我们形成偏好的能力。",
+     "distractors": [
+      "思考过多会增强我们形成偏好的能力。",
+      "思考过少也会损害我们形成偏好的能力。",
+      "思考过多不会影响我们形成偏好的能力。"
      ]
     },
     {
@@ -8523,12 +8631,30 @@
      ]
     },
     {
-     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
-     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。随后他们评价自己使用直觉（“直觉感受”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).",
+     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。",
      "distractors": [
-      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维，另外四项考察直觉和创造力。随后他们评价自己使用直觉的程度。正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
-      "在一项研究中，参与者完成了一组八项任务。随后他们评价自己使用直觉的程度。正如预期，使用直觉损害了他们在所有八项任务上的表现。",
-      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维，另外两项考察直觉。随后他们评价自己使用直觉的程度。正如预期，使用直觉帮助了他们在所有任务上的表现。"
+      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维（辨别规则、理解词汇），另外两项考察直觉和创造力（提出新产品或修辞表达）。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察直觉和创造力，另外四项考察反思性思维。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察记忆力（背诵词汇）。"
+     ]
+    },
+    {
+     "en": "Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).",
+     "correct": "随后，他们评价了自己使用直觉（“直觉感受”“预感”“内心”）的程度。",
+     "distractors": [
+      "随后，他们评价了自己使用理性（“直觉感受”“预感”“内心”）的程度。",
+      "随后，他们评价了自己使用直觉（“逻辑推理”“预感”“内心”）的程度。",
+      "随后，他们拒绝评价自己使用直觉的程度。"
+     ]
+    },
+    {
+     "en": "Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
+     "correct": "正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+     "distractors": [
+      "正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
+      "正如预期，使用直觉损害了他们在所有八项任务上的表现。",
+      "出乎意料，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。"
      ]
     },
     {
@@ -8577,21 +8703,12 @@
      ]
     },
     {
-     "en": "This all seems random, but it's by design, part of what the $ 6.1 billion U.S.",
-     "correct": "这一切看似随意，其实是刻意安排的，是规模达61亿美元的美国",
+     "en": "This all seems random, but it's by design, part of what the $ 6.1 billion U.S. egg industry bets will be its next big thing: climate-friendly eggs.",
+     "correct": "这一切看似随意，其实是刻意安排的一部分：规模达61亿美元的美国蛋品行业押注，气候友好型鸡蛋将成为其下一个大热门。",
      "distractors": [
-      "这一切看似精心设计，其实纯属偶然，是规模达61亿美元的美国",
-      "这一切看似随意，其实并无设计，是价值16亿美元的美国",
-      "这一切看似随意，其实是有意为之，是规模达61亿美元的英国"
-     ]
-    },
-    {
-     "en": "egg industry bets will be its next big thing: climate-friendly eggs.",
-     "correct": "蛋品行业押注的下一个大热门：气候友好型鸡蛋。",
-     "distractors": [
-      "蛋品行业担心的下一件大事：气候友好型鸡蛋。",
-      "蛋品行业押注的下一件小事：非气候友好型鸡蛋。",
-      "蛋品行业已经放弃的下一个大热门：有机鸡蛋。"
+      "这一切看似随意，其实只是偶然，与规模达61亿美元的美国蛋品行业无关：气候友好型鸡蛋不会成为其下一个大热门。",
+      "这一切看似随意，其实是刻意安排的：规模达16亿美元的美国蛋品行业押注，气候友好型鸡蛋将成为其下一个大热门。",
+      "这一切看似随机，但已是既定事实：规模达61亿美元的美国蛋品行业曾押注，气候友好型鸡蛋本应成为其下一个大热门。"
      ]
     },
     {
@@ -8631,12 +8748,21 @@
      ]
     },
     {
-     "en": "Such improvements “allow our hens to forage for higher-quality natural feed that will be good for the land, the hens, and the eggs that we supply to our customers.”\n\nThe egg industry's push is the first major test of whether animal products from regenerative farms can become the next premium offering.",
-     "correct": "这类改善“让我们的母鸡能够觅食品质更高的天然饲料，这对土地、母鸡以及我们供应给顾客的鸡蛋都有好处”。\n\n蛋品行业的这一努力，是检验再生农场生产的动物产品能否成为下一款高端产品的首个重大考验。",
+     "en": "Such improvements “allow our hens to forage for higher-quality natural feed that will be good for the land, the hens, and the eggs that we supply to our customers.”",
+     "correct": "这类改善“让我们的母鸡能够觅食品质更高的天然饲料，这对土地、母鸡以及我们供应给顾客的鸡蛋都有好处”。",
      "distractors": [
-      "这类改善“迫使我们的母鸡只能吃品质更低的配合饲料，这对土地、母鸡和顾客都有害”。蛋品行业的这一努力，是检验再生农场动物产品能否降价的首次尝试。",
-      "这类改善“让我们的母鸡能够觅食更高品质的天然饲料，这对土地和母鸡有好处，但对顾客没有好处”。蛋品行业的这一努力，是检验传统农场产品能否成为下一个高端产品的唯一途径。",
-      "这类改进“使我们不再需要给母鸡喂天然饲料，这对土地和鸡蛋都是好事”。蛋品行业的这次反对，是检验再生农场动物产品能否成为下一个低端产品的首个重大考验。"
+      "这类改善“让我们的母鸡能够觅食品质更低的天然饲料，这对土地、母鸡以及我们供应给顾客的鸡蛋都没有好处”。",
+      "这类改善“让我们的母鸡能够觅食天然饲料，这对土地和母鸡都有好处”。",
+      "这类改善“让我们的母鸡能够觅食品质更高的天然饲料，但对土地、母鸡以及我们供应给顾客的鸡蛋都没有明显好处”。"
+     ]
+    },
+    {
+     "en": "The egg industry's push is the first major test of whether animal products from regenerative farms can become the next premium offering.",
+     "correct": "蛋品行业的这一努力，是检验再生农场生产的动物产品能否成为下一款高端产品的首个重大考验。",
+     "distractors": [
+      "蛋品行业的这一努力，无法检验再生农场生产的动物产品能否成为下一款高端产品。",
+      "蛋品行业的这一努力，是检验再生农场生产的动物产品能否成为最后一批高端产品的唯一考验。",
+      "再生农场的这一努力，是检验蛋品行业生产的动物产品能否成为下一款高端产品的首个重大考验。"
      ]
     },
     {
@@ -8802,30 +8928,30 @@
      ]
     },
     {
-     "en": "The value of work is also driving folks to continue working past retirement.”\n\nOne reason for the change in retirement patterns: Americans are living longer.",
-     "correct": "工作的价值也促使人们退休后继续工作。”\n\n退休模式发生变化的一个原因是：美国人的寿命更长了。",
+     "en": "The value of work is also driving folks to continue working past retirement.”",
+     "correct": "工作的价值也促使人们在退休后继续工作。",
      "distractors": [
-      "工作的压力也迫使人们退休后继续工作。”退休模式发生变化的一个原因是：美国人的寿命更短了。",
-      "工作的报酬也诱使人们提前退休。”退休模式发生变化的一个原因是：美国人的寿命更长了。",
-      "工作的价值也阻止人们退休后继续工作。”退休模式发生变化的一个原因是：美国人越来越年轻。"
+      "工作的价值并未促使人们退休后继续工作。",
+      "工作的价值只是偶尔促使人们在退休前继续工作。",
+      "退休的价值也促使人们继续从事工作。"
      ]
     },
     {
-     "en": "The share of the population 65 and older was 16% in 2018, up 32% from the prior year, according to the US.",
-     "correct": "据美国……，2018年65岁及以上人口所占比例为16%，较上一年上升32%。",
+     "en": "One reason for the change in retirement patterns: Americans are living longer.",
+     "correct": "退休模式发生变化的一个原因是：美国人的寿命更长了。",
      "distractors": [
-      "据美国……，2018年65岁及以上人口所占比例为16%，较上一年下降32%。",
-      "据美国……，2018年65岁及以上人口所占比例为61%，较上一年上升32%。",
-      "据英国……，2018年65岁及以上人口所占比例为16%，较上一年上升32%。"
+      "退休模式发生变化的原因并不是美国人寿命更长。",
+      "退休模式发生变化的一个原因是：美国人的寿命更短了。",
+      "退休模式没有变化，美国人的寿命却更长了。"
      ]
     },
     {
-     "en": "Census Bureau.",
-     "correct": "人口普查局。",
+     "en": "The share of the population 65 and older was 16% in 2018, up 32% from the prior year, according to the US. Census Bureau.",
+     "correct": "据美国人口普查局数据，2018年65岁及以上人口所占比例为16%，较上一年上升32%。",
      "distractors": [
-      "人口统计局。",
-      "人口调查委员会。",
-      "商务部经济分析局。"
+      "据美国人口普查局数据，2018年65岁及以上人口所占比例为16%，较上一年下降32%。",
+      "据美国人口普查局数据，2018年65岁及以上人口所占比例为61%，较上一年上升32%。",
+      "据美国人口普查局数据，2018年65岁以下人口所占比例为16%，较上一年上升32%。"
      ]
     },
     {
@@ -8838,21 +8964,12 @@
      ]
     },
     {
-     "en": "Older Americans are also the fastest-growing segment of the US.",
-     "correct": "美国老年人也是美国……",
+     "en": "Older Americans are also the fastest-growing segment of the US. workforce, and boomers are expected to live longer than previous generations.",
+     "correct": "美国老年人也是美国劳动力中增长最快的群体，而且婴儿潮一代预计将比前几代人活得更久。",
      "distractors": [
-      "美国年轻人也是美国……",
-      "美国老年人并不是美国……",
-      "美国老年人也是全球……"
-     ]
-    },
-    {
-     "en": "workforce, and boomers are expected to live longer than previous generations.",
-     "correct": "劳动力中增长最快的群体，而且婴儿潮一代预计将比前几代人活得更久。",
-     "distractors": [
-      "劳动力中增长最慢的群体，而且婴儿潮一代预计将比前几代人活得更短。",
-      "劳动力中增长最快的群体，而且婴儿潮一代预计将比年轻一代更早退休。",
-      "失业人口中增长最快的群体，而且婴儿潮一代预计不会比前几代人活得更久。"
+      "美国老年人并不是美国劳动力中增长最快的群体，尽管婴儿潮一代预计将比前几代人活得更久。",
+      "美国老年人是美国劳动力中增长最慢的群体，而且婴儿潮一代预计将比前几代人活得更短。",
+      "美国老年人也是美国劳动力中增长最快的群体。"
      ]
     },
     {
@@ -9054,21 +9171,48 @@
      ]
     },
     {
-     "en": "Any or all these teams can play a role in creating or avoiding “digital deception.”\n\nLawmakers and regulators are slowly starting to address the ambiguity around dark patterns, most recently at the state level.",
-     "correct": "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中发挥作用。\n\n立法者和监管机构正慢慢开始处理暗黑模式带来的模糊性问题，最近一次是在州层面。",
+     "en": "Any or all these teams can play a role in creating or avoiding “digital deception.”",
+     "correct": "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中发挥作用。",
      "distractors": [
-      "这些团队中的任何一个或全部，都不可能参与制造或避免“数字欺骗”。立法者和监管机构已经完全解决了暗黑模式带来的模糊性问题，尤其是在联邦层面。",
-      "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中发挥作用。立法者和监管机构正慢慢开始处理暗黑模式带来的清晰性问题，最近一次是在企业层面。",
-      "只有法务团队可能在制造或避免“数字欺骗”中发挥作用。立法者和监管机构正加快行动，以鼓励暗黑模式在州层面的使用。"
+      "这些团队中没有一个能在制造或避免“数字欺骗”中发挥作用。",
+      "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中毫无作用。",
+      "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中充当监管者。"
      ]
     },
     {
-     "en": "In March, the California Attorney General announced the approval of additional regulations under the California Consumer Privacy Act (CCPA) that ”ensure that consumers will not be confused or misled when seeking to exercise their data privacy rights.” The regulations aim to ban dark patterns this means prohibiting companies from using confusing language or unnecessary steps such as forcing them to click through multiple screens or listen to reasons why they shouldn't opt out.”\n\nAs more states consider promulgating additional regulations, there is a need for greater accountability from within the business community.",
-     "correct": "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，以“确保消费者在试图行使数据隐私权时不会受到困惑或误导”。这些规定旨在禁止暗黑模式，这意味着禁止企业使用令人困惑的措辞或不必要的步骤，例如强迫消费者点击多个界面，或听取它们解释为何不应选择退出。",
+     "en": "Lawmakers and regulators are slowly starting to address the ambiguity around dark patterns, most recently at the state level.",
+     "correct": "立法者和监管机构正慢慢开始处理暗黑模式带来的模糊性问题，最近一次是在州层面。",
      "distractors": [
-      "今年3月，加州总检察长宣布否决《加州消费者隐私法》（CCPA）下的补充规定，这些规定允许企业在消费者行使数据隐私权时使用令人困惑的措辞。",
-      "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，这些规定旨在鼓励企业使用暗黑模式，例如强迫消费者点击多个界面。",
-      "今年6月，得克萨斯州总检察长宣布批准新的联邦规定，旨在禁止企业使用令人困惑的措辞或不必要的步骤，例如强迫消费者听取为何不应选择退出的解释。"
+      "立法者和监管机构早已彻底解决了暗黑模式带来的模糊性问题，最近一次是在州层面。",
+      "立法者和监管机构尚未开始处理暗黑模式带来的模糊性问题，最近一次是在联邦层面。",
+      "企业和消费者正慢慢开始处理暗黑模式带来的模糊性问题，最近一次是在州层面。"
+     ]
+    },
+    {
+     "en": "In March, the California Attorney General announced the approval of additional regulations under the California Consumer Privacy Act (CCPA) that ”ensure that consumers will not be confused or misled when seeking to exercise their data privacy rights.”",
+     "correct": "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，以“确保消费者在试图行使数据隐私权时不会受到困惑或误导”。",
+     "distractors": [
+      "今年3月，加州总检察长宣布否认《加州消费者隐私法》（CCPA）下的补充规定，认为其无法“确保消费者在试图行使数据隐私权时不会受到困惑或误导”。",
+      "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，以“确保消费者在放弃数据隐私权时不会受到困惑或误导”。",
+      "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，以“确保企业不会因消费者行使数据隐私权而受到困惑或误导”。"
+     ]
+    },
+    {
+     "en": "The regulations aim to ban dark patterns this means prohibiting companies from using confusing language or unnecessary steps such as forcing them to click through multiple screens or listen to reasons why they shouldn't opt out.”",
+     "correct": "这些规定旨在禁止暗黑模式，这意味着禁止企业使用令人困惑的措辞或不必要的步骤，例如强迫消费者点击多个界面，或听取它们解释为何不应选择退出。",
+     "distractors": [
+      "这些规定并不打算禁止暗黑模式，这意味着允许企业使用令人困惑的措辞或不必要的步骤，例如强迫消费者点击多个界面。",
+      "这些规定旨在禁止暗黑模式，这意味着禁止企业使用清晰的语言或必要的步骤，例如强迫消费者点击多个界面。",
+      "这些规定旨在禁止暗黑模式，这意味着禁止企业使用令人困惑的措辞，例如强迫消费者点击多个界面。"
+     ]
+    },
+    {
+     "en": "As more states consider promulgating additional regulations, there is a need for greater accountability from within the business community.",
+     "correct": "随着越来越多的州考虑颁布更多规定，企业界内部需要更强的问责机制。",
+     "distractors": [
+      "随着越来越多的州考虑颁布更多规定，企业界内部并不需要更强的问责机制。",
+      "随着越来越多的州颁布更多规定，消费者需要向企业界承担更强的问责。",
+      "随着越来越多的州考虑废除更多规定，企业界内部需要更少的问责。"
      ]
     },
     {
@@ -9198,12 +9342,21 @@
      ]
     },
     {
-     "en": "And if real, she notes, it might be reversible by another nudge: ”Easy come, easy go.”\n\nSchwitzgebel suspects the greatest impact came from social influence- classmates or teaching assistants leading the discussions may have shared their own vegetarianism, showing it as achievable or more common.",
-     "correct": "她指出，如果效果真实存在，也可能被另一次助推逆转：“来得容易，去得也快。”\n\n施维茨格贝尔怀疑最大的影响来自社会影响——主持讨论的同学或助教可能分享了自己的素食习惯，表明这种习惯是可以做到的，或者更为普遍。",
+     "en": "And if real, she notes, it might be reversible by another nudge: ”Easy come, easy go.”",
+     "correct": "她指出，如果效果真实存在，也可能被另一次助推逆转：“来得容易，去得也快。”",
      "distractors": [
-      "她指出，即使效果真实存在，也无法被任何助推逆转：“来得容易，去得也快。”施维茨格贝尔确信最大的影响来自经济因素——食品价格下降使素食更为便宜。",
-      "她指出，如果效果真实存在，还可能被另一次助推强化：“来得容易，去得也快。”施维茨格贝尔怀疑最大的影响来自社会影响——同学或助教分享的素食习惯表明它难以做到且很罕见。",
-      "她指出，如果效果并不真实，也可能被另一次助推逆转：“一分耕耘，一分收获。”施维茨格贝尔认为影响最小的是社会影响——同学或助教并不愿分享自己的饮食习惯。"
+      "她指出，如果效果真实存在，它也无法被另一次助推逆转：“来得容易，去得也快。”",
+      "她指出，如果效果真实存在，它可能被另一次助推永久强化：“来得容易，去得也快。”",
+      "她指出，如果效果并不真实，它可能被另一次助推逆转：“失去容易，得到也快。”"
+     ]
+    },
+    {
+     "en": "Schwitzgebel suspects the greatest impact came from social influence- classmates or teaching assistants leading the discussions may have shared their own vegetarianism, showing it as achievable or more common.",
+     "correct": "施维茨格贝尔怀疑最大的影响来自社会影响——主持讨论的同学或助教可能分享了自己的素食习惯，表明这种习惯是可以做到的，或者更为普遍。",
+     "distractors": [
+      "施维茨格贝尔确信最大的影响并非来自社会影响——主持讨论的同学或助教可能隐藏了自己的素食习惯。",
+      "施维茨格贝尔怀疑最小的影响来自社会影响——主持讨论的同学或助教可能分享了自己的肉食习惯，表明素食很难做到。",
+      "施维茨格贝尔怀疑最大的影响来自社会影响——主持讨论的同学或助教可能分享了自己的素食习惯，表明这种习惯虽然可以做到，但十分罕见。"
      ]
     },
     {
@@ -9297,12 +9450,21 @@
      ]
     },
     {
-     "en": "We recommend using real grass because of its environmental benefits, which include supporting wildlife, alleviating flooding and cooling the environment.”\n\nThe RHS’s decision comes as campaigners try to raise awareness of the problems fake grass causes.",
-     "correct": "我们推荐使用天然草坪，因为它具有环境效益，包括为野生动物提供支持、缓解洪水和降温。”\n\n皇家园艺学会做出这一决定之际，活动人士正努力让人们关注人造草坪造成的问题。",
+     "en": "We recommend using real grass because of its environmental benefits, which include supporting wildlife, alleviating flooding and cooling the environment.”",
+     "correct": "我们推荐使用天然草坪，因为它具有环境效益，包括为野生动物提供支持、缓解洪水和降温。",
      "distractors": [
-      "我们推荐使用人造草坪，因为它具有环境效益，包括支持野生动物、缓解洪水和降温。”政府做出这一决定之际，活动人士正努力掩盖人造草坪造成的问题。",
-      "我们反对使用天然草坪，因为它会破坏野生动物栖息地、加剧洪水并升高环境温度。”皇家园艺学会做出这一决定之前，活动人士已经解决了人造草坪造成的问题。",
-      "我们推荐使用天然草坪，因为它只具有美化环境这一项效益。”皇家园艺学会做出这一决定之际，活动人士正努力让人们关注天然草坪造成的问题。"
+      "我们不推荐使用天然草坪，因为它没有环境效益，无法支持野生动物、缓解洪水或降温。",
+      "我们推荐使用人造草坪，因为它具有环境效益，包括为野生动物提供支持、缓解洪水和降温。",
+      "我们推荐使用天然草坪，因为它具有环境效益，比如为野生动物提供支持。"
+     ]
+    },
+    {
+     "en": "The RHS’s decision comes as campaigners try to raise awareness of the problems fake grass causes.",
+     "correct": "皇家园艺学会做出这一决定之际，活动人士正努力让人们关注人造草坪造成的问题。",
+     "distractors": [
+      "皇家园艺学会的决定出台之际，活动人士试图掩盖人造草坪造成的问题。",
+      "皇家园艺学会的决定作出之前，活动人士已成功解决了人造草坪造成的问题。",
+      "皇家园艺学会的决定出台之际，活动人士正努力让人们关注天然草坪造成的问题。"
      ]
     },
     {
@@ -9414,21 +9576,12 @@
      ]
     },
     {
-     "en": "But the government is right about one thing: U.S.",
-     "correct": "但政府在一点上是对的：美国",
+     "en": "But the government is right about one thing: U.S. national parks are in crisis.",
+     "correct": "但政府在一点上是对的：美国国家公园正陷入危机。",
      "distractors": [
-      "但政府在一点上是错的：美国",
-      "但政府在一点上是对的：英国",
-      "然而政府对所有事情都判断错误：美国"
-     ]
-    },
-    {
-     "en": "national parks are in crisis.",
-     "correct": "国家公园正陷入危机。",
-     "distractors": [
-      "国家公园已经摆脱危机。",
-      "国家森林正陷入危机。",
-      "国家公园正在盈利。"
+      "但政府在一点上错了：美国国家公园正陷入危机。",
+      "但政府在一点上是对的：美国国家公园已摆脱危机。",
+      "但政府在一点上是对的：美国国家森林公园正陷入危机。"
      ]
     },
     {
@@ -9486,21 +9639,12 @@
      ]
     },
     {
-     "en": "An economic survey of 700 U.S.",
-     "correct": "一项针对700名美国",
+     "en": "An economic survey of 700 U.S. taxpayers found that people would be willing to pay a significant amount of money to make sure the parks and their programs are kept intact.",
+     "correct": "一项针对700名美国纳税人的经济调查发现，人们愿意支付一笔可观的费用，以确保公园及其项目保持完整。",
      "distractors": [
-      "一项针对70名美国",
-      "一项针对700名英国",
-      "一项针对700家美国企业的"
-     ]
-    },
-    {
-     "en": "taxpayers found that people would be willing to pay a significant amount of money to make sure the parks and their programs are kept intact.",
-     "correct": "纳税人的经济调查发现，人们愿意支付一笔可观的费用，以确保公园及其项目保持完整。",
-     "distractors": [
-      "纳税人的调查发现，人们不愿支付任何费用，以确保公园及其项目保持完整。",
-      "纳税人的调查发现，人们愿意支付少量费用，以确保公园被关闭改造。",
-      "纳税人的调查发现，人们愿意支付可观的费用，以确保公园的商业项目继续扩张。"
+      "一项针对700名美国纳税人的经济调查发现，人们不愿意支付任何费用来确保公园及其项目保持完整。",
+      "一项针对7000名美国纳税人的经济调查发现，人们愿意支付一笔可观的费用，以确保公园及其项目保持完整。",
+      "一项针对700名美国纳税人的经济调查发现，人们只愿意支付少量费用，以确保公园部分项目得以保留。"
      ]
     },
     {
@@ -9513,21 +9657,12 @@
      ]
     },
     {
-     "en": "The national parks provide great value to U.S.",
-     "correct": "国家公园为美国",
+     "en": "The national parks provide great value to U.S. residents both as places to escape and as symbols of nature.",
+     "correct": "国家公园为美国居民提供了巨大价值，既作为逃离喧嚣的去处，也作为自然的象征。",
      "distractors": [
-      "国家公园为英国",
-      "国家公园对国家",
-      "国家公园为美国企业"
-     ]
-    },
-    {
-     "en": "residents both as places to escape and as symbols of nature.",
-     "correct": "居民提供了巨大价值，既作为逃离喧嚣的去处，也作为自然的象征。",
-     "distractors": [
-      "居民提供了微小价值，只是作为购物场所。",
-      "游客提供了巨大价值，既作为逃离喧嚣的去处，也作为自然的象征。",
-      "居民带来了巨大负担，既作为危险地带，也作为人工景观的象征。"
+      "国家公园对美国居民几乎没有价值，既不是逃离喧嚣的去处，也不是自然的象征。",
+      "国家公园为外国游客提供了巨大价值，既作为逃离喧嚣的去处，也作为自然的象征。",
+      "国家公园为美国居民提供了巨大价值，是逃离喧嚣的好去处。"
      ]
     },
     {
@@ -9657,12 +9792,21 @@
      ]
     },
     {
-     "en": "In a very practical way, the Internet is becoming an external hard drive for our memories, a process known as “cognitive offloading.” Traditionally, this role was fulfilled by data banks, libraries, and other humans.",
-     "correct": "从非常实际的意义上说，互联网正在成为我们记忆的外置硬盘，这一过程被称为“认知卸载”。传统上，这一角色由数据库、图书馆和其他人来承担。",
+     "en": "In a very practical way, the Internet is becoming an external hard drive for our memories, a process known as “cognitive offloading.”",
+     "correct": "从非常实际的意义上说，互联网正在成为我们记忆的外置硬盘，这一过程被称为“认知卸载”。",
      "distractors": [
-      "从非常实际的意义上说，互联网正在成为我们记忆的内置硬盘，这一过程被称为“认知加载”。传统上，这一角色由大脑独自承担。",
-      "从非常实际的意义上说，互联网正在取代我们的全部记忆，这一过程被称为“认知卸载”。传统上，这一角色由电脑和手机承担。",
-      "从理论意义上说，互联网不会影响我们的记忆，所谓“认知卸载”只是比喻。传统上，这一角色由数据库、图书馆和其他人承担。"
+      "从非常实际的意义上说，互联网并没有成为我们记忆的外置硬盘，尽管这一过程被称为“认知卸载”。",
+      "从非常实际的意义上说，我们的大脑正在成为互联网的外置硬盘，这一过程被称为“认知卸载”。",
+      "从非常实际的意义上说，互联网正在成为我们记忆的外置硬盘，这一过程被称为“认知超载”。"
+     ]
+    },
+    {
+     "en": "Traditionally, this role was fulfilled by data banks, libraries, and other humans.",
+     "correct": "传统上，这一角色由数据库、图书馆和其他人来承担。",
+     "distractors": [
+      "传统上，这一角色从不由数据库、图书馆或其他人来承担。",
+      "如今，这一角色由数据库、图书馆和其他人来承担。",
+      "传统上，这一角色由数据库、图书馆和机器来承担。"
      ]
     },
     {
@@ -9711,21 +9855,12 @@
      ]
     },
     {
-     "en": "There is no experimental evidence showing that it interferes with our ability to focus, for instance, wrote psychologists Christopher Chabris and Daniel J.",
-     "correct": "例如，没有实验证据表明它会干扰我们的专注能力，心理学家克里斯托弗·查布里斯和丹尼尔·J.",
+     "en": "There is no experimental evidence showing that it interferes with our ability to focus, for instance, wrote psychologists Christopher Chabris and Daniel J. Simons.",
+     "correct": "例如，心理学家克里斯托弗·查布里斯和丹尼尔·J. 西蒙斯写道，没有实验证据表明它会干扰我们的专注能力。",
      "distractors": [
-      "例如，有充分实验证据表明它会干扰我们的专注能力，心理学家克里斯托弗·查布里斯和丹尼尔·J.",
-      "例如，没有实验证据表明它会提高我们的专注能力，心理学家克里斯托弗·查布里斯和丹尼尔·J.",
-      "例如，没有实验证据表明它会干扰我们的睡眠能力，心理学家克里斯托弗·查布里斯和戴维·J."
-     ]
-    },
-    {
-     "en": "Simons.",
-     "correct": "西蒙斯写道。",
-     "distractors": [
-      "查布里斯说道。",
-      "西蒙斯否认了这一说法。",
-      "西蒙斯教授对此表示怀疑。"
+      "例如，心理学家克里斯托弗·查布里斯和丹尼尔·J. 西蒙斯写道，已有实验证据表明它会干扰我们的专注能力。",
+      "例如，心理学家克里斯托弗·查布里斯和丹尼尔·J. 西蒙斯写道，没有实验证据表明它会提升我们的专注能力。",
+      "例如，心理学家查布里斯和西蒙斯写道，没有证据表明它会影响我们的专注能力。"
      ]
     },
     {
@@ -9936,12 +10071,21 @@
      ]
     },
     {
-     "en": "One idea is that teenage behavior is related to what researchers call “reward sensitivity.” Decision‑making always involves balancing rewards and risks, benefits and costs.",
-     "correct": "一种观点认为，青少年的行为与研究人员所说的“奖励敏感性”有关。决策总是涉及权衡奖励与风险、收益与成本。",
+     "en": "One idea is that teenage behavior is related to what researchers call “reward sensitivity.”",
+     "correct": "一种观点认为，青少年的行为与研究人员所说的“奖励敏感性”有关。",
      "distractors": [
-      "一种观点认为，青少年的行为与“奖励敏感性”无关。决策总是只考虑收益，不考虑成本。",
-      "一种观点认为，成年人的行为与“奖励敏感性”有关。决策从不涉及权衡奖励与风险。",
-      "一种观点认为，青少年的行为与“惩罚敏感性”有关。决策总是优先考虑风险而非奖励。"
+      "一种观点认为，青少年的行为与研究人员所说的“奖励敏感性”无关。",
+      "一种观点认为，青少年的行为与研究人员所说的“风险敏感性”有关。",
+      "一种观点认为，成年人的行为与研究人员所说的“奖励敏感性”有关。"
+     ]
+    },
+    {
+     "en": "Decision‑making always involves balancing rewards and risks, benefits and costs.",
+     "correct": "决策总是涉及权衡奖励与风险、收益与成本。",
+     "distractors": [
+      "决策从不涉及权衡奖励与风险、收益与成本。",
+      "决策有时会涉及权衡奖励与风险，但通常不涉及收益与成本的权衡。",
+      "决策总是涉及权衡奖励与惩罚、收益与损失。"
      ]
     },
     {
@@ -10008,12 +10152,21 @@
      ]
     },
     {
-     "en": "“An economy of tech millionaires or billionaires and gig workers, with middle-income jobs undercut by automation, will not be politically sustainable.”\n\nImproving living standards and increasing prosperity for more people will require greater use of digital technologies to boost productivity in various sectors, including health care and construction, says Coyle.",
-     "correct": "“一个由科技百万富翁或亿万富翁以及零工劳动者构成、中等收入岗位被自动化蚕食的经济体，在政治上将难以持续。”\n\n科伊尔说，要提高更多人的生活水平、增进其富裕程度，就需要更多地使用数字技术来提升医疗、建筑等各部门的生产率。",
+     "en": "“An economy of tech millionaires or billionaires and gig workers, with middle-income jobs undercut by automation, will not be politically sustainable.”",
+     "correct": "“一个由科技百万富翁或亿万富翁以及零工劳动者构成、中等收入岗位被自动化蚕食的经济体，在政治上将难以持续。”",
      "distractors": [
-      "“一个由科技百万富翁或亿万富翁以及零工劳动者构成、中等收入岗位被自动化保护的经济体，在政治上将难以持续。”科伊尔说，无需使用数字技术来提升各部门生产率。",
-      "“一个由中产阶级和科技创业者构成、中等收入岗位不断扩大的经济体，在政治上将长期稳定。”科伊尔说，提高生活水平只能依靠传统制造业。",
-      "“一个由科技富豪和零工劳动者构成的经济体，在政治上完全可以持续。”科伊尔说，数字技术只会降低医疗和建筑部门的生产率。"
+      "“一个由科技百万富翁或亿万富翁以及零工劳动者构成、中等收入岗位被自动化蚕食的经济体，在政治上是可持续的。”",
+      "“一个由科技精英和失业者构成、高收入岗位被自动化蚕食的经济体，在政治上将难以持续。”",
+      "“一个由科技百万富翁以及零工劳动者构成、中等收入岗位被自动化取代的经济体，在政治上暂时难以持续。”"
+     ]
+    },
+    {
+     "en": "Improving living standards and increasing prosperity for more people will require greater use of digital technologies to boost productivity in various sectors, including health care and construction, says Coyle.",
+     "correct": "科伊尔说，要提高更多人的生活水平、增进其富裕程度，就需要更多地使用数字技术来提升医疗、建筑等各部门的生产率。",
+     "distractors": [
+      "科伊尔说，提高更多人的生活水平、增进其富裕程度并不需要更多地使用数字技术。",
+      "科伊尔说，要降低生活成本、减少富裕人口，就需要更多地使用数字技术来提升医疗、建筑等各部门的生产率。",
+      "科伊尔说，要提高更多人的生活水平、增进其富裕程度，就需要更多地使用数字技术来提升农业、建筑等各部门的生产率。"
      ]
     },
     {
@@ -10044,12 +10197,21 @@
      ]
     },
     {
-     "en": "“These are transformative technologies that change the ways we spend our time every day, that change business models that succeed.” To make such “tremendous changes,” she adds, you need social buy-in.",
-     "correct": "“这些是变革性的技术，它们改变我们每天度过时间的方式，也改变那些成功的商业模式。”她补充说，要实现这样的“巨大变化”，需要社会的认可与支持。",
+     "en": "“These are transformative technologies that change the ways we spend our time every day, that change business models that succeed.”",
+     "correct": "“这些是变革性的技术，它们改变我们每天度过时间的方式，也改变那些成功的商业模式。”",
      "distractors": [
-      "“这些是变革性的技术，它们改变商业模式，但不会影响我们每天度过时间的方式。”她补充说，要实现巨大变化无需社会支持。",
-      "“这些是渐进性的技术，它们只改变我们每天度过时间的方式。”她补充说，要实现这样的“巨大变化”，只需企业投入资金。",
-      "“这些是变革性的技术，它们改变我们每天度过时间的方式，也改变那些失败的商业模式。”她补充说，要实现这样的“微小变化”，需要社会认可。"
+      "“这些并非变革性的技术，不会改变我们每天度过时间的方式，也不会改变成功的商业模式。”",
+      "“这些曾是变革性的技术，它们曾改变我们每天度过时间的方式，也曾改变那些成功的商业模式。”",
+      "“这些是变革性的技术，它们改变我们每天度过时间的方式。”"
+     ]
+    },
+    {
+     "en": "To make such “tremendous changes,” she adds, you need social buy-in.",
+     "correct": "她补充说，要实现这样的“巨大变化”，需要社会的认可与支持。",
+     "distractors": [
+      "她补充说，要实现这样的“巨大变化”，并不需要社会的认可与支持。",
+      "她补充说，要实现这样的“微小变化”，需要社会的认可与支持。",
+      "她补充说，社会的认可与支持需要实现这样的“巨大变化”。"
      ]
     },
     {
@@ -10179,12 +10341,21 @@
      ]
     },
     {
-     "en": "“For decades we have not taken responsibility for investing in our domestic wood supply, leaving us exposed to fluctuating prices and fighting for future supplies of wood as global demand rises and our own supplies fall.”\n\nThe UK has ideal conditions for growing wood to build low-carbon homes and is a global leader in certifying that its forests are sustainably managed, Confor says.",
-     "correct": "“几十年来，我们一直没有承担起投资国内木材供应的责任，这使我们容易受到价格波动的影响；随着全球需求上升而本国供应下降，我们还要为未来的木材供应而争夺。”\n\nConfor表示，英国拥有种植木材以建造低碳住宅的理想条件，并且在认证森林可持续管理方面处于全球领先地位。",
+     "en": "“For decades we have not taken responsibility for investing in our domestic wood supply, leaving us exposed to fluctuating prices and fighting for future supplies of wood as global demand rises and our own supplies fall.”",
+     "correct": "“几十年来，我们一直没有承担起投资国内木材供应的责任，这使我们容易受到价格波动的影响；随着全球需求上升而本国供应下降，我们还要为未来的木材供应而争夺。”",
      "distractors": [
-      "“几十年来，我们一直积极投资国内木材供应，因此不受价格波动影响，也不必为未来木材供应担忧。”Confor表示，英国缺乏种植木材的条件，在森林认证方面也落后于世界。",
-      "“几十年来，我们一直没有承担投资国内木材供应的责任，这使我们容易受到价格波动影响。”Confor表示，英国适合种植木材，但在森林可持续管理认证方面处于全球落后地位。",
-      "“几十年来，我们未能投资国内木材供应，但现在全球需求下降、本国供应上升，问题已自行解决。”Confor表示，英国拥有建造低碳住宅的理想条件。"
+      "“几十年来，我们一直承担着投资国内木材供应的责任，这使我们免受价格波动的影响。”",
+      "“几十年来，我们一直没有承担起投资国内木材供应的责任；随着全球需求下降而本国供应上升，我们还要为未来的木材供应而争夺。”",
+      "“几十年来，我们一直没有承担起投资国内木材供应的责任，这使我们容易受到价格波动的影响。”"
+     ]
+    },
+    {
+     "en": "The UK has ideal conditions for growing wood to build low-carbon homes and is a global leader in certifying that its forests are sustainably managed, Confor says.",
+     "correct": "Confor表示，英国拥有种植木材以建造低碳住宅的理想条件，并且在认证森林可持续管理方面处于全球领先地位。",
+     "distractors": [
+      "Confor表示，英国缺乏种植木材以建造低碳住宅的理想条件，在认证森林可持续管理方面也处于落后地位。",
+      "Confor表示，英国拥有建造低碳住宅的理想条件，但在认证森林可持续管理方面没有任何经验。",
+      "Confor表示，英国拥有种植木材以建造高碳住宅的理想条件，并且在认证森林可持续管理方面处于全球领先地位。"
      ]
     },
     {
@@ -10224,12 +10395,21 @@
      ]
     },
     {
-     "en": "Goodall added: “While food production and biodiversity health are clearly of critical importance, we need our land to also provide secure supplies of wood for construction, manufacturing and contribute to net zero.”\n\n“While the UK government has stated its ambition for more tree planting, there has been little action on the ground.",
-     "correct": "古德尔补充说：“虽然粮食生产和生物多样性健康显然至关重要，但我们也需要土地为建筑、制造业提供可靠的木材供应，并为净零目标作出贡献。”\n\n“尽管英国政府已表达了增加植树的雄心，但实际进展甚微。",
+     "en": "Goodall added: “While food production and biodiversity health are clearly of critical importance, we need our land to also provide secure supplies of wood for construction, manufacturing and contribute to net zero.”",
+     "correct": "古德尔补充说：“虽然粮食生产和生物多样性健康显然至关重要，但我们也需要土地为建筑、制造业提供可靠的木材供应，并为净零目标作出贡献。”",
      "distractors": [
-      "古德尔补充说：“粮食生产和生物多样性健康并不重要，我们只需土地提供木材。”英国政府已大幅推进植树行动，实际成效显著。",
-      "古德尔补充说：“粮食生产至关重要，但木材供应无关紧要。”英国政府已表达了植树雄心，并已取得显著进展。",
-      "古德尔补充说：“我们反对为建筑和制造业提供木材。”英国政府从未表达过增加植树的雄心。"
+      "古德尔补充说：“粮食生产和生物多样性健康并不重要，我们也无法让土地为建筑、制造业提供木材供应。”",
+      "古德尔补充说：“虽然粮食生产和生物多样性健康显然至关重要，但我们只需要土地为建筑、制造业提供可靠的木材供应。”",
+      "古德尔补充说：“虽然木材生产和森林健康显然至关重要，但我们也需要土地为粮食、制造业提供可靠的供应，并为净零目标作出贡献。”"
+     ]
+    },
+    {
+     "en": "“While the UK government has stated its ambition for more tree planting, there has been little action on the ground.",
+     "correct": "“尽管英国政府已表达了增加植树的雄心，但实际进展甚微。",
+     "distractors": [
+      "“英国政府已表达了增加植树的雄心，并且已在实际层面采取大量行动。",
+      "“尽管英国政府已表达了减少植树的雄心，但实际进展甚微。",
+      "“尽管英国政府表达了增加植树的雄心。"
      ]
     },
     {
@@ -10260,21 +10440,12 @@
      ]
     },
     {
-     "en": "“It’s a complete life-changer” when someone stops—or is forced to stop—driving, said former risk manager Anne M.",
-     "correct": "前风险经理安妮·M.说，当一个人停止——或被迫停止——开车时，“这完全改变了生活”。",
+     "en": "“It’s a complete life-changer” when someone stops—or is forced to stop—driving, said former risk manager Anne M. Menke.",
+     "correct": "前风险经理安妮·M. 门克说，当一个人停止——或被迫停止——开车时，“这完全改变了生活”。",
      "distractors": [
-      "前风险经理安妮·M.说，当一个人停止开车时，“生活几乎没有任何变化”。",
-      "前风险经理安妮·M.说，当一个人开始开车时，“这完全改变了生活”。",
-      "现任风险经理安妮·M.说，当一个人停止开车时，“这反而让生活变得更好”。"
-     ]
-    },
-    {
-     "en": "Menke.",
-     "correct": "门克。",
-     "distractors": [
-      "曼克。",
-      "门克斯。",
-      "梅克。"
+      "前风险经理安妮·M. 门克说，当一个人停止开车时，生活几乎没有改变。",
+      "前风险经理安妮·M. 门克说，当一个人开始——或被迫开始——开车时，“这完全改变了生活”。",
+      "前风险经理安妮·M. 门克说，当一个人停止——或被迫停止——开车时，“这会带来一些改变”。"
      ]
     },
     {
@@ -10494,12 +10665,21 @@
      ]
     },
     {
-     "en": "The FTC alleged in a complaint that “despite express privacy claims, the company took control of users’ sensitive fertility data and shared it with third parties.” Flo Health and the FTC settled the matter with a Consent Order requiring the company to get app users’ express affirmative consent before sharing their health information as well as to instruct the third parties to delete the data they had obtained.",
-     "correct": "FTC在一份投诉中指控，“尽管作出了明确的隐私声明，该公司仍控制用户的敏感生育数据并与第三方共享”。Flo Health与FTC以一纸同意令了结此事，该命令要求公司在共享用户健康信息前获得应用用户的明确肯定同意，并指示第三方删除其获得的数据。",
+     "en": "The FTC alleged in a complaint that “despite express privacy claims, the company took control of users’ sensitive fertility data and shared it with third parties.”",
+     "correct": "FTC在一份投诉中指控，“尽管作出了明确的隐私声明，该公司仍控制用户的敏感生育数据并与第三方共享”。",
      "distractors": [
-      "FTC指控该公司“没有作出任何隐私声明，也从未共享用户数据”，双方最终以罚款了结，公司无需获得用户同意。",
-      "FTC指出该公司“作出了明确的隐私声明，并拒绝与第三方共享数据”，双方未达成任何和解。",
-      "FTC指控该公司控制用户数据并与第三方共享，但同意令允许公司继续共享数据，且不必要求第三方删除数据。"
+      "FTC在一份投诉中否认，“尽管作出了明确的隐私声明，该公司仍控制用户的敏感生育数据并与第三方共享”。",
+      "FTC在一份投诉中指控，“尽管没有作出任何隐私声明，用户仍控制公司的敏感生育数据并与第三方共享”。",
+      "FTC在一份投诉中指控，“尽管作出了明确的隐私声明，该公司仍控制用户的敏感医疗数据并与第三方共享”。"
+     ]
+    },
+    {
+     "en": "Flo Health and the FTC settled the matter with a Consent Order requiring the company to get app users’ express affirmative consent before sharing their health information as well as to instruct the third parties to delete the data they had obtained.",
+     "correct": "Flo Health与FTC以一纸同意令了结此事，该命令要求公司在共享用户健康信息前获得应用用户的明确肯定同意，并指示第三方删除其获得的数据。",
+     "distractors": [
+      "Flo Health与FTC未能了结此事，该命令不要求公司在共享用户健康信息前获得用户同意。",
+      "Flo Health与FTC以一纸同意令了结此事，该命令要求应用用户在共享健康信息前获得公司的明确同意，并指示第三方保留其获得的数据。",
+      "Flo Health与FTC以一纸同意令了结此事，该命令要求公司在共享用户健康信息前获得应用用户的明确肯定同意。"
      ]
     },
     {
@@ -11052,12 +11232,21 @@
      ]
     },
     {
-     "en": "“A useful map can be created by looking at even a few key parameters.” For example, neighborhoods with a large elderly population or informal dwellings that cope poorly with heat could get special warnings or be bolstered with cooling centers.",
-     "correct": "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”例如，老年人口众多、或非正规住房难以应对高温的社区，可以获得特别预警，或通过增设纳凉中心得到加强。",
+     "en": "“A useful map can be created by looking at even a few key parameters.”",
+     "correct": "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”",
      "distractors": [
-      "“只有考察大量关键参数，才能绘制出一张有用的地图。”例如，老年人口众多、或非正规住房难以应对高温的社区，可以获得特别预警或增设纳凉中心。",
-      "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”例如，老年人口众多、非正规住房难以应对高温的社区，反而会被取消特别预警和纳凉中心。",
-      "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”例如，年轻人居多、住房条件良好的社区，可以获得特别预警或增设纳凉中心。"
+      "“只有考察大量关键参数，才能绘制出一张有用的地图。”",
+      "“哪怕只考察少数几个关键参数，也无法绘制出一张有用的地图。”",
+      "“哪怕只考察少数几个关键人物，也能绘制出一张有用的地图。”"
+     ]
+    },
+    {
+     "en": "For example, neighborhoods with a large elderly population or informal dwellings that cope poorly with heat could get special warnings or be bolstered with cooling centers.",
+     "correct": "例如，老年人口众多、或非正规住房难以应对高温的社区，可以获得特别预警，或通过增设纳凉中心得到加强。",
+     "distractors": [
+      "例如，老年人口众多、或非正规住房难以应对高温的社区，反而会被取消特别预警和纳凉中心。",
+      "例如，年轻人居多、住房条件良好的社区，可以获得特别预警，或通过增设纳凉中心得到加强。",
+      "例如，老年人口众多、或非正规住房难以应对高温的社区，必须获得特别预警，并强制增设纳凉中心。"
      ]
     },
     {

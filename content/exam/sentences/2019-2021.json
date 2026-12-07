@@ -492,26 +492,16 @@
     },
     {
      "index": 3,
-     "en": "Congress has obstructed efforts to create a more straightforward visa for agricultural workers that would let foreign workers stay longer in the U.S.",
-     "correct": "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。",
+     "en": "Congress has obstructed efforts to create a more straightforward visa for agricultural workers that would let foreign workers stay longer in the U.S. and change jobs within the industry.",
+     "correct": "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间，并在该行业内部更换工作。",
      "distractors": [
-      "国会一直支持为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。",
-      "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以阻止外国工人在美国停留更长时间。",
-      "国会一直阻挠为科技工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。"
+      "国会一直支持为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间，并在该行业内部更换工作。",
+      "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以阻止外国工人在美国停留更长时间，并禁止他们在该行业内部更换工作。",
+      "国会一直阻挠为科技工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间，并在该行业内部更换工作。"
      ]
     },
     {
      "index": 4,
-     "en": "and change jobs within the industry.",
-     "correct": "并在该行业内部更换工作。",
-     "distractors": [
-      "并离开该行业去其他行业工作。",
-      "且不得在该行业内部更换工作。",
-      "并在该行业内部晋升职位。"
-     ]
-    },
-    {
-     "index": 5,
      "en": "If this doesn't change, American businesses, communities, and consumers will be the losers.",
      "correct": "如果这种情况不改变，美国的商家、社区和消费者都将是输家。",
      "distractors": [
@@ -521,27 +511,17 @@
      ]
     },
     {
+     "index": 5,
+     "en": "Perhaps half of U.S. farm laborers are undocumented immigrants.",
+     "correct": "也许有一半美国农场劳工是无证移民。",
+     "distractors": [
+      "也许有近一半美国农场劳工是合法移民。",
+      "也许有一小半美国农场主是无证移民。",
+      "也许有一半美国农场劳工是季节性合法客工。"
+     ]
+    },
+    {
      "index": 6,
-     "en": "Perhaps half of U.S.",
-     "correct": "也许有一半美国……",
-     "distractors": [
-      "也许有绝大多数美国……",
-      "也许没有一半美国……",
-      "也许有一半外国……"
-     ]
-    },
-    {
-     "index": 7,
-     "en": "farm laborers are undocumented immigrants.",
-     "correct": "农场劳工是无证移民。",
-     "distractors": [
-      "农场劳工是合法移民。",
-      "农场劳工并非移民。",
-      "农场主是无证移民。"
-     ]
-    },
-    {
-     "index": 8,
      "en": "As fewer such workers enter the country, the characteristics of the agricultural workforce are changing.",
      "correct": "随着进入美国的此类工人减少，农业劳动力的特征正在发生变化。",
      "distractors": [
@@ -551,7 +531,7 @@
      ]
     },
     {
-     "index": 9,
+     "index": 7,
      "en": "Today’s farm laborers, while still predominantly born in Mexico, are more likely to be settled rather than migrating and more likely to be married than single.",
      "correct": "如今的农场劳工虽然仍以墨西哥出生者为主，但更可能是定居而非流动的，也更可能已婚而非单身。",
      "distractors": [
@@ -561,7 +541,7 @@
      ]
     },
     {
-     "index": 10,
+     "index": 8,
      "en": "They’re also aging.",
      "correct": "他们的年龄也在增长。",
      "distractors": [
@@ -571,7 +551,7 @@
      ]
     },
     {
-     "index": 11,
+     "index": 9,
      "en": "At the start of this century, about one-third of crop workers were over the age of 35.",
      "correct": "本世纪初，约三分之一的作物工人年龄超过35岁。",
      "distractors": [
@@ -581,7 +561,7 @@
      ]
     },
     {
-     "index": 12,
+     "index": 10,
      "en": "Now more than half are.",
      "correct": "如今，超过一半的人已经如此。",
      "distractors": [
@@ -591,7 +571,7 @@
      ]
     },
     {
-     "index": 13,
+     "index": 11,
      "en": "And picking crops is hard on older bodies.",
      "correct": "而且，采摘作物对年长者的身体来说很吃力。",
      "distractors": [
@@ -601,27 +581,17 @@
      ]
     },
     {
-     "index": 14,
-     "en": "One oft-debated cure for this labor shortage remains as implausible as it’s been all along: Native U.S.",
-     "correct": "针对这种劳动力短缺，一个经常被讨论的解决办法一如既往地不切实际：美国本土的……",
+     "index": 12,
+     "en": "One oft-debated cure for this labor shortage remains as implausible as it’s been all along: Native U.S. workers won’t be returning to the farm.",
+     "correct": "针对这种劳动力短缺，一个经常被讨论的解决办法一如既往地不切实际：美国本土工人不会回到农场了。",
      "distractors": [
-      "针对这种劳动力短缺，一个经常被讨论的解决办法终于变得切实可行：美国本土的……",
-      "针对这种劳动力短缺，一个从未被讨论的解决办法一如既往地不切实际：美国本土的……",
-      "针对这种劳动力过剩，一个经常被讨论的解决办法一如既往地不切实际：美国本土的……"
+      "针对这种劳动力短缺，一个经常被讨论的解决办法终于变得切实可行：美国本土工人不会回到农场了。",
+      "针对这种劳动力短缺，一个从未被讨论的解决办法一如既往地不切实际：美国本土工人将回到农场。",
+      "针对这种劳动力过剩，一个经常被讨论的解决办法一如既往地不切实际：美国本土工人不会回到农场了。"
      ]
     },
     {
-     "index": 15,
-     "en": "workers won’t be returning to the farm.",
-     "correct": "工人不会回到农场了。",
-     "distractors": [
-      "工人将会回到农场。",
-      "农场主不会回到农场了。",
-      "工人不愿离开农场。"
-     ]
-    },
-    {
-     "index": 16,
+     "index": 13,
      "en": "Mechanization isn't the answer, either – not yet, at least.",
      "correct": "机械化也不是答案——至少目前还不是。",
      "distractors": [
@@ -631,7 +601,7 @@
      ]
     },
     {
-     "index": 17,
+     "index": 14,
      "en": "Production of corn, cotton, rice, soybeans, and wheat has been largely mechanized, but many high-value, labor-intensive crops, such as strawberries, need labor.",
      "correct": "玉米、棉花、水稻、大豆和小麦的生产已基本实现机械化，但许多高价值、劳动密集型作物（如草莓）仍需要劳动力。",
      "distractors": [
@@ -641,7 +611,7 @@
      ]
     },
     {
-     "index": 18,
+     "index": 15,
      "en": "Even dairy farms, where robots do a small share of milking, have a long way to go before they’re automated.",
      "correct": "即便是机器人只承担一小部分挤奶工作的奶牛场，要完全实现自动化也还有很长的路要走。",
      "distractors": [
@@ -651,7 +621,7 @@
      ]
     },
     {
-     "index": 19,
+     "index": 16,
      "en": "As a result, farms have grown increasingly reliant on temporary guest workers using the H-2A visa to fill the gaps in the workforce.",
      "correct": "结果，农场越来越依赖持H-2A签证的临时客工来填补劳动力缺口。",
      "distractors": [
@@ -661,7 +631,7 @@
      ]
     },
     {
-     "index": 20,
+     "index": 17,
      "en": "Starting around 2012, requests for the visas rose sharply; from 2011 to 2016 the number of visas issued more than doubled.",
      "correct": "大约从2012年开始，此类签证的申请量急剧上升；2011年至2016年，签发的签证数量增加了一倍多。",
      "distractors": [
@@ -671,7 +641,7 @@
      ]
     },
     {
-     "index": 21,
+     "index": 18,
      "en": "The H-2A visa has no numerical cap, unlike the H-2B visa for nonagricultural work, which is limited to 66,000 a year.",
      "correct": "H-2A签证没有数量上限，这与用于非农业工作的H-2B签证不同，后者每年限制在6.6万个。",
      "distractors": [
@@ -681,7 +651,7 @@
      ]
     },
     {
-     "index": 22,
+     "index": 19,
      "en": "Even so, employers complain they aren't given all the workers they need.",
      "correct": "即便如此，雇主仍抱怨他们没有获得所需的全部工人。",
      "distractors": [
@@ -691,7 +661,7 @@
      ]
     },
     {
-     "index": 23,
+     "index": 20,
      "en": "The process is cumbersome, expensive, and unreliable.",
      "correct": "这一流程繁琐、昂贵且不可靠。",
      "distractors": [
@@ -701,7 +671,7 @@
      ]
     },
     {
-     "index": 24,
+     "index": 21,
      "en": "One survey found that bureaucratic delays led the average H-2A worker to arrive on the job 22 days late.",
      "correct": "一项调查发现，官僚程序造成的延误使H-2A工人平均晚到岗22天。",
      "distractors": [
@@ -711,7 +681,7 @@
      ]
     },
     {
-     "index": 25,
+     "index": 22,
      "en": "The shortage is compounded by federal immigration raids, which remove some workers and drive others underground.",
      "correct": "联邦移民突击检查使这一短缺雪上加霜：一些工人被带走，另一些则被迫转入地下。",
      "distractors": [
@@ -721,7 +691,7 @@
      ]
     },
     {
-     "index": 26,
+     "index": 23,
      "en": "In a 2012 survey, 71 percent of tree-fruit growers and almost 80 percent of raisin and berry growers said they were short of labor.",
      "correct": "在2012年的一项调查中，71%的树果种植者和近80%的葡萄干与浆果种植者表示他们缺少劳动力。",
      "distractors": [
@@ -731,7 +701,7 @@
      ]
     },
     {
-     "index": 27,
+     "index": 24,
      "en": "Some western farmers have responded by moving operations to Mexico.",
      "correct": "一些西部农场主已作出回应，把经营业务迁往墨西哥。",
      "distractors": [
@@ -741,7 +711,7 @@
      ]
     },
     {
-     "index": 28,
+     "index": 25,
      "en": "From 1998 to 2000, 14.5 percent of the fruit Americans consumed was imported.",
      "correct": "1998年至2000年，美国人消费的水果中有14.5%是进口的。",
      "distractors": [
@@ -751,7 +721,7 @@
      ]
     },
     {
-     "index": 29,
+     "index": 26,
      "en": "Little more than a decade later, the share of imports was 25.8 percent.",
      "correct": "仅仅十多年后，进口份额就达到了25.8%。",
      "distractors": [
@@ -761,23 +731,13 @@
      ]
     },
     {
-     "index": 30,
-     "en": "In effect, the U.S.",
-     "correct": "实际上，美国……",
+     "index": 27,
+     "en": "In effect, the U.S. can import food or it can import the workers who pick it.",
+     "correct": "实际上，美国既可以进口食物，也可以进口采摘食物的工人。",
      "distractors": [
-      "相反，美国……",
-      "实际上，中国……",
-      "总之，美国……"
-     ]
-    },
-    {
-     "index": 31,
-     "en": "can import food or it can import the workers who pick it.",
-     "correct": "可以进口食物，也可以进口采摘食物的工人。",
-     "distractors": [
-      "可以进口食物，但不能进口采摘食物的工人。",
-      "可以出口食物，也可以出口采摘食物的工人。",
-      "只能进口食物，无法进口采摘食物的工人。"
+      "实际上，美国可以进口食物，但不能进口采摘食物的工人。",
+      "实际上，美国可以出口食物，也可以出口采摘食物的工人。",
+      "实际上，美国只能进口食物，无法进口采摘食物的工人。"
      ]
     }
    ]
@@ -889,26 +849,16 @@
     },
     {
      "index": 11,
-     "en": "In her latest book, Why Good People Do Bad Environmental Things, Wellesley College professor Elizabeth R.",
-     "correct": "韦尔斯利学院教授伊丽莎白·R. 在她最新的著作《为什么好人会做对环境不利的事》中……",
+     "en": "In her latest book, Why Good People Do Bad Environmental Things, Wellesley College professor Elizabeth R. DeSombre argues that the best way to collectively change the behavior of large numbers of people is for the change to be structural.",
+     "correct": "韦尔斯利学院教授伊丽莎白·R. 德松布尔在其最新著作《为什么好人会做对环境不利的事》中认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
      "distractors": [
-      "韦尔斯利学院教授伊丽莎白·R. 在她最新的著作《为什么坏人会做对环境有利的事》中……",
-      "韦尔斯利学院教授伊丽莎白·R. 的旧作《为什么好人会做对环境不利的事》中……",
-      "哈佛大学教授伊丽莎白·R. 在她最新的著作《为什么好人会做对环境不利的事》中……"
+      "韦尔斯利学院教授伊丽莎白·R. 德松布尔在其最新著作《为什么坏人会做对环境有利的事》中认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
+      "韦尔斯利学院教授伊丽莎白·R. 德松布尔在其旧作《为什么好人会做对环境不利的事》中认为，要改变少数人的行为，最好的办法是让这种改变成为结构性的。",
+      "哈佛大学教授伊丽莎白·R. 德松布尔在其最新著作《为什么好人会做对环境不利的事》中认为，要集体改变大量民众的行为，最好的办法是依赖个人自觉。"
      ]
     },
     {
      "index": 12,
-     "en": "DeSombre argues that the best way to collectively change the behavior of large numbers of people is for the change to be structural.",
-     "correct": "德松布尔认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
-     "distractors": [
-      "德松布尔认为，要集体改变大量民众的行为，最好的办法是依赖个人自觉。",
-      "德松布尔否认，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
-      "德松布尔认为，要改变少数人的行为，最好的办法是让这种改变成为结构性的。"
-     ]
-    },
-    {
-     "index": 13,
      "en": "This might mean implementing policy such as a plastic tax that adds a cost to environmentally problematic action, or banning single-use plastics altogether.",
      "correct": "这可能意味着实施塑料税之类的政策，为对环境不利的行为增加成本，或者干脆禁止一次性塑料制品。",
      "distractors": [
@@ -918,13 +868,23 @@
      ]
     },
     {
-     "index": 14,
-     "en": "India has just announced it will “eliminate all single-use plastic in the country by 2022.” There are also incentive-based ways of making better environmental choices easier, such as ensuring recycling is at least as easy as trash disposal.",
-     "correct": "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
+     "index": 13,
+     "en": "India has just announced it will “eliminate all single-use plastic in the country by 2022.”",
+     "correct": "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。",
      "distractors": [
-      "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。此外，还有一些以惩罚为基础的方式，可以让更环保的选择变得更困难，例如确保回收比丢弃垃圾更麻烦。",
-      "印度刚刚宣布，将“在2022年前推广国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
-      "印度刚刚宣布，将“在2032年前消除国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收比丢弃垃圾更麻烦。"
+      "印度刚刚宣布，将“在2032年前消除国内所有一次性塑料制品”。",
+      "印度刚刚宣布，将“在2022年前推广国内所有一次性塑料制品”。",
+      "印度尼西亚刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "There are also incentive-based ways of making better environmental choices easier, such as ensuring recycling is at least as easy as trash disposal.",
+     "correct": "此外，还有一些以激励为基础的方式可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
+     "distractors": [
+      "此外，还有一些以惩罚为基础的方式可以让更环保的选择变得更困难，例如确保回收比丢弃垃圾更麻烦。",
+      "此外，还有一些以激励为基础的方式可以让更环保的选择变得更容易，例如确保回收比丢弃垃圾更麻烦。",
+      "此外，还有一些以激励为基础的方式可以让更环保的选择变得更容易，例如确保回收远不如丢弃垃圾方便。"
      ]
     },
     {
@@ -1146,26 +1106,16 @@
     },
     {
      "index": 16,
-     "en": "The finding shows how sensitive rats are to social cues, even when they come from basic robots.",
-     "correct": "这一发现表明，老鼠对社会线索非常敏感，即使这些线索来自简单的机器人。",
+     "en": "The finding shows how sensitive rats are to social cues, even when they come from basic robots. says Wiles.",
+     "correct": "这一发现表明，老鼠对社会线索非常敏感，即使这些线索来自简单的机器人。怀尔斯说。",
      "distractors": [
-      "这一发现表明，老鼠对社会线索并不敏感，尤其是当线索来自简单的机器人时。",
-      "这一发现表明，老鼠只对来自真实老鼠的社会线索敏感，对来自机器人的线索则不敏感。",
-      "这一发现表明，只有机器人才对社会线索敏感，老鼠则不然。"
+      "这一发现表明，老鼠对社会线索并不敏感，即使这些线索来自简单的机器人。怀尔斯说。",
+      "这一发现表明，只有机器人才对社会线索敏感，老鼠则不然。怀尔斯说。",
+      "这一发现表明，老鼠对社会线索非常敏感，但前提是线索来自真实的同类。怀尔斯说。"
      ]
     },
     {
      "index": 17,
-     "en": "says Wiles.",
-     "correct": "怀尔斯说。",
-     "distractors": [
-      "奎因说。",
-      "怀尔斯问道。",
-      "怀尔斯否认。"
-     ]
-    },
-    {
-     "index": 18,
      "en": "Similarly, children tend to treat robots as if they are fellow beings, even when they display only simple social signals.",
      "correct": "同样，孩子们往往把机器人当作同类对待，即便机器人只表现出简单的社会信号。",
      "distractors": [
@@ -1175,7 +1125,7 @@
      ]
     },
     {
-     "index": 19,
+     "index": 18,
      "en": "“We humans seem to be fascinated by robots, and it turns out other animals are too,” says Wiles.",
      "correct": "怀尔斯说：“我们人类似乎对机器人着迷，而事实证明其他动物也是如此。”",
      "distractors": [
@@ -1233,42 +1183,42 @@
     },
     {
      "index": 5,
-     "en": "It’s not popular to say.",
-     "correct": "这么说并不受欢迎。",
+     "en": "It’s not popular to say. but one reason their pay has gone up so much is that CEOs really have upped their game relative to many other workers in the U.S. economy.",
+     "correct": "这么说并不受欢迎。但他们的薪酬大幅上涨的一个原因是，相对于美国经济中的许多其他劳动者，首席执行官们确实提升了自身水平。",
      "distractors": [
-      "这么说很受欢迎。",
-      "这样说并不准确。",
-      "这样做并不受欢迎。"
+      "这么说很受欢迎。但他们的薪酬大幅上涨的一个原因是，相对于美国经济中的许多其他劳动者，首席执行官们确实提升了自身水平。",
+      "这么说并不受欢迎。但他们的薪酬大幅上涨的一个原因是，相对于美国经济中的许多其他劳动者，首席执行官们其实降低了自身水平。",
+      "这么说并不受欢迎。但他们的薪酬大幅上涨的唯一原因是，美国经济中许多其他劳动者的水平下降了。"
      ]
     },
     {
      "index": 6,
-     "en": "but one reason their pay has gone up so much is that CEOs really have upped their game relative to many other workers in the U.S.",
-     "correct": "但他们的薪酬大幅上涨的一个原因是，相对于美国许多其他劳动者，首席执行官们确实提升了自身水平。",
+     "en": "Today’ s CEO, at least for major American firms, must have many more skills than simply being able to “run the company.”",
+     "correct": "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”多得多的技能。",
      "distractors": [
-      "但他们的薪酬大幅上涨的一个原因是，相对于美国许多其他劳动者，首席执行官们其实降低了自身水平。",
-      "他们薪酬大幅上涨的唯一原因是，美国许多其他劳动者的水平下降了。",
-      "但他们的薪酬大幅下降的一个原因是，相对于美国许多其他劳动者，首席执行官们确实提升了自身水平。"
+      "如今的首席执行官，至少对美国大公司而言，只需具备“管理公司”这一项技能。",
+      "如今的首席执行官，至少对美国小公司而言，必须具备比仅仅“管理公司”多得多的技能。",
+      "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”更少的技能。"
      ]
     },
     {
      "index": 7,
-     "en": "economy.",
-     "correct": "美国经济。",
+     "en": "CEOs must have a good sense of financial markets and maybe even how the company should trade in them.",
+     "correct": "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。",
      "distractors": [
-      "美国政坛。",
-      "美国社会。",
-      "中国经济。"
+      "首席执行官不必了解金融市场，但必须懂得公司应如何在这些市场中交易。",
+      "首席执行官必须对金融市场有良好的判断力，但不必懂得公司应如何在这些市场中交易。",
+      "首席执行官必须对商品市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。"
      ]
     },
     {
      "index": 8,
-     "en": "Today’ s CEO, at least for major American firms, must have many more skills than simply being able to “run the company.” CEOs must have a good sense of financial markets and maybe even how the company should trade in them.They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
-     "correct": "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”多得多的技能。首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在其中进行交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+     "en": "They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
+     "correct": "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
      "distractors": [
-      "如今的首席执行官，至少对美国大公司而言，只需具备“管理公司”这一项技能。首席执行官不必了解金融市场，但需要比前任更好的公关技能。",
-      "如今的首席执行官必须具备比“管理公司”多得多的技能，但即使出现小的失误，代价也微不足道。",
-      "如今的首席执行官需要比前任更差的公关技能，因为小失误的代价十分重大。"
+      "他们还需要比前任更差的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+      "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也微不足道。",
+      "他们还需要比前任更好的公关技能，因为只有重大失误的代价才可能十分重大。"
      ]
     },
     {
@@ -1607,26 +1557,16 @@
     },
     {
      "index": 3,
-     "en": "And employers are planning on hiring about 17 percent more new graduates for jobs in the U.S.",
-     "correct": "而且，雇主计划在美国的岗位上多招聘约17%的新毕业生。",
+     "en": "And employers are planning on hiring about 17 percent more new graduates for jobs in the U.S. this year than last, according to a survey conducted by the National Association of Colleges and Employers.",
+     "correct": "据美国大学与雇主协会进行的一项调查，雇主计划今年在美国的岗位上多招聘约17%的新毕业生，这一数字高于去年。",
      "distractors": [
-      "而且，雇主计划在美国的岗位上少招聘约17%的新毕业生。",
-      "而且，雇主计划在美国的岗位上多招聘约71%的新毕业生。",
-      "而且，雇员计划在美国的岗位上多招聘约17%的新毕业生。"
+      "据美国大学与雇主协会进行的一项调查，雇主计划今年在美国的岗位上少招聘约17%的新毕业生，这一数字低于去年。",
+      "据美国劳工部进行的一项调查，雇主计划今年在美国的岗位上多招聘约17%的新毕业生，这一数字高于去年。",
+      "据美国大学与雇主协会进行的一项调查，雇主计划明年在美国的岗位上多招聘约17%的新毕业生，这一数字高于去年。"
      ]
     },
     {
      "index": 4,
-     "en": "this year than last, according to a survey conducted by the National Association of Colleges and Employers.",
-     "correct": "据美国大学与雇主协会进行的一项调查，这一数字今年高于去年。",
-     "distractors": [
-      "据美国大学与雇主协会进行的一项调查，这一数字今年低于去年。",
-      "据美国劳工部进行的一项调查，这一数字今年高于去年。",
-      "据美国大学与雇主协会进行的一项调查，这一数字去年高于今年。"
-     ]
-    },
-    {
-     "index": 5,
      "en": "Everybody wants to know how the people who will soon inhabit those empty office cubicles will differ from those who came before them.",
      "correct": "大家都想知道，不久将坐进那些空办公隔间的人与他们的前辈会有何不同。",
      "distractors": [
@@ -1636,7 +1576,7 @@
      ]
     },
     {
-     "index": 6,
+     "index": 5,
      "en": "If “entitled” is the most common adjective, fairly or not, applied to millennials (those born between 1981 and 1995), the catchwords for Generation Z are practical and cautious.",
      "correct": "如果说“自以为应得”是最常用来形容千禧一代（1981年至1995年出生的人）的形容词——无论公平与否——那么Z世代的关键词则是务实和谨慎。",
      "distractors": [
@@ -1646,7 +1586,7 @@
      ]
     },
     {
-     "index": 7,
+     "index": 6,
      "en": "According to the career counselors and experts who study them, Generation Zs are clear-eyed, economic pragmatists.",
      "correct": "据研究他们的职业顾问和专家说，Z世代是头脑清醒的经济务实主义者。",
      "distractors": [
@@ -1656,7 +1596,7 @@
      ]
     },
     {
-     "index": 8,
+     "index": 7,
      "en": "Despite graduating into the best economy in the past 50 years, Gen Zs know what an economic train wreck looks like.",
      "correct": "尽管Z世代毕业时赶上了过去50年来最好的经济，但他们知道经济灾难是什么样子。",
      "distractors": [
@@ -1666,7 +1606,7 @@
      ]
     },
     {
-     "index": 9,
+     "index": 8,
      "en": "They were impressionable kids during the crash of 2008, when many of their parents lost their jobs or their life savings or both.",
      "correct": "在2008年经济危机期间，他们还是易受影响的孩子，当时他们的许多父母失去了工作、毕生积蓄，或两者皆失。",
      "distractors": [
@@ -1676,7 +1616,7 @@
      ]
     },
     {
-     "index": 10,
+     "index": 9,
      "en": "They aren't interested in taking any chances.",
      "correct": "他们对冒任何风险都不感兴趣。",
      "distractors": [
@@ -1686,7 +1626,7 @@
      ]
     },
     {
-     "index": 11,
+     "index": 10,
      "en": "The booming economy seems to have done little to assuage this underlying generational sense of anxious urgency, especially for those who have college debt.",
      "correct": "繁荣的经济似乎几乎没有缓解这一代人与生俱来的焦虑紧迫感，尤其是对那些背负大学债务的人来说。",
      "distractors": [
@@ -1696,27 +1636,17 @@
      ]
     },
     {
+     "index": 11,
+     "en": "College loan balances in the U.S. now stand at a record $1.5 trillion, according to the Federal Reserve.",
+     "correct": "据美联储数据，美国的大学贷款余额目前达到创纪录的1.5万亿美元。",
+     "distractors": [
+      "据美联储数据，美国的大学贷款余额目前达到创纪录的1.5亿美元。",
+      "据美国教育部数据，美国的大学贷款余额目前达到创纪录的1.5万亿美元。",
+      "据美联储数据，美国的大学贷款余额目前降至1.5万亿美元。"
+     ]
+    },
+    {
      "index": 12,
-     "en": "College loan balances in the U.S.",
-     "correct": "美国的大学贷款余额……",
-     "distractors": [
-      "英国的大学贷款余额……",
-      "美国的大学学费收入……",
-      "美国的学生信用卡余额……"
-     ]
-    },
-    {
-     "index": 13,
-     "en": "now stand at a record $1.5 trillion, according to the Federal Reserve.",
-     "correct": "据美联储数据，目前达到创纪录的1.5万亿美元。",
-     "distractors": [
-      "据美联储数据，目前达到创纪录的1.5亿美元。",
-      "据美国教育部数据，目前达到创纪录的1.5万亿美元。",
-      "据美联储数据，目前降至1.5万亿美元。"
-     ]
-    },
-    {
-     "index": 14,
      "en": "One survey from Accenture found that 88 percent of graduating seniors this year chose their major with a job in mind.",
      "correct": "埃森哲的一项调查发现，今年88%的应届毕业生在选择专业时考虑到了就业。",
      "distractors": [
@@ -1726,7 +1656,7 @@
      ]
     },
     {
-     "index": 15,
+     "index": 13,
      "en": "In a 2019 survey of University of Georgia students, meanwhile, the career office found the most desirable trait in a future employer was the ability to offer secure employment (followed by professional development and training, and then inspiring purpose).",
      "correct": "与此同时，在2019年对佐治亚大学学生进行的一项调查中，职业办公室发现，未来雇主最令人看重的特质是能够提供稳定的工作（其次是职业发展与培训，再次是鼓舞人心的目标感）。",
      "distractors": [
@@ -1736,7 +1666,7 @@
      ]
     },
     {
-     "index": 16,
+     "index": 14,
      "en": "Job security or stability was the second most important career goal(work-life balance was number one), followed by a sense of being dedicated to a cause or to feel good about serving the greater good.",
      "correct": "工作保障或稳定性是第二重要的职业目标（工作与生活的平衡排在第一位），其次是致力于某项事业或为服务更大利益而感到满足。",
      "distractors": [
@@ -1746,7 +1676,7 @@
      ]
     },
     {
-     "index": 17,
+     "index": 15,
      "en": "That’s a big change from the previous generation.",
      "correct": "这与上一代人相比是一个巨大的变化。",
      "distractors": [
@@ -1756,7 +1686,7 @@
      ]
     },
     {
-     "index": 18,
+     "index": 16,
      "en": "“Millennials wanted more flexibility in their lives,” notes Tanya Michelsen, Associate Director of YouthSight, a UK-based brand manager that conducts regular 60-day surveys of British youth, in findings that might just as well apply to American youth.",
      "correct": "英国品牌管理机构YouthSight的副总监坦娅·米歇尔森指出：“千禧一代希望生活中有更多灵活性。”该机构定期对英国青年进行为期60天的调查，其研究结果或许同样适用于美国青年。",
      "distractors": [
@@ -1766,7 +1696,7 @@
      ]
     },
     {
-     "index": 19,
+     "index": 17,
      "en": "“Generation Zs are looking for more certainty and stability, because of the rise of the gig economy.",
      "correct": "由于零工经济的兴起，Z世代正在寻求更多的确定性和稳定性。",
      "distractors": [
@@ -1776,7 +1706,7 @@
      ]
     },
     {
-     "index": 20,
+     "index": 18,
      "en": "They have trouble seeing a financial future and they are quite risk averse.”",
      "correct": "他们难以看清自己的财务未来，而且相当厌恶风险。”",
      "distractors": [
@@ -2228,26 +2158,16 @@
     },
     {
      "index": 8,
-     "en": "Like other start-up investors, Mr.",
-     "correct": "与其他初创企业投资者一样，……先生",
+     "en": "Like other start-up investors, Mr. Arnold’s own business often depends on selling start-ups to larger tech companies, though he admits to mixed feelings about the result: “I think these things are good for me, if I put my selfish hat on.",
+     "correct": "与其他初创企业投资者一样，阿诺德先生的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
      "distractors": [
-      "与其他初创企业投资者不同，……先生",
-      "与其他科技巨头一样，……先生",
-      "与许多普通员工一样，……先生"
+      "与其他初创企业投资者不同，阿诺德先生的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+      "与其他初创企业投资者一样，阿诺德先生的生意常常依赖把大型科技公司卖给初创企业，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+      "与其他初创企业投资者一样，阿诺德先生的生意常常依赖把初创企业卖给大型科技公司，而且他毫不犹豫地认为：“如果我站在自私的角度看，我认为这些事对社会有好处。"
      ]
     },
     {
      "index": 9,
-     "en": "Arnold’s own business often depends on selling start-ups to larger tech companies, though he admits to mixed feelings about the result: “I think these things are good for me, if I put my selfish hat on.",
-     "correct": "阿诺德自己的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
-     "distractors": [
-      "阿诺德自己的生意从不依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
-      "阿诺德自己的生意常常依赖把大型科技公司卖给初创企业，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
-      "阿诺德自己的生意常常依赖把初创企业卖给大型科技公司，而且他毫不犹豫地认为：“这些事对社会有好处。"
-     ]
-    },
-    {
-     "index": 10,
      "en": "But are they good for the American economy?",
      "correct": "但它们对美国经济有好处吗？",
      "distractors": [
@@ -2257,13 +2177,23 @@
      ]
     },
     {
-     "index": 11,
-     "en": "I don’t know.”\n\nThe US Federal Trade Commission says it wants to find the answer to that question.",
-     "correct": "我不知道。”\n\n美国联邦贸易委员会表示，它希望找到这个问题的答案。",
+     "index": 10,
+     "en": "I don’t know.”",
+     "correct": "我不知道。”",
      "distractors": [
-      "我知道。”\n\n美国联邦贸易委员会表示，它希望找到这个问题的答案。",
-      "我不知道。”\n\n美国联邦贸易委员会表示，它不想找到这个问题的答案。",
-      "我不知道。”\n\n美国联邦通信委员会表示，它希望找到这个问题的答案。"
+      "我知道。”",
+      "我不想知道。”",
+      "我不确定。”"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "The US Federal Trade Commission says it wants to find the answer to that question.",
+     "correct": "美国联邦贸易委员会表示，它希望找到这个问题的答案。",
+     "distractors": [
+      "美国联邦贸易委员会表示，它不想找到这个问题的答案。",
+      "美国联邦通信委员会表示，它希望找到这个问题的答案。",
+      "美国联邦贸易委员会已经找到了这个问题的答案。"
      ]
     },
     {
@@ -2445,16 +2375,26 @@
     },
     {
      "index": 13,
-     "en": "Much of our social life is like that.”\n\nThinking too much can also harm our ability to form preferences.",
-     "correct": "我们的社交生活大多如此。”\n\n思考过多也会损害我们形成偏好的能力。",
+     "en": "Much of our social life is like that.”",
+     "correct": "我们的社交生活大多如此。”",
      "distractors": [
-      "我们的社交生活大多如此。”\n\n思考过多会增强我们形成偏好的能力。",
-      "我们的社交生活完全不同。”\n\n思考过多也会损害我们形成偏好的能力。",
-      "我们的社交生活大多如此。”\n\n思考过少也会损害我们形成偏好的能力。"
+      "我们的社交生活完全不同。”",
+      "我们的社交生活大多不是这样。”",
+      "我们的家庭生活大多如此。”"
      ]
     },
     {
      "index": 14,
+     "en": "Thinking too much can also harm our ability to form preferences.",
+     "correct": "思考过多也会损害我们形成偏好的能力。",
+     "distractors": [
+      "思考过多会增强我们形成偏好的能力。",
+      "思考过少也会损害我们形成偏好的能力。",
+      "思考过多不会影响我们形成偏好的能力。"
+     ]
+    },
+    {
+     "index": 15,
      "en": "College students’ ratings of strawberry jams and college courses aligned better with experts’ opinions when the students weren't asked to analyze their rationale.",
      "correct": "当学生未被要求分析自己的理由时，他们对草莓酱和大学课程的评分与专家意见更为一致。",
      "distractors": [
@@ -2464,7 +2404,7 @@
      ]
     },
     {
-     "index": 15,
+     "index": 16,
      "en": "And people made car-buying decisions that were both objectively better and more personally satisfying when asked to focus on their feelings rather than on details, but only if the decision was complex—when they had a lot of information to process.",
      "correct": "当被要求关注自己的感受而非细节时，人们做出的购车决定既在客观上更好，也让他们个人更满意——但前提是决定本身复杂，即他们需要处理大量信息。",
      "distractors": [
@@ -2474,7 +2414,7 @@
      ]
     },
     {
-     "index": 16,
+     "index": 17,
      "en": "Intuition’s special powers are unleashed only in certain circumstances.",
      "correct": "直觉的特殊力量只在某些情形下才会释放。",
      "distractors": [
@@ -2484,17 +2424,37 @@
      ]
     },
     {
-     "index": 17,
-     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
-     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。随后他们评价自己使用直觉（“直觉感受”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+     "index": 18,
+     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).",
+     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。",
      "distractors": [
-      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维，另外四项考察直觉和创造力。随后他们评价自己使用直觉的程度。正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
-      "在一项研究中，参与者完成了一组八项任务。随后他们评价自己使用直觉的程度。正如预期，使用直觉损害了他们在所有八项任务上的表现。",
-      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维，另外两项考察直觉。随后他们评价自己使用直觉的程度。正如预期，使用直觉帮助了他们在所有任务上的表现。"
+      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维（辨别规则、理解词汇），另外两项考察直觉和创造力（提出新产品或修辞表达）。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察直觉和创造力，另外四项考察反思性思维。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察记忆力（背诵词汇）。"
      ]
     },
     {
-     "index": 18,
+     "index": 19,
+     "en": "Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).",
+     "correct": "随后，他们评价了自己使用直觉（“直觉感受”“预感”“内心”）的程度。",
+     "distractors": [
+      "随后，他们评价了自己使用理性（“直觉感受”“预感”“内心”）的程度。",
+      "随后，他们评价了自己使用直觉（“逻辑推理”“预感”“内心”）的程度。",
+      "随后，他们拒绝评价自己使用直觉的程度。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
+     "correct": "正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+     "distractors": [
+      "正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
+      "正如预期，使用直觉损害了他们在所有八项任务上的表现。",
+      "出乎意料，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。"
+     ]
+    },
+    {
+     "index": 21,
      "en": "Sometimes the heart is smarter than the head.",
      "correct": "有时候，心比头脑更聪明。",
      "distractors": [

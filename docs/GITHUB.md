@@ -116,7 +116,7 @@ gh run view -R 1219020260/zhanci --log
 
 | 版本 | tag | GitHub Release | 说明 |
 | --- | --- | --- | --- |
-| v1.9.2 | ⏳ 待打 tag | ⏳ 待创建 | 考研英语二改为 68 篇 / 1,263 句逐句翻译四选一、词汇森林视觉重绘、正式书面隐私政策（与 App 内页一致）、更新弹窗精简、Android 6 下载兼容（`getContentLength`）；APK 本地构建（大小/SHA-256 见 README），待 QA/发布；**Release 必须上传 `.apk` 资产且 GitHub API 能返回 digest（sha256）**，App 内更新依赖该字段 |
+| v1.9.2 | ⏳ 待打 tag | ⏳ 待创建 | 考研英语二改为 68 篇 / 1,284 句逐句翻译四选一（修复切分，避免句子被截断或两句合并）、词汇森林视觉重绘、正式书面隐私政策（与 App 内页一致）、更新弹窗精简、Android 6 下载兼容（`getContentLength`）；APK 本地构建（大小/SHA-256 见 README），待 QA/发布；**Release 必须上传 `.apk` 资产且 GitHub API 能返回 digest（sha256）**，App 内更新依赖该字段 |
 | v1.9.1 | ✅ [`v1.9.1`](https://github.com/1219020260/zhanci/releases/tag/v1.9.1) | ✅（Latest） | 应用内下载 APK 并调起系统安装器（SHA-256 / 包名 / versionCode / 签名校验、未知来源授权、可取消）、全部弹窗改为不透明背景；APK 656,063 字节（SHA-256 见 CHANGELOG v1.9.1）+ source zip |
 | v1.9.0 | ✅ [`v1.9.0`](https://github.com/1219020260/zhanci/releases/tag/v1.9.0) | ✅ | 每次更新强制安全与隐私确认、拼写提示防作弊、考研英语二真题（2010–2026 · 68 篇 / 340 题、点词查义）、安全加固，合并 v1.8 森林/每日目标；APK（647,788 字节，大小/SHA-256 见 README）+ source zip |
 | v1.8.0 | ❌ 未打 tag | ❌ 未创建 | **内部构建，未单独发版**；词汇森林、每日目标自定义（>0 无上限）已并入 v1.9.0 |

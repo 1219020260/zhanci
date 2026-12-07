@@ -542,16 +542,26 @@
         },
         {
           "index": 15,
-          "en": "“A useful map can be created by looking at even a few key parameters.” For example, neighborhoods with a large elderly population or informal dwellings that cope poorly with heat could get special warnings or be bolstered with cooling centers.",
-          "correct": "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”例如，老年人口众多、或非正规住房难以应对高温的社区，可以获得特别预警，或通过增设纳凉中心得到加强。",
+          "en": "“A useful map can be created by looking at even a few key parameters.”",
+          "correct": "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”",
           "distractors": [
-            "“只有考察大量关键参数，才能绘制出一张有用的地图。”例如，老年人口众多、或非正规住房难以应对高温的社区，可以获得特别预警或增设纳凉中心。",
-            "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”例如，老年人口众多、非正规住房难以应对高温的社区，反而会被取消特别预警和纳凉中心。",
-            "“哪怕只考察少数几个关键参数，也能绘制出一张有用的地图。”例如，年轻人居多、住房条件良好的社区，可以获得特别预警或增设纳凉中心。"
+            "“只有考察大量关键参数，才能绘制出一张有用的地图。”",
+            "“哪怕只考察少数几个关键参数，也无法绘制出一张有用的地图。”",
+            "“哪怕只考察少数几个关键人物，也能绘制出一张有用的地图。”"
           ]
         },
         {
           "index": 16,
+          "en": "For example, neighborhoods with a large elderly population or informal dwellings that cope poorly with heat could get special warnings or be bolstered with cooling centers.",
+          "correct": "例如，老年人口众多、或非正规住房难以应对高温的社区，可以获得特别预警，或通过增设纳凉中心得到加强。",
+          "distractors": [
+            "例如，老年人口众多、或非正规住房难以应对高温的社区，反而会被取消特别预警和纳凉中心。",
+            "例如，年轻人居多、住房条件良好的社区，可以获得特别预警，或通过增设纳凉中心得到加强。",
+            "例如，老年人口众多、或非正规住房难以应对高温的社区，必须获得特别预警，并强制增设纳凉中心。"
+          ]
+        },
+        {
+          "index": 17,
           "en": "The Nagpur project has already created a risk and vulnerability map, which enabled Kotharkar to tell officials which neighborhoods to focus on in the event of a heat wave this summer.",
           "correct": "那格浦尔项目已经绘制了风险和脆弱性地图，这使科塔尔卡能够告诉官员，今年夏天若发生热浪，应重点关注哪些社区。",
           "distractors": [
@@ -561,7 +571,7 @@
           ]
         },
         {
-          "index": 17,
+          "index": 18,
           "en": "HAPs shouldn't just include short-term emergency responses, researchers say, but also recommend medium- to long-term measures that could make communities cooler.",
           "correct": "研究人员表示，高温行动计划不应只包含短期应急响应，还应建议采取能够使社区更凉爽的中长期措施。",
           "distractors": [
@@ -571,7 +581,7 @@
           ]
         },
         {
-          "index": 18,
+          "index": 19,
           "en": "In Nagpur, for example, Kotharkar’s team has been able to advise city officials about where to plant trees to provide shade.",
           "correct": "例如，在那格浦尔，科塔尔卡的团队已经能够就何处种树以提供遮阴向市政官员提供建议。",
           "distractors": [
@@ -581,7 +591,7 @@
           ]
         },
         {
-          "index": 19,
+          "index": 20,
           "en": "HAPs could also guide efforts to retrofit homes or modify building regulations.",
           "correct": "高温行动计划还可以为房屋改造或修改建筑法规提供指导。",
           "distractors": [
@@ -591,7 +601,7 @@
           ]
         },
         {
-          "index": 20,
+          "index": 21,
           "en": "“Reducing deaths in an emergency is a good target to have, but it’s the lowest target,” says Climate researcher Chandni Singh.",
           "correct": "气候研究员钱德妮·辛格（Chandni Singh）说：“在紧急情况下减少死亡是一个值得追求的目标，但这是最低的目标。”",
           "distractors": [
