@@ -10,7 +10,9 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 ## [1.9.0-hyperos] · 小米澎湃OS 大屏适配分支 - 2026-12-08（预览，未发布）
 
-> 分支：`feature/hyperos-large-screen`（独立 worktree，不改 `main` 工作区）。版本号仍为 1.9.0 / versionCode 11，**预览包使用临时密钥签名，不能覆盖已安装的正式版**；正式发布须用原签名密钥重新构建。
+> 分支：`feature/hyperos-large-screen`（独立 worktree，不改 `main` 工作区）。
+>
+> **版本号刻意保持 1.9.0 / versionCode 11**：本分支基线早于主线的 v1.9.1（code 12）与 v1.9.2（code 13），不抢主线的版本号；合入 `main` 时以 `main` 当时的版本为准，并用原签名密钥重新构建。预览包 `dist/ciya-1.9.0-hyperos-preview.apk` 使用临时密钥，仅供验收，不能覆盖已安装的正式版，也不能用于发布。
 
 ### 新增
 
