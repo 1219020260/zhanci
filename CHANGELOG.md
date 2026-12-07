@@ -8,9 +8,9 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 > 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，v1.9.3 修复 2019 区间切分，v1.9.4 修复年份弹层滚动并细化隐私说明。
 
-## [1.9.4] · 年份弹层滚动修复 + 隐私细化 - 2026-12-08（待 QA/发布）
+## [1.9.4] · 年份弹层滚动修复 + 隐私细化 - 2026-12-08（已发布）
 
-> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.4.apk` 926,554 字节，versionCode 15，SHA-256 `C8A9C0B2DB5CE97B6768F63572F722E245DDE61E4B8D024094041A033BA81119`；v1.9.3 为最新已发布版本（tag `v1.9.3`），tag/Release 待 QA 通过后创建。
+> 状态：**已于 2026-12-08 发布**（tag `v1.9.4`，Latest）。`dist/ciya-1.9.4.apk` 926,554 字节，versionCode 15，SHA-256 `C8A9C0B2DB5CE97B6768F63572F722E245DDE61E4B8D024094041A033BA81119`；v1.9.3 为历史版本。小米澎湃OS 大屏 Beta：[v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。
 
 ### 修复
 
@@ -255,7 +255,7 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-> v1.9.3 已于 2026-12-08 发布：[tag v1.9.3](https://github.com/1219020260/zhanci/releases/tag/v1.9.3)；v1.9.4 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.9.2、v1.9.1、v1.9.0 为历史版本；v1.8.0 未单独发版、无 tag。
+> v1.9.3 已于 2026-12-08 发布：[tag v1.9.3](https://github.com/1219020260/zhanci/releases/tag/v1.9.3)；v1.9.4 已于 2026-12-08 发布；v1.9.2、v1.9.1、v1.9.0 为历史版本；v1.8.0 未单独发版、无 tag。
 
 - [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.3...HEAD
 - [1.9.4]: https://github.com/1219020260/zhanci/compare/v1.9.3...v1.9.4
