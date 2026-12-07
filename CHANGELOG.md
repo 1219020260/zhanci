@@ -6,11 +6,27 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
-> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，并修复 Android 6 下载兼容。
+> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，v1.9.3 修复 2019 区间切分，v1.9.4 修复年份弹层滚动并细化隐私说明。
 
-## [1.9.3] · 2019 区间切分修复（最终逐句） - 2026-12-08（待 QA/发布）
+## [1.9.4] · 年份弹层滚动修复 + 隐私细化 - 2026-12-08（待 QA/发布）
 
-> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.3.apk` 926,554 字节，versionCode 14，SHA-256 `D29872349A776D113E91EE01AE5E43FA7A3F4146773E9DAA065CB2B8B433F74E`；v1.9.2 为最新已发布版本（tag `v1.9.2`），tag/Release 待 QA 通过后创建。
+> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.4.apk` 926,554 字节，versionCode 15，SHA-256 `C8A9C0B2DB5CE97B6768F63572F722E245DDE61E4B8D024094041A033BA81119`；v1.9.3 为最新已发布版本（tag `v1.9.3`），tag/Release 待 QA 通过后创建。
+
+### 修复
+
+- 修复考研英语二年份选择弹层：可滚动到 2022–2026（含最早/最新年份），避免早期年份无法选到
+
+### 变更 / 隐私
+
+- 隐私政策细化：明确联网触发条件（在线真人发音/点开单词自动发音时的自动请求、真题查词、检查更新）、系统 TTS 本地朗读、联网服务方接收 IP 地址/请求时间/必要 User-Agent、访客模式不保存学习数据且不联网
+
+### 数据
+
+- 包名/签名不变，versionCode 15；未改 SharedPreferences 结构、权限列表与词库/词书；逐句翻译仍为 68 篇 / 1,281 句（`assets/exam_sentences.json` 877,688 字节）；v1.9.3 → v1.9.4 覆盖安装保留学习数据（待 QA 最终确认）
+
+## [1.9.3] · 2019 区间切分修复（最终逐句） - 2026-12-08
+
+> 状态：**已发布（2026-12-08）**。`dist/ciya-1.9.3.apk` 926,554 字节，versionCode 14，SHA-256 `D29872349A776D113E91EE01AE5E43FA7A3F4146773E9DAA065CB2B8B433F74E`；GitHub Release：[v1.9.3](https://github.com/1219020260/zhanci/releases/tag/v1.9.3)。
 
 ### 修复
 
@@ -239,9 +255,10 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-> v1.9.2 已于 2026-12-08 发布：[tag v1.9.2](https://github.com/1219020260/zhanci/releases/tag/v1.9.2)；v1.9.3 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.9.1、v1.9.0 为历史版本；v1.8.0 未单独发版、无 tag。
+> v1.9.3 已于 2026-12-08 发布：[tag v1.9.3](https://github.com/1219020260/zhanci/releases/tag/v1.9.3)；v1.9.4 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.9.2、v1.9.1、v1.9.0 为历史版本；v1.8.0 未单独发版、无 tag。
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.2...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.3...HEAD
+- [1.9.4]: https://github.com/1219020260/zhanci/compare/v1.9.3...v1.9.4
 - [1.9.3]: https://github.com/1219020260/zhanci/compare/v1.9.2...v1.9.3
 - [1.9.2]: https://github.com/1219020260/zhanci/compare/v1.9.1...v1.9.2
 - [1.9.1]: https://github.com/1219020260/zhanci/compare/v1.9.0...v1.9.1
