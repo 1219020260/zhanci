@@ -160,10 +160,10 @@ gh run view -R 1219020260/zhanci --log
 
 ### 2026-12-07 仓库审计（仓库治理）
 
-- 被跟踪文件 221 个（v1.9.0 发版提交前）；v1.9.0 提交新增 `Exam*`、`ForestView`、`UpdateNoticeDialog`、`exam2.json`、`network_security_config.xml`、`13-exam.png`、`ciya-1.9.0.apk` 等，数量以 `git ls-files` 实测为准。
+- 被跟踪文件 221 个（v1.9.0 发版提交前）；v1.9.0 提交新增 `Exam*`、`ForestView`、`UpdateNoticeDialog`、`exam2.json`、`network_security_config.xml` 等（历史截图 `13-exam.png` 已从当前树移除），数量以 `git ls-files` 实测为准。
 - v1.9.1 已发布（tag `v1.9.1` / Release Latest，APK 656,063 字节、SHA-256 488551DB… 见 CHANGELOG v1.9.1）；v1.9.0 为上一版本；v1.8.0 为内部构建产物、未单独发版。
 - v1.9.2 已发布（tag `v1.9.2` / Release Latest，926,554 字节、SHA-256 见 CHANGELOG v1.9.2）；v1.9.1、v1.9.0 为历史版本。
-- v1.9.3 已发布（tag `v1.9.3` / Release Latest，926,554 字节、SHA-256 见 CHANGELOG v1.9.3）；v1.9.2、v1.9.1、v1.9.0 为历史版本。
+- v1.9.4 已发布（tag `v1.9.4` / Release Latest，926,554 字节 / vc15）；小米 HyperOS 大屏 Beta `v1.9.4-hyperos` 为 Pre-release；v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本。
 - v1.9.4 待提交内容：年份弹层滚动修复（`ExamSentenceActivity`/`OppoSheet`）、隐私政策细化文案（`strings.xml`/`docs/privacy-policy.html`）、`ciya-1.9.4.apk` 等；逐句数据仍为 68 篇 / 1,281 句。
 - 现有 git 历史中**未发现**任何 `.jks` / `.keystore` / 私钥 / 手写原图路径；图片均为启动图标、小组件预览与商店截图。
 - 仓库中签名字样只出现在文档/构建脚本的说明里（不含真实密钥）。
