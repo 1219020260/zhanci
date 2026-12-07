@@ -1,14 +1,21 @@
 # 词芽 WordSprout · 每天长出一个新词
 
+> 🧪 **你正在浏览小米澎湃OS 适配分支 `feature/hyperos-large-screen`（未合并、未发布）**
+>
+> - 基线是 **v1.9.0 / versionCode 11**，主线已走到 **v1.9.1 / v1.9.2**（code 12 / 13）。本分支**刻意不升版本号**，也不发布 APK。
+> - 能力：600/840dp 断点与侧边导航、折叠悬停与折痕避让、键鼠焦点/快捷键、Level 1（画中画单词浮窗 + 标准媒体播控）、小部件 2×2/4×2/4×4、默认英文 + 中文 `values-zh`。
+> - `dist/ciya-1.9.0-hyperos-preview.apk` 只在本地存在（`.gitignore` 排除），且是**临时预览密钥**，仅供验收，不能覆盖安装、不能发版。
+> - 主线状态请看 [`main`](https://github.com/1219020260/zhanci/tree/main)；版本与合并规则见「小米澎湃OS / HyperOS 适配」一节。
+
 一个**核心离线 + 可选联网**的 Android 背单词应用：选词、拼写、考研句子翻译、考研英语二真题、间隔复习，配桌面小组件、每日提醒与端侧记忆模型。界面采用 OPPO/ColorOS 风格的绿色、圆角、大卡片、悬浮导航与轻动效。
 
-- 安装包：[dist/ciya-1.9.0.apk](dist/ciya-1.9.0.apk)（647,788 字节，约 633 KB；Android 6.0+，targetSdk 35）
+- 安装包：本分支**不提供 APK**（验收包只在本地、临时密钥签名）；正式包见主线 [Releases](https://github.com/1219020260/zhanci/releases)
 - 包名：`com.zhanci.app` ｜ 版本：`1.9.0`（versionCode 11）｜ 签名：v1 + v2 + v3
 - 公开仓库：https://github.com/1219020260/zhanci ｜ [Releases](https://github.com/1219020260/zhanci/releases)（最新已发布为 v1.7.0；**v1.8.0 为内部构建、未单独发版，内容并入 v1.9.0；v1.9.0 为本地构建，待 QA 最终确认，尚未发布**）
 - 隐私政策：https://1219020260.github.io/zhanci/privacy-policy.html
 - 两本词书：`考研阅读手记` **965 条** + `练习册配套单词` **2920 条**，可在「词书 → 切换词书」切换
 - 考研翻译：60 道句子翻译四选一；考研英语二真题：2010–2026（17 年）**68 篇 / 340 题**
-- SHA-256（v1.9.0 APK）：`63283293E2DF1824CDB9BADD253ADEDC9ED78238D94B063BD9938DF81A8460DD`
+- SHA-256（主线 v1.9.0 APK，仅存档参考）：`63283293E2DF1824CDB9BADD253ADEDC9ED78238D94B063BD9938DF81A8460DD`
 
 > **构建状态**：v1.9.0 为本地构建，**待 QA 最终确认，尚未发布**；GitHub tag/Release 待 QA 通过后创建。
 
@@ -116,31 +123,68 @@
 
 ## 小米澎湃OS / HyperOS 适配（分支 `feature/hyperos-large-screen`）
 
-> 该分支从 `main` 独立出来做澎湃OS 大屏适配，不合并、不改动 `main`。
->
-> **版本号约定（重要）**：本分支基线是 v1.9.0（versionCode 11），**刻意不提升版本号**，避免与主线 v1.9.1 / v1.9.2（versionCode 12 / 13）抢占。合入 `main` 时必须：
-> 1. 以 `main` 当时的版本号（当前 `1.9.2` / versionCode 13）为准重新构建，禁止用本分支的 1.9.0 产物发版；
-> 2. 采用 `main` 的签名密钥重新签名，`dist/ciya-1.9.0-hyperos-preview.apk` 只是临时密钥的验收包，不能用于发布，也不能覆盖已安装版本。
+### 分支定位
+
+从 `main` 的 v1.9.0 WIP 独立出来做澎湃OS 大屏 / 折叠适配，**只推分支，不合并、不改 `main`、不打 tag、不发 Release**。主线 v1.9.1 / v1.9.2 的功能（应用内下载更新、正式隐私政策）不在本分支内。
+
+### 版本与合并约定（重要）
+
+- 本分支保持 **1.9.0 / versionCode 11**，不抢占主线版本号。
+- 合入 `main` 时：
+  1. 以 `main` 当时的版本号为准重新构建（当前 `1.9.2` / code 13），**禁止用本分支 1.9.0 产物发版**；
+  2. 用仓库外的**原签名密钥**重新签名，保证老用户可覆盖升级；
+  3. `versionCode` 必须大于当时的线上版本。
+- `dist/ciya-1.9.0-hyperos-preview.apk` 为临时预览密钥（`work/preview/preview.jks`），不入库。
+
+### 已实现
 
 - **断点**：按当前窗口宽度（600 / 840dp，`WindowMetrics`）判定，不按屏幕尺寸；分屏、小窗、平行窗口都按各自窗口算。
 - **导航与布局**：≥840dp 用侧边导航 rail 取代底部导航，内容限宽居中（Medium 720dp / Expanded 880dp）；大屏首页切换为左右双列（今日主卡 / 统计 ｜ 复习、拼写、词汇森林、每日一句），两列独立滚动。
 - **折叠与悬停**：监听 `Settings.Global.display_features`（官方 pId=2046 的无 AndroidX 方案），识别 TableTop / Book 与折痕；内容与主要操作分置折痕两侧，学习页在另一侧生成操作区（选项 / 记住了 / 继续 / 提交）。
-- **连续运行**：移除全部竖屏锁，改为「窄长屏锁竖屏、大屏不锁」；`configChanges` 含 `density|keyboard|navigation`；主界面保存 tab，学习页保存队列、序号、统计与已输入拼写。
-- **键鼠/焦点**：悬停与聚焦反馈、非触屏初始焦点、`Ctrl/Alt+1–4` 切 tab、`1–4` 选选项、`Enter` 触发主操作。
-- **Level 1**：画中画「单词浮窗」（`WordPipActivity`，轮播待复习词）、系统媒体播控（标准 `MediaSession`，耳机/播控中心可上一词/下一词）、系统字体缩放、TalkBack/自动填充、中英双语已接入；应用接力、小米妙播、相机引擎、通行密钥、小米账号、超级岛需厂商 SDK/资质，**明确不接入、不宣称**。
+- **连续运行**：移除全部竖屏锁，改为「窄长屏锁竖屏、大屏不锁」；`configChanges` 含 `density|keyboard|navigation`；主界面保存 tab，学习页保存队列、序号、统计、已作答态与已输入拼写。
+- **键鼠/焦点**：悬停与聚焦反馈、非触屏初始焦点、右键激活、`Ctrl/Alt+1–4` 切 tab、`1–4` 选选项、`Enter` 触发主操作。
+- **Level 1**：画中画「单词浮窗」（`WordPipActivity`，8 秒轮播待复习词）、标准 `MediaSession` 播控（耳机/播控中心上一词/下一词）、系统字体缩放、TalkBack/自动填充、中英双语；应用接力、小米妙播、相机引擎、通行密钥、小米账号、超级岛需厂商 SDK/资质，**明确不接入、不宣称**。
 - **桌面**：小部件 2×2 / 4×2 / 4×4；图标补 monochrome 单色层；长按图标 3 个快捷方式（开始学习 / 复习 / 模拟考试）。
 - **视觉**：品牌绿与渐变按 WCAG 2.1 AA 重新校色，品牌底文字统一用 `on_brand`（亮色白字 / 暗色深字）；固定高度容器改 `wrap_content + minHeight`，字号 200% 不裁切。
 - **语言**：默认资源为英文、中文放 `values-zh`，系统语言既非中文也非英文时按规范回落英文。
 
-构建与验收：
+### 新增文件索引
+
+| 类别 | 路径 |
+| --- | --- |
+| 断点 / 方向 | `app/src/main/java/com/zhanci/app/util/WindowSize.java` |
+| 折叠悬停 | `app/src/main/java/com/zhanci/app/util/FoldPosture.java` |
+| 键鼠 / 焦点 | `app/src/main/java/com/zhanci/app/util/Input.java` |
+| 大屏首页 | `app/src/main/res/layout/panel_home_wide.xml`、`activity_main.xml`（nav_rail） |
+| 学习页悬停区 | `activity_learning.xml`（hover_dock）+ `LearnActivity` |
+| 画中画 | `app/src/main/java/com/zhanci/app/ui/WordPipActivity.java`、`activity_word_pip.xml` |
+| 媒体播控 | `system/PronounceSession.java`、`system/MediaActionReceiver.java` |
+| 说明 / 验收 | `docs/HyperOS大屏兼容性适配.md`、`docs/HyperOS大屏验收清单.md`、两份静态验收报告 |
+
+### 构建
 
 ```powershell
-# 与 OPPO 相同：build.ps1 需要 JDK17 + SDK35 + Python + 签名密钥
+# 与主线相同的无 Gradle 流程：JDK17 + SDK35 + Python + 签名密钥
+$env:JAVA_HOME = (Get-ChildItem .\.toolchain -Directory -Filter 'jdk-17*').FullName
+$env:ANDROID_HOME = "$PWD\.toolchain\sdk"
 $env:ZHANCI_KS_PASS = '你的密钥密码'
-& .\build.ps1
+$env:PYTHON = 'C:\Python311\python.exe'
+& ([scriptblock]::Create((Get-Content -Raw .\build.ps1)))
 ```
 
-本分支预览包 `dist/ciya-1.9.0-hyperos-preview.apk` 使用**临时预览密钥**签名，只能全新安装验收，**不能覆盖已安装的正式版**；正式发布必须用原签名密钥重建。
+本分支产物命名为 `dist/ciya-1.9.0-hyperos-preview.apk`，由临时密钥签名，只用于验收。
+
+### 验收
+
+- 静态：`docs/HyperOS静态验收报告-标准对照.md`（2040 共 45 条：已实现 18 / 部分 12 / 不适用 15 / 文档与代码不一致 0）、`docs/HyperOS静态验收报告-资源与打包.md`（资源引用零悬空、APK 与源码一致）。
+- 真机：按 `docs/HyperOS大屏验收清单.md` 的窗口矩阵执行；折叠 / 平板 / 分屏 / 键鼠 / 字号 / 深色 / 小部件 / PiP / 播控均**未实机验证**，报告不得写「已通过」。
+
+### 已知边界
+
+- 车机、手写笔压感、跨应用拖放接收、Activity Embedding / 平行视窗：按不适用处理（无对应产品场景）。
+- 厂商服务能力（接力 / 妙播 / 相机 / Passkey / 账号 / 超级岛）需 SDK 与企业资质，明确不接入。
+- `FoldPosture` 为官方过渡方案，部分机型读不到 `display_features` 时降级为普通单栏。
+- 画中画 / 播控依赖系统能力；Android 13+ 无通知权限时播控通知不显示，但媒体会话本身仍可用。
 
 详细对照见 [docs/HyperOS大屏兼容性适配.md](docs/HyperOS大屏兼容性适配.md)，真机矩阵见 [docs/HyperOS大屏验收清单.md](docs/HyperOS大屏验收清单.md)。
 
