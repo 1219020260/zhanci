@@ -10,11 +10,11 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 ## [1.9.2-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.2 - 2026-12-08（本地构建，未发布）
 
-> 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。分支 `feature/hyperos-large-screen` 合并 main `0a0f583`（v1.9.2）后的首个可覆盖安装的小米版构建，临时产物在 `work/github/ciya-1.9.2-hyperos.apk`（1,000,897 字节，versionCode 13，versionName 1.9.2-hyperos），正式 keystore 签名，证书 SHA-256 `064bab40...`，与 OPPO 版 `ciya-1.9.2.apk` 相同。
+> 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。分支 `feature/hyperos-large-screen` 合并 main 的 v1.9.2 最终状态（`0a0f583` + 逐句切分修复 `38f3155` + 清理 `e4a36b6`；不含后续 v1.9.3/versionCode 14）后的首个可覆盖安装的小米版构建。产物 `work/github/ciya-1.9.2-hyperos.apk`：1,000,897 字节，versionCode 13，versionName 1.9.2-hyperos，SHA-256 `E1DD2FCFEDFC523F8DD6A1131F82CD9B57388A8ED88BB0F0A7CDF0B485B762E5`；正式 keystore 签名，证书 SHA-256 `064bab40966fa05b134e941ae34007b02b5e4160ec8ff59815703a302eb06fa6`，与 OPPO 版 `ciya-1.9.2.apk` 相同。
 
 ### 合并接入（来自 main v1.9.2）
 
-- 考研英语二逐句翻译：`ExamSentence*`、`ExamSentenceRepository`、`ExamSentenceActivity`、`activity_exam_sentence.xml`、`assets/exam_sentences.json`（68 篇 / 1,263 句）与首页入口（原「考研英语二真题」按钮 → 逐句翻译）
+- 考研英语二逐句翻译：`ExamSentence*`、`ExamSentenceRepository`、`ExamSentenceActivity`、`activity_exam_sentence.xml`、`assets/exam_sentences.json`（68 篇 / 1,284 句，切分修复后的 v1.9.2 最终数据）与首页入口（原「考研英语二真题」按钮 → 逐句翻译）
 - 词汇森林视觉重绘（main 版 `ForestView`）
 - 应用内下载并安装更新（`UpdateDownloader` / `UpdateInstaller` / `UpdateDownloadDialog` / `UpdateFileProvider` / `dialog_update_download.xml` / `REQUEST_INSTALL_PACKAGES`）
 - 正式书面隐私政策与更新确认文案（v1.9.2，6 项权限）、更新弹窗精简、Android 6 下载兼容
