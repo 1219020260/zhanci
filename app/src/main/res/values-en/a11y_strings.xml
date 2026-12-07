@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Accessibility-only strings (TalkBack), a11y_ prefix -->
+<resources>
+    <string name="a11y_back">Back</string>
+    <string name="a11y_close">Close</string>
+    <string name="a11y_speak_again">Play again</string>
+
+    <string name="a11y_hour_increase">Increase hours</string>
+    <string name="a11y_hour_decrease">Decrease hours</string>
+    <string name="a11y_minute_increase">Increase minutes</string>
+    <string name="a11y_minute_decrease">Decrease minutes</string>
+
+    <string name="a11y_heatmap">Study activity heatmap, shows how much you learned each day</string>
+</resources>

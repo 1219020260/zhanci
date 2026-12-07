@@ -65,6 +65,15 @@ public final class Input {
                 lift(v, hasFocus);
             }
         });
+        // 鼠标 / 触摸板右键：与左键激活同一语义（本应用没有独立的上下文菜单）
+        if (view.isClickable()) {
+            view.setOnContextClickListener(new View.OnContextClickListener() {
+                @Override
+                public boolean onContextClick(View v) {
+                    return v.performClick();
+                }
+            });
+        }
     }
 
     private static void lift(View view, boolean active) {

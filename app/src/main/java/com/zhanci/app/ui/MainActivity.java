@@ -336,7 +336,16 @@ public class MainActivity extends Activity {
         contentFrame.setLayoutParams(frameParams);
 
         int navSide = Math.max(Ui.dp(this, 16), (widthPx - Ui.dp(this, 520)) / 2);
-        bottomNavContainer.setPadding(navSide, 0, navSide, Ui.dp(this, 8));
+        // 只改左右留白，底部继续由系统栏 inset 监听维护
+        bottomNavContainer.setPadding(navSide, bottomNavContainer.getPaddingTop(),
+                navSide, bottomNavContainer.getPaddingBottom());
+
+        // 底部导航改为悬浮覆盖后，内容区需让出导航高度，避免最后一张卡被遮住
+        int contentBottom = expanded ? 0 : Ui.dp(this, 78);
+        if (contentFrame.getPaddingBottom() != contentBottom) {
+            contentFrame.setPadding(contentFrame.getPaddingLeft(), contentFrame.getPaddingTop(),
+                    contentFrame.getPaddingRight(), contentBottom);
+        }
     }
 
     /**
