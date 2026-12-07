@@ -25,12 +25,12 @@ import java.util.Locale;
 import java.util.WeakHashMap;
 
 /**
- * 词芽 · 动效工具箱（OPPO ColorOS 「轻盈」风格）。
+ * 词芽 · 动效工具箱（OPPO ColorOS 17「流体设计」语言）。
  *
  * <p>设计原则：
  * <ul>
- *   <li>轻：位移 8~20dp、缩放 0.96~1.05，不做夸张翻转；</li>
- *   <li>快：150~420ms，ease-out 曲线（先快后慢），收尾干净；</li>
+ *   <li>轻：位移 12~24dp、缩放 0.96~1.05，不做夸张翻转；</li>
+ *   <li>流体：300~460ms，ease-out/spring 曲线，起步有生命感、收尾干净；</li>
  *   <li>层次：同一组元素按 35~65ms 错峰依次入场，节奏统一；</li>
  *   <li>克制：数值未变化不重播、回到前台不重播；</li>
  *   <li>守规：全部基于原生 ViewPropertyAnimator / ObjectAnimator / AnimatorSet /
@@ -51,23 +51,23 @@ public final class Anim {
 
     /** 标准 ease-out：起步快、收尾缓，ColorOS 的轻盈感来源。 */
     private static final TimeInterpolator EASE_OUT =
-            new PathInterpolator(0.16f, 1f, 0.30f, 1f);
+            new PathInterpolator(0.22f, 1f, 0.36f, 1f);
     /** 退出曲线：稍快、略收。 */
     private static final TimeInterpolator EASE_IN =
             new PathInterpolator(0.30f, 0f, 0.70f, 1f);
     /** 弹入：轻微回弹（约 8%）。 */
     private static final TimeInterpolator POP =
-            new OvershootInterpolator(1.45f);
+            new OvershootInterpolator(1.35f);
     private static final TimeInterpolator LINEAR = new LinearInterpolator();
 
     private static final long DUR_FAST = 150L;
-    private static final long DUR_BASE = 260L;
-    private static final long DUR_SLOW = 340L;
-    private static final long DUR_POP = 420L;
+    private static final long DUR_BASE = 300L;
+    private static final long DUR_SLOW = 380L;
+    private static final long DUR_POP = 460L;
 
-    private static final float RISE_DP = 18f;
-    private static final float RISE_TAB_DP = 14f;
-    private static final float RISE_ITEM_DP = 20f;
+    private static final float RISE_DP = 22f;
+    private static final float RISE_TAB_DP = 16f;
+    private static final float RISE_ITEM_DP = 24f;
 
     /* --------------------------------------------------------------------- */
     /* 系统动画设置（时长缩放 / 减少动态效果）                                  */
@@ -199,8 +199,8 @@ public final class Anim {
         }
         view.setAlpha(0f);
         view.setTranslationY(dp(context, riseDp));
-        view.setScaleX(0.985f);
-        view.setScaleY(0.985f);
+        view.setScaleX(0.965f);
+        view.setScaleY(0.965f);
         view.animate()
                 .alpha(1f)
                 .translationY(0f)
@@ -451,8 +451,8 @@ public final class Anim {
             }
             child.setAlpha(0f);
             child.setTranslationY(dp(context, RISE_ITEM_DP));
-            child.setScaleX(0.97f);
-            child.setScaleY(0.97f);
+            child.setScaleX(0.96f);
+            child.setScaleY(0.96f);
             child.animate()
                     .alpha(1f)
                     .translationY(0f)

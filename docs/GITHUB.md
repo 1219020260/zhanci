@@ -10,7 +10,7 @@
 | 仓库 | <https://github.com/1219020260/zhanci> |
 | 可见性 | Public |
 | 默认分支 | `main` |
-| 描述 | 词芽 WordSprout · 完全离线的 Android 背单词应用：选词 / 拼写 / 考研翻译 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI |
+| 描述 | 词芽 WordSprout · 完全离线的 Android 背单词应用：ColorOS 17 流体设计、选词 / 拼写 / 考研翻译 / SRS、桌面小组件与每日提醒 |
 | Homepage | <https://1219020260.github.io/zhanci/> |
 | Topics | `android`、`vocabulary`、`offline`、`appwidget`、`tts`、`oppo` |
 | Issues / Wiki | 开启 / 关闭 |
@@ -114,7 +114,8 @@ gh run view -R 1219020260/zhanci --log
 
 | 版本 | tag | GitHub Release | 说明 |
 | --- | --- | --- | --- |
-| v1.5.0 | ✅ `v1.5.0` | ✅（Latest） | 词芽品牌升级 + 考研翻译 + OPPO 通知规范；APK + source zip |
+| v1.6.0 | ✅ `v1.6.0` | ✅（Latest） | ColorOS 17 流体设计 + 流体图标；APK + source zip |
+| v1.5.0 | ✅ `v1.5.0` | ✅ | 词芽品牌升级 + 考研翻译 + OPPO 通知规范；APK + source zip |
 | v1.4.1 | ✅ `v1.4.1` | ✅ | 移除单词配图、首页鼓励轮播；APK + source zip |
 | v1.4.0 | ✅ `v1.4.0` | ✅ | 练习册 2920 词第二词书、系统键盘、OPPO 弹窗/动效；APK + source zip |
 | v1.2.0 | ✅ `v1.2.0` | ✅ | 数据导出/导入；APK + source zip |
@@ -128,7 +129,7 @@ gh run view -R 1219020260/zhanci --log
 3. Windows 本地构建，`apksigner verify --verbose` 通过；用旧版本 **`adb install -r`** 覆盖安装，确认学习数据保留。
 4. 打 tag 并推送：`git tag -a v1.5.0 -m "词芽 v1.5.0" && git push origin v1.5.0`。
 5. 创建 Release 并上传 APK 与源码包：
-   `gh release create v1.5.0 dist/ciya-1.5.0.apk dist/ciya-1.5.0-source.zip --title "词芽 v1.5.0" --notes-file work/release-notes/v1.5.0.md`
+   `gh release create v1.6.0 dist/ciya-1.6.0.apk dist/ciya-1.6.0-source.zip --title "词芽 v1.5.0" --notes-file work/release-notes/v1.6.0.md`
 6. 回归检查：Release 资产可下载、README 下载链接、CHANGELOG、Pages 隐私 URL。
 
 **禁止**：删除或重打已发布 tag、对 `main` 强推、修改历史版本资产、更换正式签名密钥（更换会导致老用户无法覆盖升级）。
@@ -146,7 +147,7 @@ gh run view -R 1219020260/zhanci --log
 
 ### 2026-12-07 仓库审计（仓库治理）
 
-- 被跟踪文件 220+ 个，仅包含：App 源码/资源、词库转录 JSON（含第二词书）、文档、图标与截图、历史 APK（1.1.0 / 1.2.0 / 1.4.0 / 1.4.1 / 1.5.0）。
+- 被跟踪文件 220+ 个，仅包含：App 源码/资源、词库转录 JSON（含第二词书）、文档、图标与截图、历史 APK（1.1.0 / 1.2.0 / 1.4.0 / 1.4.1 / 1.5.0 / 1.6.0）。
 - 执行中的 git 历史中**未发现**任何 `.jks` / `.keystore` / 私钥 / 手写原图路径；图片均为启动图标、小组件预览与商店截图。
 - 仓库中签名字样只出现在文档/构建脚本的说明里（不含真实密钥）。
 - `.gitignore` 已覆盖 `.toolchain/`、`keystore/`、`*.jks`、`*.keystore`、`单词/`、`work/`，覆盖到位。

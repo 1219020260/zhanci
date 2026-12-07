@@ -48,6 +48,7 @@ import com.zhanci.app.reminder.ReminderScheduler;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.view.FluidBackgroundView;
 import com.zhanci.app.view.HeatmapView;
 import com.zhanci.app.view.RingView;
 import com.zhanci.app.widget.WidgetUpdater;
@@ -192,6 +193,9 @@ public class MainActivity extends Activity {
         bottomNav = findViewById(R.id.bottom_nav);
         Ui.padTop(contentFrame);
         Ui.padBottom(findViewById(R.id.bottom_nav_container));
+
+        contentFrame.addView(new FluidBackgroundView(this), new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
         LayoutInflater inflater = LayoutInflater.from(this);
         panelHome = inflater.inflate(R.layout.panel_home, contentFrame, false);

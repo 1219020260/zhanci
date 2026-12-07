@@ -3,14 +3,14 @@
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg"
+    android:background="@drawable/bg_fluid_app"
     android:orientation="vertical">
 
     <LinearLayout
         android:id="@+id/top_bar"
         android:layout_width="match_parent"
         android:layout_height="56dp"
-        android:background="@color/bg"
+        android:background="@drawable/bg_fluid_app"
         android:elevation="0dp"
         android:gravity="center_vertical"
         android:orientation="horizontal"

@@ -6,6 +6,20 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
+## [1.6.0] · ColorOS 17 流体设计 - 2026-12-07
+
+### 变更 / 新增
+
+- 参考 ColorOS 17「全新流体设计」：极光流体渐变背景、玻璃/半透明卡片、柔光描边、大圆角、流体玻璃底部导航
+- 首页新增缓慢漂移的极光流体背景（18s 循环），卡片/标签/拼写/翻译等动效曲线改为 300–460ms 流体 ease-out / spring
+- 新流体芽苗 App 图标（青绿→蓝→紫渐变 + 白色芽苗）、自适应图标背景渐变、小组件流体渐变、商店 512 图标更新
+- 文案/隐私/关于/通知/引导页保持「词芽 WordSprout」品牌
+- 参考 OPPO 通知设计规范与 13771/13772 无缝动画设计：本地缩放淡入过渡 + 系统通知规范；不打包 OPPO 闭源 AAR
+
+### 数据
+
+- 包名/签名不变，versionCode 8；覆盖安装 v1.5.0 → v1.6.0 保留学习数据、词书选择、提醒与小组件
+
 ## [1.5.0] · 品牌升级「词芽」+ 考研翻译 - 2026-12-07
 
 ### 变更 / 新增
@@ -100,7 +114,8 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.5.0...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.6.0...HEAD
+- [1.6.0]: https://github.com/1219020260/zhanci/compare/v1.5.0...v1.6.0
 - [1.5.0]: https://github.com/1219020260/zhanci/compare/v1.4.1...v1.5.0
 - [1.4.1]: https://github.com/1219020260/zhanci/compare/v1.4.0...v1.4.1
 - [1.4.0]: https://github.com/1219020260/zhanci/compare/v1.2.0...v1.4.0

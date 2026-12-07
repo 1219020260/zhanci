@@ -31,3 +31,4 @@ desktop.ini
 content/workbook_raw.json
 dist/*.mp4
 !dist/ciya-1.5.0.apk
+!dist/ciya-1.6.0.apk
