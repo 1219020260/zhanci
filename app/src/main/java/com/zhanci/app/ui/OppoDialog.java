@@ -163,6 +163,9 @@ public final class OppoDialog {
             if (window == null) {
                 return;
             }
+            // 审计 L-4：Dialog 窗口同样过滤「被不可信悬浮窗遮挡时的触摸」，防止点击劫持。
+            // View.setFilterTouchesWhenObscured 自 API 9 起可用（minSdk 23 无兼容问题），不改变视觉。
+            window.getDecorView().setFilterTouchesWhenObscured(true);
             window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
             window.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
             Ui.enableWindowBlur(window);

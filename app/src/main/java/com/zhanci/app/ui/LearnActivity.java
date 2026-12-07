@@ -86,6 +86,8 @@ public class LearnActivity extends Activity {
     private String typed = "";
     private boolean answeredCurrent;
     private boolean lastRequeued;
+    private boolean spellHintUsed;
+    private boolean lastSpellHinted;
     private String lastAnswerText = "";
     private List<Option> currentOptions;
 
@@ -289,6 +291,8 @@ public class LearnActivity extends Activity {
         }
         currentItem = queue.get(index);
         answeredCurrent = false;
+        spellHintUsed = false;
+        lastSpellHinted = false;
         typed = "";
         lastRequeued = false;
         lastAnswerText = "";
@@ -673,6 +677,7 @@ public class LearnActivity extends Activity {
                     return;
                 }
                 Haptics.tick();
+                spellHintUsed = true;
                 String next = typed + word.term.toLowerCase().charAt(typed.length());
                 inputView.setText(next);
                 inputView.setSelection(next.length());
@@ -707,7 +712,8 @@ public class LearnActivity extends Activity {
             return;
         }
         answeredCurrent = true;
-        final boolean correct = typed.equalsIgnoreCase(currentItem.word.term);
+        lastSpellHinted = spellHintUsed;
+        final boolean correct = typed.equalsIgnoreCase(currentItem.word.term) && !lastSpellHinted;
         lastAnswerText = typed;
         record(correct);
         if (store.haptic()) {
@@ -768,7 +774,8 @@ public class LearnActivity extends Activity {
         fbEmoji.setText(correct ? "✅" : "❌");
         Anim.pop(fbEmoji);
         ((TextView) view.findViewById(R.id.tv_fb_title)).setText(
-                correct ? R.string.learn_correct : R.string.learn_wrong);
+                correct ? R.string.learn_correct
+                        : (lastSpellHinted ? R.string.learn_hint_used : R.string.learn_wrong));
         TextView sub = view.findViewById(R.id.tv_fb_sub);
         WordState state = store.state(word.term);
         if (correct) {
@@ -784,7 +791,11 @@ public class LearnActivity extends Activity {
         } else {
             String answer = lastAnswerText.isEmpty() ? "" : "你的答案：" + lastAnswerText + "\n";
             String requeue = lastRequeued ? "稍后会再考你一次" : "把它记下来，下次别再错";
-            sub.setText(answer + requeue);
+            if (lastSpellHinted) {
+                sub.setText("这一题用了提示，不算通过。\n" + requeue);
+            } else {
+                sub.setText(answer + requeue);
+            }
         }
         ((TextView) view.findViewById(R.id.tv_fb_word)).setText(word.term);
         TextView phonetic = view.findViewById(R.id.tv_fb_phonetic);

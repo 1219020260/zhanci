@@ -48,6 +48,7 @@ public final class Ui {
 
     public static void edgeToEdge(Activity activity) {
         Window window = activity.getWindow();
+        window.getDecorView().setFilterTouchesWhenObscured(true);
         window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
         window.setStatusBarColor(Color.TRANSPARENT);
         if (Build.VERSION.SDK_INT >= 28) {

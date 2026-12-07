@@ -28,6 +28,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ZhanCi"
+        android:networkSecurityConfig="@xml/network_security_config"
         android:usesCleartextTraffic="false">
 
         <activity
@@ -64,6 +65,14 @@
             android:theme="@style/Theme.ZhanCi" />
 
         <activity
+            android:name=".ui.ExamActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.ZhanCi"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".ui.WordListActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:exported="false"
@@ -80,6 +89,15 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/zhanci_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".system.MemoryReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="itgsa.intent.action.TRIM" />
+                <action android:name="itgsa.intent.action.KILL" />
+            </intent-filter>
         </receiver>
 
         <receiver

@@ -23,6 +23,11 @@ if (Test-Path $finalDeck) {
 } else {
     Write-Host 'deck.json: using sample assets/deck.json'
 }
+$examDeck = Join-Path $ROOT 'content\exam\kaoyan2.json'
+if (Test-Path $examDeck) {
+    Copy-Item $examDeck (Join-Path $APP 'src\main\assets\exam2.json') -Force
+    Write-Host 'exam2.json: using content/exam/kaoyan2.json'
+}
 $translationDeck = Join-Path $ROOT 'content\translation\items.json'
 if (Test-Path $translationDeck) {
     Copy-Item $translationDeck (Join-Path $APP 'src\main\assets\translation.json') -Force
@@ -51,8 +56,8 @@ if ($LASTEXITCODE -ne 0) { throw 'aapt2 compile failed' }
 
 Write-Host '== aapt2 link =='
 $linkArgs = @('link', '-o', $unsigned, '-I', $PLATFORM, '--manifest', $manifest, '--java', $gen,
-    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '9',
-    '--version-name', '1.7.0', '-A', $assets, '--auto-add-overlay', $resZip)
+    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '11',
+    '--version-name', '1.9.0', '-A', $assets, '--auto-add-overlay', $resZip)
 & $aapt2 @linkArgs
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
 
@@ -96,7 +101,7 @@ if (-not (Test-Path $ks)) {
     if ($LASTEXITCODE -ne 0) { throw 'keytool failed' }
 }
 
-$outApk = Join-Path $DIST 'ciya-1.7.0.apk'
+$outApk = Join-Path $DIST 'ciya-1.9.0.apk'
 Write-Host '== apksigner =='
 & (Join-Path $BT 'apksigner.bat') sign --ks $ks --ks-key-alias 'zhanci' --ks-pass "pass:$ksPass" --key-pass "pass:$ksPass" --out $outApk (Join-Path $BUILD 'app-aligned.apk')
 if ($LASTEXITCODE -ne 0) { throw 'apksigner failed' }

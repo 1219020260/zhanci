@@ -10,9 +10,9 @@
 | 仓库 | <https://github.com/1219020260/zhanci> |
 | 可见性 | Public |
 | 默认分支 | `main` |
-| 描述 | 词芽 WordSprout · 核心离线 + 可选联网的 Android 背单词应用：ColorOS 17 流体设计、选词 / 拼写 / 考研翻译 / SRS、桌面小组件与每日提醒 |
+| 描述 | 词芽 WordSprout · ColorOS 17 流体设计｜词汇森林 + 考研英语二真题 + 核心离线背单词 + 可选联网发音/查词/更新 |
 | Homepage | <https://1219020260.github.io/zhanci/> |
-| Topics | `android`、`vocabulary`、`offline`、`appwidget`、`tts`、`oppo` |
+| Topics | `android`、`vocabulary`、`offline`、`appwidget`、`tts`、`oppo`、`coloros` |
 | Issues / Wiki | 开启 / 关闭 |
 | 许可证 | 自定义非商用许可（[LICENSE](../LICENSE)）；公开仓库不等于开源授权 |
 
@@ -20,9 +20,9 @@
 
 ```bash
 gh repo edit 1219020260/zhanci \
-  --description "词芽 · 核心离线 + 可选联网的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI" \
+  --description "词芽 WordSprout · ColorOS 17 流体设计｜词汇森林 + 考研英语二真题 + 核心离线背单词 + 可选联网发音/查词/更新" \
   --homepage "https://1219020260.github.io/zhanci/" \
-  --add-topic oppo
+  --add-topic oppo --add-topic coloros --add-topic tts
 ```
 
 ## 二、GitHub Pages：隐私政策公网 URL
@@ -112,9 +112,14 @@ gh run view -R 1219020260/zhanci --log
 
 ## 四、Release 与 Tag 规则
 
+> 当前状态（2026-12-07）：**v1.9.0 已发布**（tag `v1.9.0` / GitHub Release Latest）；v1.8.0 为内部构建、未单独发版（内容并入 v1.9.0）；v1.7.0 为上一版本。
+
 | 版本 | tag | GitHub Release | 说明 |
 | --- | --- | --- | --- |
-| v1.7.0 | ✅ `v1.7.0` | ✅（Latest） | 可选联网真人发音/检查更新、弹窗模糊、ColorOS 17 流体；APK + source zip |
+| v1.9.0 | ✅ [`v1.9.0`](https://github.com/1219020260/zhanci/releases/tag/v1.9.0) | ✅（Latest） | 每次更新强制安全与隐私确认、拼写提示防作弊、考研英语二真题（2010–2026 · 68 篇 / 340 题、点词查义）、安全加固，合并 v1.8 森林/每日目标；APK（647,788 字节，大小/SHA-256 见 README）+ source zip |
+| v1.8.0 | ❌ 未打 tag | ❌ 未创建 | **内部构建，未单独发版**；词汇森林、每日目标自定义（>0 无上限）已并入 v1.9.0 |
+| v1.7.0 | ✅ `v1.7.0` | ✅ | 可选联网真人发音/检查更新、弹窗模糊、ColorOS 17 流体；APK + source zip |
+| v1.6.0 | ✅ `v1.6.0` | ✅ | ColorOS 17 流体设计、流体芽苗图标；APK + source zip |
 | v1.5.0 | ✅ `v1.5.0` | ✅ | 词芽品牌升级 + 考研翻译 + OPPO 通知规范；APK + source zip |
 | v1.4.1 | ✅ `v1.4.1` | ✅ | 移除单词配图、首页鼓励轮播；APK + source zip |
 | v1.4.0 | ✅ `v1.4.0` | ✅ | 练习册 2920 词第二词书、系统键盘、OPPO 弹窗/动效；APK + source zip |
@@ -122,15 +127,17 @@ gh run view -R 1219020260/zhanci --log
 | v1.1.0 | ✅ `v1.1.0` | ✅ | APK + source zip |
 | v1.0.0 | ❌ | ❌ | 早期可安装版本，README/CHANGELOG 保留记录 |
 
-**发布新版本（仅维护者）**：
+**发布新版本（仅维护者；以下为 v1.9.0 已执行成功记录，下次发版替换版本号）**：
 
 1. 在 `build.ps1` 中递增 `--version-code` 与 `--version-name`；**继续使用同一把签名密钥**。
-2. 把 [CHANGELOG.md](../CHANGELOG.md) 的 `[Unreleased]` 改为目标版本 + 发布日期。
-3. Windows 本地构建，`apksigner verify --verbose` 通过；用旧版本 **`adb install -r`** 覆盖安装，确认学习数据保留。
-4. 打 tag 并推送：`git tag -a v1.5.0 -m "词芽 v1.5.0" && git push origin v1.5.0`。
-5. 创建 Release 并上传 APK 与源码包：
-   `gh release create v1.7.0 dist/ciya-1.7.0.apk dist/ciya-1.7.0-source.zip --title "词芽 v1.5.0" --notes-file work/release-notes/v1.7.0.md`
-6. 回归检查：Release 资产可下载、README 下载链接、CHANGELOG、Pages 隐私 URL。
+2. 把 [CHANGELOG.md](../CHANGELOG.md) 对应版本状态改为「已发布（日期）」，确认版本对比链接有效（v1.9.0 已完成；v1.8.0 保持「内部构建、不单独发版」）。
+3. `apksigner verify --verbose` 通过；用旧版本 **`adb install -r`** 覆盖安装，确认学习数据保留、更新确认弹窗正常；QA 通过后发版（v1.9.0 已通过）。
+4. 确认 `.gitignore` 已加入 `!dist/ciya-1.9.0.apk`（仓库保留各历史版本 APK），提交 APK 与文档。
+5. 打 tag 并推送：`git tag -a v1.9.0 -m "词芽 v1.9.0" && git push origin v1.9.0`。
+6. 生成源码包：`python work/tools/make_source_zip.py` → `dist/ciya-1.9.0-source.zip`（脚本输出路径已指向 1.9.0，不入公开仓库的工作目录会被排除）。
+7. 先写好发版说明 `work/release-notes/v1.9.0.md`（该目录不入公开仓库），再创建 Release 并上传 APK 与源码包：
+   `gh release create v1.9.0 dist/ciya-1.9.0.apk dist/ciya-1.9.0-source.zip --title "词芽 v1.9.0" --notes-file work/release-notes/v1.9.0.md`
+8. 回归检查：Release 资产可下载、README 下载链接/SHA-256/大小、CHANGELOG 状态、Pages 隐私 URL。
 
 **禁止**：删除或重打已发布 tag、对 `main` 强推、修改历史版本资产、更换正式签名密钥（更换会导致老用户无法覆盖升级）。
 
@@ -139,7 +146,7 @@ gh run view -R 1219020260/zhanci --log
 - **签名密钥永不入库**：key 只存在维护者本地 `.toolchain/keystore/zhanci.jks`；密码只通过环境变量 `ZHANCI_KS_PASS` 传入。`.gitignore` 已忽略 `.toolchain/`、`keystore/`、`*.jks`、`*.keystore`。
 - **手写原图永不入库**：`单词/`、`work/` 已忽略；仓库只保留转录后的 JSON（见 [content/SCHEMA.md](../content/SCHEMA.md)）。
 - **CI 不接收 secrets**，工作流权限仅 `contents: read`，checkout 不保留凭据（`persist-credentials: false`）。
-- **联网仅限可选在线真人发音与更新检查**，不引入广告/统计 SDK；核心学习数据不联网。
+- **联网仅限可选在线真人发音、真题在线释义与更新检查**，不引入广告/统计 SDK；核心学习数据不联网，查词仅发送当前单词；访客模式下三项联网功能均拦截。
 - 若怀疑密钥泄露：立即通过 [SECURITY.md](../SECURITY.md) 的私密渠道报告，由维护者评估轮换与发布说明；**不要**把密钥贴到 issue/PR 或用于其他仓库。
 - 每次修改 `.gitignore` 或新增二进制文件前，先跑一遍 `python .github/scripts/validate_repo.py`。
 
@@ -147,8 +154,9 @@ gh run view -R 1219020260/zhanci --log
 
 ### 2026-12-07 仓库审计（仓库治理）
 
-- 被跟踪文件 220+ 个，仅包含：App 源码/资源、词库转录 JSON（含第二词书）、文档、图标与截图、历史 APK（1.1.0 / 1.2.0 / 1.4.0 / 1.4.1 / 1.5.0 / 1.6.0）。
-- 执行中的 git 历史中**未发现**任何 `.jks` / `.keystore` / 私钥 / 手写原图路径；图片均为启动图标、小组件预览与商店截图。
+- 被跟踪文件 221 个（v1.9.0 发版提交前）；发版提交新增 `Exam*`、`ForestView`、`UpdateNoticeDialog`、`exam2.json`、`network_security_config.xml`、`13-exam.png`、`ciya-1.9.0.apk` 等；提交后数量以 `git ls-files` 实测为准。
+- v1.9.0 已提交并创建 tag/Release（Latest），APK 647,788 字节、SHA-256 见 README；v1.8.0 为内部构建产物、未单独发版。
+- 现有 git 历史中**未发现**任何 `.jks` / `.keystore` / 私钥 / 手写原图路径；图片均为启动图标、小组件预览与商店截图。
 - 仓库中签名字样只出现在文档/构建脚本的说明里（不含真实密钥）。
 - `.gitignore` 已覆盖 `.toolchain/`、`keystore/`、`*.jks`、`*.keystore`、`单词/`、`work/`，覆盖到位。
 - GitHub Pages 已启用并验证公网可访问；Release 与 tag 对应关系见上表。

@@ -220,6 +220,14 @@
                 android:layout_height="44dp"
                 android:layout_marginTop="10dp"
                 android:text="@string/practice_translate" />
+
+            <TextView
+                android:id="@+id/btn_practice_exam"
+                style="@style/Widget.ZhanCi.ButtonSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/practice_exam" />
         </LinearLayout>
 
         <LinearLayout
