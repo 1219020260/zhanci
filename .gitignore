@@ -42,3 +42,6 @@ dist/*.mp4
 
 # 本地编译校验目录（小米分支）
 build-check/
+!dist/ciya-1.9.3.apk
+!dist/ciya-1.9.3-hyperos.apk
+

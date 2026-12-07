@@ -7515,21 +7515,12 @@
      ]
     },
     {
-     "en": "CEOs must have a good sense of financial markets and maybe even how the company should trade in them.",
-     "correct": "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。",
+     "en": "CEOs must have a good sense of financial markets and maybe even how the company should trade in them.They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
+     "correct": "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
      "distractors": [
-      "首席执行官不必了解金融市场，但必须懂得公司应如何在这些市场中交易。",
-      "首席执行官必须对金融市场有良好的判断力，但不必懂得公司应如何在这些市场中交易。",
-      "首席执行官必须对商品市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。"
-     ]
-    },
-    {
-     "en": "They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
-     "correct": "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
-     "distractors": [
-      "他们还需要比前任更差的公关技能，因为即便是一个小失误，代价也可能十分重大。",
-      "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也微不足道。",
-      "他们还需要比前任更好的公关技能，因为只有重大失误的代价才可能十分重大。"
+      "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。他们还需要比前任更差的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+      "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也微不足道。",
+      "首席执行官不必了解金融市场，但必须懂得公司应如何在这些市场中交易。他们还需要比前任更好的公关技能，因为只有重大失误的代价才可能十分重大。"
      ]
     },
     {
@@ -8631,30 +8622,12 @@
      ]
     },
     {
-     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).",
-     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。",
+     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
+     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。随后，他们评价了自己使用直觉（“直觉感受”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
      "distractors": [
-      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维（辨别规则、理解词汇），另外两项考察直觉和创造力（提出新产品或修辞表达）。",
-      "在一项研究中，参与者完成了一组八项任务，其中四项考察直觉和创造力，另外四项考察反思性思维。",
-      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察记忆力（背诵词汇）。"
-     ]
-    },
-    {
-     "en": "Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).",
-     "correct": "随后，他们评价了自己使用直觉（“直觉感受”“预感”“内心”）的程度。",
-     "distractors": [
-      "随后，他们评价了自己使用理性（“直觉感受”“预感”“内心”）的程度。",
-      "随后，他们评价了自己使用直觉（“逻辑推理”“预感”“内心”）的程度。",
-      "随后，他们拒绝评价自己使用直觉的程度。"
-     ]
-    },
-    {
-     "en": "Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
-     "correct": "正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
-     "distractors": [
-      "正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
-      "正如预期，使用直觉损害了他们在所有八项任务上的表现。",
-      "出乎意料，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。"
+      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维（辨别规则、理解词汇），另外两项考察直觉和创造力（提出新产品或修辞表达）。随后，他们评价了自己使用直觉的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察直觉和创造力，另外四项考察反思性思维。随后，他们评价了自己使用直觉的程度。正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维，另外四项考察直觉和创造力。随后，他们评价了自己使用理性（“逻辑推理”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在所有八项任务上的表现。"
      ]
     },
     {

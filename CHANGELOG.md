@@ -8,6 +8,23 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 > 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，并修复 Android 6 下载兼容。
 
+## [1.9.3-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.3 - 2026-12-08（本地构建，未发布）
+
+> 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。合并 main `7a6d45b`（v1.9.3，versionCode 14），在 v1.9.2-hyperos 基础上同步 2019 区间逐句切分修复（逐句翻译 68 篇 / 1,281 句）与版本号。产物 `work/github/ciya-1.9.3-hyperos.apk`：1,000,897 字节，SHA-256 `EBE6567F078890AB6E9634CCD738D835868433B854297EE424325E564AE2CDBA`，versionCode 14，versionName 1.9.3-hyperos，正式 keystore 签名（证书 SHA-256 `064bab40...`，与 OPPO 版相同）。
+
+### 同步内容（来自 main v1.9.3）
+
+- 逐句翻译切分修复：2019 区间避免句子被截断/两句合并；`assets/exam_sentences.json` 更新为 68 篇 / 1,281 句
+- 更新确认文案补充「修复逐句翻译切分」条目
+- `README.md` / `CHANGELOG.md` 版本与构建说明更新
+
+### 版别
+
+- versionCode 14 与 OPPO v1.9.3 同号 → 两版可互相覆盖安装、学习记录保留（未真机验证）
+- versionName `1.9.3-hyperos`；`UpdateChecker` 仍只认 `-hyperos` tag / `-hyperos.apk` 资产；下载/安装校验不变
+
+---
+
 ## [1.9.2-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.2 - 2026-12-08（本地构建，未发布）
 
 > 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。分支 `feature/hyperos-large-screen` 合并 main 的 v1.9.2 最终状态（`0a0f583` + 逐句切分修复 `38f3155` + 清理 `e4a36b6`；不含后续 v1.9.3/versionCode 14）后的首个可覆盖安装的小米版构建。产物 `work/github/ciya-1.9.2-hyperos.apk`：1,000,897 字节，versionCode 13，versionName 1.9.2-hyperos，SHA-256 `E1DD2FCFEDFC523F8DD6A1131F82CD9B57388A8ED88BB0F0A7CDF0B485B762E5`；正式 keystore 签名，证书 SHA-256 `064bab40966fa05b134e941ae34007b02b5e4160ec8ff59815703a302eb06fa6`，与 OPPO 版 `ciya-1.9.2.apk` 相同。
@@ -36,9 +53,9 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 ---
 
-## [1.9.2] · 逐句翻译改版 + 森林重绘 + 正式书面隐私政策 - 2026-12-08（待 QA/发布）
+## [1.9.2] · 逐句翻译改版 + 森林重绘 + 正式书面隐私政策 - 2026-12-08
 
-> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.2.apk` 926,554 字节，versionCode 13，SHA-256 `2E49DD3731EF514BD71F0A761490EAE619757E23B968736FE47D9501B2841707`；v1.9.1 为最新已发布版本（tag `v1.9.1`），tag/Release 待 QA 通过后创建。
+> 状态：**已发布（2026-12-08）**。`dist/ciya-1.9.2.apk` 926,554 字节，versionCode 13，SHA-256 `2E49DD3731EF514BD71F0A761490EAE619757E23B968736FE47D9501B2841707`；GitHub Release：[v1.9.2](https://github.com/1219020260/zhanci/releases/tag/v1.9.2)。QA 通过：逐句翻译/切分修复、森林重绘、正式书面隐私政策、更新弹窗精简、Android 6 下载兼容、应用内更新与覆盖安装数据保留。
 
 ### 变更
 
@@ -53,7 +70,7 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 ### 数据
 
-- 包名/签名不变，versionCode 13；**未改 SharedPreferences 结构、权限列表与词库/词书**（仍为 6 项权限、含 `REQUEST_INSTALL_PACKAGES`）；新增只读资源 `assets/exam_sentences.json`（68 篇 / 1,284 句，878,120 字节），原 `exam2.json` 保留为历史资源；v1.9.1 → v1.9.2 覆盖安装保留学习数据（待 QA 最终确认）
+- 包名/签名不变，versionCode 13；**未改 SharedPreferences 结构、权限列表与词库/词书**（仍为 6 项权限、含 `REQUEST_INSTALL_PACKAGES`）；新增只读资源 `assets/exam_sentences.json`（68 篇 / 1,284 句，878,120 字节），原 `exam2.json` 保留为历史资源；v1.9.1 → v1.9.2 覆盖安装保留学习数据（已随 v1.9.2 发布）
 
 ## [1.9.1] · 应用内更新 + 不透明弹窗 - 2026-12-08
 
@@ -254,9 +271,9 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-> v1.9.1 已于 2026-12-08 发布：[tag v1.9.1](https://github.com/1219020260/zhanci/releases/tag/v1.9.1)；v1.9.0 已于 2026-12-07 发布；v1.9.2 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.8.0 未单独发版、无 tag。
+> v1.9.2 已于 2026-12-08 发布：[tag v1.9.2](https://github.com/1219020260/zhanci/releases/tag/v1.9.2)；v1.9.1、v1.9.0 为历史版本；v1.8.0 未单独发版、无 tag。
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.1...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.2...HEAD
 - [1.9.2]: https://github.com/1219020260/zhanci/compare/v1.9.1...v1.9.2
 - [1.9.1]: https://github.com/1219020260/zhanci/compare/v1.9.0...v1.9.1
 - [1.9.0]: https://github.com/1219020260/zhanci/compare/v1.7.0...v1.9.0

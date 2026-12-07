@@ -1203,26 +1203,16 @@
     },
     {
      "index": 7,
-     "en": "CEOs must have a good sense of financial markets and maybe even how the company should trade in them.",
-     "correct": "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。",
+     "en": "CEOs must have a good sense of financial markets and maybe even how the company should trade in them.They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
+     "correct": "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
      "distractors": [
-      "首席执行官不必了解金融市场，但必须懂得公司应如何在这些市场中交易。",
-      "首席执行官必须对金融市场有良好的判断力，但不必懂得公司应如何在这些市场中交易。",
-      "首席执行官必须对商品市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。"
+      "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。他们还需要比前任更差的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+      "首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在这些市场中交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也微不足道。",
+      "首席执行官不必了解金融市场，但必须懂得公司应如何在这些市场中交易。他们还需要比前任更好的公关技能，因为只有重大失误的代价才可能十分重大。"
      ]
     },
     {
      "index": 8,
-     "en": "They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
-     "correct": "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
-     "distractors": [
-      "他们还需要比前任更差的公关技能，因为即便是一个小失误，代价也可能十分重大。",
-      "他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也微不足道。",
-      "他们还需要比前任更好的公关技能，因为只有重大失误的代价才可能十分重大。"
-     ]
-    },
-    {
-     "index": 9,
      "en": "Then there’s the fact that large American companies are much more globalized than ever before, with supply chains spread across a larger number of countries.",
      "correct": "此外，美国大型公司比以往任何时候都更加全球化，其供应链分布在更多国家。",
      "distractors": [
@@ -1232,7 +1222,7 @@
      ]
     },
     {
-     "index": 10,
+     "index": 9,
      "en": "To lead in that system requires knowledge that is fairly mind-boggling.",
      "correct": "要在这种体系中发挥领导作用，需要相当令人难以想象的知识储备。",
      "distractors": [
@@ -1242,7 +1232,7 @@
      ]
     },
     {
-     "index": 11,
+     "index": 10,
      "en": "Plus, virtually all major American companies are becoming tech companies, one way or another.",
      "correct": "此外，几乎所有美国大公司都在以某种方式变成科技公司。",
      "distractors": [
@@ -1252,7 +1242,7 @@
      ]
     },
     {
-     "index": 12,
+     "index": 11,
      "en": "Beyond this, major CEOs still have to do all the day-to-day work they have always done.",
      "correct": "除此之外，大公司的首席执行官仍必须完成他们一直以来所做的所有日常工作。",
      "distractors": [
@@ -1262,7 +1252,7 @@
      ]
     },
     {
-     "index": 13,
+     "index": 12,
      "en": "The common idea that high CEO pay is mainly about ripping people off doesn't explain history very well.",
      "correct": "认为首席执行官高薪主要是为了宰割他人的普遍看法，并不能很好地解释历史。",
      "distractors": [
@@ -1272,7 +1262,7 @@
      ]
     },
     {
-     "index": 14,
+     "index": 13,
      "en": "By most measures, corporate governance has become a lot tighter and more rigorous since the 1970s.",
      "correct": "按大多数衡量标准，自20世纪70年代以来，公司治理已变得严格和严谨得多。",
      "distractors": [
@@ -1282,7 +1272,7 @@
      ]
     },
     {
-     "index": 15,
+     "index": 14,
      "en": "Yet it is principally during this period of stronger governance that CEO pay has been high and rising.",
      "correct": "然而，恰恰是在这段治理更加强有力的时期，首席执行官薪酬一直居高不下并持续上涨。",
      "distractors": [
@@ -1292,7 +1282,7 @@
      ]
     },
     {
-     "index": 16,
+     "index": 15,
      "en": "That suggests it is in the broader corporate interest to recruit top candidates for increasingly tough jobs.",
      "correct": "这表明，为日益艰难的工作岗位招募顶尖人才符合公司更广泛的利益。",
      "distractors": [
@@ -1302,7 +1292,7 @@
      ]
     },
     {
-     "index": 17,
+     "index": 16,
      "en": "Furthermore, the highest CEO salaries are paid to outside candidates, not to the cozy insider picks, another sign that high CEO pay is not some kind of depredation at the expense of the rest of the company.",
      "correct": "此外，最高的首席执行官薪酬支付给外部候选人，而不是给受偏爱的内部人选，这再次表明高薪并非某种以公司其他人为代价的掠夺。",
      "distractors": [
@@ -1312,7 +1302,7 @@
      ]
     },
     {
-     "index": 18,
+     "index": 17,
      "en": "And the stock market reacts positively when companies tie CEO pay to, say, stock prices, a sign that those practices build up corporate value not just for the CEO.",
      "correct": "当公司把首席执行官薪酬与股票价格等指标挂钩时，股市会作出积极反应，这表明这些做法为公司积累价值，而不只是为首席执行官谋利。",
      "distractors": [
@@ -2425,36 +2415,16 @@
     },
     {
      "index": 18,
-     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).",
-     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。",
+     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
+     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。随后，他们评价了自己使用直觉（“直觉感受”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
      "distractors": [
-      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维（辨别规则、理解词汇），另外两项考察直觉和创造力（提出新产品或修辞表达）。",
-      "在一项研究中，参与者完成了一组八项任务，其中四项考察直觉和创造力，另外四项考察反思性思维。",
-      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察记忆力（背诵词汇）。"
+      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维（辨别规则、理解词汇），另外两项考察直觉和创造力（提出新产品或修辞表达）。随后，他们评价了自己使用直觉的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察直觉和创造力，另外四项考察反思性思维。随后，他们评价了自己使用直觉的程度。正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维，另外四项考察直觉和创造力。随后，他们评价了自己使用理性（“逻辑推理”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在所有八项任务上的表现。"
      ]
     },
     {
      "index": 19,
-     "en": "Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).",
-     "correct": "随后，他们评价了自己使用直觉（“直觉感受”“预感”“内心”）的程度。",
-     "distractors": [
-      "随后，他们评价了自己使用理性（“直觉感受”“预感”“内心”）的程度。",
-      "随后，他们评价了自己使用直觉（“逻辑推理”“预感”“内心”）的程度。",
-      "随后，他们拒绝评价自己使用直觉的程度。"
-     ]
-    },
-    {
-     "index": 20,
-     "en": "Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
-     "correct": "正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
-     "distractors": [
-      "正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
-      "正如预期，使用直觉损害了他们在所有八项任务上的表现。",
-      "出乎意料，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。"
-     ]
-    },
-    {
-     "index": 21,
      "en": "Sometimes the heart is smarter than the head.",
      "correct": "有时候，心比头脑更聪明。",
      "distractors": [
