@@ -72,7 +72,16 @@ public final class OppoSheet {
                 close(dialog, root, null);
             }
         });
+        if (labels != null && labels.length > 8) {
+            View scroll = root.findViewById(R.id.sheet_scroll);
+            if (scroll != null) {
+                int maxHeight = (int) (activity.getResources().getDisplayMetrics().heightPixels * 0.54f);
+                scroll.getLayoutParams().height = maxHeight;
+                scroll.requestLayout();
+            }
+        }
         show(activity, dialog, root, content, content);
+
     }
 
     /** 内容详情弹层（单词详情等）。 */
@@ -177,6 +186,17 @@ public final class OppoSheet {
                 DialogFit.limitHeight(activity, dialog, root, fitContent);
             }
         });
+
+        // v1.9.4：长列表（年份选择等）在部分屏幕上可能滚动不到底，
+        // 再给滚动容器一个窗口占比高度作为兜底（DialogFit 已处理整体限高）。
+        View sheetScroll = root.findViewById(R.id.sheet_scroll);
+        if (sheetScroll != null && staggerContent != null && staggerContent.getHeight() > 0) {
+            int maxHeight = (int) (activity.getResources().getDisplayMetrics().heightPixels * 0.56f);
+            if (staggerContent.getHeight() > maxHeight) {
+                sheetScroll.getLayoutParams().height = maxHeight;
+                sheetScroll.requestLayout();
+            }
+        }
         Anim.sheetIn(root);
         if (staggerContent != null && staggerContent.getChildCount() > 0) {
             Anim.staggerOptions(staggerContent);

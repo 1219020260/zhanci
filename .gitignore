@@ -44,4 +44,6 @@ dist/*.mp4
 build-check/
 !dist/ciya-1.9.3.apk
 !dist/ciya-1.9.3-hyperos.apk
+!dist/ciya-1.9.4.apk
+!dist/ciya-1.9.4-hyperos.apk
 

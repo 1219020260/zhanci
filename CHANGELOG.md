@@ -8,6 +8,23 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 > 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，并修复 Android 6 下载兼容。
 
+## [1.9.4-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.4 - 2026-12-08（本地构建，未发布）
+
+> 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。合并 main `38a656c`（v1.9.4，versionCode 15），在 v1.9.3-hyperos 基础上同步年份选择弹层滚动修复与隐私说明细化。产物 `work/github/ciya-1.9.4-hyperos.apk`：1,000,897 字节，SHA-256 `4BA87E68196738C797E469141490F01717E146BC5E6A3F45E9386C0C21950F96`，versionCode 15，versionName 1.9.4-hyperos，正式 keystore 签名（证书 SHA-256 `064bab40...`，与 OPPO 版相同）。
+
+### 同步内容（来自 main v1.9.4）
+
+- 年份选择弹层可滚动到 2022–2026：`OppoSheet` 对长列表（>8 项）在 show 前把滚动容器高度设为 54% 屏高，`show()` 内再按 56% 屏高兜底；与分支原有 `DialogFit` 大屏限高共存
+- 隐私说明细化：联网触发条件、系统 TTS、IP/请求头与境外服务、访客模式、隐私同意状态本地保存
+- 更新确认文案新增「年份选择弹层滚动修复」「隐私说明细化」两条
+
+### 版别
+
+- versionCode 15 与 OPPO v1.9.4 同号 → 两版可互相覆盖安装、学习记录保留（未真机验证）
+- versionName `1.9.4-hyperos`；`UpdateChecker` 的 `-hyperos` 过滤与下载/安装校验不变
+
+---
+
 ## [1.9.3-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.3 - 2026-12-08（本地构建，未发布）
 
 > 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。合并 main `7a6d45b`（v1.9.3，versionCode 14），在 v1.9.2-hyperos 基础上同步 2019 区间逐句切分修复（逐句翻译 68 篇 / 1,281 句）与版本号。产物 `work/github/ciya-1.9.3-hyperos.apk`：1,000,897 字节，SHA-256 `EBE6567F078890AB6E9634CCD738D835868433B854297EE424325E564AE2CDBA`，versionCode 14，versionName 1.9.3-hyperos，正式 keystore 签名（证书 SHA-256 `064bab40...`，与 OPPO 版相同）。
