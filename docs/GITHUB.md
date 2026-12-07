@@ -10,7 +10,7 @@
 | 仓库 | <https://github.com/1219020260/zhanci> |
 | 可见性 | Public |
 | 默认分支 | ⟨BT⟩main⟨BT⟩ |
-| 描述 | 完全离线的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI |
+| 描述 | 斩词 · 完全离线的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI |
 | Homepage | <https://1219020260.github.io/zhanci/> |
 | Topics | ⟨BT⟩android⟨BT⟩、⟨BT⟩vocabulary⟨BT⟩、⟨BT⟩offline⟨BT⟩、⟨BT⟩appwidget⟨BT⟩、⟨BT⟩tts⟨BT⟩、⟨BT⟩oppo⟨BT⟩ |
 | Issues / Wiki | 开启 / 关闭 |
@@ -20,7 +20,7 @@
 
 ⟨BT⟩⟨BT⟩⟨BT⟩bash
 gh repo edit 1219020260/zhanci \
-  --description "完全离线的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI" \
+  --description "斩词 · 完全离线的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI" \
   --homepage "https://1219020260.github.io/zhanci/" \
   --add-topic oppo
 ⟨BT⟩⟨BT⟩⟨BT⟩
