@@ -66,6 +66,14 @@
             android:theme="@style/Theme.ZhanCi" />
 
         <activity
+            android:name=".ui.ExamSentenceActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.ZhanCi"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".ui.ExamActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:exported="false"

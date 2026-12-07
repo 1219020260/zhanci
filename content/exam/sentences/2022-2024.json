@@ -1,0 +1,2209 @@
+{
+  "range": "2022-2024",
+  "passages": [
+    {
+      "id": "ky2-2022-t1",
+      "year": 2022,
+      "textNum": 1,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "On a recent sunny day, 13,000 chickens roam over Larry Brown's 40 windswept acres in Shiner, Texas.",
+          "correct": "不久前的一个晴天，1.3万只鸡在得克萨斯州希纳市拉里·布朗那片40英亩、常受风吹拂的土地上自由走动。",
+          "distractors": [
+            "不久前的一个晴天，1.3万只鸡并没有在得克萨斯州希纳市拉里·布朗的40英亩农场上活动。",
+            "不久前的一个晴天，3万只鸡在得克萨斯州希纳市拉里·布朗的14英亩农场上四处奔跑。",
+            "不久前的一个晴天，拉里·布朗的1.3万只鸡被关在得克萨斯州希纳市的40英亩牧场里饲养。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Some rest in the shade of a parked car.",
+          "correct": "有些鸡在停着的汽车投下的阴影里休息。",
+          "distractors": [
+            "有些鸡在停着的汽车里休息。",
+            "大多数鸡在停着的汽车旁饮水。",
+            "有几只鸡在停着的汽车阴影里觅食。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Others drink water with the cows.",
+          "correct": "另一些鸡则和奶牛一起喝水。",
+          "distractors": [
+            "另一些鸡则喝着奶牛剩下的水。",
+            "还有一些鸡和奶牛一起在田间奔跑。",
+            "其余的鸡不被允许和奶牛一起喝水。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "This all seems random, but it's by design, part of what the $ 6.1 billion U.S.",
+          "correct": "这一切看似随意，其实是刻意安排的，是规模达61亿美元的美国",
+          "distractors": [
+            "这一切看似精心设计，其实纯属偶然，是规模达61亿美元的美国",
+            "这一切看似随意，其实并无设计，是价值16亿美元的美国",
+            "这一切看似随意，其实是有意为之，是规模达61亿美元的英国"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "egg industry bets will be its next big thing: climate-friendly eggs.",
+          "correct": "蛋品行业押注的下一个大热门：气候友好型鸡蛋。",
+          "distractors": [
+            "蛋品行业担心的下一件大事：气候友好型鸡蛋。",
+            "蛋品行业押注的下一件小事：非气候友好型鸡蛋。",
+            "蛋品行业已经放弃的下一个大热门：有机鸡蛋。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "These eggs, which are making their debut now on shelves for as much as $ 8 a dozen, are still labeled organic and animal-friendly, but they're also from birds that live on farms using regenerative agriculture——special techniques to cultivate rich soils that can trap greenhouse gases.",
+          "correct": "这些鸡蛋如今首次登上货架，每打售价高达8美元；它们仍标注为有机、对动物友好，而且产自采用再生农业的农场——这是一种培育富含养分、能够封存温室气体的土壤的特殊技术。",
+          "distractors": [
+            "这些鸡蛋如今首次登上货架，每打售价最低8美元；它们不再标注为有机、对动物友好，且产自采用传统农业的农场。",
+            "这些鸡蛋已经下架，每打售价8美元；它们仍标注为有机，但并非来自采用再生农业的农场。",
+            "这些鸡蛋如今首次登上货架，每打售价高达8美元；它们虽标注为有机，却产自使用化肥、会释放温室气体的农场。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Such eggs could be marketed as helping to fight climate change.",
+          "correct": "这类鸡蛋可以被宣传为有助于应对气候变化。",
+          "distractors": [
+            "这类鸡蛋可以被宣传为无助于应对气候变化。",
+            "这类鸡蛋必须被宣传为能够彻底阻止气候变化。",
+            "这类牛奶可以被宣传为有助于应对气候变化。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "“I'm excited about our progress” says Brown, who harvests eggs for Denver­ based Nest Fresh Eggs and is adding more cover crops that draw worms and crickets for the chickens to eat.",
+          "correct": "“我对我们的进展感到兴奋，”布朗说道。他为总部位于丹佛的Nest Fresh Eggs公司供应鸡蛋，并正在增种覆盖作物，以吸引虫子和蟋蟀供鸡食用。",
+          "distractors": [
+            "“我对我们的进展感到担忧，”布朗说道。他为总部位于丹佛的Nest Fresh Eggs公司供应鸡蛋，并正在增种覆盖作物，以吸引虫子和蟋蟀供鸡食用。",
+            "“我对我们的进展感到兴奋，”布朗说道。他为总部位于丹佛的Nest Fresh Eggs公司供应鸡蛋，却在减少覆盖作物，以免招来虫子和蟋蟀。",
+            "“我对我们的进展感到兴奋，”布朗说道。他为丹佛一家公司供应鸡蛋，并正在增种覆盖作物，以吸引虫子和蟋蟀供人食用。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "The birds' waste then fertilizes fields.",
+          "correct": "这些鸡的粪便随后会给田地施肥。",
+          "distractors": [
+            "这些鸡的粪便随后会污染田地。",
+            "这些鸡的饲料随后被用来给田地施肥。",
+            "这些鸡的粪便并不会使田地变得肥沃。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Such improvements “allow our hens to forage for higher-quality natural feed that will be good for the land, the hens, and the eggs that we supply to our customers.”\n\nThe egg industry's push is the first major test of whether animal products from regenerative farms can become the next premium offering.",
+          "correct": "这类改善“让我们的母鸡能够觅食品质更高的天然饲料，这对土地、母鸡以及我们供应给顾客的鸡蛋都有好处”。\n\n蛋品行业的这一努力，是检验再生农场生产的动物产品能否成为下一款高端产品的首个重大考验。",
+          "distractors": [
+            "这类改善“迫使我们的母鸡只能吃品质更低的配合饲料，这对土地、母鸡和顾客都有害”。蛋品行业的这一努力，是检验再生农场动物产品能否降价的首次尝试。",
+            "这类改善“让我们的母鸡能够觅食更高品质的天然饲料，这对土地和母鸡有好处，但对顾客没有好处”。蛋品行业的这一努力，是检验传统农场产品能否成为下一个高端产品的唯一途径。",
+            "这类改进“使我们不再需要给母鸡喂天然饲料，这对土地和鸡蛋都是好事”。蛋品行业的这次反对，是检验再生农场动物产品能否成为下一个低端产品的首个重大考验。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "In barely more than a decade, organic eggs went from being dismissed as a niche product in natural foods stores to being sold at Walmart.",
+          "correct": "在仅仅十多年的时间里，有机鸡蛋从在天然食品店被视为小众产品而遭冷落，发展到在沃尔玛销售。",
+          "distractors": [
+            "在仅仅十多年的时间里，有机鸡蛋从在沃尔玛热销，发展到在天然食品店被视为小众产品。",
+            "在将近一个世纪里，有机鸡蛋一直被天然食品店视为小众产品，至今仍未进入沃尔玛。",
+            "在仅仅十多年的时间里，普通鸡蛋从被天然食品店视为小众产品，发展到在沃尔玛销售。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "More recently there were similar doubts about probiotics and plant-based meats, but both have exploded into major supermarket categories.",
+          "correct": "更近些时候，人们对益生菌和植物基肉类也有过类似的疑虑，但这两类产品都已迅速壮大为超市里的重要品类。",
+          "distractors": [
+            "更近些时候，人们对益生菌和植物基肉类也曾有类似质疑，但两者都未能在超市立足。",
+            "更近些时候，人们对益生菌和植物基肉类不再有任何疑虑，两者迅速成为超市的重要品类。",
+            "更早的时候，人们对益生菌和植物基肉类也有过类似怀疑，但两者很快就从超市货架上消失了。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "If the sustainable-egg rollout is successful, it could open the floodgates for regenerative beef, broccoli, and beyond.",
+          "correct": "如果可持续鸡蛋的推广取得成功，它可能会为再生牛肉、西兰花以及其他更多产品打开大门。",
+          "distractors": [
+            "如果可持续鸡蛋的推广失败，它可能会为再生牛肉、西兰花等产品关上大门。",
+            "如果可持续鸡蛋的推广取得成功，它可能会限制再生牛肉、西兰花等产品的发展。",
+            "如果可持续鸡蛋的推广取得成功，它可能会为再生鸡肉、土豆以及其他产品打开闸门。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Regenerative products could be a hard sell, because the concept is tough to define quickly, says Julie Stanton, associate professor of agricultural economics at Pennsylvania State University Brandywine.",
+          "correct": "宾夕法尼亚州立大学布兰迪万分校农业经济学副教授朱莉·斯坦顿说，再生农产品可能很难推销，因为这一概念很难快速界定。",
+          "distractors": [
+            "宾夕法尼亚州立大学布兰迪万分校农业经济学副教授朱莉·斯坦顿说，再生农产品可能很容易推销，因为这一概念很容易快速界定。",
+            "宾夕法尼亚州立大学布兰迪万分校农业经济学副教授朱莉·斯坦顿说，再生农产品可能很难推销，因为这一概念已被专家清晰界定。",
+            "宾夕法尼亚州立大学布兰迪万分校农业经济学副教授朱莉·斯坦顿说，有机农产品可能很难推销，因为这一概念很难快速界定。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Such farming also brings minimal, if any, improvement to the food products (though some producers say their eggs have more protein).",
+          "correct": "这种养殖方式对食品本身的改善即使有也微乎其微（尽管一些生产者称他们的鸡蛋蛋白质含量更高）。",
+          "distractors": [
+            "这种养殖方式对食品本身有显著改善（一些生产者称他们的鸡蛋蛋白质含量更高）。",
+            "这种养殖方式对食品本身没有任何影响（不过所有生产者都承认他们的鸡蛋蛋白质更少）。",
+            "这种养殖方式对食品本身的改善即使有也微乎其微（尽管消费者称他们的鸡蛋蛋白质含量更高）。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "The industry is betting that the same consumers paying more for premium attributes such as free-range, non-GMO, and pasture-raised eggs will embrace sustainability.",
+          "correct": "该行业押注，那些愿意为放养、非转基因、牧场散养等高端特征支付更高价格的消费者，也会接受可持续性。",
+          "distractors": [
+            "该行业担心，那些不愿为放养、非转基因等高端特征多花钱的消费者会抵制可持续性。",
+            "该行业押注，那些愿意为放养、非转基因、牧场散养等高端特征支付更高价格的消费者会拒绝可持续性。",
+            "该行业确信，只有低收入消费者才会接受可持续性鸡蛋，而高端消费者不会。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "Surveys show that younger generations are more concerned about climate change, and some of the success of plant-based meat can be chalked up to shoppers wanting to signal their desire to protect the environment.",
+          "correct": "调查显示，年轻一代更关心气候变化，而植物基肉类的部分成功可以归因于购物者希望表明自己保护环境的意愿。",
+          "distractors": [
+            "调查显示，年轻一代不太关心气候变化，植物基肉类的成功与消费者无关。",
+            "调查显示，年长一代更关心气候变化，植物基肉类的成功完全是因为价格便宜。",
+            "调查显示，年轻一代更关心气候变化，植物基肉类的成功可归因于购物者想炫耀自己的环保知识。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "Young adults ”really care about the planet,” says John Brunnquell, president of Egg Innovations.",
+          "correct": "“年轻人真的很关心地球，”Egg Innovations公司总裁约翰·布伦奎尔说。",
+          "distractors": [
+            "“年轻人并不真正关心地球，”Egg Innovations公司总裁约翰·布伦奎尔说。",
+            "“年轻人只关心自己的利益，”Egg Innovations公司总裁约翰·布伦奎尔说。",
+            "“消费者真的关心地球，”Egg Innovations公司总裁约翰·布伦奎尔说。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "”They are absolutely altering the food chain beyond what I think even they understand what they're doing.”",
+          "correct": "“他们确实正在改变食物链，程度之深，我认为甚至连他们自己都未必真正明白自己在做什么。”",
+          "distractors": [
+            "“他们根本没有改变食物链，而且我认为他们完全清楚自己在做什么。”",
+            "“他们只是轻微影响了食物链，而我认为他们比谁都清楚自己的所作所为。”",
+            "“他们正在彻底改变食物链，而我认为他们根本不在乎自己在做什么。”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2022-t2",
+      "year": 2022,
+      "textNum": 2,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "More Americans are opting to work well into retirement, a growing trend that threatens to upend the old workforce model.",
+          "correct": "越来越多的美国人选择一直工作到退休之后很久，这一日益增长的趋势有可能颠覆旧的劳动力模式。",
+          "distractors": [
+            "越来越多的美国人选择退休后不再工作，这一趋势正在巩固旧的劳动力模式。",
+            "更少的美国人愿意在退休后继续工作，这一趋势可能颠覆新的劳动力模式。",
+            "越来越多的美国人被迫工作到退休，但这一趋势不会影响旧有劳动力模式。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "One in three Americans who are at least 40 have or plan to have a job in retirement to prepare for a longer life, according to a survey conducted by Harris Poll for TD Ameritrade.",
+          "correct": "哈里斯民意调查受TD Ameritrade委托进行的一项调查显示，在40岁及以上的美国人中，每三人就有一人已经在退休后工作或计划这么做，为更长的寿命做准备。",
+          "distractors": [
+            "哈里斯民意调查显示，在40岁及以上的美国人中，每四人中只有一人已经在退休后工作或计划这么做。",
+            "调查显示，在40岁以下的美国人中，每三人就有一人已在退休后工作，为更长的寿命做准备。",
+            "调查显示，40岁及以上的美国人中，每三人就有一人打算退休后彻底不工作，以应对更长的寿命。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Even more surprising is that more than half of “unretirees”- those who plan to work in retirement or went back to work after retiring- said they would be employed in their later years even if they had enough money to settle down, the survey showed.",
+          "correct": "调查显示，更令人意外的是，超过半数的“不退休者”——即计划在退休后继续工作或退休后又重返职场的人——表示，即使有足够的钱安享生活，他们仍会在晚年继续工作。",
+          "distractors": [
+            "调查显示，更令人意外的是，不到半数的“不退休者”表示，只有缺钱时他们才会在晚年继续工作。",
+            "调查显示，超过半数的“不退休者”表示，一旦有足够的钱安享生活，他们就不会在晚年继续工作。",
+            "调查显示，超过半数的“提前退休者”表示，即使有足够的钱，他们也不愿在晚年工作。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "Financial needs aren't the only culprit for the “unretirement“ trend.",
+          "correct": "经济需求并不是“不退休”趋势的唯一原因。",
+          "distractors": [
+            "经济需求是“不退休”趋势的唯一原因。",
+            "经济需求与“不退休”趋势毫无关系。",
+            "情感需求才是“提前退休”趋势的唯一原因。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Other reasons, according to the study, include personal fulfillment such as staying mentally fit, preventing boredom or avoiding depression.",
+          "correct": "该研究指出，其他原因还包括个人成就感，例如保持头脑健康、避免无聊或远离抑郁。",
+          "distractors": [
+            "该研究指出，其他原因仅限于经济压力，例如支付账单、还清债务或补贴子女。",
+            "该研究指出，其他原因包括个人成就感，例如追求更高收入、避免加班或获得晋升。",
+            "该研究指出，唯一原因是个人成就感，即保持身体健康、防止生病或避免孤独。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "About 72% of “unretiree“ respondents said that they would return to work once retired to keep mentally fit while 59% said it would be tied to making ends meet.",
+          "correct": "约72%的“不退休者”受访者表示，他们退休后会重返工作以保持头脑健康；而59%的受访者表示，这与维持生计有关。",
+          "distractors": [
+            "约27%的“不退休者”受访者表示，他们退休后会重返工作以保持头脑健康；而95%的受访者表示，这与维持生计有关。",
+            "约72%的“不退休者”受访者表示，他们退休后会重返工作以维持生计；而59%的受访者表示，这与保持头脑健康有关。",
+            "约72%的受访者表示，他们退休后不会再工作，以保持头脑健康；59%的受访者则表示这与实现财务自由有关。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "“The concept of retirement is evolving, said Christine Russell, senior manager of retirement at TD Ameritrade.",
+          "correct": "“退休的概念正在演变，”TD Ameritrade退休业务高级经理克里斯汀·拉塞尔说。",
+          "distractors": [
+            "“退休的概念一成不变，”TD Ameritrade退休业务高级经理克里斯汀·拉塞尔说。",
+            "“退休的概念正在消失，”TD Ameritrade投资业务高级经理克里斯汀·拉塞尔说。",
+            "“退休的概念正在演变，”TD Ameritrade退休业务初级经理克里斯汀·拉塞尔说。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "“It's not just about finances.",
+          "correct": "“这不仅仅是钱的问题。",
+          "distractors": [
+            "“这完全就是钱的问题。",
+            "“这与钱没有任何关系。",
+            "“这主要是关于健康的问题。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "The value of work is also driving folks to continue working past retirement.”\n\nOne reason for the change in retirement patterns: Americans are living longer.",
+          "correct": "工作的价值也促使人们退休后继续工作。”\n\n退休模式发生变化的一个原因是：美国人的寿命更长了。",
+          "distractors": [
+            "工作的压力也迫使人们退休后继续工作。”退休模式发生变化的一个原因是：美国人的寿命更短了。",
+            "工作的报酬也诱使人们提前退休。”退休模式发生变化的一个原因是：美国人的寿命更长了。",
+            "工作的价值也阻止人们退休后继续工作。”退休模式发生变化的一个原因是：美国人越来越年轻。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "The share of the population 65 and older was 16% in 2018, up 32% from the prior year, according to the US.",
+          "correct": "据美国……，2018年65岁及以上人口所占比例为16%，较上一年上升32%。",
+          "distractors": [
+            "据美国……，2018年65岁及以上人口所占比例为16%，较上一年下降32%。",
+            "据美国……，2018年65岁及以上人口所占比例为61%，较上一年上升32%。",
+            "据英国……，2018年65岁及以上人口所占比例为16%，较上一年上升32%。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Census Bureau.",
+          "correct": "人口普查局。",
+          "distractors": [
+            "人口统计局。",
+            "人口调查委员会。",
+            "商务部经济分析局。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Thafs also up 302% since 2010.",
+          "correct": "这一比例自2010年以来也上升了302%。",
+          "distractors": [
+            "这一比例自2010年以来下降了302%。",
+            "这一比例自2001年以来也上升了302%。",
+            "这一比例自2010年以来也上升了320%。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Older Americans are also the fastest-growing segment of the US.",
+          "correct": "美国老年人也是美国……",
+          "distractors": [
+            "美国年轻人也是美国……",
+            "美国老年人并不是美国……",
+            "美国老年人也是全球……"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "workforce, and boomers are expected to live longer than previous generations.",
+          "correct": "劳动力中增长最快的群体，而且婴儿潮一代预计将比前几代人活得更久。",
+          "distractors": [
+            "劳动力中增长最慢的群体，而且婴儿潮一代预计将比前几代人活得更短。",
+            "劳动力中增长最快的群体，而且婴儿潮一代预计将比年轻一代更早退休。",
+            "失业人口中增长最快的群体，而且婴儿潮一代预计不会比前几代人活得更久。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "The percentage of retirement-age people in the labor force has doubled over the past three decades.",
+          "correct": "在过去三十年里，劳动人口中达到退休年龄者的比例翻了一番。",
+          "distractors": [
+            "在过去三十年里，劳动人口中达到退休年龄者的比例减半。",
+            "在过去三个世纪里，劳动人口中达到退休年龄者的比例翻了一番。",
+            "在过去三十年里，达到退休年龄的总人口比例翻了一番。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "About 20% of people 65 and older were in the workforce in February, up from an all-time low of 10% in January 1985, according to money manager United Income.",
+          "correct": "资产管理公司United Income的数据显示，今年2月，65岁及以上人口中约有20%在劳动力队伍中，高于1985年1月10%的历史最低点。",
+          "distractors": [
+            "资产管理公司United Income的数据显示，今年2月，65岁及以上人口中约有20%在劳动力队伍中，低于1985年1月10%的历史最高点。",
+            "资产管理公司United Income的数据显示，今年2月，65岁及以上人口中约有2%在劳动力队伍中，高于1985年1月10%的历史最低点。",
+            "资产管理公司United Income的数据显示，今年2月，45岁及以上人口中约有20%在劳动力队伍中，高于1985年1月10%的历史最高点。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "Because of longer life spans, Americans are also boosting their savings to preserve their nest eggs, the TD Ameritrade study showed, which surveyed 2000 adults between 40 to 79.",
+          "correct": "TD Ameritrade的这项研究显示，由于寿命延长，美国人也在增加储蓄以保住自己的养老钱；该研究调查了2000名40至79岁的成年人。",
+          "distractors": [
+            "TD Ameritrade的这项研究显示，由于寿命缩短，美国人正在减少储蓄以保住自己的养老钱；该研究调查了2000名40至79岁的成年人。",
+            "TD Ameritrade的这项研究显示，由于寿命延长，美国人也在增加储蓄以保住自己的养老钱；该研究调查了200名40至79岁的青少年。",
+            "TD Ameritrade的这项研究显示，由于寿命延长，美国人也在减少储蓄以保住自己的养老钱；该研究调查了2000名40至79岁的成年人。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "Six in 10 ”unretirees“ are increasing their savings in anticipation of a longer life, according to the survey.",
+          "correct": "调查显示，每十个“不退休者”中就有六个在预期寿命更长的情况下增加储蓄。",
+          "distractors": [
+            "调查显示，每十个“不退休者”中只有两个在预判寿命缩短的情况下增加储蓄。",
+            "调查显示，每十个“不退休者”中就有六个在预期寿命更长的情况下减少储蓄。",
+            "调查显示，每十个“退休者”中就有六个在预期寿命更长的情况下增加储蓄。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "Among the most popular ways they are doing this, the company said, is by reducing their overall expenses, securing life insurance or maximizing their contributions to retirement accounts.",
+          "correct": "该公司表示，他们采取的最常见方式包括削减总体开支、购买人寿保险或尽可能多地向退休账户缴款。",
+          "distractors": [
+            "该公司表示，他们采取的最常见方式包括增加总体开支、放弃人寿保险或减少向退休账户的缴款。",
+            "该公司表示，他们采取的唯一方式就是削减总体开支并推迟购买人寿保险。",
+            "该公司表示，他们最不常用的方式包括削减总体开支、购买人寿保险或尽可能多地向退休账户缴款。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "Unfortunately, many people who are opting to work in retirement are preparing to do so because they are worried about making ends meet in their later years, said Brent Weiss, a co-founder at Baltimore-based financial-planning firm Facet Wealth.",
+          "correct": "总部位于巴尔的摩的理财规划公司Facet Wealth联合创始人布伦特·韦斯说，不幸的是，许多选择退休后继续工作的人之所以这样做，是因为担心晚年入不敷出。",
+          "distractors": [
+            "总部位于巴尔的摩的理财规划公司Facet Wealth联合创始人布伦特·韦斯说，幸运的是，许多选择退休后继续工作的人并不担心晚年入不敷出。",
+            "总部位于巴尔的摩的理财规划公司Facet Wealth联合创始人布伦特·韦斯说，不幸的是，许多选择退休后不再工作的人是因为担心晚年入不敷出。",
+            "总部位于波士顿的理财规划公司Facet Wealth联合创始人布伦特·韦斯说，不幸的是，许多选择退休后继续工作的人是因为担心晚年无人陪伴。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "He suggested that preretirees should speak with a financial adviser to set long-term financial goals.",
+          "correct": "他建议，临退休者应当咨询理财顾问，以设定长期财务目标。",
+          "distractors": [
+            "他建议，已退休者不应当咨询理财顾问，以免设定长期财务目标。",
+            "他要求，临退休者必须自行设定短期财务目标，不必咨询理财顾问。",
+            "他建议，临退休者应当咨询税务顾问，以设定长期投资目标。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "“The most challenging moments in life are getting married, starting a family and ultimately retiring, Weiss said.",
+          "correct": "“人生中最具挑战性的时刻是结婚、组建家庭以及最终退休，”韦斯说。",
+          "distractors": [
+            "“人生中最轻松的时刻是结婚、组建家庭以及最终退休，”韦斯说。",
+            "“人生中最具挑战性的时刻是买房、换工作以及最终退休，”韦斯说。",
+            "“人生中最具挑战性的时刻是结婚、生育以及最终辞职，”韦斯说。"
+          ]
+        },
+        {
+          "index": 23,
+          "en": "”It's not just a financial decision, but an emotional one.",
+          "correct": "“这不仅是财务决定，更是情感决定。",
+          "distractors": [
+            "“这与其说是情感决定，不如说是财务决定。",
+            "“这既不是财务决定，也不是情感决定。",
+            "“这只是一个财务决定，与情感无关。"
+          ]
+        },
+        {
+          "index": 24,
+          "en": "Many people believe they can't retire”",
+          "correct": "许多人认为自己无法退休。”",
+          "distractors": [
+            "许多人相信自己能够提前退休。”",
+            "许多人担心自己不愿退休。”",
+            "少数人认为他们不必退休。”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2022-t3",
+      "year": 2022,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "We have all encountered them, in both our personal and professional lives.",
+          "correct": "无论是在个人生活还是职业生活中，我们都遇到过它们。",
+          "distractors": [
+            "只有在职业生活中，我们才会遇到它们。",
+            "无论是在个人生活还是职业生活中，我们都从未遇到过它们。",
+            "无论在家庭还是社交生活中，我们都很少遇到这种情况。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Think about the times you felt tricked or frustrated by a membership or subscription that had a seamless sign-up process but was later difficult to cancel.",
+          "correct": "想一想那些让你感到被欺骗或沮丧的时刻：某项会员或订阅服务注册流程顺畅无阻，之后却难以取消。",
+          "distractors": [
+            "想一想那些让你感到满意的时刻：某项会员或订阅服务注册流程复杂，取消却轻而易举。",
+            "想一想那些让你感到被欺骗或沮丧的时刻：某项会员或订阅服务注册流程顺畅，取消也同样容易。",
+            "想一想那些让你感到被欺骗的时刻：某项一次性购买注册流程顺畅，但售后服务很差。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Something that should be simple and transparent can be complicated, intentionally or unintentionally, in ways that impair consumer choice.",
+          "correct": "本应简单透明的事情可能会被有意或无意地复杂化，从而损害消费者的选择。",
+          "distractors": [
+            "本应复杂的事情可能会被有意简化，从而扩大消费者的选择。",
+            "本应简单透明的事情可能会被有意或无意地复杂化，从而改善消费者的选择。",
+            "本应简单透明的事情绝不会被复杂化，因此不会影响消费者的选择。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "These are examples of dark patterns.",
+          "correct": "这些都是“暗黑模式”的例子。",
+          "distractors": [
+            "这些都是“光明模式”的例子。",
+            "这些都不是“暗黑模式”的例子。",
+            "这些都是“灰色模式”的例子。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "First coined in 2010 by user experience expert Harry Brignull, dark patterns” is a catch-all term for practices that manipulate user interfaces to influence the decision­ making ability of users.",
+          "correct": "“暗黑模式”由用户体验专家哈里·布里格努尔于2010年首次提出，是一个统称，指通过操纵用户界面来影响用户决策能力的做法。",
+          "distractors": [
+            "“暗黑模式”由用户体验专家哈里·布里格努尔于2010年首次提出，专指美化用户界面以改善用户决策能力的做法。",
+            "“暗黑模式”由营销专家哈里·布里格努尔于2001年首次提出，是一个统称，指通过操纵用户界面来限制用户选择的做法。",
+            "“灰色模式”由用户体验专家哈里·布里格努尔于2010年首次提出，指避开用户界面设计、直接影响用户决策的做法。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Brignull identifies 12 types of common dark patterns, ranging from misdirection and hidden costs to “roach motel,“ where a user experience seems easy and intuitive at the start, but turns difficult when the user tries to get out.",
+          "correct": "布里格努尔归纳了12种常见的暗黑模式，从误导、隐藏费用到“蟑螂旅馆”式设计——后者指用户体验一开始看似简单直观，但当用户想要退出时就变得困难。",
+          "distractors": [
+            "布里格努尔归纳了21种常见的暗黑模式，从误导、隐藏费用到“蟑螂旅馆”式设计——后者指用户体验一开始就很困难，退出时却变得简单。",
+            "布里格努尔只归纳了12种常见的暗黑模式，包括误导和隐藏费用，但不包括所谓“蟑螂旅馆”式设计。",
+            "布里格努尔归纳了12种常见的商业模式，从广告、会员费到“蟑螂旅馆”式设计——后者指用户体验一开始很难，退出时却很容易。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "In a 2019 study of 53,000 product pages and 11,000 websites, researchers found that about one in 10 employs these design practices.",
+          "correct": "在2019年一项针对5.3万个产品页面和1.1万个网站的研究中，研究人员发现约十分之一的页面或网站采用了这些设计做法。",
+          "distractors": [
+            "在2019年一项针对5300个产品页面和1100个网站的研究中，研究人员发现约十分之一的页面或网站采用了这些设计做法。",
+            "在2019年一项针对5.3万个产品页面和1.1万个网站的研究中，研究人员发现只有百分之一的页面或网站采用了这些设计做法。",
+            "在2021年一项针对5.3万个产品页面和1.1万个网站的研究中，研究人员发现约十分之九的页面或网站采用了这些设计做法。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Though widely prevalent, the concept of dark patterns is still not well understood.",
+          "correct": "尽管“暗黑模式”这一概念广泛存在，但人们对其仍缺乏充分理解。",
+          "distractors": [
+            "尽管“暗黑模式”这一概念很少见，但人们已对其有充分理解。",
+            "由于“暗黑模式”这一概念过于新颖，人们对其仍缺乏充分理解。",
+            "尽管“暗黑模式”这一概念广泛存在，但人们已经对其了如指掌。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Business and nonprofit leaders should be aware of dark patterns and try to avoid the gray areas they engender.",
+          "correct": "企业和非营利组织的领导者应当了解暗黑模式，并尽量避免由此产生的灰色地带。",
+          "distractors": [
+            "企业和非营利组织的领导者无需了解暗黑模式，也不必担心其中的灰色地带。",
+            "只有政府官员应当了解暗黑模式，并积极利用由此产生的灰色地带。",
+            "企业和非营利组织的领导者应当警惕灰色模式，并设法扩大由此产生的灰色地带。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Where is the line between ethical, persuasive design and dark patterns?",
+          "correct": "合乎道德的说服性设计与暗黑模式之间的界限在哪里？",
+          "distractors": [
+            "不合道德的说服性设计与暗黑模式之间的界限在哪里？",
+            "合乎道德的说服性设计与暗黑模式之间没有界限。",
+            "合乎道德的用户界面设计与广告营销之间的界限在哪里？"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Businesses should engage in conversations with IT, compliance, risk, and legal teams to review their privacy policy, and include in the discussion the customer/user experience designers and coders responsible for the company's user interface, as well as the marketers and advertisers responsible for sign-ups, checkout baskets, pricing, and promotions.",
+          "correct": "企业应当与IT、合规、风险和法务团队沟通审查其隐私政策，并把负责公司用户界面的客户/用户体验设计师和程序员，以及负责注册、结账购物车、定价和促销的营销人员和广告人员纳入讨论。",
+          "distractors": [
+            "企业应当只与技术团队沟通，独立审查其隐私政策，不必把负责用户界面的设计师、程序员以及营销人员纳入讨论。",
+            "企业应当与IT、合规、风险和法务团队沟通审查其隐私政策，但不应让负责注册、结账购物车、定价和促销的营销人员和广告人员参与讨论。",
+            "企业应当与市场团队沟通修改其隐私政策，并把负责注册、结账和定价的顾客纳入讨论。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Any or all these teams can play a role in creating or avoiding “digital deception.”\n\nLawmakers and regulators are slowly starting to address the ambiguity around dark patterns, most recently at the state level.",
+          "correct": "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中发挥作用。\n\n立法者和监管机构正慢慢开始处理暗黑模式带来的模糊性问题，最近一次是在州层面。",
+          "distractors": [
+            "这些团队中的任何一个或全部，都不可能参与制造或避免“数字欺骗”。立法者和监管机构已经完全解决了暗黑模式带来的模糊性问题，尤其是在联邦层面。",
+            "这些团队中的任何一个或全部，都可能在制造或避免“数字欺骗”中发挥作用。立法者和监管机构正慢慢开始处理暗黑模式带来的清晰性问题，最近一次是在企业层面。",
+            "只有法务团队可能在制造或避免“数字欺骗”中发挥作用。立法者和监管机构正加快行动，以鼓励暗黑模式在州层面的使用。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "In March, the California Attorney General announced the approval of additional regulations under the California Consumer Privacy Act (CCPA) that ”ensure that consumers will not be confused or misled when seeking to exercise their data privacy rights.” The regulations aim to ban dark patterns this means prohibiting companies from using confusing language or unnecessary steps such as forcing them to click through multiple screens or listen to reasons why they shouldn't opt out.”\n\nAs more states consider promulgating additional regulations, there is a need for greater accountability from within the business community.",
+          "correct": "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，以“确保消费者在试图行使数据隐私权时不会受到困惑或误导”。这些规定旨在禁止暗黑模式，这意味着禁止企业使用令人困惑的措辞或不必要的步骤，例如强迫消费者点击多个界面，或听取它们解释为何不应选择退出。",
+          "distractors": [
+            "今年3月，加州总检察长宣布否决《加州消费者隐私法》（CCPA）下的补充规定，这些规定允许企业在消费者行使数据隐私权时使用令人困惑的措辞。",
+            "今年3月，加州总检察长宣布批准《加州消费者隐私法》（CCPA）下的补充规定，这些规定旨在鼓励企业使用暗黑模式，例如强迫消费者点击多个界面。",
+            "今年6月，得克萨斯州总检察长宣布批准新的联邦规定，旨在禁止企业使用令人困惑的措辞或不必要的步骤，例如强迫消费者听取为何不应选择退出的解释。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Dark patterns also can be addressed on a self-regulatory basis, but only if organizations hold themselves accountable, not just to legal requirements but also to industry best practices and standards.",
+          "correct": "暗黑模式也可以通过自我监管的方式加以处理，但前提是组织不仅对法律要求负责，也对行业最佳实践和标准负责。",
+          "distractors": [
+            "暗黑模式只能通过政府监管加以处理，因为组织不愿对法律要求和行业标准负责。",
+            "暗黑模式也可以通过自我监管的方式加以处理，但前提是组织只需对法律要求负责，不必顾及行业最佳实践和标准。",
+            "暗黑模式无法通过任何方式加以处理，因为组织既不对法律要求负责，也不对行业标准负责。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2022-t4",
+      "year": 2022,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Although ethics classes are common around the world, scientists are unsure if their lessons can actually change behavior; evidence either way is weak, relying on contrived laboratory tests or sometimes unreliable self-reports.",
+          "correct": "尽管伦理课程在世界各地都很常见，但科学家并不确定这些课程能否真正改变行为；正反两方面的证据都很薄弱，依据的是人为设计的实验室测试，或有时并不可靠的自我报告。",
+          "distractors": [
+            "尽管伦理课程在世界各地都很常见，但科学家确认这些课程能够真正改变行为；正反两方面的证据都很充分，依据的是真实的田野调查和可靠的第三方报告。",
+            "尽管伦理课程在世界各地都很少见，科学家仍不确定这些课程能否真正改变行为；正反两方面的证据都很薄弱。",
+            "尽管伦理课程在世界各地都很常见，但科学家并不确定这些课程能否真正改变行为；正反两方面的证据都很强，依据的是大规模随机对照试验。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "But a new study published in Cognition found that, in at least one real-world situation, a single ethics lesson may have had lasting effects.",
+          "correct": "但发表在《认知》期刊上的一项新研究发现，至少在一个真实情境中，一堂伦理课可能产生了持久的影响。",
+          "distractors": [
+            "但发表在《认知》期刊上的一项新研究发现，在所有真实情境中，一堂伦理课都没有产生任何影响。",
+            "但发表在《科学》期刊上的一项旧研究发现，至少在一个真实情境中，一堂伦理课可能产生了短暂的影响。",
+            "但发表在《认知》期刊上的一项新研究发现，至少在一个真实情境中，多堂伦理课可能产生了持久的影响。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "The researchers investigated one class session's impact on eating meat.",
+          "correct": "研究人员考察了一节课对学生吃肉行为的影响。",
+          "distractors": [
+            "研究人员考察了一学期课程对学生吃肉行为的影响。",
+            "研究人员考察了一节课对学生消费奶制品行为的影响。",
+            "研究人员忽略了某节课对学生吃肉行为的影响。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "They chose this particular behavior for three reasons, according to study co-author Eric Schwitzgebel, a philosopher at the University of California, Riverside: students' attitudes on the topic are variable and unstable, behavior is easily measurable, and ethics literature largely agrees that eating less meat is good because it reduces environmental harm and animal suffering.",
+          "correct": "研究合著者、加州大学河滨分校哲学家埃里克·施维茨格贝尔说，他们选择这一特定行为有三个原因：学生对该话题的态度多变且不稳定，这一行为易于测量，而且伦理学文献基本一致认为少吃肉是好事，因为这会减少对环境的危害和动物的痛苦。",
+          "distractors": [
+            "研究合著者、加州大学河滨分校哲学家埃里克·施维茨格贝尔说，他们选择这一特定行为有三个原因：学生对该话题的态度稳定且一致，这一行为难以测量，而且伦理学文献对少吃肉是否环保存在严重分歧。",
+            "研究合著者、加州大学河滨分校哲学家埃里克·施维茨格贝尔说，他们选择这一特定行为只有一个原因：学生对该话题的态度多变且不稳定。",
+            "研究合著者、加州大学伯克利分校哲学家埃里克·施维茨格贝尔说，他们选择这一特定行为有三个原因：学生对该话题态度稳定，行为容易测量，且伦理学文献认为多吃肉可减少环境危害。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Half of the students in four large philosophy classes read an article on the ethics of factory-farmed meat, optionally watched an 11-minute video on the topic and joined a 50-minute discussion.",
+          "correct": "四个大型哲学班中有一半学生阅读了一篇关于工厂化养殖肉类伦理的文章，选择性地观看了一段11分钟的相关视频，并参加了50分钟的讨论。",
+          "distractors": [
+            "四个大型哲学班中有一半学生阅读了一篇关于素食伦理的文章，必须观看一段50分钟的视频，并参加了11分钟的讨论。",
+            "四个小型哲学班中所有学生阅读了一篇关于工厂化养殖肉类伦理的文章，并参加了11分钟的讨论。",
+            "四个大型哲学班中有一半学生没有阅读文章，只观看了一段11分钟的视频并参加了50分钟的讨论。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "The other half focused on charitable giving instead.",
+          "correct": "另一半学生则改为关注慈善捐赠。",
+          "distractors": [
+            "另一半学生同样关注工厂化养殖肉类。",
+            "所有学生都改为关注慈善捐赠。",
+            "另一半学生拒绝了慈善捐赠的话题。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Then, unknown to the students, the researchers studied their anonymized meal-card purchases for that semester- nearly 14,000 receipts for almost 500 students.",
+          "correct": "随后，在学生们不知情的情况下，研究人员研究了他们该学期的匿名餐卡消费记录——近500名学生的约1.4万张收据。",
+          "distractors": [
+            "随后，在学生们知情并同意的情况下，研究人员研究了他们该学期的匿名餐卡消费记录——500名学生的约1400张收据。",
+            "随后，在学生们不知情的情况下，研究人员研究了他们上学期的匿名餐卡消费记录——近1.4万名学生的约500张收据。",
+            "随后，学生们主动提供了该学期的餐卡消费记录——近500名学生的约1.4万张收据。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Schwitzgebel predicted the intervention would have no effect; he had previously found that ethics professors do not differ from other professors on a range of behaviors, including voting rates, blood donation and returning library books.",
+          "correct": "施维茨格贝尔此前预测这项干预不会产生效果；他此前发现，伦理教授在一系列行为上与其他教授并无差异，包括投票率、献血和归还图书馆书籍。",
+          "distractors": [
+            "施维茨格贝尔此前预测这项干预会产生显著效果；他此前发现伦理教授在一系列行为上明显优于其他教授。",
+            "施维茨格贝尔此前预测这项干预不会产生效果；他此前发现伦理教授在一系列行为上与其他教授差异很大。",
+            "施维茨格贝尔预测这项干预会产生效果；他发现伦理教授在投票率、献血和归还图书馆书籍方面表现更差。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "But among student subjects who discussed meat ethics, meal purchases containing meat decreased from 52 to 45 percent- and this effect held steady for the study's duration of several weeks.",
+          "correct": "但在参与讨论肉类伦理的学生受试者中，含肉餐食的购买比例从52%降至45%——而且在这一持续数周的研究期间，这一效果保持稳定。",
+          "distractors": [
+            "在参与讨论肉类伦理的学生受试者中，含肉餐食的购买比例从45%升至52%——而且这一效果迅速消失。",
+            "在参与讨论肉类伦理的学生受试者中，含肉餐食的购买比例从52%降至45%——但这一效果只持续了几天。",
+            "但在所有学生受试者中，含肉餐食的购买比例从52%降至45%——而且这一效果在数周内保持稳定。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Purchases from the other group remained at 52 percent.",
+          "correct": "另一组学生的购买比例则保持在52%。",
+          "distractors": [
+            "另一组学生的购买比例下降到了45%。",
+            "另一组学生的购买比例上升到了62%。",
+            "其他所有组的购买比例都保持在25%。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "“That's actually a pretty large effect for a pretty small intervention,” Schwitzgebel says.",
+          "correct": "“对于一项相当小的干预来说，这实际上是一个相当大的效果，”施维茨格贝尔说。",
+          "distractors": [
+            "“对于一项相当大的干预来说，这实际上只是很小的效果，”施维茨格贝尔说。",
+            "“这其实没有任何效果，”施维茨格贝尔说。",
+            "“对于一项很小的干预来说，这一效果难以测量，”施维茨格贝尔说。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Psychologist Nina Strohminger at the University of Pennsylvania, who was not involved in the study, says she wants the effect to be real but cannot rule out some unknown confounding variable.",
+          "correct": "宾夕法尼亚大学心理学家尼娜·施特罗明格并未参与这项研究，她说她希望这一效果是真实的，但无法排除某种未知的混杂变量。",
+          "distractors": [
+            "宾夕法尼亚大学心理学家尼娜·施特罗明格参与了这项研究，她说她认为这一效果是伪造的，并排除了混杂变量。",
+            "宾夕法尼亚大学心理学家尼娜·施特罗明格并未参与这项研究，她说她希望这一效果是真实的，并已排除所有混杂变量。",
+            "宾夕法尼亚大学心理学家尼娜·施特罗明格并未参与这项研究，她说她不希望这一效果是真实的，但承认无法排除混杂变量。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "And if real, she notes, it might be reversible by another nudge: ”Easy come, easy go.”\n\nSchwitzgebel suspects the greatest impact came from social influence- classmates or teaching assistants leading the discussions may have shared their own vegetarianism, showing it as achievable or more common.",
+          "correct": "她指出，如果效果真实存在，也可能被另一次助推逆转：“来得容易，去得也快。”\n\n施维茨格贝尔怀疑最大的影响来自社会影响——主持讨论的同学或助教可能分享了自己的素食习惯，表明这种习惯是可以做到的，或者更为普遍。",
+          "distractors": [
+            "她指出，即使效果真实存在，也无法被任何助推逆转：“来得容易，去得也快。”施维茨格贝尔确信最大的影响来自经济因素——食品价格下降使素食更为便宜。",
+            "她指出，如果效果真实存在，还可能被另一次助推强化：“来得容易，去得也快。”施维茨格贝尔怀疑最大的影响来自社会影响——同学或助教分享的素食习惯表明它难以做到且很罕见。",
+            "她指出，如果效果并不真实，也可能被另一次助推逆转：“一分耕耘，一分收获。”施维茨格贝尔认为影响最小的是社会影响——同学或助教并不愿分享自己的饮食习惯。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Second, the video may have had an emotional impact.",
+          "correct": "其次，那段视频可能产生了情感上的影响。",
+          "distractors": [
+            "其次，那段视频没有产生任何情感影响。",
+            "首先，那段视频可能产生了情感上的影响。",
+            "其次，那段文章可能产生了情感上的影响。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Least rousing, he thinks, was rational argument, although his co­ authors say reason might play a bigger role.",
+          "correct": "他认为最不令人振奋的是理性论证，尽管他的合著者表示，理性可能发挥更大的作用。",
+          "distractors": [
+            "他认为最令人振奋的是理性论证，而且他的合著者表示理性作用很小。",
+            "他认为最不令人振奋的是情感诉求，尽管他的合著者表示理性可能发挥更大作用。",
+            "他认为理性论证完全不起作用，他的合著者也同意这一点。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "Now the researchers are probing the specific effects of teaching style, teaching assistants' eating habits and students' video exposure.",
+          "correct": "目前，研究人员正在探究教学风格、助教饮食习惯以及学生观看视频情况的具体影响。",
+          "distractors": [
+            "目前，研究人员已经停止探究教学风格、助教饮食习惯和学生观看视频情况的影响。",
+            "目前，研究人员正在探究教学风格、助教收入水平以及学生家庭背景的具体影响。",
+            "目前，研究人员正在探究课程时长、助教饮食习惯和学生睡眠情况的具体影响。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "Meanwhile, Schwitzgebel- who had predicted no effect- will be eating his words.",
+          "correct": "与此同时，曾预测不会产生任何效果的施维茨格贝尔将不得不承认自己说错了。",
+          "distractors": [
+            "与此同时，曾预测会产生显著效果的施维茨格贝尔将不得不承认自己说错了。",
+            "与此同时，曾预测不会产生任何效果的施维茨格贝尔仍坚持自己的观点。",
+            "与此同时，曾预测不会产生任何效果的施维茨格贝尔开始推广素食。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2023-t1",
+      "year": 2023,
+      "textNum": 1,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "In the quest for the perfect lawn, homeowners across the country are taking a shortcut—and it is the environment that is paying the price.",
+          "correct": "为了追求完美的草坪，全国各地的房主都在走捷径——而付出代价的是环境。",
+          "distractors": [
+            "为了追求完美的草坪，全国各地的房主都在走捷径——而从中受益的是环境。",
+            "为了放弃完美的草坪，全国各地的园丁都在走弯路——而付出代价的是房主。",
+            "为了追求完美的花园，全国各地的房主都在增加投入——而付出代价的是野生动物。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "About eight million square metres of plastic grass is sold each year but opposition has now spread to the highest gardening circles.",
+          "correct": "每年约有800万平方米的塑料草坪售出，但反对意见如今已蔓延到最高层的园艺界。",
+          "distractors": [
+            "每年约有8万平方米的塑料草坪售出，但反对意见目前仅存在于民间。",
+            "每年约有800万平方米的塑料草坪售出，而最高层园艺界对此表示支持。",
+            "每年约有1800万平方米的天然草坪售出，反对意见已蔓延到最高层园艺界。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "The Chelsea Flower Show has banned fake grass from this year’s event, declaring it to be not part of its ethos.",
+          "correct": "切尔西花展已在本年度活动中禁止使用人造草坪，并宣称这不符合其理念。",
+          "distractors": [
+            "切尔西花展已在本年度活动中推广人造草坪，并宣称这符合其理念。",
+            "切尔西花展已在下一年度活动结束后禁止人造草坪，并称这与其理念无关。",
+            "汉普顿花展已在本年度活动中禁止使用天然草坪，称其不符合其理念。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "The Royal Horticultural Society (RHS), which runs the annual show in west London, says it has introduced the ban because of the damage plastic grass does to the environment and biodiversity.",
+          "correct": "每年在伦敦西部举办该花展的英国皇家园艺学会（RHS）表示，颁布这项禁令是因为塑料草坪会对环境和生物多样性造成破坏。",
+          "distractors": [
+            "每年在伦敦西部举办该花展的英国皇家园艺学会表示，颁布这项禁令是因为塑料草坪有利于环境和生物多样性。",
+            "每年在伦敦西部举办该花展的英国皇家园艺学会表示，之所以颁布禁令，是出于经济考虑而非环境原因。",
+            "每年在伦敦西部举办该花展的英国皇家园艺学会表示，该禁令只针对天然草坪，因为它会破坏生物多样性。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Ed Home, of the RHS, said: “We launched our sustainability strategy last year and fake grass is just not in line with our ethos and views on plastic.",
+          "correct": "皇家园艺学会的埃德·霍姆说：“我们去年启动了可持续发展战略，而人造草坪与我们的理念以及对塑料的看法完全不一致。",
+          "distractors": [
+            "皇家园艺学会的埃德·霍姆说：“我们去年启动了可持续发展战略，而人造草坪与我们的理念以及对塑料的看法完全一致。",
+            "皇家园艺学会的埃德·霍姆说：“我们今年启动了可持续发展战略，而人造草坪并不违背我们的理念。",
+            "皇家园艺学会的埃德·霍姆说：“我们去年放弃了可持续发展战略，因为人造草坪符合我们的理念。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "We recommend using real grass because of its environmental benefits, which include supporting wildlife, alleviating flooding and cooling the environment.”\n\nThe RHS’s decision comes as campaigners try to raise awareness of the problems fake grass causes.",
+          "correct": "我们推荐使用天然草坪，因为它具有环境效益，包括为野生动物提供支持、缓解洪水和降温。”\n\n皇家园艺学会做出这一决定之际，活动人士正努力让人们关注人造草坪造成的问题。",
+          "distractors": [
+            "我们推荐使用人造草坪，因为它具有环境效益，包括支持野生动物、缓解洪水和降温。”政府做出这一决定之际，活动人士正努力掩盖人造草坪造成的问题。",
+            "我们反对使用天然草坪，因为它会破坏野生动物栖息地、加剧洪水并升高环境温度。”皇家园艺学会做出这一决定之前，活动人士已经解决了人造草坪造成的问题。",
+            "我们推荐使用天然草坪，因为它只具有美化环境这一项效益。”皇家园艺学会做出这一决定之际，活动人士正努力让人们关注天然草坪造成的问题。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "A Twitter account, which claims to “cut through the greenwash” of artificial grass, already has more than 20,000 followers.",
+          "correct": "一个声称要“揭穿”人造草坪“漂绿”说辞的推特账号，已有超过2万名粉丝。",
+          "distractors": [
+            "一个声称要为人造草坪“漂绿”辩护的推特账号，已有超过2万名粉丝。",
+            "一个声称要揭露人造草坪问题的推特账号，目前只有不到200名粉丝。",
+            "一个声称要揭露天然草坪问题的脸书账号，已有超过20万名粉丝。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "It is trying to encourage people to sign two petitions, one calling for a ban on the sale of plastic grass and another calling for an “ecological damage” tax on such lawns.",
+          "correct": "该账号正试图鼓励人们签署两份请愿书：一份呼吁禁止销售塑料草坪，另一份呼吁对此类草坪征收“生态损害”税。",
+          "distractors": [
+            "该账号正试图鼓励人们签署两份请愿书：一份呼吁鼓励销售塑料草坪，另一份呼吁取消此类草坪的“生态损害”税。",
+            "该账号正试图鼓励人们签署三份请愿书，其中一份呼吁对天然草坪征收“生态损害”税。",
+            "该账号正试图阻止人们签署请愿书，认为不应禁止销售塑料草坪。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "They have gathered 7,276 and 11,282 signatures.",
+          "correct": "这两份请愿书分别收集到7276个和11282个签名。",
+          "distractors": [
+            "这两份请愿书分别收集到727个和1128个签名。",
+            "这两份请愿书分别收集到11282个和7276个签名。",
+            "这两份请愿书至今尚未收集到任何签名。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "However, supporters of fake grass point out that there is also an environmental impact with natural lawns, which need mowing and therefore usually consume electricity or petrol.",
+          "correct": "然而，人造草坪的支持者指出，天然草坪也会对环境产生影响，因为它们需要修剪，因而通常要消耗电力或汽油。",
+          "distractors": [
+            "然而，人造草坪的支持者指出，天然草坪不会对环境产生任何影响，因为它们无需修剪。",
+            "然而，人造草坪的反对者指出，天然草坪也会对环境产生影响，因为它们需要修剪并消耗电力或汽油。",
+            "然而，人造草坪的支持者指出，天然草坪需要修剪，但通常只消耗人力，不会消耗电力或汽油。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "The industry also points out that real grass requires considerable amounts of water, weed killer or other treatments and that people who lay fake grass tend to use their garden more.",
+          "correct": "该行业还指出，天然草坪需要大量水、除草剂或其他处理，而铺人造草坪的人往往更多地使用自家花园。",
+          "distractors": [
+            "该行业还指出，天然草坪需要少量水，而铺人造草坪的人往往很少使用自家花园。",
+            "该行业还指出，天然草坪无需任何水或除草剂，而铺人造草坪的人会更少使用自家花园。",
+            "该行业还指出，人造草坪需要大量水、除草剂或其他处理，而铺天然草坪的人往往更多地使用自家花园。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "The industry also claims that people who lay fake grass spend an average of £500 on trees or shrubs for their garden, which provides habitat for insects.",
+          "correct": "该行业还声称，铺人造草坪的人平均会在花园的树木或灌木上花费500英镑，这些植物为昆虫提供了栖息地。",
+          "distractors": [
+            "该行业还声称，铺人造草坪的人平均会在花园的树木或灌木上花费50英镑，这些植物破坏昆虫栖息地。",
+            "该行业还声称，铺天然草坪的人平均会在花园的树木或灌木上花费500英镑，但不会为昆虫提供栖息地。",
+            "该行业还承认，铺人造草坪的人从不在花园里种植树木或灌木。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "In response to another petition last year about banning fake lawns, which gathered 30,000 signatures, the government responded that it has “no plans to ban the use of artificial grass”.",
+          "correct": "针对去年另一份关于禁止人造草坪、收集到3万个签名的请愿书，政府回应称“没有禁止使用人造草坪的计划”。",
+          "distractors": [
+            "针对去年另一份关于禁止人造草坪、收集到3万个签名的请愿书，政府回应称“将很快禁止使用人造草坪”。",
+            "针对去年另一份关于推广人造草坪、收集到3万个签名的请愿书，政府回应称“没有推广人造草坪的计划”。",
+            "针对今年另一份关于禁止人造草坪、收集到3000个签名的请愿书，政府回应称“没有相关计划”。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "It added: “We prefer to help people and organisations make the right choice rather than legislating on such matters.",
+          "correct": "政府还补充道：“我们更愿意帮助个人和组织做出正确选择，而不是就此类问题立法。",
+          "distractors": [
+            "政府还补充道：“我们更愿意就此问题立法，而不是帮助个人和组织做出选择。",
+            "政府还补充道：“我们只愿意强制个人和组织做出选择。",
+            "政府还补充道：“我们更愿意帮助个人和组织做出选择，但不会就此类问题提供任何指导。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "However, the use of artificial grass must comply with the legal and policy safeguards in place to protect biodiversity and ensure sustainable drainage, while measures such as the strengthened biodiversity duty should serve to encourage public authorities to consider sustainable alternatives.”",
+          "correct": "不过，人造草坪的使用必须遵守现有的法律和政策保障措施，以保护生物多样性并确保可持续排水；而强化生物多样性义务等措施应有助于鼓励公共机构考虑可持续的替代方案。”",
+          "distractors": [
+            "不过，人造草坪的使用无需遵守任何法律和政策保障措施，强化生物多样性义务等措施也不会影响公共机构。",
+            "不过，天然草坪的使用必须遵守现有的法律和政策保障措施，以保护生物多样性并确保可持续排水。”",
+            "不过，人造草坪的使用必须遵守现有规定，而强化生物多样性义务等措施应旨在限制公共机构考虑可持续替代方案。”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2023-t2",
+      "year": 2023,
+      "textNum": 2,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "It’s easy to dismiss as absurd the federal government’s ideas for plugging the chronic funding gap of our national parks.",
+          "correct": "人们很容易把联邦政府填补国家公园长期资金缺口的想法斥为荒谬。",
+          "distractors": [
+            "人们很难把联邦政府填补国家公园长期资金缺口的想法斥为荒谬。",
+            "人们很容易把联邦政府削减国家公园长期资金的想法斥为荒谬。",
+            "人们普遍认可联邦政府填补国家公园资金缺口的想法。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Can anyone really think it's a good idea to allow Amazon deliveries to your tent in Yosemite or food trucks to line up under the redwood trees at Sequoia National Park?",
+          "correct": "真的会有人觉得，允许亚马逊把快递送到优胜美地的帐篷，或让餐车在红杉国家公园的红杉树下排成一列，是个好主意吗？",
+          "distractors": [
+            "真的会有人觉得，禁止亚马逊把快递送到优胜美地的帐篷，或禁止餐车在红杉国家公园排成一列，是个好主意吗？",
+            "难道没有人认为，允许亚马逊把快递送到优胜美地的帐篷是个糟糕的主意吗？",
+            "真的会有人觉得，允许亚马逊把快递送到黄石公园的帐篷，或让餐车在约塞米蒂国家公园排成一列，是个好主意吗？"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "But the government is right about one thing: U.S.",
+          "correct": "但政府在一点上是对的：美国",
+          "distractors": [
+            "但政府在一点上是错的：美国",
+            "但政府在一点上是对的：英国",
+            "然而政府对所有事情都判断错误：美国"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "national parks are in crisis.",
+          "correct": "国家公园正陷入危机。",
+          "distractors": [
+            "国家公园已经摆脱危机。",
+            "国家森林正陷入危机。",
+            "国家公园正在盈利。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Collectively, they have a maintenance backlog of more than $ 12 billion.",
+          "correct": "它们加起来积压了超过120亿美元的维护欠账。",
+          "distractors": [
+            "它们加起来积压了超过21亿美元的维护欠账。",
+            "它们加起来只有不到12亿美元的维护预算。",
+            "它们各自积压了超过120亿美元的维护欠账。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "Roads, trails, restrooms, visitor centers and other infrastructure are crumbling.",
+          "correct": "道路、步道、洗手间、游客中心和其他基础设施都在日渐破败。",
+          "distractors": [
+            "道路、步道、洗手间、游客中心和其他基础设施都在焕然一新。",
+            "道路、步道和游客中心等基础设施完好无损，但其他设施正在破败。",
+            "道路、铁路、酒店和商业中心等基础设施都在日渐破败。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "But privatizing and commercializing the campgrounds would not be a cure-all.",
+          "correct": "但把营地私有化和商业化并非万能良药。",
+          "distractors": [
+            "把营地私有化和商业化将是解决所有问题的万能良药。",
+            "把营地公有化和去商业化才是万能良药。",
+            "但把营地私有化和商业化只是无关紧要的小问题。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Campgrounds are a tiny portion of the overall infrastructure backlog, and businesses in the parks hand over, on average, only about 5% of their revenues to the National Park Service.",
+          "correct": "营地在整体基础设施欠账中只占很小一部分，而公园内的企业平均只把约5%的收入上交给国家公园管理局。",
+          "distractors": [
+            "营地在整体基础设施欠账中占很大一部分，而公园内的企业平均会把约50%的收入上交给国家公园管理局。",
+            "营地在整体基础设施欠账中只占很小一部分，而公园内的企业平均会把约5%的收入据为己有，从不交给国家公园管理局。",
+            "营地在整体基础设施欠账中只占很小一部分，而国家公园管理局平均只把约5%的收入交给公园内的企业。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "Moreover, increased privatization would certainly undercut one of the major reasons why 300 million visitors come to the parks each year: to enjoy nature and get a break from the commercial drumbeat that overwhelms daily life.",
+          "correct": "此外，进一步私有化肯定会削弱每年3亿游客来公园的主要原因之一：享受自然，并从淹没日常生活的商业喧嚣中暂得喘息。",
+          "distractors": [
+            "此外，进一步私有化肯定会强化每年3亿游客来公园的主要原因之一：享受自然并远离商业喧嚣。",
+            "此外，进一步私有化绝不会影响每年300万游客来公园的主要原因之一：购物和娱乐。",
+            "此外，进一步公有化肯定会削弱每年3亿游客来公园的主要原因之一：享受自然并远离商业喧嚣。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "The real problem is that the parks have been chronically starved of funding.",
+          "correct": "真正的问题在于，这些公园长期缺乏资金。",
+          "distractors": [
+            "真正的问题在于，这些公园长期资金过剩。",
+            "表面问题是这些公园长期缺乏游客。",
+            "真正的问题在于，这些公园长期缺乏管理人员。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "An economic survey of 700 U.S.",
+          "correct": "一项针对700名美国",
+          "distractors": [
+            "一项针对70名美国",
+            "一项针对700名英国",
+            "一项针对700家美国企业的"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "taxpayers found that people would be willing to pay a significant amount of money to make sure the parks and their programs are kept intact.",
+          "correct": "纳税人的经济调查发现，人们愿意支付一笔可观的费用，以确保公园及其项目保持完整。",
+          "distractors": [
+            "纳税人的调查发现，人们不愿支付任何费用，以确保公园及其项目保持完整。",
+            "纳税人的调查发现，人们愿意支付少量费用，以确保公园被关闭改造。",
+            "纳税人的调查发现，人们愿意支付可观的费用，以确保公园的商业项目继续扩张。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Some 81% of respondents said they would be willing to pay additional taxes for the next 10 years to avoid any cuts to the national parks.",
+          "correct": "约81%的受访者表示，他们愿意在未来10年缴纳额外税款，以避免国家公园遭到任何削减。",
+          "distractors": [
+            "约18%的受访者表示，他们愿意在未来10年缴纳额外税款，以避免国家公园遭到任何削减。",
+            "约81%的受访者表示，他们不愿在未来10年缴纳额外税款，以避免国家公园遭到削减。",
+            "约81%的受访者表示，他们愿意在未来10年缴纳额外税款，以支持国家对公园的削减。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "The national parks provide great value to U.S.",
+          "correct": "国家公园为美国",
+          "distractors": [
+            "国家公园为英国",
+            "国家公园对国家",
+            "国家公园为美国企业"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "residents both as places to escape and as symbols of nature.",
+          "correct": "居民提供了巨大价值，既作为逃离喧嚣的去处，也作为自然的象征。",
+          "distractors": [
+            "居民提供了微小价值，只是作为购物场所。",
+            "游客提供了巨大价值，既作为逃离喧嚣的去处，也作为自然的象征。",
+            "居民带来了巨大负担，既作为危险地带，也作为人工景观的象征。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "On top of this, they produce value from their extensive educational programs, their positive impact on the climate through carbon sequestration, their contribution to our cultural and artistic life, and of course through tourism.",
+          "correct": "除此之外，它们还通过广泛的教育项目、通过碳封存对气候的积极影响、对我们文化和艺术生活的贡献，当然还有旅游业，创造价值。",
+          "distractors": [
+            "除此之外，它们还通过广泛的教育项目、通过碳封存对气候的负面影响、对我们文化和艺术生活的破坏，以及旅游业，消耗价值。",
+            "除此之外，它们只通过旅游业创造价值，教育项目和碳封存毫无作用。",
+            "除此之外，它们还通过削减教育项目、增加碳排放、减少文化和艺术生活以及限制旅游业，创造价值。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "The parks also help keep America’s past alive, working with thousands of local jurisdictions around the country to protect historical sites and to bring the stories of these places to life.",
+          "correct": "这些公园还帮助让美国的过去保持鲜活，它们与全国数千个地方辖区合作，保护历史遗址，并让这些地方的故事生动再现。",
+          "distractors": [
+            "这些公园还帮助让美国的过去逐渐消失，它们与全国数千个地方辖区合作，拆除历史遗址。",
+            "这些公园还帮助让美国的过去保持鲜活，但它们只与少数地方辖区合作，且不涉及历史遗址保护。",
+            "这些博物馆还帮助让美国的过去保持鲜活，它们与全国数千个地方辖区合作，保护历史遗址。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "The parks do all this on a shoestring.",
+          "correct": "这些公园靠很少的经费完成了这一切。",
+          "distractors": [
+            "这些公园靠大量的经费完成了这一切。",
+            "这些公园根本没有完成这一切。",
+            "这些公园靠游客捐赠完成了这一切。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "Congress allocates only $ 3 billion a year to the national park system—an amount that has been flat since 2001 (in inflation-adjusted dollars) with the exception of a onetime boost in 2009.",
+          "correct": "国会每年只向国家公园体系拨款30亿美元——按通胀调整后的美元计算，这一数额自2001年以来基本持平，只有2009年有一次性的增长。",
+          "distractors": [
+            "国会每年向国家公园体系拨款30亿美元——这一数额自2001年以来持续大幅增长，2009年除外。",
+            "国会每年只向国家公园体系拨款3亿美元——按通胀调整后的美元计算，这一数额自2001年以来基本持平。",
+            "国会每年只向国家公园体系拨款30亿美元——这一数额自2010年以来基本持平，只有2009年有一次性的削减。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "Meanwhile, the number of annual visitors has increased by more than 50% since 1980, and now stands at 330 million visitors per year.",
+          "correct": "与此同时，年游客数量自1980年以来增长了50%以上，如今达到每年3.3亿人次。",
+          "distractors": [
+            "与此同时，年游客数量自1980年以来下降了50%以上，如今为每年3.3亿人次。",
+            "与此同时，年游客数量自2008年以来增长了50%以上，如今达到每年330万人次。",
+            "与此同时，年游客数量自1980年以来增长了15%以上，如今达到每年3.3亿人次。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2023-t3",
+      "year": 2023,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "The Internet may be changing merely what we remember, not our capacity to do so, suggests Columbia University psychology professor Betsy Sparrow.",
+          "correct": "哥伦比亚大学心理学教授贝齐·斯帕罗认为，互联网可能只是改变了我们记住的内容，而并未改变我们记忆的能力。",
+          "distractors": [
+            "哥伦比亚大学心理学教授贝齐·斯帕罗认为，互联网既改变了我们记住的内容，也改变了我们记忆的能力。",
+            "哥伦比亚大学心理学教授贝齐·斯帕罗认为，互联网可能只是提高了我们记忆的能力，而并未改变记住的内容。",
+            "耶鲁大学心理学教授贝齐·斯帕罗认为，互联网可能只是改变了我们记住的内容，而并未改变记忆能力。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "In 2011, Sparrow led a study in which participants were asked to record 40 factoids in a computer (“an ostrich’s eye is bigger than its brain,” for example).",
+          "correct": "2011年，斯帕罗领导了一项研究，要求参与者在电脑中记录40条冷知识（例如“鸵鸟的眼睛比它的大脑大”）。",
+          "distractors": [
+            "2011年，斯帕罗领导了一项研究，要求参与者在电脑中记录14条冷知识（例如“鸵鸟的眼睛比它的大脑大”）。",
+            "2021年，斯帕罗领导了一项研究，要求参与者在电脑中记录40条冷知识（例如“鸵鸟的大脑比它的眼睛大”）。",
+            "2011年，斯帕罗参与了一项研究，研究人员在电脑中记录参与者说出的40条冷知识。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Half of the participants were told the information would be erased, while the other half were told it would be saved.",
+          "correct": "一半参与者被告知这些信息将被删除，而另一半则被告知信息会被保存。",
+          "distractors": [
+            "所有参与者都被告知这些信息将被删除。",
+            "一半参与者被告知信息将被保存，另一半被告知信息会被删除。",
+            "一半参与者被告知这些信息将被分享，而另一半被告知信息会被出售。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "Guess what?",
+          "correct": "你猜怎么着？",
+          "distractors": [
+            "你知道为什么吗？",
+            "你能猜到吗？",
+            "这说明了什么？"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "The latter group made no effort to recall the information when quizzed on it later, because they knew they could find it on their computers.",
+          "correct": "后一组在之后被测验时根本没有努力回忆这些信息，因为他们知道自己可以在电脑上找到它。",
+          "distractors": [
+            "后一组在之后被测验时努力回忆这些信息，因为他们不知道能在哪里找到它。",
+            "前一组在之后被测验时根本没有努力回忆信息，因为他们知道电脑会替他们记住。",
+            "后一组在之后被测验时立刻记起了全部信息，因为他们已把内容背了下来。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "In the same study, a group was asked to remember both the information and the folders it was stored in.",
+          "correct": "在同一项研究中，一组参与者被要求既要记住信息本身，也要记住信息所存储的文件夹。",
+          "distractors": [
+            "在同一项研究中，一组参与者只被要求记住文件夹的名称，而不必记住信息本身。",
+            "在另一项研究中，一组参与者被要求记住信息本身，但无需记住文件夹。",
+            "在同一项研究中，所有参与者都被要求记住信息本身和文件夹的位置。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "They didn't remember the information, but they remembered how to find the folders.",
+          "correct": "他们没记住那些信息，但记住了如何找到那些文件夹。",
+          "distractors": [
+            "他们记住了那些信息，但没记住如何找到那些文件夹。",
+            "他们既没记住信息，也没记住如何找到文件夹。",
+            "他们记住了文件夹里的全部信息，但忘了文件夹的位置。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "In other words, human memory is not deteriorating but “adapting to new communications technology,” Sparrow says.",
+          "correct": "斯帕罗说，换言之，人类的记忆并未退化，而是在“适应新的通信技术”。",
+          "distractors": [
+            "斯帕罗说，换言之，人类的记忆正在退化，而无法适应新的通信技术。",
+            "斯帕罗说，换言之，人类的记忆不仅没有退化，反而在排斥新的通信技术。",
+            "斯帕罗说，换言之，人类的记忆正在被新的通信技术取代。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "In a very practical way, the Internet is becoming an external hard drive for our memories, a process known as “cognitive offloading.” Traditionally, this role was fulfilled by data banks, libraries, and other humans.",
+          "correct": "从非常实际的意义上说，互联网正在成为我们记忆的外置硬盘，这一过程被称为“认知卸载”。传统上，这一角色由数据库、图书馆和其他人来承担。",
+          "distractors": [
+            "从非常实际的意义上说，互联网正在成为我们记忆的内置硬盘，这一过程被称为“认知加载”。传统上，这一角色由大脑独自承担。",
+            "从非常实际的意义上说，互联网正在取代我们的全部记忆，这一过程被称为“认知卸载”。传统上，这一角色由电脑和手机承担。",
+            "从理论意义上说，互联网不会影响我们的记忆，所谓“认知卸载”只是比喻。传统上，这一角色由数据库、图书馆和其他人承担。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Your father may never remember birthdays because your mother does, for instance.",
+          "correct": "例如，你的父亲可能永远记不住生日，因为你的母亲会记住。",
+          "distractors": [
+            "例如，你的父亲可能永远记不住生日，因为你的母亲也记不住。",
+            "例如，你的母亲可能永远记不住生日，因为你的父亲会记住。",
+            "例如，你的父亲一定记得所有生日，因为他从不依赖别人。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Some worry that this is having a destructive effect on society, but Sparrow sees an upside.",
+          "correct": "有人担心这会对社会产生破坏性影响，但斯帕罗看到了积极的一面。",
+          "distractors": [
+            "有人担心这会对社会产生破坏性影响，斯帕罗也持同样看法。",
+            "有人确信这会促进社会发展，而斯帕罗看到了消极的一面。",
+            "没有人担心这会影响社会，斯帕罗则认为这毫无益处。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Perhaps, she suggests, the trend will change our approach to learning from a focus on individual facts and memorization to an emphasis on more conceptual thinking—something that is not available on the Internet.",
+          "correct": "她提出，这一趋势也许会改变我们的学习方式：从关注孤立事实和死记硬背，转向更强调概念性思维——而这是互联网无法提供的。",
+          "distractors": [
+            "她提出，这一趋势也许会改变我们的学习方式：从强调概念性思维转向关注孤立事实和死记硬背——而这正是互联网擅长的。",
+            "她提出，这一趋势不会改变我们的学习方式，因为互联网能提供所有概念性思维。",
+            "她提出，这一趋势也许会使人们放弃学习，因为所有知识都能在互联网上找到。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "“I personally have never seen all that much intellectual value in memorizing things,” Sparrow says, adding that we haven’t lost our ability to do it.",
+          "correct": "“就我个人而言，我从未觉得死记硬背有多大智力价值，”斯帕罗说，并补充道我们并没有丧失记忆的能力。",
+          "distractors": [
+            "“就我个人而言，我认为死记硬背很有智力价值，”斯帕罗说，并补充道我们已丧失记忆的能力。",
+            "“就我个人而言，我从未觉得死记硬背有多大智力价值，”斯帕罗说，并指出我们应当彻底放弃记忆。",
+            "“学生们普遍认为死记硬背很有智力价值，”斯帕罗说，并补充道我们并没有丧失记忆能力。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Still other experts say it's too soon to understand how the Internet affects our brains.",
+          "correct": "还有其他专家表示，现在要弄清互联网如何影响我们的大脑还为时尚早。",
+          "distractors": [
+            "还有其他专家表示，现在已经完全弄清互联网如何影响我们的大脑。",
+            "所有专家都认为，互联网对我们大脑的影响无需研究。",
+            "还有专家认为，互联网对大脑的影响已经被证明是灾难性的。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "There is no experimental evidence showing that it interferes with our ability to focus, for instance, wrote psychologists Christopher Chabris and Daniel J.",
+          "correct": "例如，没有实验证据表明它会干扰我们的专注能力，心理学家克里斯托弗·查布里斯和丹尼尔·J.",
+          "distractors": [
+            "例如，有充分实验证据表明它会干扰我们的专注能力，心理学家克里斯托弗·查布里斯和丹尼尔·J.",
+            "例如，没有实验证据表明它会提高我们的专注能力，心理学家克里斯托弗·查布里斯和丹尼尔·J.",
+            "例如，没有实验证据表明它会干扰我们的睡眠能力，心理学家克里斯托弗·查布里斯和戴维·J."
+          ]
+        },
+        {
+          "index": 16,
+          "en": "Simons.",
+          "correct": "西蒙斯写道。",
+          "distractors": [
+            "查布里斯说道。",
+            "西蒙斯否认了这一说法。",
+            "西蒙斯教授对此表示怀疑。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "And surfing the web exercised the brain more than reading did among computer-savvy older adults in a 2008 study involving 24 participants at the Semel Institute for Neuroscience and Human Behavior at the University of California, Los Angeles.",
+          "correct": "在2008年一项涉及24名参与者的研究中，对加州大学洛杉矶分校塞梅尔神经科学与人类行为研究所里熟悉电脑的老年人来说，上网比阅读更能锻炼大脑。",
+          "distractors": [
+            "在2008年一项涉及24名参与者的研究中，对熟悉电脑的老年人来说，阅读比上网更能锻炼大脑。",
+            "在2018年一项涉及240名参与者的研究中，对熟悉电脑的年轻人来说，上网比阅读更能锻炼大脑。",
+            "在2008年一项涉及24名参与者的研究中，上网与阅读对老年人锻炼大脑的效果完全相同。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "“There may be costs associated with our increased reliance on the Internet, but I’d have to imagine that overall the benefits are going to outweigh those costs,” observes psychology professor Benjamin Storm.",
+          "correct": "“我们日益依赖互联网可能会带来代价，但我不得不认为，总体而言收益将超过这些代价，”心理学教授本杰明·斯托姆评论道。",
+          "distractors": [
+            "“我们日益依赖互联网会带来巨大代价，而且总体而言代价将超过收益，”心理学教授本杰明·斯托姆评论道。",
+            "“我们减少依赖互联网可能会带来代价，总体而言收益与代价相当，”心理学教授本杰明·斯托姆评论道。",
+            "“我们日益依赖互联网不会产生任何代价，收益将远超代价，”心理学教授本杰明·斯托姆评论道。"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "“It seems pretty clear that memory is changing, but is it changing for the better?",
+          "correct": "“记忆正在发生变化，这一点似乎相当清楚，但它是在朝着更好的方向变化吗？",
+          "distractors": [
+            "“记忆并没有发生变化，这一点似乎相当清楚，因此谈不上好坏。",
+            "“记忆正在发生变化，这一点似乎相当清楚，而且它显然在朝着更好的方向变化。",
+            "“记忆正在发生变化，但它是在朝着更坏的方向变化吗？"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "At this point, we don’t know.”",
+          "correct": "现阶段，我们还不知道。”",
+          "distractors": [
+            "现阶段，我们已经知道答案。”",
+            "现阶段，我们并不关心。”",
+            "未来，我们将会知道。”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2023-t4",
+      "year": 2023,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "Teenagers are paradoxical.",
+          "correct": "青少年是矛盾的存在。",
+          "distractors": [
+            "青少年是单纯的存在。",
+            "青少年并不矛盾。",
+            "家长是矛盾的存在。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "That’s a mild and detached way of saying something that parents often express with considerably stronger language.",
+          "correct": "这是一种温和而超然的说法，而父母们往往用激烈得多的措辞来表达同样的意思。",
+          "distractors": [
+            "这是一种激烈而主观的说法，而父母们往往用温和得多的措辞来表达同样的意思。",
+            "这是一种温和而超然的说法，父母们也习惯用同样温和的措辞表达这个意思。",
+            "这是一种中立的描述，只适用于研究者，而不适用于父母。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "But the paradox is scientific as well as personal.",
+          "correct": "但这种矛盾不仅是个人层面的，也是科学层面的。",
+          "distractors": [
+            "但这种矛盾只是个人层面的，与科学无关。",
+            "但这种现象只是科学层面的，与个人无关。",
+            "然而这种矛盾既不科学，也不个人。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "In adolescence, helpless and dependent children who have relied on grown‑ups for just about everything become independent people who can take care of themselves and help each other.",
+          "correct": "在青春期，那些几乎事事依赖大人的无助、依赖他人的孩子，会变成能够照顾自己、互相帮助的独立的人。",
+          "distractors": [
+            "在青春期，那些几乎事事依赖大人的孩子依然无助依赖，无法照顾自己或帮助他人。",
+            "在童年期，那些事事依赖大人的孩子会变成能够照顾自己、互相帮助的独立的人。",
+            "在青春期，那些事事依赖大人的孩子会变成只顾自己、不愿帮助他人的独立的人。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "At the same time, once cheerful and compliant children become rebellious teenage risk‑takers.",
+          "correct": "与此同时，曾经开朗、听话的孩子会变成叛逆、爱冒险的青少年。",
+          "distractors": [
+            "与此同时，曾经叛逆、爱冒险的孩子会变成开朗、听话的青少年。",
+            "与此同时，曾经开朗、听话的孩子会变得胆小、不愿冒险。",
+            "然而，曾经开朗的孩子会一直保持听话，不会成为爱冒险的青少年。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "A new study published in the journal Child Development, by Eveline Crone of the University of Leiden and colleagues, suggests that the positive and negative sides of teenagers go hand in hand.",
+          "correct": "莱顿大学的埃弗琳·克罗内及其同事发表在《儿童发展》期刊上的一项新研究表明，青少年的积极一面和消极一面是相伴而生的。",
+          "distractors": [
+            "莱顿大学的埃弗琳·克罗内及其同事发表在《儿童发展》期刊上的一项新研究表明，青少年的积极一面和消极一面是完全对立的。",
+            "莱顿大学的埃弗琳·克罗内及其同事表示，青少年的积极一面会随着年龄增长而消失，消极一面则不会。",
+            "阿姆斯特丹大学的埃弗琳·克罗内及其同事发表在《儿童心理》期刊上的一项新研究表明，青少年的积极一面和消极一面相伴而生。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "The study is part of a new wave of thinking about adolescence.",
+          "correct": "这项研究是有关青春期的新一波思考的一部分。",
+          "distractors": [
+            "这项研究是有关青春期的旧有看法的最后一部分。",
+            "这项研究是有关儿童期的新一波思考的全部内容。",
+            "这项研究引发了有关青春期的最后一波思考。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "For a long time, scientists and policy makers concentrated on the idea that teenagers were a problem that needed to be solved.",
+          "correct": "长期以来，科学家和政策制定者一直专注于这样一种观念：青少年是一个需要解决的问题。",
+          "distractors": [
+            "长期以来，科学家和政策制定者一直认为青少年是一种资源，需要加以利用。",
+            "长期以来，只有政策制定者认为青少年是需要解决的问题，科学家并不这么看。",
+            "不久前，科学家和政策制定者才开始认为青少年是需要解决的问题。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "The new work emphasizes that adolescence is a time of opportunity as well as risk.",
+          "correct": "这项新研究强调，青春期既是充满风险的时期，也是充满机遇的时期。",
+          "distractors": [
+            "这项新研究强调，青春期只有风险，没有机遇。",
+            "这项新研究强调，青春期只有机遇，没有风险。",
+            "旧研究强调，青春期既充满风险，也充满机遇。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "The researchers studied “prosocial” and rebellious traits in more than 200 children and young adults, ranging from 11 to 28 years old.",
+          "correct": "研究人员研究了200多名年龄在11岁至28岁之间的儿童和年轻人的“亲社会”特质与叛逆特质。",
+          "distractors": [
+            "研究人员只研究了200多名11岁儿童的叛逆特质，未涉及亲社会特质。",
+            "研究人员研究了2000多名年龄在11岁至28岁之间的儿童和年轻人的“反社会”特质与顺从特质。",
+            "研究人员研究了200多名年龄在11岁至28岁之间的儿童和年轻人的亲社会特质，但未涉及叛逆特质。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "The participants filled out questionnaires about how often they did things that were altruistic and positive, like sacrificing their own interests to help a friend, or rebellious and negative, like getting drunk or staying out late.",
+          "correct": "参与者填写了问卷，说明他们多久会做一些利他、积极的事，比如牺牲自己的利益去帮助朋友，或做一些叛逆、消极的事，比如喝醉酒或在外待到很晚。",
+          "distractors": [
+            "参与者填写了问卷，只说明他们多久会做一些利他、积极的事，比如牺牲自己的利益去帮助朋友。",
+            "参与者接受了访谈，说明他们多久会做一些自私、消极的事，比如牺牲朋友的利益来帮助自己。",
+            "参与者填写了问卷，说明他们多久会做一些利他、积极的事，比如喝醉酒或在外待到很晚。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Other studies have shown that rebellious behavior increases as you become a teenager and then fades away as you grow older.",
+          "correct": "其他研究表明，叛逆行为在进入青春期后会增多，随后随着年龄增长而逐渐消退。",
+          "distractors": [
+            "其他研究表明，叛逆行为在进入青春期后会减少，随后随着年龄增长而不断增强。",
+            "其他研究表明，亲社会行为在进入青春期后会增多，随后随着年龄增长而消退。",
+            "这项新研究表明，叛逆行为在进入青春期后会增多，随后随着年龄增长而消退。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "But the new study shows that, interestingly, the same pattern holds for prosocial behavior.",
+          "correct": "但这项新研究显示，有趣的是，亲社会行为也呈现同样的模式。",
+          "distractors": [
+            "但这项新研究显示，亲社会行为并不遵循同样的模式。",
+            "但这项新研究显示，叛逆行为不遵循同样的模式。",
+            "有趣的是，旧研究显示，亲社会行为呈现完全相反的模式。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Teenagers were more likely than younger children or adults to report that they did things like unselfishly helping a friend.",
+          "correct": "与年龄更小的儿童或成年人相比，青少年更可能报告自己做过无私帮助朋友之类的事。",
+          "distractors": [
+            "与年龄更小的儿童或成年人相比，青少年更不可能报告自己做过无私帮助朋友之类的事。",
+            "与青少年相比，年龄更小的儿童和成年人更可能报告自己做过无私帮助朋友之类的事。",
+            "青少年更可能报告自己做过自私地利用朋友之类的事。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Most significantly, there was a positive correlation between prosociality and rebelliousness.",
+          "correct": "最重要的是，亲社会性与叛逆性之间存在正相关。",
+          "distractors": [
+            "最重要的是，亲社会性与叛逆性之间存在负相关。",
+            "值得注意的是，亲社会性与叛逆性之间没有任何关联。",
+            "最重要的是，利他性与顺从性之间存在正相关。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "The teenagers who were more rebellious were also more likely to help others.",
+          "correct": "更叛逆的青少年也更可能去帮助他人。",
+          "distractors": [
+            "更叛逆的青少年更不可能去帮助他人。",
+            "更听话的青少年更可能去帮助他人。",
+            "更叛逆的青少年只顾自己，从不帮助他人。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "The good and bad sides of adolescence seem to develop together.",
+          "correct": "青春期的好的一面和坏的一面似乎是共同发展的。",
+          "distractors": [
+            "青春期的好的一面和坏的一面似乎是相互排斥的。",
+            "青春期的好的一面会消失，坏的一面则会保留。",
+            "成年期的好的一面和坏的一面似乎是共同发展的。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "Is there some common factor that underlies these apparently contradictory developments?",
+          "correct": "是否存在某种共同因素，是这些看似矛盾的发展背后的基础？",
+          "distractors": [
+            "这些看似矛盾的发展背后不存在任何共同因素。",
+            "是否存在某种共同因素，可以解释这些完全一致的发展？",
+            "是否存在某种外部因素，能够消除这些矛盾的发展？"
+          ]
+        },
+        {
+          "index": 19,
+          "en": "One idea is that teenage behavior is related to what researchers call “reward sensitivity.” Decision‑making always involves balancing rewards and risks, benefits and costs.",
+          "correct": "一种观点认为，青少年的行为与研究人员所说的“奖励敏感性”有关。决策总是涉及权衡奖励与风险、收益与成本。",
+          "distractors": [
+            "一种观点认为，青少年的行为与“奖励敏感性”无关。决策总是只考虑收益，不考虑成本。",
+            "一种观点认为，成年人的行为与“奖励敏感性”有关。决策从不涉及权衡奖励与风险。",
+            "一种观点认为，青少年的行为与“惩罚敏感性”有关。决策总是优先考虑风险而非奖励。"
+          ]
+        },
+        {
+          "index": 20,
+          "en": "“Reward sensitivity” measures how much reward it takes to outweigh risk.",
+          "correct": "“奖励敏感性”衡量的是需要多少奖励才能超过风险。",
+          "distractors": [
+            "“奖励敏感性”衡量的是需要多少风险才能超过奖励。",
+            "“奖励敏感性”衡量的是奖励与风险之间是否存在关联。",
+            "“惩罚敏感性”衡量的是需要多少奖励才能超过风险。"
+          ]
+        },
+        {
+          "index": 21,
+          "en": "Teenagers are particularly sensitive to social rewards—winning the game, impressing a new friend, getting that boy to notice you.",
+          "correct": "青少年对社会性奖励尤其敏感——赢得比赛、给新朋友留下深刻印象、让那个男孩注意到你。",
+          "distractors": [
+            "青少年对物质奖励尤其敏感——赢得奖金、购买新款手机、得到那个男孩的礼物。",
+            "青少年对社会性奖励尤其迟钝——即使赢得比赛或给新朋友留下印象也无动于衷。",
+            "成年人对社会性奖励尤其敏感——赢得比赛、给新朋友留下深刻印象、让那个男孩注意到你。"
+          ]
+        },
+        {
+          "index": 22,
+          "en": "Reward sensitivity, like prosocial behavior and risk‑taking, seems to go up in adolescence and then down again as we age.",
+          "correct": "奖励敏感性如同亲社会行为和冒险行为一样，似乎在青春期上升，随后随着年龄增长而下降。",
+          "distractors": [
+            "奖励敏感性如同亲社会行为和冒险行为一样，似乎在青春期下降，随后随着年龄增长而上升。",
+            "奖励敏感性与亲社会行为不同，它在青春期上升后不会随年龄增长而下降。",
+            "冒险行为在青春期上升，而奖励敏感性则一直在下降。"
+          ]
+        },
+        {
+          "index": 23,
+          "en": "Somehow, when you hit 30, the chance that something exciting and new will happen at that party just doesn’t seem to outweigh the effort of getting up off the couch.",
+          "correct": "不知为何，当你到了30岁，那场派对上会发生什么刺激新鲜事的可能性，似乎已不值得你从沙发上起身费力前往。",
+          "distractors": [
+            "不知为何，当你到了30岁，你会觉得那场派对上的新鲜事完全值得你从沙发上起身前往。",
+            "不知为何，当你到了20岁，派对上的新鲜事似乎已不值得你从沙发上起身。",
+            "不知为何，当你到了30岁，派对本身已不再重要，但你仍愿意为它熬夜。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2024-t1",
+      "year": 2024,
+      "textNum": 1,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "In her new book Cogs and Monsters: What Economics Is, and What It Should Be, Diane Coyle, an economist at Cambridge University, argues that the digital economy requires new ways of thinking about progress.",
+          "correct": "剑桥大学经济学家黛安·科伊尔在其新书《齿轮与怪物：经济学是什么，以及它应该是什么》中提出，数字经济需要以新的方式思考进步。",
+          "distractors": [
+            "剑桥大学经济学家黛安·科伊尔在其新书《齿轮与怪物》中提出，传统经济需要以新的方式思考进步。",
+            "牛津大学经济学家黛安·科伊尔在其新书中提出，数字经济不需要新的思维方式。",
+            "剑桥大学历史学家黛安·科伊尔认为，数字经济的关键在于回归旧的进步观念。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "“Whatever we mean by the economy growing, by things getting better, the gains will have to be more evenly shared than in the recent past,” she writes.",
+          "correct": "她写道：“无论我们把经济增长、情况好转理解为什么，收益都必须比最近一段时间更公平地分享。”",
+          "distractors": [
+            "她写道：“无论我们如何理解经济增长，收益都必须比过去更集中地分配给少数人。”",
+            "她写道：“经济增长的收益应主要归功于政府，而非普通民众。”",
+            "她写道：“经济增长的收益已经比过去更公平地分享，无需进一步改变。”"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "“An economy of tech millionaires or billionaires and gig workers, with middle-income jobs undercut by automation, will not be politically sustainable.”\n\nImproving living standards and increasing prosperity for more people will require greater use of digital technologies to boost productivity in various sectors, including health care and construction, says Coyle.",
+          "correct": "“一个由科技百万富翁或亿万富翁以及零工劳动者构成、中等收入岗位被自动化蚕食的经济体，在政治上将难以持续。”\n\n科伊尔说，要提高更多人的生活水平、增进其富裕程度，就需要更多地使用数字技术来提升医疗、建筑等各部门的生产率。",
+          "distractors": [
+            "“一个由科技百万富翁或亿万富翁以及零工劳动者构成、中等收入岗位被自动化保护的经济体，在政治上将难以持续。”科伊尔说，无需使用数字技术来提升各部门生产率。",
+            "“一个由中产阶级和科技创业者构成、中等收入岗位不断扩大的经济体，在政治上将长期稳定。”科伊尔说，提高生活水平只能依靠传统制造业。",
+            "“一个由科技富豪和零工劳动者构成的经济体，在政治上完全可以持续。”科伊尔说，数字技术只会降低医疗和建筑部门的生产率。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "But people can’t be expected to embrace the changes if they’re not seeing the benefits—if they’re just seeing good jobs being destroyed.",
+          "correct": "但如果人们看不到好处——只看到好工作被摧毁——就不能指望他们接受这些变化。",
+          "distractors": [
+            "如果人们看到了好处——看到好工作被创造——他们自然会接受这些变化。",
+            "即使人们只看到好工作被摧毁，他们仍会无条件接受这些变化。",
+            "如果人们看不到好处，他们就更有可能欣然接受这些变化。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "In a recent interview, Coyle said she fears that tech’s inequality problem could be a roadblock to deploying AI.",
+          "correct": "在最近的一次采访中，科伊尔说，她担心科技行业的不平等问题可能会成为部署人工智能的障碍。",
+          "distractors": [
+            "在最近的一次采访中，科伊尔说，她希望科技行业的不平等问题不会成为部署人工智能的障碍。",
+            "在最近的一次采访中，科伊尔说，她担心科技行业的平等问题会加速人工智能的部署。",
+            "在最近的一次演讲中，科伊尔说，她确信科技行业的不平等问题与人工智能无关。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "“We’re talking about disruption,” she says.",
+          "correct": "“我们谈论的是颠覆，”她说。",
+          "distractors": [
+            "“我们谈论的是稳定，”她说。",
+            "“我们谈论的是改良，”她说。",
+            "“他们谈论的是颠覆，”她说。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "“These are transformative technologies that change the ways we spend our time every day, that change business models that succeed.” To make such “tremendous changes,” she adds, you need social buy-in.",
+          "correct": "“这些是变革性的技术，它们改变我们每天度过时间的方式，也改变那些成功的商业模式。”她补充说，要实现这样的“巨大变化”，需要社会的认可与支持。",
+          "distractors": [
+            "“这些是变革性的技术，它们改变商业模式，但不会影响我们每天度过时间的方式。”她补充说，要实现巨大变化无需社会支持。",
+            "“这些是渐进性的技术，它们只改变我们每天度过时间的方式。”她补充说，要实现这样的“巨大变化”，只需企业投入资金。",
+            "“这些是变革性的技术，它们改变我们每天度过时间的方式，也改变那些失败的商业模式。”她补充说，要实现这样的“微小变化”，需要社会认可。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "Instead, says Coyle, resentment is simmering among many as the benefits are perceived to go to elites in a handful of prosperous cities.",
+          "correct": "科伊尔说，相反，许多人心中正积压着不满，因为他们认为好处都流向了少数繁荣城市里的精英。",
+          "distractors": [
+            "科伊尔说，相反，许多人心中的不满正在消散，因为他们认为好处流向了普通民众。",
+            "科伊尔说，同时，许多人心中积压着不满，因为他们认为好处都流向了农村地区的农民。",
+            "科伊尔说，相反，精英们正积压着不满，因为他们认为好处都流向了少数繁荣城市里的普通民众。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "According to the Brookings Institution, a short list of eight American cities that included San Francisco, San Jose, Boston, and Seattle had roughly 38% of all tech jobs by 2019.",
+          "correct": "布鲁金斯学会的数据显示，到2019年，包括旧金山、圣何塞、波士顿和西雅图在内的八个美国城市占据了约38%的科技岗位。",
+          "distractors": [
+            "布鲁金斯学会的数据显示，到2019年，包括旧金山、圣何塞、波士顿和西雅图在内的八个美国城市只占约3.8%的科技岗位。",
+            "布鲁金斯学会的数据显示，到2019年，这八个美国城市占据了约38%的传统制造业岗位。",
+            "布鲁金斯学会的数据显示，到2019年，少数几个城市占据了全国约83%的科技岗位，其中包括旧金山和西雅图。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "New AI technologies are particularly concentrated: Brookings’s Mark Muro and Sifan Liu estimate that just 15 cities account for two-thirds of the AI assets and capabilities in the United States.",
+          "correct": "新的人工智能技术尤其集中：布鲁金斯学会的马克·穆罗和刘思凡估计，仅15座城市就占了美国人工智能资产与能力的三分之二。",
+          "distractors": [
+            "新的人工智能技术尤其集中：布鲁金斯学会的马克·穆罗和刘思凡估计，仅50座城市就占了美国人工智能资产与能力的三分之一。",
+            "新的人工智能技术并不集中：布鲁金斯学会的马克·穆罗和刘思凡估计，有15座城市仅占美国人工智能资产与能力的五分之一。",
+            "新的人工智能技术尤其集中：布鲁金斯学会的马克·穆罗和刘思凡估计，仅15座城市就占了全球人工智能资产与能力的全部。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "The dominance of a few cities in the invention and commercialization of AI means that geographical disparities in wealth will continue to soar.",
+          "correct": "少数城市在人工智能发明和商业化方面的主导地位意味着，财富的地域差距将继续急剧扩大。",
+          "distractors": [
+            "少数城市在人工智能发明和商业化方面的主导地位意味着，财富的地域差距将逐渐缩小。",
+            "许多城市在人工智能发明和商业化方面的主导地位意味着，财富的地域差距将继续扩大。",
+            "少数城市在人工智能方面的主导地位与财富的地域差距无关。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Not only will this foster political and social unrest, but it could, as Coyle suggests, hold back the sorts of AI technologies needed for regional economies to grow.",
+          "correct": "这不仅会滋生政治和社会动荡，还可能如科伊尔所言，抑制区域经济增长所需的那类人工智能技术。",
+          "distractors": [
+            "这不仅不会滋生政治和社会动荡，反而会促进区域经济增长所需的人工智能技术。",
+            "这不仅会滋生政治和社会动荡，还会加速区域经济增长所需的人工智能技术。",
+            "这虽然不会引发政治动荡，但可能抑制全球经济增长所需的传统技术。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Part of the solution could lie in somehow loosening the stranglehold that Big Tech has on defining the AI agenda.",
+          "correct": "解决方案的一部分可能在于设法放松大型科技公司对人工智能议程定义权的控制。",
+          "distractors": [
+            "解决方案的一部分可能在于进一步收紧大型科技公司对人工智能议程定义权的控制。",
+            "解决方案的一部分可能在于让大型科技公司更自由地定义人工智能议程。",
+            "唯一的解决方案在于彻底禁止大型科技公司参与人工智能研究。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "That will likely take increased federal funding for research independent of the tech giants.",
+          "correct": "这很可能需要增加联邦政府对独立于科技巨头的研究的资金支持。",
+          "distractors": [
+            "这很可能需要减少联邦政府对独立于科技巨头的研究的资金支持。",
+            "这很可能需要增加科技巨头对联邦研究项目的资金支持。",
+            "这与联邦政府的资金支持无关，只需企业自行投入。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "A more immediate response is to broaden our digital imaginations to conceive of AI technologies that don’t simply replace jobs but expand opportunities in the sectors that different parts of the country care most about, like health care, education, and manufacturing.",
+          "correct": "更直接的应对方式是拓宽我们的数字想象力，构想出不仅取代工作、还能在医疗、教育和制造业等不同地区最关心的领域扩大机会的人工智能技术。",
+          "distractors": [
+            "更直接的应对方式是缩小我们的数字想象力，只构想出取代工作的人工智能技术。",
+            "更长远的应对方式是拓宽数字想象力，构想出只在医疗和教育领域扩大机会、不涉及制造业的人工智能技术。",
+            "更直接的应对方式是限制人工智能技术的发展，以免它取代任何工作。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2024-t2",
+      "year": 2024,
+      "textNum": 2,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "The UK is facing a future construction crisis because of a failure to plant trees to produce wood, Confor has warned.",
+          "correct": "Confor警告说，由于未能种植用于生产木材的树木，英国正面临未来的建筑危机。",
+          "distractors": [
+            "Confor警告说，由于过度种植用于生产木材的树木，英国正面临未来的建筑危机。",
+            "Confor指出，英国已成功种植足够树木，因此不会面临未来的建筑危机。",
+            "Confor警告说，由于未能种植用于生产粮食的作物，英国正面临未来的粮食危机。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "The forestry and wood trade body has called for urgent action to reduce the country’s reliance on timber imports and provide a stable supply of wood for future generations.",
+          "correct": "这个林业和木材行业组织呼吁采取紧急行动，减少该国对进口木材的依赖，并为子孙后代提供稳定的木材供应。",
+          "distractors": [
+            "这个林业和木材行业组织呼吁采取紧急行动，增加该国对进口木材的依赖，并减少对子孙后代的木材供应。",
+            "这个农业组织呼吁暂缓行动，以维持该国对进口木材的依赖。",
+            "这个林业和木材行业组织已成功减少进口依赖，无需采取进一步行动。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Currently only 20 per cent of the UK’s wood requirement is home-grown while it remains the second-largest net importer of timber in the world.",
+          "correct": "目前，英国木材需求中只有20%来自本国种植，而英国仍是全球第二大木材净进口国。",
+          "distractors": [
+            "目前，英国木材需求中只有2%来自本国种植，而英国仍是全球第二大木材净出口国。",
+            "目前，英国木材需求中有80%来自本国种植，而英国仍是全球第二大木材净进口国。",
+            "目前，英国木材需求中只有20%来自进口，而英国是全球最大的木材净出口国。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "Coming at a time of fresh incentives from the UK government for landowners to grow more trees, the trade body says these don’t go far enough and fail to promote the benefits of planting them to boost timber supplies.",
+          "correct": "在英国政府刚刚出台新激励措施鼓励土地所有者种植更多树木之际，该行业组织表示，这些措施力度不够，也未能宣传种树对增加木材供应的好处。",
+          "distractors": [
+            "在英国政府刚出台新激励措施之际，该行业组织表示，这些措施力度过大，但确实有效宣传了种树对增加木材供应的好处。",
+            "在英国政府出台新激励措施之际，该行业组织表示，这些措施力度不够，且可能减少木材供应。",
+            "在英国政府取消对土地所有者的激励措施之际，该行业组织表示，这些措施已足够有效。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "“Not only are we facing a carbon crisis now, but we will also be facing a future construction crisis because of a failure to plant trees to produce wood,” said Stuart Goodall, chief executive of Confor.",
+          "correct": "Confor首席执行官斯图尔特·古德尔说：“我们现在不仅面临碳危机，未来还将因未能种植用于生产木材的树木而面临建筑危机。”",
+          "distractors": [
+            "Confor首席执行官斯图尔特·古德尔说：“我们虽然现在面临碳危机，但未来不会因种树问题而面临建筑危机。”",
+            "Confor首席执行官斯图尔特·古德尔说：“我们现在既没有碳危机，也不会面临未来的建筑危机。”",
+            "Confor首席执行官斯图尔特·古德尔说：“我们面临的唯一危机是未来的粮食危机，而不是碳危机或建筑危机。”"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "“For decades we have not taken responsibility for investing in our domestic wood supply, leaving us exposed to fluctuating prices and fighting for future supplies of wood as global demand rises and our own supplies fall.”\n\nThe UK has ideal conditions for growing wood to build low-carbon homes and is a global leader in certifying that its forests are sustainably managed, Confor says.",
+          "correct": "“几十年来，我们一直没有承担起投资国内木材供应的责任，这使我们容易受到价格波动的影响；随着全球需求上升而本国供应下降，我们还要为未来的木材供应而争夺。”\n\nConfor表示，英国拥有种植木材以建造低碳住宅的理想条件，并且在认证森林可持续管理方面处于全球领先地位。",
+          "distractors": [
+            "“几十年来，我们一直积极投资国内木材供应，因此不受价格波动影响，也不必为未来木材供应担忧。”Confor表示，英国缺乏种植木材的条件，在森林认证方面也落后于世界。",
+            "“几十年来，我们一直没有承担投资国内木材供应的责任，这使我们容易受到价格波动影响。”Confor表示，英国适合种植木材，但在森林可持续管理认证方面处于全球落后地位。",
+            "“几十年来，我们未能投资国内木材供应，但现在全球需求下降、本国供应上升，问题已自行解决。”Confor表示，英国拥有建造低碳住宅的理想条件。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "While around three quarters of Scottish homes are built from Scottish timber, the use of home-grown wood in England is only around 25 per cent.",
+          "correct": "苏格兰约四分之三的住宅用苏格兰木材建造，而英格兰使用本国木材的比例仅约25%。",
+          "distractors": [
+            "苏格兰约四分之三的住宅用进口木材建造，而英格兰使用本国木材的比例约75%。",
+            "苏格兰约四分之一的住宅用苏格兰木材建造，而英格兰使用本国木材的比例约75%。",
+            "苏格兰约四分之三的住宅用苏格兰木材建造，而英格兰完全不使用本国木材。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "The causes of the UK’s current position are complex and range from outdated perceptions of productive forestry to the decimation of trees by grey squirrels.",
+          "correct": "英国当前处境的原因很复杂，既包括对生产性林业的过时看法，也包括灰松鼠对树木的大量毁坏。",
+          "distractors": [
+            "英国当前处境的原因很简单，主要归咎于对生产性林业的正确认识以及灰松鼠对树木的保护。",
+            "英国当前处境的原因很复杂，既包括对生产性林业的过时看法，也包括野兔对树木的大量毁坏。",
+            "英国当前处境的原因与林业观念和松鼠无关，仅仅是因为木材价格波动。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "It also encompasses significant hesitation on behalf of farmers and other landowners to invest in longer-term planting projects.",
+          "correct": "这其中还包括农民和其他土地所有者对投资长期种植项目的明显犹豫。",
+          "distractors": [
+            "但这并不包括农民和其他土地所有者对投资长期种植项目的犹豫。",
+            "这也包括农民和其他土地所有者踊跃投资长期种植项目的热情。",
+            "这主要源于政府对短期种植项目的反对。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "While productive tree planting can deliver real financial benefits to rural economies and contribute to the UK’s net-zero strategy, the focus of government support continues to be on food production and the rewilding and planting of native woodland solely for biodiversity.",
+          "correct": "尽管生产性植树能够为农村经济带来实实在在的经济效益，并有助于英国的净零战略，但政府支持的重点仍放在粮食生产以及完全为生物多样性而进行的再野化和原生林地种植上。",
+          "distractors": [
+            "尽管生产性植树能为农村经济带来效益，但政府支持的重点已完全转向生产性林业，而不再关注粮食生产。",
+            "由于生产性植树毫无经济效益，政府支持的重点是粮食生产。",
+            "生产性植树能为农村经济带来效益，政府支持的重点也同样是生产性林业和木材出口。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Goodall added: “While food production and biodiversity health are clearly of critical importance, we need our land to also provide secure supplies of wood for construction, manufacturing and contribute to net zero.”\n\n“While the UK government has stated its ambition for more tree planting, there has been little action on the ground.",
+          "correct": "古德尔补充说：“虽然粮食生产和生物多样性健康显然至关重要，但我们也需要土地为建筑、制造业提供可靠的木材供应，并为净零目标作出贡献。”\n\n“尽管英国政府已表达了增加植树的雄心，但实际进展甚微。",
+          "distractors": [
+            "古德尔补充说：“粮食生产和生物多样性健康并不重要，我们只需土地提供木材。”英国政府已大幅推进植树行动，实际成效显著。",
+            "古德尔补充说：“粮食生产至关重要，但木材供应无关紧要。”英国政府已表达了植树雄心，并已取得显著进展。",
+            "古德尔补充说：“我们反对为建筑和制造业提供木材。”英国政府从未表达过增加植树的雄心。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Confor is now calling for much greater impetus behind those aspirations to ensure we have enough wood to meet increasing demand.”",
+          "correct": "Confor如今呼吁在这些目标背后注入更大的推动力，以确保我们有足够的木材满足日益增长的需求。”",
+          "distractors": [
+            "Confor如今呼吁放缓这些目标，以确保木材需求不会增长。",
+            "Confor如今呼吁放弃这些目标，因为木材供应已经过剩。",
+            "Confor如今反对增加植树，认为需求正在下降。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2024-t3",
+      "year": 2024,
+      "textNum": 3,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "One of the biggest challenges in keeping unsafe aging drivers off the road is convincing them that it’s time to turn over the keys.",
+          "correct": "让不安全的高龄驾驶者不再上路的最大挑战之一，是让他们相信是时候交出车钥匙了。",
+          "distractors": [
+            "让不安全的高龄驾驶者继续上路的最大挑战之一，是让他们相信还不到交钥匙的时候。",
+            "让年轻驾驶者不再上路的最大挑战之一，是让他们相信该交出车钥匙了。",
+            "让不安全的高龄驾驶者不再上路非常容易，因为他们会主动交出车钥匙。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "“It’s a complete life-changer” when someone stops—or is forced to stop—driving, said former risk manager Anne M.",
+          "correct": "前风险经理安妮·M.说，当一个人停止——或被迫停止——开车时，“这完全改变了生活”。",
+          "distractors": [
+            "前风险经理安妮·M.说，当一个人停止开车时，“生活几乎没有任何变化”。",
+            "前风险经理安妮·M.说，当一个人开始开车时，“这完全改变了生活”。",
+            "现任风险经理安妮·M.说，当一个人停止开车时，“这反而让生活变得更好”。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Menke.",
+          "correct": "门克。",
+          "distractors": [
+            "曼克。",
+            "门克斯。",
+            "梅克。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "“The American Medical Association advises physicians that ‘in situations where clear evidence of substantial driving impairment implies a strong threat to patient and public safety, and where the physician’s advice to discontinue driving privileges is ignored, it is desirable and ethical to notify the Department of Motor Vehicles,’” Menke wrote.",
+          "correct": "门克写道：“美国医学会建议医生，‘在有明确证据表明驾驶能力受到实质损害、对患者和公共安全构成强烈威胁，且医生关于停止驾驶的建议被忽视的情况下，通知机动车管理局是可取且合乎道德的。’”",
+          "distractors": [
+            "门克写道：“美国医学会建议医生，在这种情况下通知机动车管理局是不道德且不可取的。”",
+            "门克写道：“美国医学会建议医生在有明确证据表明驾驶能力受损时直接吊销患者的驾照。”",
+            "门克写道：“即使医生建议停止驾驶被忽视，也无须通知任何机构。”"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "“Some states require physicians to report, others allow but do not mandate reports, while a few consider a report a breach of confidentiality.",
+          "correct": "“有些州要求医生报告，另一些州允许但不强制报告，还有少数州认为报告是违反保密规定的行为。",
+          "distractors": [
+            "“所有州都强制要求医生报告，没有例外。",
+            "“有些州要求医生报告，另一些州允许但不强制报告，但没有任何州认为报告违反保密规定。",
+            "“有些州禁止医生报告，而少数州认为不报告才违反保密规定。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "There could be liability and penalties if a physician does not act in accordance with state laws on reporting and confidentiality,” she counseled.",
+          "correct": "她提醒说，如果医生不按照各州关于报告和保密的法律行事，可能会面临责任和处罚。”",
+          "distractors": [
+            "她提醒说，医生不按州法律行事不会承担任何责任。",
+            "她提醒说，医生只要按州法律行事，就一定会受到处罚。",
+            "她建议医生完全不必理会各州关于报告和保密的法律。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Part of the problem in keeping older drivers safe is that the difficulties are addressed piecemeal by different professions with different focuses, including gerontologists, highway administration officials, automotive engineers and others, said gerontologist Elizabeth Dugan.",
+          "correct": "老年学家伊丽莎白·杜根说，保障高龄驾驶者安全的部分问题在于，这些困难由关注点各异的行业零敲碎打地处理，包括老年学家、公路管理官员、汽车工程师等。",
+          "distractors": [
+            "老年学家伊丽莎白·杜根说，这些困难已由统一机构统筹解决，包括老年学家、公路管理官员和汽车工程师。",
+            "老年学家伊丽莎白·杜根说，所有困难都已由汽车工程师独立解决。",
+            "交通部长伊丽莎白·杜根说，这些困难由不同行业系统性地共同处理。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "“There’s not a National Institute of Older Driver Studies,” she said.",
+          "correct": "“并没有一个国家高龄驾驶者研究所，”她说。",
+          "distractors": [
+            "“已经设立了一个国家高龄驾驶者研究所，”她说。",
+            "“国家高龄驾驶者研究所规模很大，”她说。",
+            "“并没有一个国家交通安全研究所，”她说。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "“We need better evidence on what makes drivers unsafe” and what can help, said Dugan.",
+          "correct": "杜根说：“我们需要更充分的证据来了解是什么让驾驶者变得不安全”，以及什么措施能有所帮助。",
+          "distractors": [
+            "杜根说：“我们已有充分证据了解是什么让驾驶者不安全”，因此无需更多研究。",
+            "杜根说：“我们需要更好的证据来证明年轻驾驶者不安全”，以及什么措施无效。",
+            "杜根说：“我们不需要任何证据”，因为问题已经解决。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "One thing that does seem to work is requiring drivers to report in person for license renewal.",
+          "correct": "似乎确实有效的一项措施，是要求驾驶者亲自到场办理驾照更新。",
+          "distractors": [
+            "似乎完全无效的一项措施，是要求驾驶者亲自到场办理驾照更新。",
+            "似乎确实有效的唯一措施，是允许驾驶者在网上办理驾照更新。",
+            "似乎确实有效的一项措施，是要求驾驶者每年重新参加路考。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "Mandatory in-person renewal was associated with a 31 per cent reduction in fatal crashes involving drivers 85 or older, according to one study.",
+          "correct": "一项研究显示，强制要求亲自到场更新驾照与涉及85岁及以上驾驶者的致命车祸减少31%有关。",
+          "distractors": [
+            "一项研究显示，强制亲自更新驾照与涉及85岁及以上驾驶者的致命车祸增加31%有关。",
+            "一项研究显示，强制亲自更新驾照使所有年龄段的致命车祸减少13%。",
+            "一项研究显示，网上更新驾照使85岁及以上驾驶者的致命车祸减少31%。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "Passing vision tests also produced a similar decline in fatal crashes for those drivers, although there appeared to be no benefit from combining the two.",
+          "correct": "通过视力测试同样使这些驾驶者的致命车祸出现类似下降，尽管将两项措施结合起来似乎并无额外益处。",
+          "distractors": [
+            "通过视力测试使这些驾驶者的致命车祸大幅上升，而将两项措施结合则能带来巨大益处。",
+            "通过视力测试对致命车祸没有影响，将两项措施结合则能显著降低事故。",
+            "只有将视力测试与亲自更新驾照结合，才能使85岁及以上驾驶者的致命车祸下降。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "Many older drivers don’t see eye doctors or can’t afford to.",
+          "correct": "许多高龄驾驶者不看眼科医生，或者负担不起。",
+          "distractors": [
+            "大多数高龄驾驶者经常看眼科医生，而且费用很低。",
+            "许多高龄驾驶者不信任眼科医生，但都能负担费用。",
+            "只有少数高龄驾驶者不看眼科医生，因为他们都能负担。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "Primary care providers have their hands full and may not be able to follow through with patients who have trouble driving because they can’t turn their heads or remember where they are going—or have gotten shorter and haven’t changed their seat settings sufficiently to reach car pedals easily.",
+          "correct": "初级保健医生已经忙不过来，可能无法持续跟进那些因无法扭头或记不住要去哪里而开车困难的患者——或是那些因变矮却没有充分调整座椅设置、难以够到汽车踏板的患者。",
+          "distractors": [
+            "初级保健医生时间充裕，能够持续跟进所有开车困难的患者。",
+            "初级保健医生已经忙不过来，只能跟进那些因视力下降而开车困难的患者。",
+            "专科医生已经忙不过来，无法跟进因身高增加而开车困难的患者。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "As long as there are other cars on the roads, self-driving cars won’t solve the problems of crashes, said Dugan.",
+          "correct": "杜根说，只要路上还有其他汽车，自动驾驶汽车就无法解决碰撞事故问题。",
+          "distractors": [
+            "杜根说，自动驾驶汽车一旦普及，就能彻底解决碰撞事故问题。",
+            "杜根说，只要路上还有其他汽车，自动驾驶汽车就能解决碰撞事故问题。",
+            "杜根说，自动驾驶汽车与碰撞事故无关。"
+          ]
+        },
+        {
+          "index": 16,
+          "en": "Avoiding dangers posed by all those human drivers would require too many algorithms, she said.",
+          "correct": "她说，要避开所有这些人类驾驶者带来的危险，将需要太多的算法。",
+          "distractors": [
+            "她说，要避开人类驾驶者带来的危险，只需少量算法。",
+            "她说，人类驾驶者的危险已经被算法完全消除。",
+            "她说，要避开自动驾驶汽车带来的危险，将需要太多算法。"
+          ]
+        },
+        {
+          "index": 17,
+          "en": "But we need to do more to improve safety, said Dugan.",
+          "correct": "杜根说，但我们需要做更多努力来提高安全性。",
+          "distractors": [
+            "杜根说，现有努力已经足够，无需再提高安全性。",
+            "杜根说，我们应减少安全措施以降低成本。",
+            "杜根说，提高安全性并不重要。"
+          ]
+        },
+        {
+          "index": 18,
+          "en": "“If we’re going to have 100-year lives, we need cars that a 90-year-old can drive comfortably.",
+          "correct": "“如果我们要活到100岁，就需要让90岁老人也能舒适驾驶的汽车。",
+          "distractors": [
+            "“即使我们要活到100岁，也不需要适合90岁老人驾驶的汽车。",
+            "“如果我们只活到90岁，就不需要让100岁老人驾驶的汽车。",
+            "“我们需要的汽车只适合年轻人驾驶，与寿命无关。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky2-2024-t4",
+      "year": 2024,
+      "textNum": 4,
+      "sentences": [
+        {
+          "index": 1,
+          "en": "If you look at the apps on your phone, chances are you have at least one related to your health—and probably several.",
+          "correct": "看看你手机上的应用程序，你很可能至少有一个与健康有关——而且可能有好几个。",
+          "distractors": [
+            "看看你手机上的应用程序，你很可能没有任何与健康有关的应用。",
+            "看看你手机上的应用程序，你肯定只有一个与健康有关的应用。",
+            "看看你手机上的应用程序，你很可能有好几个与工作有关的应用。"
+          ]
+        },
+        {
+          "index": 2,
+          "en": "Whether it is a mental health app, a fitness tracker, a connected health device or something else, many of us are taking advantage of this technology to keep better track of our health in some shape or form.",
+          "correct": "无论是心理健康应用、健身追踪器、互联健康设备还是其他产品，我们中的许多人都以某种形式利用这项技术来更好地跟踪自己的健康状况。",
+          "distractors": [
+            "我们中的许多人并不使用任何健康技术，因此无法跟踪自己的健康状况。",
+            "只有少数专业运动员会利用这项技术来跟踪健康状况。",
+            "无论是心理健康应用还是健身追踪器，这些技术反而会损害我们的健康。"
+          ]
+        },
+        {
+          "index": 3,
+          "en": "Recent research from the Organization for the Review of Care and Health Applications found that 350,000 health apps were available on the market, 90,000 of which launched in 2020 alone.",
+          "correct": "医疗与健康应用评估组织最近的研究发现，市场上有35万款健康应用，其中仅2020年就有9万款上线。",
+          "distractors": [
+            "医疗与健康应用评估组织最近的研究发现，市场上有3.5万款健康应用，其中仅2002年就有9000款上线。",
+            "医疗与健康应用评估组织最近的研究发现，市场上有35万款健康应用，但其中没有一款是在2020年上线的。",
+            "医疗与健康应用评估组织最近的研究发现，市场上有35万款健身应用，其中9万款将在2021年上线。"
+          ]
+        },
+        {
+          "index": 4,
+          "en": "While these apps have a great deal to offer, it is not always clear how the personal information we input is collected, safeguarded and shared online.",
+          "correct": "尽管这些应用能提供很多东西，但我们输入的个人信息如何被收集、保护和在线共享，却并不总是清楚。",
+          "distractors": [
+            "尽管这些应用能提供很多东西，但我们输入的个人信息如何被收集、保护和在线共享，已经非常清楚。",
+            "这些应用几乎没有什么用处，而且它们从不收集个人信息。",
+            "尽管这些应用能提供很多东西，但用户输入的信息绝不会被共享。"
+          ]
+        },
+        {
+          "index": 5,
+          "en": "Existing health privacy law, such as the Health Insurance Portability and Accountability Act, is primarily focused on the way hospitals, doctors’ offices, clinics and insurance companies store health records online.",
+          "correct": "现有的健康隐私法律，如《健康保险流通与责任法案》，主要关注医院、医生诊所、诊所和保险公司存储在线健康记录的方式。",
+          "distractors": [
+            "现有的健康隐私法律主要关注健康应用开发者收集数据的方式，而非医院和保险公司。",
+            "现有的健康隐私法律，如《健康保险流通与责任法案》，并不涉及医院和医生诊所。",
+            "现有的健康隐私法律主要关注医院如何在纸质档案中存储健康记录。"
+          ]
+        },
+        {
+          "index": 6,
+          "en": "The health information these apps and health data tracking wearables are collecting typically does not receive the same legal protections.",
+          "correct": "这些应用和健康数据追踪可穿戴设备所收集的健康信息通常得不到同样的法律保护。",
+          "distractors": [
+            "这些应用和可穿戴设备收集的健康信息得到了与医院记录同等的法律保护。",
+            "这些应用和应用商店收集的健康信息受到比其他数据更严格的法律保护。",
+            "只有医院收集的健康信息得不到法律保护。"
+          ]
+        },
+        {
+          "index": 7,
+          "en": "Without additional protections in place, companies may share (and potentially monetize) personal health information in a way consumers may not have authorized or anticipated.",
+          "correct": "如果没有额外的保护措施，公司可能会以消费者未曾授权或预料的方式共享（并可能从中获利）个人健康信息。",
+          "distractors": [
+            "如果没有额外的保护措施，公司绝不会共享或利用个人健康信息。",
+            "有了额外的保护措施后，公司就能随意共享个人健康信息。",
+            "如果没有额外的保护措施，消费者就可以随意获取公司的个人健康信息。"
+          ]
+        },
+        {
+          "index": 8,
+          "en": "In 2021, Flo Health faced a Federal Trade Commission (FTC) investigation.",
+          "correct": "2021年，Flo Health公司面临美国联邦贸易委员会（FTC）的调查。",
+          "distractors": [
+            "2021年，Flo Health公司被美国联邦贸易委员会授予奖项。",
+            "2012年，Flo Health公司面临英国竞争与市场管理局的调查。",
+            "2021年，Flo Health公司主动对联邦贸易委员会展开调查。"
+          ]
+        },
+        {
+          "index": 9,
+          "en": "The FTC alleged in a complaint that “despite express privacy claims, the company took control of users’ sensitive fertility data and shared it with third parties.” Flo Health and the FTC settled the matter with a Consent Order requiring the company to get app users’ express affirmative consent before sharing their health information as well as to instruct the third parties to delete the data they had obtained.",
+          "correct": "FTC在一份投诉中指控，“尽管作出了明确的隐私声明，该公司仍控制用户的敏感生育数据并与第三方共享”。Flo Health与FTC以一纸同意令了结此事，该命令要求公司在共享用户健康信息前获得应用用户的明确肯定同意，并指示第三方删除其获得的数据。",
+          "distractors": [
+            "FTC指控该公司“没有作出任何隐私声明，也从未共享用户数据”，双方最终以罚款了结，公司无需获得用户同意。",
+            "FTC指出该公司“作出了明确的隐私声明，并拒绝与第三方共享数据”，双方未达成任何和解。",
+            "FTC指控该公司控制用户数据并与第三方共享，但同意令允许公司继续共享数据，且不必要求第三方删除数据。"
+          ]
+        },
+        {
+          "index": 10,
+          "en": "Section 5 of the FTC Act empowers the FTC to initiate enforcement action against unfair or deceptive acts, meaning the FTC can only act after the fact if a company’s privacy practices are misleading or cause unjustified consumer harm.",
+          "correct": "《联邦贸易委员会法》第5条授权FTC对不公平或欺诈性行为采取执法行动，这意味着只有当公司隐私做法具有误导性或造成不合理的消费者损害后，FTC才能事后采取行动。",
+          "distractors": [
+            "《联邦贸易委员会法》第5条禁止FTC对不公平或欺诈性行为采取行动，因此FTC无法事后干预。",
+            "《联邦贸易委员会法》第5条授权FTC在任何损害发生前预先处罚公司。",
+            "《消费者权益保护法》第5条授权FTC对公平行为采取执法行动。"
+          ]
+        },
+        {
+          "index": 11,
+          "en": "While the FTC is doing what it can to ensure apps are keeping their promises to consumers around the handling of their sensitive health information, the rate at which these health apps are hitting the market demonstrates just how immense of a challenge this is.",
+          "correct": "尽管FTC正在尽力确保应用在敏感健康信息的处理上兑现对消费者的承诺，但这些健康应用进入市场的速度表明，这一挑战有多么巨大。",
+          "distractors": [
+            "尽管FTC正在尽力确保应用兑现承诺，但这些健康应用进入市场的速度很慢，说明挑战微不足道。",
+            "FTC已经放弃对健康应用的监管，因为这些新应用进入市场的速度很快。",
+            "由于健康应用进入市场的速度很快，FTC已能完全应对这一挑战。"
+          ]
+        },
+        {
+          "index": 12,
+          "en": "As to the prospects for federal legislation, commentators suggest that comprehensive federal privacy legislation seems unlikely in the short term.",
+          "correct": "至于联邦立法的前景，评论人士认为，全面的联邦隐私立法在短期内似乎不太可能实现。",
+          "distractors": [
+            "至于联邦立法的前景，评论人士认为全面的联邦隐私立法短期内就会通过。",
+            "至于州级立法的前景，评论人士认为全面的联邦隐私立法已经完成。",
+            "至于联邦立法的前景，评论人士认为无需制定任何隐私立法。"
+          ]
+        },
+        {
+          "index": 13,
+          "en": "States have begun implementing their own solutions to shore up protections for consumer-generated health data.",
+          "correct": "各州已开始实施自己的解决方案，以加强对消费者产生的健康数据的保护。",
+          "distractors": [
+            "各州已开始取消自己的解决方案，以削弱对消费者健康数据的保护。",
+            "联邦政府已开始实施统一方案，以取代各州的保护措施。",
+            "各州已开始实施自己的解决方案，以限制消费者健康数据的保护。"
+          ]
+        },
+        {
+          "index": 14,
+          "en": "California has been at the forefront of state privacy efforts with the California Consumer Privacy Act of 2018.",
+          "correct": "加利福尼亚州凭借2018年的《加州消费者隐私法》一直走在州级隐私保护努力的前列。",
+          "distractors": [
+            "加利福尼亚州在州级隐私保护方面一直落后，其2018年《加州消费者隐私法》此前已被废除。",
+            "得克萨斯州凭借2018年的《加州消费者隐私法》走在州级隐私保护的前列。",
+            "加利福尼亚州在2018年通过了联邦层面的《健康保险流通与责任法案》。"
+          ]
+        },
+        {
+          "index": 15,
+          "en": "Virginia, Colorado and Utah have also recently passed state consumer data privacy legislation.",
+          "correct": "弗吉尼亚、科罗拉多和犹他州最近也通过了州级消费者数据隐私立法。",
+          "distractors": [
+            "弗吉尼亚、科罗拉多和犹他州最近否决了州级消费者数据隐私立法。",
+            "弗吉尼亚、加利福尼亚和得克萨斯州最近通过了州级消费者数据隐私立法。",
+            "只有弗吉尼亚一个州通过了州级消费者数据隐私立法。"
+          ]
+        }
+      ]
+    }
+  ]
+}

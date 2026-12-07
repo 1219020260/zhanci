@@ -85,7 +85,8 @@ public final class UpdateDownloader {
                             || finalHost.toLowerCase(Locale.US).endsWith(".githubusercontent.com"))) {
                         throw new IllegalStateException("下载被重定向到不受信任的主机");
                     }
-                    long total = connection.getContentLengthLong();
+                    // getContentLengthLong() 需 API 24，minSdk 23 用 getContentLength() 兜底。
+                    long total = connection.getContentLength();
                     if (total <= 0L) {
                         total = expectedSize;
                     }

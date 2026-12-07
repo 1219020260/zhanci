@@ -1,0 +1,2509 @@
+{
+ "range": "2019-2021",
+ "passages": [
+  {
+   "id": "ky2-2019-t1",
+   "year": 2019,
+   "textNum": 1,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Unlike so-called basic emotions such as sadness, fear, and anger, guilt emerges a little later, in conjunction with a child’s growing grasp of social and moral norms.",
+     "correct": "与悲伤、恐惧、愤怒等所谓基本情绪不同，内疚出现得稍晚一些，它与儿童对社会和道德规范日益增长的理解相伴而生。",
+     "distractors": [
+      "与悲伤、恐惧、愤怒等所谓基本情绪相似，内疚出现得稍晚一些，并随着儿童对社会和道德规范的逐渐掌握而消失。",
+      "与悲伤、恐惧、愤怒等所谓基本情绪不同，内疚更早出现，与儿童对社会和道德规范的理解不断加深无关。",
+      "与所谓的基本情绪（如悲伤、恐惧、愤怒）相比，内疚出现得稍晚，它妨碍儿童对社会和道德规范的理解。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Children aren't born knowing how to say “I’m sorry”; rather, they learn over time that such statements appease parents and friends – and their own consciences.",
+     "correct": "孩子并非天生就会说“对不起”；相反，他们随着时间逐渐懂得，这类话语能安抚父母和朋友，也能安抚自己的良心。",
+     "distractors": [
+      "孩子生来就懂得如何说“对不起”；他们逐渐学会用这类话语安慰父母和朋友，却无法安抚自己的良心。",
+      "孩子并非生来就会说“对不起”；他们慢慢发现，这类话语只会取悦父母和朋友，对良心没有作用。",
+      "孩子并非天生就会说“对不起”；他们很快明白，这类话语能激怒父母和朋友，也能让自己感到不安。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "This is why researchers generally regard so-called moral guilt, in the right amount, to be a good thing.",
+     "correct": "正因如此，研究人员通常认为，所谓道德意义上的内疚只要程度适当，就是一件好事。",
+     "distractors": [
+      "正因如此，研究人员通常认为，所谓道德意义上的内疚无论多少都是好事。",
+      "正因如此，研究人员普遍认为，所谓道德意义上的内疚即使程度适当也并非好事。",
+      "这就是为什么普通人通常认为，适度的道德内疚是一件坏事。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "In the popular imagination, of course, guilt still gets a bad rap.",
+     "correct": "当然，在普通人的想象中，内疚仍然名声不佳。",
+     "distractors": [
+      "当然，在普通人的想象中，内疚如今已经广受好评。",
+      "当然，在学术界看来，内疚仍然饱受诟病。",
+      "当然，在普通人的想象中，内疚从未受到过任何指责。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "It is deeply uncomfortable – it’s the emotional equivalent of wearing a jacket weighted with stones.",
+     "correct": "它让人极度不适——在情绪上，这相当于穿上一件缀满石头的夹克。",
+     "distractors": [
+      "它让人稍微有些不舒服——在情绪上，这相当于穿上一件轻便的夹克。",
+      "它让人极度不适——在情绪上，这相当于脱下一件装满石头的夹克。",
+      "它令人深感不安——在情绪上，这相当于穿着一件被石头压住的外套，却感到轻松自在。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Yet this understanding is outdated.",
+     "correct": "然而，这种看法已经过时了。",
+     "distractors": [
+      "然而，这种理解仍然很有新意。",
+      "因此，这种看法至今仍然适用。",
+      "而且，这种认识如今正变得越来越流行。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "“There has been a kind of revival or a rethinking about what guilt is and what role guilt can serve,” says Amrisha Vaish, a psychology researcher at the University of Virginia, adding that this revival is part of a larger recognition that emotions aren't binary – feelings that may be advantageous in one context may be harmful in another.",
+     "correct": "弗吉尼亚大学心理学研究员阿姆里莎·瓦伊什说：“人们正在重新审视内疚的本质以及内疚能发挥什么作用，可以说出现了一种复兴或反思。”她补充说，这种复兴属于一种更广泛的认识：情绪并非非黑即白——在一种情境中可能有利的情绪，在另一种情境中可能有害。",
+     "distractors": [
+      "弗吉尼亚大学心理学研究员阿姆里莎·瓦伊什说：“人们正在怀疑内疚的本质以及内疚能发挥什么作用。”她补充说，这种怀疑属于一种更广泛的认识：情绪只有好坏两面——在一种情境中有利，在另一种情境中也必然有利。",
+      "弗吉尼亚大学心理学研究员阿姆里莎·瓦伊什说，人们正在重新认识内疚及其作用，这种复兴是一种更广泛认识的一部分：情绪并非二元对立，在一种情境中有害的感受，在另一种情境中可能有利。",
+      "多伦多大学心理学研究员阿姆里莎·瓦伊什说：“人们对内疚的看法正在复兴，这属于一种更广泛的认识：情绪是二元对立的——在不同情境中要么有利要么有害。”"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Jealousy and anger, for example, may have evolved to alert us to important inequalities.",
+     "correct": "例如，嫉妒和愤怒可能是在进化中形成的，用来提醒我们注意重要的不平等现象。",
+     "distractors": [
+      "例如，嫉妒和愤怒可能是在进化中形成的，用来帮助我们忽视重要的不平等现象。",
+      "例如，嫉妒和愤怒可能已经退化，不再提醒我们注意重要的不平等现象。",
+      "例如，嫉妒和愤怒也许是在进化中形成的，只是为了让我们接受各种不平等。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Too much happiness can be destructive.",
+     "correct": "过多的快乐也可能具有破坏性。",
+     "distractors": [
+      "再多的快乐都不会造成破坏。",
+      "适度的快乐也可能具有破坏性。",
+      "过多的悲伤才具有破坏性，快乐则不会。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "And guilt, by prompting us to think more deeply about our goodness, can encourage humans to make up for errors and fix relationships.",
+     "correct": "而内疚通过促使我们更深入地思考自身的善良，能够激励人们弥补过错、修复关系。",
+     "distractors": [
+      "而内疚通过促使我们更深入地思考自身的善良，会阻止人们弥补过错、修复关系。",
+      "而内疚通过让我们忽视自身的善良，能够激励人们掩盖过错、破坏关系。",
+      "而内疚会让我们更深入地思考自身的善良，却只能让人们弥补过错，而无法修复关系。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "Guilt, in other words, can help hold a cooperative species together.",
+     "correct": "换言之，内疚有助于把一个具有合作性的物种维系在一起。",
+     "distractors": [
+      "换言之，内疚会破坏一个具有合作性的物种的团结。",
+      "换言之，内疚只能让一个具有合作性的物种分崩离析。",
+      "换言之，内疚有助于把一个充满竞争的物种维系在一起。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "It is a kind of social glue.",
+     "correct": "它是一种社会黏合剂。",
+     "distractors": [
+      "它是一种社会腐蚀剂。",
+      "它是一种个人黏合剂。",
+      "它并不是一种社会黏合剂。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Viewed in this light, guilt is an opportunity.",
+     "correct": "从这个角度来看，内疚是一种机遇。",
+     "distractors": [
+      "从这个角度来看，内疚是一种威胁。",
+      "从这个角度来看，内疚是一种负担。",
+      "无论从哪个角度看，内疚都算不上机遇。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Work by Tina Malti, a psychology professor at the University of Toronto, suggests that guilt may compensate for an emotional deficiency.",
+     "correct": "多伦多大学心理学教授蒂娜·马尔蒂的研究表明，内疚或许能够弥补某种情感上的缺失。",
+     "distractors": [
+      "多伦多大学心理学教授蒂娜·马尔蒂的研究表明，内疚或许会加剧某种情感上的缺失。",
+      "弗吉尼亚大学心理学教授蒂娜·马尔蒂的研究表明，内疚或许能够弥补某种认知上的缺失。",
+      "多伦多大学心理学教授蒂娜·马尔蒂的研究证明，内疚一定能够消除所有情感缺失。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "In a number of studies, Malti and others have shown that guilt and sympathy may represent different pathways to cooperation and sharing.",
+     "correct": "在多项研究中，马尔蒂等人已经表明，内疚和同情可能代表着通往合作与分享的两条不同路径。",
+     "distractors": [
+      "在多项研究中，马尔蒂等人已经表明，内疚和同情必定是通往合作与分享的同一条路径。",
+      "在少数研究中，马尔蒂等人已经表明，内疚和同情可能阻碍合作与分享。",
+      "在多项研究中，马尔蒂等人已经表明，内疚和同情代表着两种相互对立的情绪，与分享无关。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Some kids who are low in sympathy may make up for that shortfall by experiencing more guilt, which can rein in their nastier impulses.",
+     "correct": "有些同情心较弱的孩子可能会通过体验更多内疚来弥补这一不足，而这能抑制他们较为恶劣的冲动。",
+     "distractors": [
+      "有些同情心较弱的孩子可能会通过体验更多内疚来弥补这一不足，而这会助长他们较为恶劣的冲动。",
+      "有些同情心较强的孩子可能会通过体验更少内疚来弥补这一不足，而这能抑制他们的恶劣冲动。",
+      "有些同情心较弱的孩子会因体验更多内疚而更加缺乏同情心，并放纵自己的恶劣冲动。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "And vice versa: High sympathy can substitute for low guilt.",
+     "correct": "反之亦然：较高的同情心可以弥补较低的内疚感。",
+     "distractors": [
+      "反之亦然：较高的同情心会加重较低的内疚感。",
+      "情况正好相反：较高的内疚感可以弥补较低的同情心。",
+      "同样如此：较低的同情心可以替代较高的内疚感。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "In a 2014 study, for example, Malti looked at 244 children.",
+     "correct": "例如，在2014年的一项研究中，马尔蒂观察了244名儿童。",
+     "distractors": [
+      "例如，在2014年的一项研究中，马尔蒂观察了224名儿童。",
+      "例如，在2014年的一项研究中，马尔蒂观察了244名成人。",
+      "例如，在2019年的一项研究中，马尔蒂观察了244名儿童。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "Using caregiver assessments and the children’s self-observations, she rated each child’s overall sympathy level and his or her tendency to feel negative emotions after moral transgressions.",
+     "correct": "她结合照护者的评估和儿童的自我观察，对每个孩子的总体同情心水平以及他们在道德越界后产生负面情绪的倾向进行了评分。",
+     "distractors": [
+      "她仅凭照护者的评估，对每个孩子的总体同情心水平以及他们在道德越界前产生负面情绪的倾向进行了评分。",
+      "她结合照护者的评估和儿童的自我观察，对每个孩子的总体同情心水平以及他们在道德越界后产生正面情绪的倾向进行了评分。",
+      "她结合教师的评估和儿童的自我观察，对每个孩子的总体智力水平以及他们在道德越界后产生负面情绪的倾向进行了评分。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "Then the kids were handed chocolate coins, and given a chance to share them with an anonymous child.",
+     "correct": "随后，孩子们拿到了巧克力金币，并有机会与一位匿名儿童分享。",
+     "distractors": [
+      "随后，孩子们拿到了巧克力金币，但被禁止与一位匿名儿童分享。",
+      "随后，孩子们把巧克力金币交给了一位匿名儿童，并获得了分享的机会。",
+      "随后，孩子们拿到了真正的金币，并有机会与一位匿名儿童分享。"
+     ]
+    },
+    {
+     "index": 21,
+     "en": "For the low-sympathy kids, how much they shared appeared to turn on how inclined they were to feel guilty.",
+     "correct": "对于同情心较弱的孩子来说，他们分享多少似乎取决于他们有多容易感到内疚。",
+     "distractors": [
+      "对于同情心较弱的孩子来说，他们分享多少似乎与是否容易感到内疚毫无关系。",
+      "对于同情心较强的孩子来说，他们分享多少似乎取决于他们有多容易感到内疚。",
+      "对于同情心较弱的孩子来说，他们分享的多少似乎决定了他们日后感到内疚的程度。"
+     ]
+    },
+    {
+     "index": 22,
+     "en": "The guilt-prone ones shared more, even though they hadn't magically become more sympathetic to the other child’s deprivation.",
+     "correct": "容易感到内疚的孩子分享得更多，尽管他们并没有神奇地变得更能同情另一个孩子的匮乏处境。",
+     "distractors": [
+      "容易感到内疚的孩子分享得更少，尽管他们并没有变得更能同情另一个孩子的匮乏处境。",
+      "容易感到内疚的孩子分享得更多，因为他们已经神奇地变得更同情另一个孩子的匮乏处境。",
+      "不易感到内疚的孩子分享得更多，尽管他们仍然无法理解另一个孩子的匮乏处境。"
+     ]
+    },
+    {
+     "index": 23,
+     "en": "“That’s good news, ” Malti says.",
+     "correct": "“这是个好消息，”马尔蒂说。",
+     "distractors": [
+      "“这可不是什么好消息，”马尔蒂说。",
+      "“这真是个坏消息，”马尔蒂补充道。",
+      "“这是个好消息，”瓦伊什说。"
+     ]
+    },
+    {
+     "index": 24,
+     "en": "“We can be prosocial because we caused harm and we feel regret.”",
+     "correct": "“我们之所以能够表现出亲社会行为，是因为我们造成了伤害并感到懊悔。”",
+     "distractors": [
+      "“我们无法表现出亲社会行为，是因为我们造成了伤害却并不懊悔。”",
+      "“我们之所以能够表现出亲社会行为，是因为我们受到了伤害并感到懊悔。”",
+      "“我们之所以能够表现出反社会行为，是因为我们造成了伤害并感到懊悔。”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2019-t2",
+   "year": 2019,
+   "textNum": 2,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Forests give us shade, quiet and one of the harder challenges in the fight against climate change.",
+     "correct": "森林为我们提供荫凉、宁静，也带来了应对气候变化过程中较为艰巨的挑战之一。",
+     "distractors": [
+      "森林为我们提供荫凉、宁静，也帮助我们轻松化解了应对气候变化的各种挑战。",
+      "森林为我们提供木材、食物，也带来了应对气候变化过程中较为艰巨的挑战之一。",
+      "森林为我们提供荫凉、宁静，却与应对气候变化的挑战毫无关系。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Even as we humans count on forests to soak up a good share of the carbon dioxide we produce, we are threatening their ability to do so.",
+     "correct": "就在我们人类指望森林吸收我们排放的相当一部分二氧化碳的同时，我们却在威胁森林的这种能力。",
+     "distractors": [
+      "尽管我们人类指望森林吸收我们排放的相当一部分二氧化碳，但森林的这种能力正在威胁我们。",
+      "就在我们人类指望森林吸收我们排放的少量二氧化碳的同时，我们却在增强森林的这种能力。",
+      "正因为我们人类指望森林吸收我们排放的相当一部分二氧化碳，我们才没有威胁森林的这种能力。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "The climate change we are hastening could one day leave us with forests that emit more carbon than they absorb.",
+     "correct": "我们正在加速的气候变化，有朝一日可能使我们面对这样的森林：它们排放的碳比吸收的碳更多。",
+     "distractors": [
+      "我们正在减缓的气候变化，有朝一日可能使我们面对这样的森林：它们吸收的碳比排放的碳更多。",
+      "我们正在加速的气候变化，有朝一日可能使我们面对这样的森林：它们吸收的碳比排放的碳更多。",
+      "我们正在加速的气候变化，终将使我们失去所有森林，而它们原本可以吸收碳。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Thankfully, there is a way out of this trap – but it involves striking a subtle balance.",
+     "correct": "所幸，摆脱这一困境是有办法的——但这需要取得一种微妙的平衡。",
+     "distractors": [
+      "遗憾的是，摆脱这一困境毫无办法——因为它需要取得一种微妙的平衡。",
+      "所幸，摆脱这一困境是有办法的——但这需要打破一种微妙的平衡。",
+      "所幸，这一困境本身并不存在——我们只需取得一种明显的平衡。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "Helping forests flourish as valuable “carbon sinks” long into the future may require reducing their capacity to absorb carbon now.",
+     "correct": "要让森林作为宝贵的“碳汇”在未来长久繁茂，或许需要在当下降低它们吸收碳的能力。",
+     "distractors": [
+      "要让森林作为宝贵的“碳汇”在未来长久繁茂，或许需要在当下提高它们吸收碳的能力。",
+      "要让森林在未来长久繁茂，或许必须彻底放弃它们作为“碳汇”的价值。",
+      "要让森林作为宝贵的“碳源”在未来长久繁茂，或许需要在当下降低它们释放碳的能力。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "California is leading the way, as it does on so many climate efforts, in figuring out the details.",
+     "correct": "加利福尼亚州正在带头弄清其中的细节，正如它在许多气候行动中那样。",
+     "distractors": [
+      "加利福尼亚州正在阻挠弄清其中的细节，正如它在许多气候行动中那样。",
+      "加利福尼亚州正在带头弄清其中的细节，尽管它在许多气候行动中总是落后。",
+      "得克萨斯州正在带头弄清其中的细节，正如它在许多气候行动中那样。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "The state’s proposed Forest Carbon Plan aims to double efforts to thin out young trees and clear brush in parts of the forest.",
+     "correct": "该州提出的《森林碳计划》旨在加倍努力，在部分森林中疏伐幼树、清理灌木。",
+     "distractors": [
+      "该州提出的《森林碳计划》旨在减少投入，在部分森林中疏伐幼树、清理灌木。",
+      "该州提出的《森林碳计划》旨在加倍努力，在部分森林中补种幼树、保留灌木。",
+      "该州已否决的《森林碳计划》旨在加倍努力，在全部森林中疏伐幼树、清理灌木。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "This temporarily lowers carbon-carrying capacity.",
+     "correct": "这会暂时降低森林的碳承载能力。",
+     "distractors": [
+      "这会永久提高森林的碳承载能力。",
+      "这会暂时提高森林的碳承载能力。",
+      "这会暂时降低森林的储水能力。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "But the remaining trees draw a greater share of the available moisture, so they grow and thrive, restoring the forest’s capacity to pull carbon from the air.",
+     "correct": "但保留下来的树木能汲取更大比例的可用水分，因而生长繁茂，并恢复森林从空气中吸收碳的能力。",
+     "distractors": [
+      "而保留下来的树木只能汲取更少的可用水分，因而生长缓慢，并削弱森林从空气中吸收碳的能力。",
+      "但保留下来的树木能汲取更大比例的可用水分，因而生长繁茂，却无助于恢复森林从空气中吸收碳的能力。",
+      "但被砍掉的树木能汲取更大比例的可用水分，因而生长繁茂，并恢复森林从空气中吸收碳的能力。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Healthy trees are also better able to fend off insects.",
+     "correct": "健康的树木也更有能力抵御昆虫的侵害。",
+     "distractors": [
+      "健康的树木也更容易招致昆虫的侵害。",
+      "病弱的树木也更有能力抵御昆虫的侵害。",
+      "健康的树木也更有能力为昆虫提供栖息地。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "The landscape is rendered less easily burnable.",
+     "correct": "这样一来，这片林地就不那么容易燃烧了。",
+     "distractors": [
+      "这样一来，这片林地就更容易燃烧了。",
+      "这样一来，这片林地的燃烧速度会变得更快。",
+      "这样一来，这片林地的土壤会变得更容易侵蚀。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Even in the event of a fire, fewer trees are consumed.",
+     "correct": "即便发生火灾，被烧毁的树木也会更少。",
+     "distractors": [
+      "即便不发生火灾，也有更多树木被烧毁。",
+      "即便发生火灾，被烧毁的树木也会更多。",
+      "即便发生火灾，燃烧的也只会是灌木，而不是树木。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "The need for such planning is increasingly urgent.",
+     "correct": "对此类规划的需求正变得越来越迫切。",
+     "distractors": [
+      "对此类规划的需求正变得越来越无关紧要。",
+      "此类规划的必要性正不断降低。",
+      "对此类规划的需求一直都不太紧迫。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Already, since 2010, drought and insects have killed over 100 million trees in California, most of them in 2016 alone, and wildfires have burned hundreds of thousands of acres.",
+     "correct": "自2010年以来，干旱和虫害已在加利福尼亚州杀死超过1亿棵树，其中大部分是在2016年一年内死去的；野火则烧毁了数十万英亩土地。",
+     "distractors": [
+      "自2010年以来，干旱和虫害已在加利福尼亚州杀死超过100万棵树，其中大部分是在2016年一年内死去的；野火则烧毁了数十万英亩土地。",
+      "自2010年以来，干旱和虫害已在加利福尼亚州杀死超过1亿棵树，其中小部分是在2016年一年内死去的；野火则烧毁了数百英亩土地。",
+      "自2010年以来，火灾和虫害已在加利福尼亚州杀死超过1亿棵树，其中大部分是在2016年一年内死去的；野火则烧毁了数百万英亩土地。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "California plans to treat 35, 000 acres of forest a year by 2020, and 60,000 by 2030 – financed from the proceeds of the state’s emissions-permit auctions.",
+     "correct": "加利福尼亚州计划到2020年每年治理3.5万英亩森林，到2030年每年治理6万英亩——资金来自该州排放许可拍卖的收益。",
+     "distractors": [
+      "加利福尼亚州计划到2020年每年治理3.5万英亩森林，到2030年每年治理6万英亩——资金来自联邦政府的拨款。",
+      "加利福尼亚州计划到2020年每年治理6万英亩森林，到2030年每年治理3.5万英亩——资金来自该州排放许可拍卖的收益。",
+      "加利福尼亚州计划到2020年每年治理3500英亩森林，到2030年每年治理6000英亩——资金来自该州排放许可拍卖的收益。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "That’s only a small share of the total acreage that could benefit, about half a million acres in all, so it will be vital to prioritize areas at greatest risk of fire or drought.",
+     "correct": "这只占可能受益的总面积（总共约50万英亩）的一小部分，因此必须优先处理火灾或干旱风险最大的地区。",
+     "distractors": [
+      "这占可能受益的总面积（总共约50万英亩）的很大一部分，因此必须优先处理火灾或干旱风险最大的地区。",
+      "这只占可能受益的总面积（总共约5万英亩）的一小部分，因此必须优先处理火灾或干旱风险最小的地区。",
+      "这只占可能受益的总面积（总共约50万英亩）的一小部分，因此优先处理火灾或干旱风险最大的地区并不重要。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "The strategy also aims to ensure that carbon in woody material removed from the forests is locked away in the form of solid lumber or burned as biofuel in vehicles that would otherwise run on fossil fuels.",
+     "correct": "该战略还旨在确保，从森林中移除的木质材料所含的碳，或以实木木材的形式被长期封存，或作为生物燃料在原本会使用化石燃料的车辆中燃烧。",
+     "distractors": [
+      "该战略还旨在确保，从森林中移除的木质材料所含的碳，必须以实木木材的形式封存，绝不能被用作生物燃料。",
+      "该战略还旨在确保，留在森林中的木质材料所含的碳，或以实木木材的形式被长期封存，或作为生物燃料在车辆中燃烧。",
+      "该战略还旨在确保，从森林中移除的木质材料所含的碳，以实木木材形式封存后会被重新释放，或作为化石燃料在车辆中燃烧。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "New research on transportation biofuels is already under way.",
+     "correct": "关于交通生物燃料的新研究已经在进行中。",
+     "distractors": [
+      "关于交通生物燃料的新研究尚未开始。",
+      "关于交通化石燃料的新研究已经在进行中。",
+      "关于交通生物燃料的旧研究已经全部完成。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "State governments are well accustomed to managing forests, but traditionally they’ve focused on wildlife, watersheds and opportunities for recreation.",
+     "correct": "州政府早已习惯于管理森林，但传统上它们的关注点是野生动物、流域以及休闲娱乐机会。",
+     "distractors": [
+      "州政府并不习惯管理森林，传统上它们只关注野生动物、流域以及休闲娱乐机会。",
+      "州政府早已习惯于管理森林，但传统上它们的关注点是木材生产、流域以及休闲娱乐机会。",
+      "州政府早已习惯于管理森林，但传统上它们的关注点是野生动物、流域以及碳储存。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "Only recently have they come to see the vital part forests will have to play in storing carbon.",
+     "correct": "直到最近，它们才开始认识到森林在储存碳方面将发挥至关重要的作用。",
+     "distractors": [
+      "它们早已认识到森林在储存碳方面将发挥至关重要的作用。",
+      "直到最近，它们才开始认识到森林在储存碳方面几乎不起作用。",
+      "直到最近，它们才开始认识到森林在排放碳方面将发挥至关重要的作用。"
+     ]
+    },
+    {
+     "index": 21,
+     "en": "California’s plan, which is expected to be finalized by the governor next year, should serve as a model.",
+     "correct": "加利福尼亚州的计划预计将于明年由州长最终确定，它应当成为一个典范。",
+     "distractors": [
+      "加利福尼亚州的计划预计将于明年由州长最终确定，但它不应被当作典范。",
+      "加利福尼亚州的计划预计将于今年由州长最终确定，它应当成为一个典范。",
+      "加利福尼亚州的计划预计将于明年由州议会最终废除，它应当成为一个典范。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2019-t3",
+   "year": 2019,
+   "textNum": 3,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "American farmers have been complaining of labor shortages for several years.",
+     "correct": "美国农场主抱怨劳动力短缺已经有好几年了。",
+     "distractors": [
+      "美国农场主抱怨劳动力过剩已经有好几年了。",
+      "美国农场主近几个月才开始抱怨劳动力短缺。",
+      "美国农场工人抱怨工资过低已经有好几年了。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "The complaints are unlikely to stop without an overhaul of immigration rules for farm workers.",
+     "correct": "如果不彻底改革针对农场工人的移民规则，这些抱怨不太可能停止。",
+     "distractors": [
+      "即使彻底改革针对农场工人的移民规则，这些抱怨也不太可能停止。",
+      "如果不彻底改革针对农场工人的移民规则，这些抱怨很快就会消失。",
+      "只有彻底改革针对农场工人的移民规则，这些抱怨才可能加剧。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Congress has obstructed efforts to create a more straightforward visa for agricultural workers that would let foreign workers stay longer in the U.S.",
+     "correct": "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。",
+     "distractors": [
+      "国会一直支持为农业工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。",
+      "国会一直阻挠为农业工人设立一种更简便的签证，这种签证本可以阻止外国工人在美国停留更长时间。",
+      "国会一直阻挠为科技工人设立一种更简便的签证，这种签证本可以让外国工人在美国停留更长时间。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "and change jobs within the industry.",
+     "correct": "并在该行业内部更换工作。",
+     "distractors": [
+      "并离开该行业去其他行业工作。",
+      "且不得在该行业内部更换工作。",
+      "并在该行业内部晋升职位。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "If this doesn't change, American businesses, communities, and consumers will be the losers.",
+     "correct": "如果这种情况不改变，美国的商家、社区和消费者都将是输家。",
+     "distractors": [
+      "如果这种情况改变了，美国的商家、社区和消费者都将是输家。",
+      "如果这种情况不改变，美国的商家、社区和消费者都将是赢家。",
+      "如果这种情况不改变，只有美国商家会成为输家，社区和消费者不受影响。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Perhaps half of U.S.",
+     "correct": "也许有一半美国……",
+     "distractors": [
+      "也许有绝大多数美国……",
+      "也许没有一半美国……",
+      "也许有一半外国……"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "farm laborers are undocumented immigrants.",
+     "correct": "农场劳工是无证移民。",
+     "distractors": [
+      "农场劳工是合法移民。",
+      "农场劳工并非移民。",
+      "农场主是无证移民。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "As fewer such workers enter the country, the characteristics of the agricultural workforce are changing.",
+     "correct": "随着进入美国的此类工人减少，农业劳动力的特征正在发生变化。",
+     "distractors": [
+      "随着进入美国的此类工人增多，农业劳动力的特征正在发生变化。",
+      "尽管进入美国的此类工人减少，农业劳动力的特征并未改变。",
+      "随着进入美国的此类工人减少，农业劳动力的数量正在发生变化，但特征未变。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Today’s farm laborers, while still predominantly born in Mexico, are more likely to be settled rather than migrating and more likely to be married than single.",
+     "correct": "如今的农场劳工虽然仍以墨西哥出生者为主，但更可能是定居而非流动的，也更可能已婚而非单身。",
+     "distractors": [
+      "如今的农场劳工虽然仍以墨西哥出生者为主，但更可能是流动而非定居的，也更可能单身而非已婚。",
+      "如今的农场劳工绝大多数出生在美国，且更可能是定居而非流动的，也更可能已婚而非单身。",
+      "如今的农场劳工虽然仍以墨西哥出生者为主，但更可能是定居而非流动的，且更可能单身而非已婚。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "They’re also aging.",
+     "correct": "他们的年龄也在增长。",
+     "distractors": [
+      "他们也越来越年轻。",
+      "他们的人数也在减少。",
+      "他们的健康状况也在改善。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "At the start of this century, about one-third of crop workers were over the age of 35.",
+     "correct": "本世纪初，约三分之一的作物工人年龄超过35岁。",
+     "distractors": [
+      "本世纪初，约三分之二的作物工人年龄超过35岁。",
+      "本世纪初，约三分之一的作物工人年龄不到35岁。",
+      "上世纪末，约三分之一的作物工人年龄超过35岁。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Now more than half are.",
+     "correct": "如今，超过一半的人已经如此。",
+     "distractors": [
+      "如今，不到一半的人已经如此。",
+      "如今，超过一半的人不再如此。",
+      "过去，超过一半的人已经如此。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "And picking crops is hard on older bodies.",
+     "correct": "而且，采摘作物对年长者的身体来说很吃力。",
+     "distractors": [
+      "而且，采摘作物对年长者的身体来说很轻松。",
+      "而且，采摘作物对年轻人的身体来说很吃力。",
+      "而且，种植作物对年长者的身体来说很吃力。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "One oft-debated cure for this labor shortage remains as implausible as it’s been all along: Native U.S.",
+     "correct": "针对这种劳动力短缺，一个经常被讨论的解决办法一如既往地不切实际：美国本土的……",
+     "distractors": [
+      "针对这种劳动力短缺，一个经常被讨论的解决办法终于变得切实可行：美国本土的……",
+      "针对这种劳动力短缺，一个从未被讨论的解决办法一如既往地不切实际：美国本土的……",
+      "针对这种劳动力过剩，一个经常被讨论的解决办法一如既往地不切实际：美国本土的……"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "workers won’t be returning to the farm.",
+     "correct": "工人不会回到农场了。",
+     "distractors": [
+      "工人将会回到农场。",
+      "农场主不会回到农场了。",
+      "工人不愿离开农场。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Mechanization isn't the answer, either – not yet, at least.",
+     "correct": "机械化也不是答案——至少目前还不是。",
+     "distractors": [
+      "机械化同样是解决办法——至少目前是。",
+      "机械化也不是答案——而且永远不可能是。",
+      "机械化才是唯一的答案——至少目前是。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "Production of corn, cotton, rice, soybeans, and wheat has been largely mechanized, but many high-value, labor-intensive crops, such as strawberries, need labor.",
+     "correct": "玉米、棉花、水稻、大豆和小麦的生产已基本实现机械化，但许多高价值、劳动密集型作物（如草莓）仍需要劳动力。",
+     "distractors": [
+      "玉米、棉花、水稻、大豆和小麦的生产已基本实现机械化，但许多低价值、劳动密集型作物（如草莓）仍需要劳动力。",
+      "玉米、棉花、水稻、大豆和小麦的生产仍主要依靠人力，但许多高价值作物（如草莓）已实现机械化。",
+      "玉米、棉花、水稻、大豆和小麦的生产已基本实现机械化，但许多高价值、劳动密集型作物（如草莓）已不再需要劳动力。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "Even dairy farms, where robots do a small share of milking, have a long way to go before they’re automated.",
+     "correct": "即便是机器人只承担一小部分挤奶工作的奶牛场，要完全实现自动化也还有很长的路要走。",
+     "distractors": [
+      "即便是机器人承担大部分挤奶工作的奶牛场，要完全实现自动化也还有很长的路要走。",
+      "即便是机器人只承担一小部分挤奶工作的奶牛场，也已经很快就要实现自动化了。",
+      "即便是机器人只承担一小部分挤奶工作的养鸡场，要完全实现自动化也还有很长的路要走。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "As a result, farms have grown increasingly reliant on temporary guest workers using the H-2A visa to fill the gaps in the workforce.",
+     "correct": "结果，农场越来越依赖持H-2A签证的临时客工来填补劳动力缺口。",
+     "distractors": [
+      "结果，农场越来越不依赖持H-2A签证的临时客工来填补劳动力缺口。",
+      "结果，农场越来越依赖持H-2B签证的临时客工来填补劳动力缺口。",
+      "结果，农场越来越依赖持H-2A签证的永久移民来填补劳动力缺口。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "Starting around 2012, requests for the visas rose sharply; from 2011 to 2016 the number of visas issued more than doubled.",
+     "correct": "大约从2012年开始，此类签证的申请量急剧上升；2011年至2016年，签发的签证数量增加了一倍多。",
+     "distractors": [
+      "大约从2012年开始，此类签证的申请量急剧下降；2011年至2016年，签发的签证数量增加了一倍多。",
+      "大约从2012年开始，此类签证的申请量急剧上升；2011年至2016年，签发的签证数量减少了一半多。",
+      "大约从2002年开始，此类签证的申请量急剧上升；2011年至2016年，签发的签证数量增加了一倍多。"
+     ]
+    },
+    {
+     "index": 21,
+     "en": "The H-2A visa has no numerical cap, unlike the H-2B visa for nonagricultural work, which is limited to 66,000 a year.",
+     "correct": "H-2A签证没有数量上限，这与用于非农业工作的H-2B签证不同，后者每年限制在6.6万个。",
+     "distractors": [
+      "H-2A签证有数量上限，这与用于非农业工作的H-2B签证不同，后者每年限制在6.6万个。",
+      "H-2A签证没有数量上限，这与用于农业工作的H-2B签证不同，后者每年限制在6.6万个。",
+      "H-2A签证没有数量上限，这与用于非农业工作的H-2B签证不同，后者每年不设上限。"
+     ]
+    },
+    {
+     "index": 22,
+     "en": "Even so, employers complain they aren't given all the workers they need.",
+     "correct": "即便如此，雇主仍抱怨他们没有获得所需的全部工人。",
+     "distractors": [
+      "即便如此，雇主仍抱怨他们获得了超过所需的工人。",
+      "尽管如此，雇主并不抱怨工人数量不足。",
+      "因此，雇主抱怨他们没有获得所需的全部工人。"
+     ]
+    },
+    {
+     "index": 23,
+     "en": "The process is cumbersome, expensive, and unreliable.",
+     "correct": "这一流程繁琐、昂贵且不可靠。",
+     "distractors": [
+      "这一流程简便、廉价且可靠。",
+      "这一流程繁琐、廉价且可靠。",
+      "这一流程虽然繁琐，但既省钱又可靠。"
+     ]
+    },
+    {
+     "index": 24,
+     "en": "One survey found that bureaucratic delays led the average H-2A worker to arrive on the job 22 days late.",
+     "correct": "一项调查发现，官僚程序造成的延误使H-2A工人平均晚到岗22天。",
+     "distractors": [
+      "一项调查发现，官僚程序造成的延误使H-2A工人平均早到岗22天。",
+      "一项调查发现，官僚程序造成的延误使H-2A工人平均晚到岗12天。",
+      "一项调查发现，技术故障造成的延误使H-2A工人平均晚到岗22天。"
+     ]
+    },
+    {
+     "index": 25,
+     "en": "The shortage is compounded by federal immigration raids, which remove some workers and drive others underground.",
+     "correct": "联邦移民突击检查使这一短缺雪上加霜：一些工人被带走，另一些则被迫转入地下。",
+     "distractors": [
+      "联邦移民突击检查缓解了这一短缺：一些工人被带走，另一些则被迫转入地下。",
+      "联邦移民突击检查使这一短缺雪上加霜：一些工人被留下，另一些则主动公开身份。",
+      "州级移民突击检查使这一短缺雪上加霜：一些工人被带走，另一些则被迫转入地下。"
+     ]
+    },
+    {
+     "index": 26,
+     "en": "In a 2012 survey, 71 percent of tree-fruit growers and almost 80 percent of raisin and berry growers said they were short of labor.",
+     "correct": "在2012年的一项调查中，71%的树果种植者和近80%的葡萄干与浆果种植者表示他们缺少劳动力。",
+     "distractors": [
+      "在2012年的一项调查中，71%的树果种植者和近80%的葡萄干与浆果种植者表示他们劳动力充足。",
+      "在2012年的一项调查中，17%的树果种植者和近80%的葡萄干与浆果种植者表示他们缺少劳动力。",
+      "在2012年的一项调查中，71%的树果种植者和近80%的谷物种植者表示他们缺少劳动力。"
+     ]
+    },
+    {
+     "index": 27,
+     "en": "Some western farmers have responded by moving operations to Mexico.",
+     "correct": "一些西部农场主已作出回应，把经营业务迁往墨西哥。",
+     "distractors": [
+      "一些西部农场主已作出回应，把经营业务迁回美国。",
+      "一些东部农场主已作出回应，把经营业务迁往墨西哥。",
+      "一些西部农场主拒绝回应，仍把经营业务留在墨西哥。"
+     ]
+    },
+    {
+     "index": 28,
+     "en": "From 1998 to 2000, 14.5 percent of the fruit Americans consumed was imported.",
+     "correct": "1998年至2000年，美国人消费的水果中有14.5%是进口的。",
+     "distractors": [
+      "1998年至2000年，美国人消费的水果中有41.5%是进口的。",
+      "1998年至2000年，美国人消费的水果中有14.5%是出口的。",
+      "1988年至1990年，美国人消费的水果中有14.5%是进口的。"
+     ]
+    },
+    {
+     "index": 29,
+     "en": "Little more than a decade later, the share of imports was 25.8 percent.",
+     "correct": "仅仅十多年后，进口份额就达到了25.8%。",
+     "distractors": [
+      "仅仅十多年后，进口份额就下降到了25.8%。",
+      "仅仅十多年后，进口份额就达到了52.8%。",
+      "仅仅几年后，进口份额就达到了25.8%。"
+     ]
+    },
+    {
+     "index": 30,
+     "en": "In effect, the U.S.",
+     "correct": "实际上，美国……",
+     "distractors": [
+      "相反，美国……",
+      "实际上，中国……",
+      "总之，美国……"
+     ]
+    },
+    {
+     "index": 31,
+     "en": "can import food or it can import the workers who pick it.",
+     "correct": "可以进口食物，也可以进口采摘食物的工人。",
+     "distractors": [
+      "可以进口食物，但不能进口采摘食物的工人。",
+      "可以出口食物，也可以出口采摘食物的工人。",
+      "只能进口食物，无法进口采摘食物的工人。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2019-t4",
+   "year": 2019,
+   "textNum": 4,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Arnold Schwarzenegger, Dia Mirza and Adrian Grenier have a message for you: It’s easy to beat plastic.",
+     "correct": "阿诺德·施瓦辛格、迪亚·米尔扎和阿德里安·格兰尼要向你传达一个信息：战胜塑料很容易。",
+     "distractors": [
+      "阿诺德·施瓦辛格、迪亚·米尔扎和阿德里安·格兰尼要向你传达一个信息：战胜塑料很困难。",
+      "这三位名人要向你传达一个信息：使用塑料很容易。",
+      "阿诺德·施瓦辛格和另外两位政治家要向你传达一个信息：战胜塑料很容易。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "They’re part of a bunch of celebrities starring in a new video for World Environment Day – encouraging you, the consumer, to swap out your single-use plastic staples like straws and cutlery to combat the plastics crisis.",
+     "correct": "他们是一群参演世界环境日新宣传片的名人，目的是鼓励你——消费者——把吸管、餐具等一次性塑料常用品替换掉，以应对塑料危机。",
+     "distractors": [
+      "他们是一群参演世界环境日新宣传片的名人，目的是鼓励你——消费者——继续使用吸管、餐具等一次性塑料常用品，以应对塑料危机。",
+      "他们是一群参演世界环境日新宣传片的名人，目的是鼓励政府——而非消费者——把吸管、餐具等一次性塑料常用品替换掉，以应对塑料危机。",
+      "他们是一群参演世界环境日新宣传片的名人，目的是鼓励你——消费者——把吸管、餐具等一次性塑料常用品替换掉，以应对水资源危机。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "The key messages that have been put together for World Environment Day do include a call for governments to enact legislation to curb single-use plastics.",
+     "correct": "为世界环境日汇总的核心信息确实包含一项呼吁，即各国政府应立法限制一次性塑料制品。",
+     "distractors": [
+      "为世界环境日汇总的核心信息并不包含要求政府立法限制一次性塑料制品的内容。",
+      "为世界环境日汇总的核心信息确实包含一项呼吁，即各国政府应立法推广一次性塑料制品。",
+      "为世界环境日汇总的核心信息确实包含一项呼吁，即消费者应立法限制一次性塑料制品。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "But the overarching message is directed at individuals.",
+     "correct": "但最重要的信息是针对个人的。",
+     "distractors": [
+      "但最重要的信息是针对政府的。",
+      "但次要的信息才是针对个人的。",
+      "而且所有信息都是针对企业的。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "My concern with leaving it up to the individual, however, is our limited sense of what needs to be achieved.",
+     "correct": "然而，我担心把这件事完全交给个人，是因为我们对需要实现什么目标的认识很有限。",
+     "distractors": [
+      "然而，我担心把这件事完全交给个人，是因为我们对需要实现什么目标有充分认识。",
+      "然而，我赞成把这件事完全交给个人，因为我们对需要实现什么目标的认识很有限。",
+      "因此，我担心把这件事完全交给政府，是因为我们对需要实现什么目标的认识很有限。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "On their own, taking our own bags to the grocery store or quitting plastic straws, for example, will accomplish little and require very little of us.",
+     "correct": "例如，仅凭自带购物袋去杂货店或不再使用塑料吸管这类行为，收效甚微，对我们要求也很低。",
+     "distractors": [
+      "例如，自带购物袋去杂货店或不再使用塑料吸管这类行为，收效甚微，但对我们要求很高。",
+      "例如，自带购物袋去杂货店或不再使用塑料吸管这类行为，单独来看也能取得巨大成效，且对我们要求很低。",
+      "例如，购买购物袋或使用塑料吸管这类行为，收效甚微，对我们要求也很低。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "They could even be detrimental, satisfying a need to have “done our bit” without ever progressing onto bigger, bolder, more effective actions – a kind of “moral licensing” that allays our concerns and stops us doing more and asking more of those in charge.",
+     "correct": "这些行为甚至可能有害：它们满足了“我们已经尽了一份力”的心理需求，却从未推动我们采取更大、更大胆、更有效的行动——这是一种“道德许可”，它安抚我们的担忧，阻止我们做得更多，也阻止我们向掌权者提出更多要求。",
+     "distractors": [
+      "这些行为甚至可能有害：它们满足了“我们已经尽了一份力”的心理需求，并推动我们采取更大、更大胆、更有效的行动——这是一种“道德许可”，它加剧我们的担忧，促使我们做得更多。",
+      "这些行为总是有益的：它们满足了“我们已经尽了一份力”的心理需求，却从未推动我们采取更大、更有效的行动——这是一种“道德许可”，它安抚我们的担忧，阻止我们向掌权者提出更多要求。",
+      "这些行为甚至可能有害：它们满足了“我们没有尽力”的心理需求，却推动我们采取更大、更有效的行动——这是一种“道德许可”，它安抚我们的担忧，阻止我们做得更多。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "While the conversation around our environment and our responsibility toward it remains centered on shopping bags and straws, we’re ignoring the balance of power that implies that as “consumers” we must shop sustainably, rather than as “citizens” hold our governments and industries to account to push for real systemic change.",
+     "correct": "虽然围绕环境和我们的责任的讨论仍集中在购物袋和吸管上，但我们忽视了这样一种权力格局：它意味着我们作为“消费者”必须可持续地购物，而不是作为“公民”问责政府和产业界，以推动真正的系统性变革。",
+     "distractors": [
+      "虽然围绕环境和我们的责任的讨论仍集中在购物袋和吸管上，但我们忽视了这样一种权力格局：它意味着我们作为“公民”必须可持续地购物，而不是作为“消费者”问责政府和产业界。",
+      "由于围绕环境和我们的责任的讨论仍集中在购物袋和吸管上，我们认可这样一种权力格局：作为“消费者”必须可持续购物，作为“公民”也应问责政府。",
+      "虽然围绕环境的讨论仍集中在购物袋和吸管上，我们忽视了权力格局：作为“消费者”我们无需可持续购物，而应作为“公民”问责政府以推动真正的系统性变革。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "It’s important to acknowledge that the environment isn't everyone’s priority – or even most people’s.",
+     "correct": "必须承认，环境并非每个人的优先事项——甚至不是大多数人的优先事项。",
+     "distractors": [
+      "必须承认，环境是每个人的优先事项——至少是大多数人的优先事项。",
+      "值得注意的是，环境并非每个人的优先事项，但肯定是大多数人的优先事项。",
+      "必须否认，环境并非每个人的优先事项——甚至不是大多数人的优先事项。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "We shouldn't expect it to be.",
+     "correct": "我们不应指望它会成为所有人的优先事项。",
+     "distractors": [
+      "我们应当指望它会成为所有人的优先事项。",
+      "我们不应指望它会成为少数人的优先事项。",
+      "我们不应指望环境会成为少数人的优先事项。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "In her latest book, Why Good People Do Bad Environmental Things, Wellesley College professor Elizabeth R.",
+     "correct": "韦尔斯利学院教授伊丽莎白·R. 在她最新的著作《为什么好人会做对环境不利的事》中……",
+     "distractors": [
+      "韦尔斯利学院教授伊丽莎白·R. 在她最新的著作《为什么坏人会做对环境有利的事》中……",
+      "韦尔斯利学院教授伊丽莎白·R. 的旧作《为什么好人会做对环境不利的事》中……",
+      "哈佛大学教授伊丽莎白·R. 在她最新的著作《为什么好人会做对环境不利的事》中……"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "DeSombre argues that the best way to collectively change the behavior of large numbers of people is for the change to be structural.",
+     "correct": "德松布尔认为，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
+     "distractors": [
+      "德松布尔认为，要集体改变大量民众的行为，最好的办法是依赖个人自觉。",
+      "德松布尔否认，要集体改变大量民众的行为，最好的办法是让这种改变成为结构性的。",
+      "德松布尔认为，要改变少数人的行为，最好的办法是让这种改变成为结构性的。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "This might mean implementing policy such as a plastic tax that adds a cost to environmentally problematic action, or banning single-use plastics altogether.",
+     "correct": "这可能意味着实施塑料税之类的政策，为对环境不利的行为增加成本，或者干脆禁止一次性塑料制品。",
+     "distractors": [
+      "这可能意味着实施塑料税之类的政策，为对环境不利的行为降低成本，或者干脆禁止一次性塑料制品。",
+      "这可能意味着实施补贴政策，为对环境有益的行为增加成本，或者干脆推广一次性塑料制品。",
+      "这可能意味着实施塑料税之类的政策，为对环境不利的行为增加成本，但绝不会禁止一次性塑料制品。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "India has just announced it will “eliminate all single-use plastic in the country by 2022.” There are also incentive-based ways of making better environmental choices easier, such as ensuring recycling is at least as easy as trash disposal.",
+     "correct": "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
+     "distractors": [
+      "印度刚刚宣布，将“在2022年前消除国内所有一次性塑料制品”。此外，还有一些以惩罚为基础的方式，可以让更环保的选择变得更困难，例如确保回收比丢弃垃圾更麻烦。",
+      "印度刚刚宣布，将“在2022年前推广国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收至少和丢弃垃圾一样方便。",
+      "印度刚刚宣布，将“在2032年前消除国内所有一次性塑料制品”。此外，还有一些以激励为基础的方式，可以让更环保的选择变得更容易，例如确保回收比丢弃垃圾更麻烦。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "DeSombre isn't saying people should stop caring about the environment.",
+     "correct": "德松布尔并没有说人们应该不再关心环境。",
+     "distractors": [
+      "德松布尔是在说人们应该不再关心环境。",
+      "德松布尔并没有说人们应该更加关心环境。",
+      "德松布尔并没有说政府应该停止关心环境。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "It’s just that individual actions are too slow, she says, for that to be the only, or even primary, approach to changing widespread behavior.",
+     "correct": "她说，只是个人行动太慢了，不足以成为改变广泛行为模式的唯一途径，甚至不足以成为主要途径。",
+     "distractors": [
+      "她说，个人行动太快了，足以成为改变广泛行为模式的唯一途径，甚至主要途径。",
+      "她说，只是个人行动太慢了，因此应成为改变广泛行为模式的唯一途径。",
+      "她说，只是政府行动太慢了，不足以成为改变广泛行为模式的唯一途径，甚至不足以成为主要途径。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "None of this is about writing off the individual.",
+     "correct": "这一切都不是要否定个人的作用。",
+     "distractors": [
+      "这一切都是为了否定个人的作用。",
+      "这一切都不是要强调个人的作用。",
+      "这一切都不是要否定政府的作用。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "It’s just about putting things into perspective.",
+     "correct": "这只是为了更全面地看待问题。",
+     "distractors": [
+      "这只是为了断章取义地看待问题。",
+      "这只是为了彻底忽略问题。",
+      "这只是为了把问题夸大。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "We don’t have time to wait.",
+     "correct": "我们没有时间等待。",
+     "distractors": [
+      "我们有充足的时间等待。",
+      "我们没有时间行动，只能等待。",
+      "我们没有理由不等待。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "We need progressive policies that shape collective action (and rein in polluting businesses), alongside engaged citizens pushing for change.",
+     "correct": "我们需要能够塑造集体行动（并约束污染企业）的进步政策，也需要积极推动变革的公民。",
+     "distractors": [
+      "我们需要能够塑造集体行动（并扶持污染企业）的进步政策，也需要消极观望的公民。",
+      "我们只需要能够塑造集体行动的进步政策，不需要积极推动变革的公民。",
+      "我们需要能够阻碍集体行动（并约束污染企业）的保守政策，也需要积极推动变革的公民。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2020-t1",
+   "year": 2020,
+   "textNum": 1,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Rats and other animals need to be highly attuned to social signals from others so they can identify friends to cooperate with and enemies to avoid.",
+     "correct": "老鼠和其他动物需要对社会信号高度敏感，这样才能识别可以合作的友方和应当避开的敌人。",
+     "distractors": [
+      "老鼠和其他动物对社会信号并不敏感，因此难以识别可以合作的友方和应当避开的敌人。",
+      "老鼠和其他动物需要对社会信号高度敏感，以便识别应当避开的友方和可以合作的敌人。",
+      "只有老鼠需要对社会信号高度敏感，其他动物则不需要。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "To find out if this extends to non-living beings, Laleh Quinn at the University of California, San Diego, and her colleagues tested whether rats can detect social signals from robotic rats.",
+     "correct": "为了弄清这种能力是否也适用于非生命体，加州大学圣地亚哥分校的拉莱赫·奎因及其同事测试了老鼠能否识别机器鼠发出的社会信号。",
+     "distractors": [
+      "为了弄清这种能力是否只适用于生命体，加州大学圣地亚哥分校的拉莱赫·奎因及其同事测试了老鼠能否识别机器鼠发出的社会信号。",
+      "为了弄清这种能力是否适用于非生命体，斯坦福大学的拉莱赫·奎因及其同事测试了老鼠能否识别机器鼠发出的社会信号。",
+      "为了弄清老鼠能否向机器鼠发出社会信号，加州大学圣地亚哥分校的拉莱赫·奎因及其同事进行了测试。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "They housed eight adult rats with two types of robotic rat—one social and one asocial—for four days.",
+     "correct": "他们把八只成年老鼠与两种机器鼠——一种具有社交性，一种不具有社交性——放在一起饲养了四天。",
+     "distractors": [
+      "他们把八只成年老鼠与两种机器鼠——一种具有社交性，一种不具有社交性——放在一起饲养了十四天。",
+      "他们把八只幼年老鼠与两种机器鼠——一种具有社交性，一种不具有社交性——放在一起饲养了四天。",
+      "他们把两种成年老鼠与八只机器鼠——一种具有社交性，一种不具有社交性——放在一起饲养了四天。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "The robot rats were quite minimalist, resembling a chunkier version of a computer mouse with wheels to move around and colourful markings.",
+     "correct": "这些机器鼠相当简约，看起来像是更粗壮的电脑鼠标，装有轮子可以四处移动，还带有彩色标记。",
+     "distractors": [
+      "这些机器鼠相当复杂，看起来像是更粗壮的电脑鼠标，装有轮子可以四处移动，还带有彩色标记。",
+      "这些机器鼠相当简约，看起来像是更粗壮的电脑鼠标，但没有轮子，只能原地不动。",
+      "这些机器鼠相当简约，看起来像是更细小的电脑鼠标，装有轮子可以四处移动，但没有彩色标记。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "During the experiment, the social robot rat followed the living rats around, played with the same toys, and opened cage doors to let trapped rats escape.",
+     "correct": "在实验过程中，具有社交性的机器鼠跟着活老鼠四处活动，和它们玩同样的玩具，还会打开笼门让被困的老鼠逃走。",
+     "distractors": [
+      "在实验过程中，具有社交性的机器鼠跟着活老鼠四处活动，抢走了它们的玩具，并关上笼门阻止被困老鼠逃走。",
+      "在实验过程中，不具有社交性的机器鼠跟着活老鼠四处活动，和它们玩同样的玩具，还会打开笼门让被困老鼠逃走。",
+      "在实验过程中，具有社交性的机器鼠远离活老鼠，独自玩玩具，但会打开笼门让被困老鼠逃走。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Meanwhile, the asocial robot simply moved forwards and backwards and side to side.",
+     "correct": "与此同时，不具有社交性的机器鼠只是前后移动、左右移动。",
+     "distractors": [
+      "与此同时，具有社交性的机器鼠只是前后移动、左右移动。",
+      "与此同时，不具有社交性的机器鼠会跟着活老鼠四处活动并玩耍。",
+      "与此同时，不具有社交性的机器鼠只是上下跳动，从不左右移动。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Next, the researchers trapped the robots in cages and gave the rats the opportunity to release them by pressing a lever.",
+     "correct": "接下来，研究人员把机器鼠关进笼子，给活老鼠按下杠杆释放它们的机会。",
+     "distractors": [
+      "接下来，研究人员把活老鼠关进笼子，给机器鼠按下杠杆释放它们的机会。",
+      "接下来，研究人员把机器鼠关进笼子，但禁止活老鼠按下杠杆释放它们。",
+      "接下来，研究人员把机器鼠关进笼子，给活老鼠按下按钮打开笼门但不能释放它们的机会。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Across 18 trials each, the living rats were 52 per cent more likely on average to set the social robot free than the asocial one.",
+     "correct": "在每种情形各18次试验中，活老鼠平均而言释放具有社交性机器鼠的可能性比释放不具有社交性机器鼠高52%。",
+     "distractors": [
+      "在每种情形各18次试验中，活老鼠平均而言释放具有社交性机器鼠的可能性比释放不具有社交性机器鼠低52%。",
+      "在每种情形各18次试验中，活老鼠平均而言释放具有社交性机器鼠的可能性与释放不具有社交性机器鼠相同。",
+      "在每种情形各81次试验中，活老鼠平均而言释放具有社交性机器鼠的可能性比释放不具有社交性机器鼠高52%。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "This suggests that the rats perceived the social robot as a genuine social being, says Quinn.",
+     "correct": "奎因说，这表明老鼠把具有社交性的机器鼠视为真正的社会存在。",
+     "distractors": [
+      "奎因说，这表明老鼠把具有社交性的机器鼠视为没有生命的物体。",
+      "奎因说，这表明老鼠把不具有社交性的机器鼠视为真正的社会存在。",
+      "韦尔斯说，这表明老鼠把具有社交性的机器鼠视为真正的社会存在。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "The rats may have bonded more with the social robot because it displayed behaviors like communal exploring and playing.",
+     "correct": "老鼠可能因为具有社交性的机器鼠表现出共同探索和玩耍等行为而与它建立了更深的联系。",
+     "distractors": [
+      "老鼠可能因为具有社交性的机器鼠表现出共同探索和玩耍等行为而与它保持了距离。",
+      "老鼠可能因为不具有社交性的机器鼠表现出共同探索和玩耍等行为而与它建立了更深的联系。",
+      "老鼠可能因为具有社交性的机器鼠表现出攻击和躲避等行为而与它建立了更深的联系。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "This could lead to the rats better remembering having freed it earlier, and wanting the robot to return the favour when they get trapped, she says.",
+     "correct": "她说，这可能会让老鼠更好地记住自己此前释放过它，并在自己被困时希望机器鼠回报这份恩情。",
+     "distractors": [
+      "她说，这可能会让老鼠忘记自己此前释放过它，但在自己被困时仍希望机器鼠回报恩情。",
+      "她说，这可能会让机器鼠更好地记住自己此前释放过老鼠，并在老鼠被困时回报恩情。",
+      "她说，这可能会让老鼠更好地记住自己此前释放过它，并在自己被困时拒绝机器鼠的回报。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "“Rats have been shown to engage in multiple forms of reciprocal help and cooperation, including what is referred to as direct reciprocity where a rat will help another rat that has previously helped them,” says Quinn.",
+     "correct": "奎因说：“研究表明，老鼠会进行多种形式的互惠帮助与合作，包括所谓的直接互惠，即一只老鼠会帮助另一只此前帮助过它的老鼠。”",
+     "distractors": [
+      "奎因说：“研究表明，老鼠不会进行任何形式的互惠帮助与合作，包括所谓的直接互惠。”",
+      "奎因说：“研究表明，老鼠会进行多种形式的互惠帮助与合作，包括所谓的直接互惠，即一只老鼠会帮助另一只从未帮助过它的老鼠。”",
+      "威尔斯说：“研究表明，老鼠会进行多种形式的互惠帮助与合作，包括所谓的间接互惠，即一只老鼠会帮助另一只此前帮助过它的老鼠。”"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "The readiness of the rats to befriend the social robot was surprising given its minimal design.",
+     "correct": "鉴于这种机器鼠的设计如此简约，老鼠却愿意与它交朋友，这令人惊讶。",
+     "distractors": [
+      "鉴于这种机器鼠的设计如此复杂，老鼠却愿意与它交朋友，这并不令人意外。",
+      "鉴于这种机器鼠的设计如此简约，老鼠却愿意与它交朋友，这完全在意料之中。",
+      "鉴于这种机器鼠的设计如此简约，老鼠却拒绝与它交朋友，这令人惊讶。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "The robot was the same size as a regular rat but resembled a simple plastic box on wheels.",
+     "correct": "这种机器鼠与普通老鼠大小相同，但看起来像带轮子的简易塑料盒。",
+     "distractors": [
+      "这种机器鼠比普通老鼠大得多，看起来像带轮子的简易塑料盒。",
+      "这种机器鼠与普通老鼠大小相同，看起来像带轮子的精美金属盒。",
+      "这种机器鼠与普通老鼠大小相同，但没有轮子，看起来像简易塑料盒。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "“We’d assumed we’d have to give it a moving head and tail, facial features, and put a scent on it to make it smell like a real rat, but that wasn't necessary,”says Janet Wiles at the University of Queensland in Australia, who helped with the research.",
+     "correct": "参与研究的澳大利亚昆士兰大学的珍妮特·怀尔斯说：“我们原以为必须给它装上会动的头和尾巴、面部特征，还要弄上气味让它闻起来像真老鼠，但事实证明这些都不必要。”",
+     "distractors": [
+      "参与研究的澳大利亚昆士兰大学的珍妮特·怀尔斯说：“我们原以为必须给它装上会动的头和尾巴、面部特征，还要弄上气味让它闻起来像真老鼠，事实证明这些都很必要。”",
+      "参与研究的澳大利亚墨尔本大学的珍妮特·怀尔斯说：“我们原以为必须给它装上会动的头和尾巴、面部特征，还要弄上气味，事实证明这些都不必要。”",
+      "参与研究的澳大利亚昆士兰大学的珍妮特·怀尔斯说：“我们从来没想过要给它装头和尾巴、面部特征或气味，事实证明这些都不必要。”"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "The finding shows how sensitive rats are to social cues, even when they come from basic robots.",
+     "correct": "这一发现表明，老鼠对社会线索非常敏感，即使这些线索来自简单的机器人。",
+     "distractors": [
+      "这一发现表明，老鼠对社会线索并不敏感，尤其是当线索来自简单的机器人时。",
+      "这一发现表明，老鼠只对来自真实老鼠的社会线索敏感，对来自机器人的线索则不敏感。",
+      "这一发现表明，只有机器人才对社会线索敏感，老鼠则不然。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "says Wiles.",
+     "correct": "怀尔斯说。",
+     "distractors": [
+      "奎因说。",
+      "怀尔斯问道。",
+      "怀尔斯否认。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "Similarly, children tend to treat robots as if they are fellow beings, even when they display only simple social signals.",
+     "correct": "同样，孩子们往往把机器人当作同类对待，即便机器人只表现出简单的社会信号。",
+     "distractors": [
+      "同样，孩子们往往把机器人当作工具对待，尤其当机器人表现出简单的社会信号时。",
+      "相反，孩子们往往把机器人当作同类对待，但前提是机器人表现出复杂的社会信号。",
+      "同样，成年人往往把机器人当作同类对待，即便机器人只表现出简单的社会信号。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "“We humans seem to be fascinated by robots, and it turns out other animals are too,” says Wiles.",
+     "correct": "怀尔斯说：“我们人类似乎对机器人着迷，而事实证明其他动物也是如此。”",
+     "distractors": [
+      "怀尔斯说：“我们人类似乎对机器人着迷，但事实证明其他动物并非如此。”",
+      "怀尔斯说：“我们人类似乎对机器人感到恐惧，而事实证明其他动物也是如此。”",
+      "奎因说：“我们人类似乎对机器人着迷，而事实证明其他动物也是如此。”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2020-t2",
+   "year": 2020,
+   "textNum": 2,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "It is true that CEO pay has gone up—top ones may make 300 times the pay of typical workers on average, and since the mid-1970s, CEO pay for large publicly traded American corporations has, by varying estimates, gone up by about 500%.",
+     "correct": "首席执行官薪酬确实上涨了——最高者的收入可能是普通员工平均薪酬的300倍；而且自20世纪70年代中期以来，据不同估算，美国大型上市公司的首席执行官薪酬上涨了约500%。",
+     "distractors": [
+      "首席执行官薪酬确实上涨了——最高者的收入可能是普通员工平均薪酬的30倍；而且自20世纪70年代中期以来，据不同估算，美国大型上市公司的首席执行官薪酬上涨了约500%。",
+      "首席执行官薪酬确实下降了——最高者的收入可能是普通员工平均薪酬的300倍；而且自20世纪70年代中期以来，据不同估算，美国大型上市公司的首席执行官薪酬上涨了约500%。",
+      "首席执行官薪酬确实上涨了——最高者的收入可能是普通员工平均薪酬的300倍；而且自20世纪70年代中期以来，据不同估算，美国大型上市公司的首席执行官薪酬上涨了约50%。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "The typical CEO of a top American corporation now makes about $18.9 million a year.",
+     "correct": "如今，美国顶级公司的典型首席执行官年薪约为1890万美元。",
+     "distractors": [
+      "如今，美国顶级公司的典型首席执行官年薪约为189万美元。",
+      "如今，美国顶级公司的普通员工年薪约为1890万美元。",
+      "二十年前，美国顶级公司的典型首席执行官年薪约为1890万美元。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "The best model for understanding the growth of CEO pay is that of limited CEO talent in a world where business opportunities for the top firms are growing rapidly.",
+     "correct": "理解首席执行官薪酬增长的最佳模型是：在顶级公司商业机会迅速增长的世界里，首席执行官人才是有限的。",
+     "distractors": [
+      "理解首席执行官薪酬增长的最佳模型是：在顶级公司商业机会迅速萎缩的世界里，首席执行官人才是有限的。",
+      "理解首席执行官薪酬增长的最佳模型是：首席执行官人才是无限的，而顶级公司的商业机会在迅速增长。",
+      "理解首席执行官薪酬下降的最佳模型是：在顶级公司商业机会迅速增长的世界里，首席执行官人才是有限的。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "The efforts of America’ s highest-earning 1% have been one of the more dynamic elements of the global economy.",
+     "correct": "美国收入最高的1%人群的努力，一直是全球经济中较有活力的因素之一。",
+     "distractors": [
+      "美国收入最低的1%人群的努力，一直是全球经济中较有活力的因素之一。",
+      "美国收入最高的1%人群的努力，一直是全球经济中最缺乏活力的因素之一。",
+      "美国收入最高的10%人群的努力，一直是全球经济中较有活力的因素之一。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "It’s not popular to say.",
+     "correct": "这么说并不受欢迎。",
+     "distractors": [
+      "这么说很受欢迎。",
+      "这样说并不准确。",
+      "这样做并不受欢迎。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "but one reason their pay has gone up so much is that CEOs really have upped their game relative to many other workers in the U.S.",
+     "correct": "但他们的薪酬大幅上涨的一个原因是，相对于美国许多其他劳动者，首席执行官们确实提升了自身水平。",
+     "distractors": [
+      "但他们的薪酬大幅上涨的一个原因是，相对于美国许多其他劳动者，首席执行官们其实降低了自身水平。",
+      "他们薪酬大幅上涨的唯一原因是，美国许多其他劳动者的水平下降了。",
+      "但他们的薪酬大幅下降的一个原因是，相对于美国许多其他劳动者，首席执行官们确实提升了自身水平。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "economy.",
+     "correct": "美国经济。",
+     "distractors": [
+      "美国政坛。",
+      "美国社会。",
+      "中国经济。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Today’ s CEO, at least for major American firms, must have many more skills than simply being able to “run the company.” CEOs must have a good sense of financial markets and maybe even how the company should trade in them.They also need better public relations skills than their predecessors, as the costs of even a minor slipup can be significant.",
+     "correct": "如今的首席执行官，至少对美国大公司而言，必须具备比仅仅“管理公司”多得多的技能。首席执行官必须对金融市场有良好的判断力，甚至可能要懂得公司应如何在其中进行交易。他们还需要比前任更好的公关技能，因为即便是一个小失误，代价也可能十分重大。",
+     "distractors": [
+      "如今的首席执行官，至少对美国大公司而言，只需具备“管理公司”这一项技能。首席执行官不必了解金融市场，但需要比前任更好的公关技能。",
+      "如今的首席执行官必须具备比“管理公司”多得多的技能，但即使出现小的失误，代价也微不足道。",
+      "如今的首席执行官需要比前任更差的公关技能，因为小失误的代价十分重大。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Then there’s the fact that large American companies are much more globalized than ever before, with supply chains spread across a larger number of countries.",
+     "correct": "此外，美国大型公司比以往任何时候都更加全球化，其供应链分布在更多国家。",
+     "distractors": [
+      "此外，美国大型公司比以往任何时候都更不全球化，其供应链集中在少数国家。",
+      "此外，美国小型公司比以往任何时候都更加全球化，其供应链分布在更多国家。",
+      "此外，美国大型公司比以往任何时候都更加全球化，但其供应链集中在少数国家。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "To lead in that system requires knowledge that is fairly mind-boggling.",
+     "correct": "要在这种体系中发挥领导作用，需要相当令人难以想象的知识储备。",
+     "distractors": [
+      "要在这种体系中发挥领导作用，只需要非常有限的知识储备。",
+      "在这种体系中追随他人，需要相当令人难以想象的知识储备。",
+      "要在这种体系中发挥领导作用，并不需要任何知识储备。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "Plus, virtually all major American companies are becoming tech companies, one way or another.",
+     "correct": "此外，几乎所有美国大公司都在以某种方式变成科技公司。",
+     "distractors": [
+      "此外，几乎没有美国大公司正在变成科技公司。",
+      "此外，几乎所有美国小公司都在以某种方式变成科技公司。",
+      "此外，几乎所有美国大公司都在以某种方式变成制造公司。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "Beyond this, major CEOs still have to do all the day-to-day work they have always done.",
+     "correct": "除此之外，大公司的首席执行官仍必须完成他们一直以来所做的所有日常工作。",
+     "distractors": [
+      "除此之外，大公司的首席执行官不再需要完成他们一直以来所做的日常工作。",
+      "除此之外，普通员工仍必须完成首席执行官一直以来所做的所有日常工作。",
+      "除此之外，大公司的首席执行官只需完成部分日常工作，而非全部。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "The common idea that high CEO pay is mainly about ripping people off doesn't explain history very well.",
+     "correct": "认为首席执行官高薪主要是为了宰割他人的普遍看法，并不能很好地解释历史。",
+     "distractors": [
+      "认为首席执行官高薪主要是为了宰割他人的普遍看法，能够很好地解释历史。",
+      "认为首席执行官高薪主要是为了激励员工的普遍看法，并不能很好地解释历史。",
+      "认为首席执行官低薪主要是为了宰割他人的普遍看法，并不能很好地解释历史。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "By most measures, corporate governance has become a lot tighter and more rigorous since the 1970s.",
+     "correct": "按大多数衡量标准，自20世纪70年代以来，公司治理已变得严格和严谨得多。",
+     "distractors": [
+      "按大多数衡量标准，自20世纪70年代以来，公司治理已变得宽松和松散得多。",
+      "按大多数衡量标准，自20世纪90年代以来，公司治理已变得严格和严谨得多。",
+      "按少数衡量标准，公司治理自20世纪70年代以来基本没有变化。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "Yet it is principally during this period of stronger governance that CEO pay has been high and rising.",
+     "correct": "然而，恰恰是在这段治理更加强有力的时期，首席执行官薪酬一直居高不下并持续上涨。",
+     "distractors": [
+      "然而，恰恰是在这段治理更加强有力的时期，首席执行官薪酬一直处于低位并持续下降。",
+      "然而，恰恰是在这段治理更加薄弱的时期，首席执行官薪酬一直居高不下并持续上涨。",
+      "然而，恰恰是在这段治理更加强有力的时期，首席执行官薪酬才停止上涨。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "That suggests it is in the broader corporate interest to recruit top candidates for increasingly tough jobs.",
+     "correct": "这表明，为日益艰难的工作岗位招募顶尖人才符合公司更广泛的利益。",
+     "distractors": [
+      "这表明，为日益艰难的工作岗位招募顶尖人才不符合公司更广泛的利益。",
+      "这表明，为日益轻松的工作岗位招募顶尖人才符合公司更广泛的利益。",
+      "这表明，为日益艰难的工作岗位招募平庸人才符合公司更广泛的利益。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "Furthermore, the highest CEO salaries are paid to outside candidates, not to the cozy insider picks, another sign that high CEO pay is not some kind of depredation at the expense of the rest of the company.",
+     "correct": "此外，最高的首席执行官薪酬支付给外部候选人，而不是给受偏爱的内部人选，这再次表明高薪并非某种以公司其他人为代价的掠夺。",
+     "distractors": [
+      "此外，最高的首席执行官薪酬支付给受偏爱的内部人选，而不是外部候选人，这再次表明高薪并非掠夺。",
+      "此外，最高的首席执行官薪酬支付给外部候选人，这再次表明高薪正是以公司其他人为代价的掠夺。",
+      "此外，最低的首席执行官薪酬支付给外部候选人，而不是内部人选，这再次表明高薪并非掠夺。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "And the stock market reacts positively when companies tie CEO pay to, say, stock prices, a sign that those practices build up corporate value not just for the CEO.",
+     "correct": "当公司把首席执行官薪酬与股票价格等指标挂钩时，股市会作出积极反应，这表明这些做法为公司积累价值，而不只是为首席执行官谋利。",
+     "distractors": [
+      "当公司把首席执行官薪酬与股票价格等指标挂钩时，股市会作出消极反应，表明这些做法只为首席执行官谋利。",
+      "当公司把首席执行官薪酬与股票价格等指标脱钩时，股市会作出积极反应，表明这些做法为公司积累价值。",
+      "当公司把首席执行官薪酬与股票价格等指标挂钩时，股市会作出积极反应，表明这些做法只让首席执行官受益，而非公司。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2020-t3",
+   "year": 2020,
+   "textNum": 3,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Madrid was hailed as a public health beacon last November when it rolled out ambitious restrictions on the most polluting cars.",
+     "correct": "去年11月，马德里推出了针对污染最严重汽车的雄心勃勃的限制措施，因而被赞誉为公共卫生的灯塔。",
+     "distractors": [
+      "去年11月，马德里取消了针对污染最严重汽车的限制措施，因而被赞誉为公共卫生的灯塔。",
+      "去年11月，马德里推出了针对污染最严重汽车的雄心勃勃的限制措施，因而被批评为公共卫生的污点。",
+      "去年11月，马德里推出了针对最环保汽车的雄心勃勃的限制措施，因而被赞誉为公共卫生的灯塔。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Seven months and one election day later, a new conservative city council suspended enforcement of the clean air zone, a first step toward its possible demise.",
+     "correct": "七个月零一个选举日之后，新一届保守派市议会暂停了清洁空气区的执法，这是该区域可能走向终结的第一步。",
+     "distractors": [
+      "七个月零一个选举日之后，新一届保守派市议会加强了清洁空气区的执法，这是该区域可能走向终结的第一步。",
+      "七个月零一个选举日之后，新一届自由派市议会暂停了清洁空气区的执法，这是该区域可能走向终结的第一步。",
+      "七个月零一个选举日之后，新一届保守派市议会暂停了清洁空气区的执法，这标志着该区域将永久保留。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Mayor José Luis Martinez-Almeida made opposition to the zone a centrepiece of his election campaign, despite its success in improving air quality.",
+     "correct": "市长何塞·路易斯·马丁内斯-阿尔梅达把反对该区域作为其竞选活动的核心议题，尽管该区域在改善空气质量方面取得了成功。",
+     "distractors": [
+      "市长何塞·路易斯·马丁内斯-阿尔梅达把支持该区域作为其竞选活动的核心议题，尽管该区域在改善空气质量方面取得了成功。",
+      "市长何塞·路易斯·马丁内斯-阿尔梅达把反对该区域作为其竞选活动的核心议题，因为该区域未能改善空气质量。",
+      "市长佩德罗·桑切斯把反对该区域作为其竞选活动的核心议题，尽管该区域在改善空气质量方面取得了成功。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "A judge has now overruled the city's decision to stop levying fines, ordering them reinstated.",
+     "correct": "一名法官现已推翻该市停止征收罚款的决定，下令恢复征收。",
+     "distractors": [
+      "一名法官现已支持该市停止征收罚款的决定，下令取消征收。",
+      "一名法官现已推翻该市恢复征收罚款的决定，下令停止征收。",
+      "一名市长现已推翻该市停止征收罚款的决定，下令恢复征收。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "But with legal battles ahead, the zone's future looks uncertain at best.",
+     "correct": "但由于前方还有法律战，该区域的未来充其量只能说是充满不确定性。",
+     "distractors": [
+      "但由于前方还有法律战，该区域的未来一片光明。",
+      "尽管前方没有法律战，该区域的未来充其量只能说是充满不确定性。",
+      "但由于前方还有法律战，该区域将被立即废除。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Madrid's back and forth on clean air is a pointed reminder of the limits to the patchwork, city-by-city approach that characterises efforts on air pollution across Europe, Britain very much included.",
+     "correct": "马德里在清洁空气问题上的反复，尖锐地提醒人们：欧洲各地——包括英国——治理空气污染时采用的零打碎敲、各自为政的城市做法存在局限。",
+     "distractors": [
+      "马德里在清洁空气问题上的反复，尖锐地提醒人们：欧洲各地——包括英国——治理空气污染时采用的零打碎敲做法其实非常有效。",
+      "马德里在清洁空气问题上的一致立场，表明欧洲各地——包括英国——治理空气污染时采用的零打碎敲做法存在局限。",
+      "马德里在清洁空气问题上的反复，提醒人们：欧洲各地——不包括英国——治理空气污染时采用的统一做法存在局限。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Among other weaknesses, the measures cities must employ when left to tackle dirty air on their own are politically controversial, and therefore vulnerable.",
+     "correct": "除其他弱点外，城市在不得不自行应对空气污染时采取的措施在政治上颇具争议，因而容易受到冲击。",
+     "distractors": [
+      "除其他弱点外，城市在不得不自行应对空气污染时采取的措施在政治上毫无争议，因而十分稳固。",
+      "除其他弱点外，城市在得到国家支持时采取的措施在政治上颇具争议，因而容易受到冲击。",
+      "除其他弱点外，城市在不得不自行应对空气污染时采取的措施在经济上颇具争议，因而容易受到冲击。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "That's because they inevitably put the costs of cleaning the air on to individual drivers—who must pay fees or buy better vehicles—rather than on to the car manufacturers whose cheating is the real cause of our toxic pollution.",
+     "correct": "这是因为这些措施不可避免地把净化空气的成本转嫁给了个体司机——他们必须缴纳费用或购买更好的车辆——而不是转嫁给汽车制造商，而后者的作弊行为才是我们有毒污染的真正原因。",
+     "distractors": [
+      "这是因为这些措施不可避免地把净化空气的成本转嫁给了汽车制造商——而不是转嫁给个体司机，尽管制造商才是污染的真正原因。",
+      "这是因为这些措施不可避免地把净化空气的成本转嫁给了个体司机——而不是汽车制造商，但个体司机的作弊行为才是污染的真正原因。",
+      "这是因为这些措施把净化空气的成本同时转嫁给了个体司机和汽车制造商，而后者才是污染的真正原因。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "It's not hard to imagine a similar reversal happening in London.",
+     "correct": "不难想象伦敦也会发生类似的逆转。",
+     "distractors": [
+      "很难想象伦敦也会发生类似的逆转。",
+      "不难想象伦敦会避免发生类似的逆转。",
+      "不难想象巴黎也会发生类似的逆转。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "The new ultra-low emission zone (Ulez) is likely to be a big issue in next year's mayoral election.",
+     "correct": "新的超低排放区（Ulez）很可能成为明年市长选举中的一大议题。",
+     "distractors": [
+      "新的超低排放区（Ulez）很可能不会成为明年市长选举的议题。",
+      "新的超低排放区（Ulez）很可能成为今年市长选举中的一大议题。",
+      "新的高排放区（Ulez）很可能成为明年市长选举中的一大议题。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "And if Sadiq Khan wins and extends it to the North and South Circular roads in 2021 as he intends, it is sure to spark intense opposition from the far larger number of motorists who will then be affected.",
+     "correct": "如果萨迪克·汗获胜并按计划在2021年将其扩展到北环路和南环路，那必然会引发届时将受影响的、数量多得多的驾车者的强烈反对。",
+     "distractors": [
+      "如果萨迪克·汗获胜并按计划在2021年将其扩展到北环路和南环路，那必然会得到届时将受影响的、数量多得多的驾车者的强烈支持。",
+      "如果萨迪克·汗落败并按计划在2021年将其扩展到北环路和南环路，那必然会引发受影响驾车者的强烈反对。",
+      "如果萨迪克·汗获胜并按计划在2012年将其扩展到北环路和南环路，那必然会引发受影响驾车者的强烈反对。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "It's not that measures such as London's Ulez are useless.",
+     "correct": "这并不是说伦敦的超低排放区等措施毫无用处。",
+     "distractors": [
+      "这就是说伦敦的超低排放区等措施毫无用处。",
+      "这并不是说伦敦的超低排放区等措施非常有用。",
+      "这并不是说伦敦的拥堵费等措施毫无用处。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Far from it.",
+     "correct": "恰恰相反。",
+     "distractors": [
+      "正是如此。",
+      "距离很远。",
+      "大致如此。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Local officials are using the levers that are available to them to safeguard residents' health in the face of a serious threat.",
+     "correct": "面对严重威胁，地方官员正在利用他们可用的手段来保障居民健康。",
+     "distractors": [
+      "面对严重威胁，地方官员正在放弃他们可用的手段，任由居民健康受损。",
+      "面对并不严重的威胁，地方官员正在利用他们可用的手段来保障居民健康。",
+      "面对严重威胁，国家官员正在利用他们可用的手段来保障居民健康。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "The zones do deliver some improvements to air quality, and the science tells us that means real health benefits.",
+     "correct": "这些区域确实在一定程度上改善了空气质量，而科学告诉我们，这意味着实实在在的健康益处。",
+     "distractors": [
+      "这些区域确实在一定程度上改善了空气质量，但科学告诉我们，这并不意味着真正的健康益处。",
+      "这些区域并未改善空气质量，因此也谈不上健康益处。",
+      "这些区域确实在一定程度上改善了空气质量，而科学告诉我们，这意味着潜在的健康风险。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "But mayors and councilors can only do so much about a problem that is far bigger than any one city or town.",
+     "correct": "但面对一个远非任何单一城市或城镇所能解决的问题，市长和市议员能做的终究有限。",
+     "distractors": [
+      "面对一个远非任何单一城市或城镇所能解决的问题，市长和市议员能够彻底解决它。",
+      "面对一个仅限于个别城市的问题，市长和市议员能做的终究有限。",
+      "面对一个远非任何单一城市或城镇所能解决的问题，国家领导人能做的终究有限。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "They are acting because national governments—Britain's and others across Europe—have failed to do so.",
+     "correct": "他们之所以采取行动，是因为各国政府——英国政府以及欧洲其他国家的政府——未能这样做。",
+     "distractors": [
+      "他们之所以采取行动，是因为各国政府——英国政府以及欧洲其他国家的政府——已经这样做了。",
+      "他们之所以停止行动，是因为各国政府——英国政府以及欧洲其他国家的政府——未能这样做。",
+      "他们之所以采取行动，是因为地方政府——英国地方政府以及欧洲其他地方当局——未能这样做。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "Restrictions that keep highly polluting cars out of certain areas—city centres, “school streets”, even individual roads—are a response to the absence of a larger effort to properly enforce existing regulations and require auto companies to bring their vehicles into compliance.",
+     "correct": "把高污染汽车挡在某些区域——市中心、“学校街”，甚至个别道路——之外的限制措施，是对如下情况的回应：各方没有作出更大努力来妥善执行现行法规，并要求汽车公司使其车辆符合规定。",
+     "distractors": [
+      "把高污染汽车挡在某些区域之外的限制措施，是对如下情况的回应：各方已经作出更大努力来妥善执行现行法规，并要求汽车公司使其车辆符合规定。",
+      "把高污染汽车引入某些区域——市中心、“学校街”，甚至个别道路——的限制措施，是对缺乏更大努力的回应。",
+      "把高污染汽车挡在某些区域之外的限制措施，是对如下情况的回应：各方没有作出更大努力，但汽车公司已经使其车辆符合规定。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "Wales has introduced special low speed limits to minimise pollution.",
+     "correct": "威尔士已出台特别的低速限制，以尽量减少污染。",
+     "distractors": [
+      "威尔士已出台特别的高速限制，以尽量减少污染。",
+      "威尔士已取消特别的低速限制，以尽量减少污染。",
+      "苏格兰已出台特别的低速限制，以尽量减少污染。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "We're doing everything but insist that manufacturers clean up their cars.",
+     "correct": "我们正在想尽一切办法，唯独没有坚持要求制造商清洁他们的汽车。",
+     "distractors": [
+      "我们正在想尽一切办法，包括坚持要求制造商清洁他们的汽车。",
+      "我们什么也没做，只坚持要求制造商清洁他们的汽车。",
+      "我们正在想尽一切办法，唯独没有坚持要求制造商生产更多汽车。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2020-t4",
+   "year": 2020,
+   "textNum": 4,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "Now that members of Generation Z are graduating college this spring—the most commonly-accepted definition says this generation was born after 1995, give or take a year—the attention has been rising steadily in recent weeks.",
+     "correct": "由于Z世代成员今年春天即将大学毕业——最普遍接受的定义认为这一代人出生于1995年之后，前后相差约一年——近几周来，外界对他们的关注稳步上升。",
+     "distractors": [
+      "由于Z世代成员今年春天即将大学毕业——最普遍接受的定义认为这一代人出生于1995年之前，前后相差约一年——近几周来，外界对他们的关注稳步上升。",
+      "由于千禧一代成员今年春天即将大学毕业——最普遍接受的定义认为这一代人出生于1995年之后——近几周来，外界对他们的关注稳步下降。",
+      "由于Z世代成员今年春天即将大学毕业——最普遍接受的定义认为这一代人出生于1985年之后——近几周来，外界对他们的关注稳步上升。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Gen Zs are about to hit the streets looking for work in a labor market that’s tighter than it's been in decades.",
+     "correct": "Z世代即将步入社会寻找工作，而劳动力市场比几十年来任何时候都更加紧张。",
+     "distractors": [
+      "Z世代即将步入社会寻找工作，而劳动力市场比几十年来任何时候都更加宽松。",
+      "Z世代正在街头抗议，要求改善几十年来最紧张的劳动力市场。",
+      "千禧一代即将步入社会寻找工作，而劳动力市场比几十年来任何时候都更加紧张。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "And employers are planning on hiring about 17 percent more new graduates for jobs in the U.S.",
+     "correct": "而且，雇主计划在美国的岗位上多招聘约17%的新毕业生。",
+     "distractors": [
+      "而且，雇主计划在美国的岗位上少招聘约17%的新毕业生。",
+      "而且，雇主计划在美国的岗位上多招聘约71%的新毕业生。",
+      "而且，雇员计划在美国的岗位上多招聘约17%的新毕业生。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "this year than last, according to a survey conducted by the National Association of Colleges and Employers.",
+     "correct": "据美国大学与雇主协会进行的一项调查，这一数字今年高于去年。",
+     "distractors": [
+      "据美国大学与雇主协会进行的一项调查，这一数字今年低于去年。",
+      "据美国劳工部进行的一项调查，这一数字今年高于去年。",
+      "据美国大学与雇主协会进行的一项调查，这一数字去年高于今年。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "Everybody wants to know how the people who will soon inhabit those empty office cubicles will differ from those who came before them.",
+     "correct": "大家都想知道，不久将坐进那些空办公隔间的人与他们的前辈会有何不同。",
+     "distractors": [
+      "大家都想知道，不久将离开那些空办公隔间的人与他们的前辈会有何不同。",
+      "没人想知道，不久将坐进那些空办公隔间的人与他们的前辈会有何不同。",
+      "大家都想知道，不久将坐进那些空办公隔间的人与他们的同龄人会有何不同。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "If “entitled” is the most common adjective, fairly or not, applied to millennials (those born between 1981 and 1995), the catchwords for Generation Z are practical and cautious.",
+     "correct": "如果说“自以为应得”是最常用来形容千禧一代（1981年至1995年出生的人）的形容词——无论公平与否——那么Z世代的关键词则是务实和谨慎。",
+     "distractors": [
+      "如果说“自以为应得”是最常用来形容Z世代的形容词，那么千禧一代的关键词则是务实和谨慎。",
+      "如果说“务实谨慎”是最常用来形容千禧一代的形容词，那么Z世代的关键词则是“自以为应得”。",
+      "如果说“自以为应得”是最常用来形容千禧一代的形容词，那么Z世代的关键词则是冒险和冲动。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "According to the career counselors and experts who study them, Generation Zs are clear-eyed, economic pragmatists.",
+     "correct": "据研究他们的职业顾问和专家说，Z世代是头脑清醒的经济务实主义者。",
+     "distractors": [
+      "据研究他们的职业顾问和专家说，Z世代是天真的经济理想主义者。",
+      "据研究他们的职业顾问和专家说，千禧一代是头脑清醒的经济务实主义者。",
+      "据研究他们的职业顾问和专家说，Z世代是头脑清醒的环保主义者。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Despite graduating into the best economy in the past 50 years, Gen Zs know what an economic train wreck looks like.",
+     "correct": "尽管Z世代毕业时赶上了过去50年来最好的经济，但他们知道经济灾难是什么样子。",
+     "distractors": [
+      "尽管Z世代毕业时赶上了过去50年来最差的经济，但他们知道经济灾难是什么样子。",
+      "因为Z世代毕业时赶上了过去50年来最好的经济，所以他们不知道经济灾难是什么样子。",
+      "尽管Z世代毕业时赶上了过去50年来最好的经济，但他们不知道经济灾难是什么样子。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "They were impressionable kids during the crash of 2008, when many of their parents lost their jobs or their life savings or both.",
+     "correct": "在2008年经济危机期间，他们还是易受影响的孩子，当时他们的许多父母失去了工作、毕生积蓄，或两者皆失。",
+     "distractors": [
+      "在2008年经济危机期间，他们还是易受影响的孩子，当时他们的许多父母保住了工作和毕生积蓄。",
+      "在2008年经济危机期间，他们的父母大多失去了工作和积蓄，但他们当时已经成年。",
+      "在2018年经济危机期间，他们还是易受影响的孩子，当时他们的许多父母失去了工作或积蓄。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "They aren't interested in taking any chances.",
+     "correct": "他们对冒任何风险都不感兴趣。",
+     "distractors": [
+      "他们非常热衷于冒任何风险。",
+      "他们只对冒一点风险感兴趣。",
+      "他们对把握任何机会都不感兴趣。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "The booming economy seems to have done little to assuage this underlying generational sense of anxious urgency, especially for those who have college debt.",
+     "correct": "繁荣的经济似乎几乎没有缓解这一代人与生俱来的焦虑紧迫感，尤其是对那些背负大学债务的人来说。",
+     "distractors": [
+      "繁荣的经济似乎极大地缓解了这一代人与生俱来的焦虑紧迫感，尤其是对那些背负大学债务的人来说。",
+      "繁荣的经济似乎几乎没有缓解这一代人的焦虑紧迫感，但只影响那些没有大学债务的人。",
+      "萧条的经济似乎几乎没有缓解这一代人与生俱来的焦虑紧迫感，尤其是对那些背负大学债务的人来说。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "College loan balances in the U.S.",
+     "correct": "美国的大学贷款余额……",
+     "distractors": [
+      "英国的大学贷款余额……",
+      "美国的大学学费收入……",
+      "美国的学生信用卡余额……"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "now stand at a record $1.5 trillion, according to the Federal Reserve.",
+     "correct": "据美联储数据，目前达到创纪录的1.5万亿美元。",
+     "distractors": [
+      "据美联储数据，目前达到创纪录的1.5亿美元。",
+      "据美国教育部数据，目前达到创纪录的1.5万亿美元。",
+      "据美联储数据，目前降至1.5万亿美元。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "One survey from Accenture found that 88 percent of graduating seniors this year chose their major with a job in mind.",
+     "correct": "埃森哲的一项调查发现，今年88%的应届毕业生在选择专业时考虑到了就业。",
+     "distractors": [
+      "埃森哲的一项调查发现，今年18%的应届毕业生在选择专业时考虑到了就业。",
+      "埃森哲的一项调查发现，今年88%的应届毕业生在选择专业时没有考虑就业。",
+      "麦肯锡的一项调查发现，今年88%的应届毕业生在选择专业时考虑到了就业。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "In a 2019 survey of University of Georgia students, meanwhile, the career office found the most desirable trait in a future employer was the ability to offer secure employment (followed by professional development and training, and then inspiring purpose).",
+     "correct": "与此同时，在2019年对佐治亚大学学生进行的一项调查中，职业办公室发现，未来雇主最令人看重的特质是能够提供稳定的工作（其次是职业发展与培训，再次是鼓舞人心的目标感）。",
+     "distractors": [
+      "与此同时，在2019年对佐治亚大学学生进行的一项调查中，职业办公室发现，未来雇主最令人看重的特质是能够提供高薪（其次是职业发展与培训，再次是鼓舞人心的目标感）。",
+      "与此同时，在2019年对佐治亚大学学生进行的一项调查中，职业办公室发现，未来雇主最令人看重的特质是能够提供灵活的工作时间（其次是职业发展与培训，再次是鼓舞人心的目标感）。",
+      "与此同时，在2019年对佐治亚大学学生进行的一项调查中，职业办公室发现，未来雇主最令人看重的特质是能够提供稳定的工作（其次是鼓舞人心的目标感，再次是职业发展与培训）。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Job security or stability was the second most important career goal(work-life balance was number one), followed by a sense of being dedicated to a cause or to feel good about serving the greater good.",
+     "correct": "工作保障或稳定性是第二重要的职业目标（工作与生活的平衡排在第一位），其次是致力于某项事业或为服务更大利益而感到满足。",
+     "distractors": [
+      "工作保障或稳定性是最重要的职业目标（工作与生活的平衡排在第二位），其次是致力于某项事业或为服务更大利益而感到满足。",
+      "工作保障或稳定性是第二重要的职业目标（工作与生活的平衡排在第一位），其次是获得更高的薪酬。",
+      "工作与生活的平衡是第二重要的职业目标（工作保障排在第一位），其次是致力于某项事业或为服务更大利益而感到满足。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "That’s a big change from the previous generation.",
+     "correct": "这与上一代人相比是一个巨大的变化。",
+     "distractors": [
+      "这与上一代人相比几乎没有什么变化。",
+      "这对下一代人来说是一个巨大的变化。",
+      "这与上一代人相比是一个微小的变化。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "“Millennials wanted more flexibility in their lives,” notes Tanya Michelsen, Associate Director of YouthSight, a UK-based brand manager that conducts regular 60-day surveys of British youth, in findings that might just as well apply to American youth.",
+     "correct": "英国品牌管理机构YouthSight的副总监坦娅·米歇尔森指出：“千禧一代希望生活中有更多灵活性。”该机构定期对英国青年进行为期60天的调查，其研究结果或许同样适用于美国青年。",
+     "distractors": [
+      "英国品牌管理机构YouthSight的副总监坦娅·米歇尔森指出：“千禧一代希望生活中有更少灵活性。”其研究结果或许同样适用于美国青年。",
+      "美国品牌管理机构YouthSight的副总监坦娅·米歇尔森指出：“千禧一代希望生活中有更多灵活性。”其研究结果只适用于英国青年。",
+      "英国品牌管理机构YouthSight的副总监坦娅·米歇尔森指出：“Z世代希望生活中有更多灵活性。”其研究结果或许同样适用于美国青年。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "“Generation Zs are looking for more certainty and stability, because of the rise of the gig economy.",
+     "correct": "由于零工经济的兴起，Z世代正在寻求更多的确定性和稳定性。",
+     "distractors": [
+      "由于零工经济的兴起，Z世代正在寻求更多的冒险和变化。",
+      "尽管零工经济衰落，Z世代正在寻求更多的确定性和稳定性。",
+      "由于零工经济的兴起，千禧一代正在寻求更多的确定性和稳定性。"
+     ]
+    },
+    {
+     "index": 20,
+     "en": "They have trouble seeing a financial future and they are quite risk averse.”",
+     "correct": "他们难以看清自己的财务未来，而且相当厌恶风险。”",
+     "distractors": [
+      "他们能清楚看到自己的财务未来，而且相当厌恶风险。”",
+      "他们难以看清自己的财务未来，而且相当喜欢冒险。”",
+      "他们难以看清自己的财务未来，而且完全不在乎风险。”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2021-t1",
+   "year": 2021,
+   "textNum": 1,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "“Reskilling” is something that sounds like a buzzword but is actually a requirement if we plan to have a future where a lot of would-be workers do not get left behind.",
+     "correct": "“技能重塑”听起来像是一个流行词，但如果我们希望未来有大量潜在劳动者不被落下，它实际上是一项必需。",
+     "distractors": [
+      "“技能重塑”听起来像是一个流行词，而且如果我们希望未来有大量潜在劳动者被落下，它实际上是一项必需。",
+      "“技能重塑”听起来像是一个过时的概念，但如果我们希望未来有大量潜在劳动者不被落下，它实际上是一项必需。",
+      "“技能重塑”听起来像是一个流行词，但如果我们希望未来只有少数潜在劳动者不被落下，它实际上是一项必需。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "We know we are moving into a period where the jobs in demand will change rapidly, as will the requirements of the jobs that remain.",
+     "correct": "我们知道，我们正在进入这样一个时期：需求旺盛的工作将迅速变化，留存下来的工作的要求也将迅速变化。",
+     "distractors": [
+      "我们知道，我们正在进入这样一个时期：需求旺盛的工作将迅速变化，而留存下来的工作的要求将保持不变。",
+      "我们知道，我们正在进入这样一个时期：需求旺盛的工作将保持不变，而留存下来的工作的要求将迅速变化。",
+      "我们不知道我们正在进入这样一个时期：需求旺盛的工作将迅速变化，留存下来的工作的要求也将迅速变化。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Research by the World Economic Forum finds that on average 42 per cent of the“core skills”within job roles will change by 2022.",
+     "correct": "世界经济论坛的研究发现，到2022年，工作岗位中的“核心技能”平均将有42%发生变化。",
+     "distractors": [
+      "世界经济论坛的研究发现，到2022年，工作岗位中的“核心技能”平均只有4.2%发生变化。",
+      "世界经济论坛的研究发现，到2022年，工作岗位中的“核心技能”平均将有42%保持不变。",
+      "世界银行的研究发现，到2022年，工作岗位中的“核心技能”平均将有42%发生变化。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "That is a very short timeline.",
+     "correct": "这是一个非常短的时间表。",
+     "distractors": [
+      "这是一个非常长的时间表。",
+      "这是一个非常短的时间线，但无需担心。",
+      "那是一段非常短的历史。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "The question of who should pay for reskilling is a thorny one.",
+     "correct": "谁应为技能重塑买单，是一个棘手的问题。",
+     "distractors": [
+      "谁应为技能重塑买单，是一个简单的问题。",
+      "谁应为技能重塑付费，是一个无关紧要的问题。",
+      "谁应从技能重塑中获利，是一个棘手的问题。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "For individual companies, the temptation is always to let go of workers whose skills are no longer in demand and replace them with those whose skills are.",
+     "correct": "对单个公司而言，诱惑始终是解雇技能不再被需要的员工，并用技能仍被需要的人替代他们。",
+     "distractors": [
+      "对单个公司而言，诱惑始终是留住技能不再被需要的员工，而拒绝招聘技能被需要的人。",
+      "对单个公司而言，诱惑始终是解雇技能仍被需要的员工，并用技能不再被需要的人替代他们。",
+      "对政府而言，诱惑始终是解雇技能不再被需要的员工，并用技能被需要的人替代他们。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "That does not always happen.",
+     "correct": "这种情况并不总是发生。",
+     "distractors": [
+      "这种情况总是发生。",
+      "这种情况从未发生。",
+      "这种情况很少不发生。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "AT&T is often given as the gold standard of a company who decided to do a massive reskilling program rather than go with a fire-and-hire strategy.",
+     "correct": "美国电话电报公司（AT&T）常被视为典范：它决定实施大规模技能重塑计划，而不是采取“先解雇再招聘”的策略。",
+     "distractors": [
+      "美国电话电报公司（AT&T）常被视为典范：它决定放弃大规模技能重塑计划，转而采取“先解雇再招聘”的策略。",
+      "美国电话电报公司（AT&T）常被视为反例：它决定实施大规模技能重塑计划，而不是采取“先解雇再招聘”的策略。",
+      "美国国际商用机器公司（IBM）常被视为典范：它决定实施大规模技能重塑计划，而不是采取“先解雇再招聘”的策略。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Other companies including Amazon and Disney had also pledged to create their own plans.",
+     "correct": "包括亚马逊和迪士尼在内的其他公司也承诺制定自己的计划。",
+     "distractors": [
+      "包括亚马逊和迪士尼在内的其他公司拒绝制定自己的计划。",
+      "包括谷歌和迪士尼在内的其他公司也承诺制定自己的计划。",
+      "只有亚马逊和迪士尼承诺制定自己的计划，其他公司没有。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "When the skills mismatch is in the broader economy though, the focus usually turns to government to handle.",
+     "correct": "不过，当技能错配出现在更广泛的经济层面时，人们的关注点通常会转向由政府来处理。",
+     "distractors": [
+      "不过，当技能错配出现在更广泛的经济层面时，人们的关注点通常会转向由企业来处理。",
+      "因此，当技能错配出现在更广泛的经济层面时，人们的关注点通常会转向由政府来处理。",
+      "不过，当技能错配只出现在个别企业时，人们的关注点通常会转向由政府来处理。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "Efforts in Canada and elsewhere have been arguably languid at best, and have given us a situation where we frequently hear of employers begging for workers, even at times and in regions where unemployment is high.",
+     "correct": "加拿大及其他地方的努力往好里说也只能算迟缓，这造成了一种局面：我们经常听说雇主恳求招到工人，甚至是在失业率高的时期和地区。",
+     "distractors": [
+      "加拿大及其他地方的努力往好里说也只能算迟缓，这造成了一种局面：我们经常听说工人恳求雇主提供岗位，甚至是在失业率高的时期和地区。",
+      "加拿大及其他地方的努力非常积极，这造成了一种局面：雇主不再缺工人，即使是在失业率高的时期和地区。",
+      "加拿大及其他地方的努力往好里说也只能算迟缓，这造成了一种局面：我们经常听说雇主恳求招到工人，但只在失业率低的时期和地区。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "With the pandemic, unemployment is very high indeed.",
+     "correct": "由于疫情，失业率确实非常高。",
+     "distractors": [
+      "尽管有疫情，失业率并不高。",
+      "由于疫情，就业率确实非常高。",
+      "由于疫情，失业率只是略有上升。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "In February, at 3.5 per cent and 5.5 per cent respectively, unemployment rates in Canada and the United States were at generational lows and worker shortages were everywhere.",
+     "correct": "今年2月，加拿大和美国的失业率分别为3.5%和5.5%，处于一代人以来的低点，工人短缺随处可见。",
+     "distractors": [
+      "今年2月，加拿大和美国的失业率分别为5.5%和3.5%，处于一代人以来的低点，工人短缺随处可见。",
+      "今年2月，加拿大和美国的失业率分别为3.5%和5.5%，处于一代人以来的高点，工人短缺随处可见。",
+      "今年2月，加拿大和美国的失业率分别为3.5%和5.5%，处于一代人以来的低点，工人过剩随处可见。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "As of May, those rates had spiked up to 13.3 per cent and 13.7 per cent, and although many worker shortages had disappeared, not all had done so.",
+     "correct": "到5月，这两个失业率分别飙升至13.3%和13.7%；尽管许多工人短缺现象已经消失，但并非全部消失。",
+     "distractors": [
+      "到5月，这两个失业率分别降至13.3%和13.7%；尽管许多工人短缺现象已经消失，但并非全部消失。",
+      "到5月，这两个失业率分别飙升至13.3%和13.7%；而且所有工人短缺现象都已消失。",
+      "到5月，这两个失业率分别飙升至31.3%和31.7%；尽管许多工人短缺现象已经消失，但并非全部消失。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "In the medical field, to take an obvious example, the pandemic meant that there were still clear shortages of doctors, nurses and other medical personnel.",
+     "correct": "举一个明显的例子，在医疗领域，疫情意味着医生、护士及其他医务人员仍然明显短缺。",
+     "distractors": [
+      "举一个明显的例子，在医疗领域，疫情意味着医生、护士及其他医务人员已经明显过剩。",
+      "举一个明显的例子，在教育领域，疫情意味着医生、护士及其他医务人员仍然明显短缺。",
+      "举一个明显的例子，在医疗领域，疫情意味着只有医生仍然明显短缺，护士及其他人员并不短缺。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Of course, it is not like you can take an unemployed waiter and train him to be a doctor in a few weeks, no matter who pays for it.",
+     "correct": "当然，无论由谁出资，你都不可能把一个失业的服务员培训几周就让他成为医生。",
+     "distractors": [
+      "当然，只要有人出资，你就可以把一个失业的服务员培训几周就让他成为医生。",
+      "当然，无论由谁出资，你都不可能把一个失业的医生培训几周就让他成为服务员。",
+      "当然，无论由谁出资，你都不可能把一个失业的服务员培训几个月就让他成为医生。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "But even if you cannot close that gap, maybe you can close others, and doing so would be to the benefit of all concerned.",
+     "correct": "但即便你无法弥合这一差距，也许可以弥合其他差距，而这样做将有利于所有相关方。",
+     "distractors": [
+      "但即便你无法弥合这一差距，也许可以弥合其他差距，而这样做只会损害所有相关方。",
+      "但如果你能弥合这一差距，也许也能弥合其他差距，而这样做将有利于所有相关方。",
+      "但即便你无法弥合这一差距，也许可以弥合其他差距，而这样做只对政府有利。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "That seems to be the case in Sweden: When forced to furlough 90 per cent of their cabin staff, Scandinavian Airlines decided to start up a short retraining program that reskilled the laid-off workers to support hospital staff.",
+     "correct": "瑞典似乎就是这种情况：当被迫让90%的客舱员工休假时，北欧航空决定启动一项短期再培训计划，让被裁员工接受技能重塑，以支援医院工作人员。",
+     "distractors": [
+      "瑞典似乎就是这种情况：当被迫让10%的客舱员工休假时，北欧航空决定启动一项短期再培训计划，让被裁员工接受技能重塑，以支援医院工作人员。",
+      "瑞士似乎就是这种情况：当被迫让90%的客舱员工休假时，北欧航空决定启动一项短期再培训计划，让被裁员工接受技能重塑，以支援医院工作人员。",
+      "瑞典似乎就是这种情况：当被迫让90%的客舱员工休假时，北欧航空决定取消一项短期再培训计划，让被裁员工支援医院工作人员。"
+     ]
+    },
+    {
+     "index": 19,
+     "en": "The effort was a collective one and involved other companies as well as a Swedish university.",
+     "correct": "这一努力是集体性的，涉及其他公司以及一所瑞典大学。",
+     "distractors": [
+      "这一努力是个别公司的行为，只涉及一所瑞典大学。",
+      "这一努力是集体性的，但只涉及其他公司，不包括瑞典大学。",
+      "这一努力是集体性的，涉及其他公司以及一所挪威大学。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2021-t2",
+   "year": 2021,
+   "textNum": 2,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "With the global population predicted to hit close to 10 billion by 2050, and forecasts that agricultural production in some regions will need to nearly double to keep pace, food security is increasingly making headlines.",
+     "correct": "预计到2050年全球人口将逼近100亿，而且有预测认为一些地区的农业生产需要几乎翻倍才能跟上需求，因此粮食安全正日益成为头条新闻。",
+     "distractors": [
+      "预计到2050年全球人口将逼近100亿，而且有预测认为一些地区的农业生产需要几乎翻倍才能跟上需求，因此粮食安全正日益淡出新闻视野。",
+      "预计到2050年全球人口将降至100亿以下，而且有预测认为一些地区的农业生产需要几乎翻倍才能跟上需求，因此粮食安全正日益成为头条新闻。",
+      "预计到2050年全球人口将逼近100亿，而且有预测认为一些地区的农业生产只需保持现状，因此粮食安全正日益成为头条新闻。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "In the UK, it has become a big talking point recently too, for a rather particular reason: Brexit.",
+     "correct": "在英国，粮食安全最近也成为一个热门话题，原因相当特殊：脱欧。",
+     "distractors": [
+      "在英国，粮食安全最近也成为一个热门话题，原因相当特殊：疫情。",
+      "在英国，粮食安全最近不再是热门话题，原因相当特殊：脱欧。",
+      "在美国，粮食安全最近也成为一个热门话题，原因相当特殊：脱欧。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Brexit is seen by some as an opportunity to reverse a recent trend towards the UK importing food.",
+     "correct": "一些人把脱欧视为扭转英国近年来进口粮食趋势的机会。",
+     "distractors": [
+      "一些人把脱欧视为巩固英国近年来进口粮食趋势的机会。",
+      "一些人把脱欧视为扭转英国近年来出口粮食趋势的机会。",
+      "大多数人把脱欧视为英国不再进口粮食的障碍。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "The country produces only about 60 per cent of the food it eats, down from almost three-quarters in the late 1980s.",
+     "correct": "该国只生产其消费粮食的约60%，低于20世纪80年代末的近四分之三。",
+     "distractors": [
+      "该国只生产其消费粮食的约60%，高于20世纪80年代末的近四分之三。",
+      "该国只生产其消费粮食的约40%，低于20世纪80年代末的近四分之三。",
+      "该国只生产其消费粮食的约60%，低于20世纪90年代末的近四分之三。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "A move back to self-sufficiency, the argument goes, would boost the farming industry, political sovereignty and even the nation’s health.",
+     "correct": "这种观点认为，回归自给自足将促进农业、政治主权，甚至国民健康。",
+     "distractors": [
+      "这种观点认为，回归自给自足将削弱农业、政治主权，甚至国民健康。",
+      "这种观点认为，继续依赖进口将促进农业、政治主权，甚至国民健康。",
+      "这种观点认为，回归自给自足将促进农业和政治主权，但对国民健康没有影响。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Sounds great — but how feasible is this vision?",
+     "correct": "听起来不错——但这一愿景有多可行呢？",
+     "distractors": [
+      "听起来不错——而且这一愿景完全可行。",
+      "听起来很糟——但这一愿景有多可行呢？",
+      "听起来不错——但这一愿景有多昂贵呢？"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "According to a report on UK food production from the University of Leeds, UK, 85 per cent of the country’s total land area is associated with meat and dairy production.",
+     "correct": "根据英国利兹大学一份关于英国粮食生产的报告，该国总陆地面积的85%与肉类和奶制品生产相关。",
+     "distractors": [
+      "根据英国利兹大学一份关于英国粮食生产的报告，该国总陆地面积的58%与肉类和奶制品生产相关。",
+      "根据英国牛津大学一份关于英国粮食生产的报告，该国总陆地面积的85%与肉类和奶制品生产相关。",
+      "根据英国利兹大学一份关于英国粮食生产的报告，该国总陆地面积的85%与水果和蔬菜生产相关。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "That supplies 80 per cent of what is consumed, so even covering the whole country in livestock farms wouldn't allow us to cover all our meat and dairy needs.",
+     "correct": "这提供了消费量的80%，因此即便把整个国家都变成畜牧场，也无法满足我们对肉类和奶制品的全部需求。",
+     "distractors": [
+      "这提供了消费量的80%，因此只要把整个国家都变成畜牧场，就能满足我们对肉类和奶制品的全部需求。",
+      "这提供了消费量的20%，因此即便把整个国家都变成畜牧场，也无法满足我们对肉类和奶制品的全部需求。",
+      "这提供了消费量的80%，因此即便把整个国家都变成畜牧场，也无法满足我们对水果和蔬菜的全部需求。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "There are many caveats to those figures, but they are still grave.",
+     "correct": "这些数字有许多限定条件，但它们依然令人担忧。",
+     "distractors": [
+      "这些数字没有任何限定条件，而且并不令人担忧。",
+      "这些数字有许多限定条件，但因此并不令人担忧。",
+      "这些数字有许多限定条件，但它们依然令人乐观。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "To become much more self-sufficient, the UK would need to drastically reduce its consumption of animal foods, and probably also farm more intensively — meaning fewer green fields and more factory-style production.",
+     "correct": "要实现更高程度的自给自足，英国需要大幅减少动物性食品的消费，而且可能还需要更集约地耕作——这意味着更少的绿色田野和更多的工厂化生产。",
+     "distractors": [
+      "要实现更高程度的自给自足，英国需要大幅增加动物性食品的消费，而且可能还需要更粗放地耕作——这意味着更多的绿色田野和更少的工厂化生产。",
+      "要实现更高程度的自给自足，英国需要大幅减少植物性食品的消费，而且可能还需要更集约地耕作。",
+      "要实现更高程度的自给自足，英国需要大幅减少动物性食品的消费，但绝不能进行更集约的耕作。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "But switching to a mainly plant-based diet wouldn't help.",
+     "correct": "但转向以植物性食物为主的饮食也无济于事。",
+     "distractors": [
+      "而转向以植物性食物为主的饮食会大有帮助。",
+      "但转向以动物性食物为主的饮食也无济于事。",
+      "但转向以植物性食物为主的饮食会带来巨大帮助。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "There is a good reason why the UK is dominated by animal husbandry: most of its terrain doesn't have the right soil or climate to grow crops on a commercial basis.",
+     "correct": "英国以畜牧业为主是有充分理由的：其大部分地形不具备商业化种植农作物所需的合适土壤或气候。",
+     "distractors": [
+      "英国以畜牧业为主是有充分理由的：其大部分地形具备商业化种植农作物所需的合适土壤或气候。",
+      "英国以种植业为主是有充分理由的：其大部分地形不具备商业化种植农作物所需的合适土壤或气候。",
+      "英国以畜牧业为主是没有理由的：其大部分地形具备商业化种植农作物所需的合适土壤或气候。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Just 25 per cent of the country’s land is suitable for crop-growing, most of which is already occupied by arable fields.",
+     "correct": "该国只有25%的土地适合种植作物，其中大部分已被耕地占用。",
+     "distractors": [
+      "该国只有52%的土地适合种植作物，其中大部分已被耕地占用。",
+      "该国只有25%的土地适合种植作物，但这些土地都尚未被开垦。",
+      "该国只有25%的土地适合放牧，其中大部分已被耕地占用。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Even if we converted all the suitable land to fields of fruit and veg — which would involve taking out all the nature reserves and removing thousands of people from their homes — we would achieve only a 30 per cent boost in crop production.",
+     "correct": "即便我们把所有合适的土地都变成水果和蔬菜田——这将意味着取消所有自然保护区，并让数千人搬离家园——我们的作物产量也只能提高30%。",
+     "distractors": [
+      "即便我们把所有合适的土地都变成水果和蔬菜田——这将意味着取消所有自然保护区，并让数千人搬离家园——我们的作物产量也能提高300%。",
+      "即便我们把所有合适的土地都变成水果和蔬菜田——且无需取消自然保护区或让人搬迁——我们的作物产量也只能提高30%。",
+      "即便我们把所有合适的土地都变成水果和蔬菜田——这将意味着取消所有自然保护区，并让数千人搬离家园——我们的作物产量反而会下降30%。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "Just 23 per cent of the fruit and vegetables consumed in the UK are currently home-grown, so even with the most extreme measures we could meet only 30 per cent of our fresh produce needs.",
+     "correct": "目前英国消费的水果和蔬菜中只有23%是本国种植的，因此即便采取最极端的措施，我们也只能满足30%的新鲜农产品需求。",
+     "distractors": [
+      "目前英国消费的水果和蔬菜中有32%是本国种植的，因此即便采取最极端的措施，我们也只能满足30%的新鲜农产品需求。",
+      "目前英国消费的水果和蔬菜中只有23%是本国种植的，因此即便采取最极端的措施，我们也能满足100%的新鲜农产品需求。",
+      "目前英国消费的水果和蔬菜中只有23%是进口的，因此即便采取最极端的措施，我们也只能满足30%的新鲜农产品需求。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "That is before we look for the space to grow the grains, sugars, seeds and oils that provide us with the vast bulk of our current calorie intake.",
+     "correct": "这还没有考虑我们需要找地方种植谷物、糖料、种子和油料作物——它们提供了我们目前热量摄入的绝大部分。",
+     "distractors": [
+      "这是在我们已经找到种植谷物、糖料、种子和油料作物的空间之后。",
+      "这还没有考虑我们需要找地方种植水果和蔬菜——它们提供了我们目前热量摄入的绝大部分。",
+      "这还没有考虑我们需要找地方种植谷物、糖料、种子和油料作物——它们只提供了我们目前热量摄入的一小部分。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2021-t3",
+   "year": 2021,
+   "textNum": 3,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "When Microsoft bought task management app Wunderlist and mobile calendar Sunrise in 2015, it picked two newcomers that were attracting considerable buzz in Silicon Valley.",
+     "correct": "2015年，微软收购任务管理应用Wunderlist和移动日历Sunrise时，选中了这两家在硅谷引起相当大关注的新秀。",
+     "distractors": [
+      "2015年，微软收购任务管理应用Wunderlist和移动日历Sunrise时，选中了这两家在硅谷无人问津的新秀。",
+      "2019年，微软收购任务管理应用Wunderlist和移动日历Sunrise时，选中了这两家在硅谷引起相当大关注的新秀。",
+      "2015年，谷歌收购任务管理应用Wunderlist和移动日历Sunrise时，选中了这两家在硅谷引起相当大关注的新秀。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "Microsoft’s own Office dominates the market for “productivity” software, but the start-ups represented a new wave of technology designed from the ground up for the smartphone world.",
+     "correct": "微软自家的Office主导着“生产力”软件市场，但这些初创公司代表了一波从底层开始专为智能手机世界设计的新技术。",
+     "distractors": [
+      "微软自家的Office主导着“生产力”软件市场，但这些初创公司代表了一波从底层开始专为个人电脑世界设计的新技术。",
+      "微软自家的Office在“生产力”软件市场并不占主导，但这些初创公司代表了一波专为智能手机世界设计的新技术。",
+      "微软自家的Office主导着“生产力”软件市场，而这些初创公司只是旧技术的延续，并非为智能手机世界设计。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Both apps, however, were later scrapped, after Microsoft said it had used their best features in its own products.",
+     "correct": "然而，微软表示已把它们最好的功能用于自家产品后，这两款应用后来都被弃用了。",
+     "distractors": [
+      "然而，微软表示已把它们最好的功能用于自家产品后，这两款应用却继续独立运营。",
+      "然而，微软表示尚未使用它们的功能，这两款应用后来都被弃用了。",
+      "苹果表示已把它们最好的功能用于自家产品后，这两款应用后来都被弃用了。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Their teams of engineers stayed on, making them two of the many “ acqui-hires”that the biggest companies have used to feed their great hunger for tech talent.",
+     "correct": "它们的工程师团队留了下来，使它们成为众多“收购式招聘”案例中的两个；大公司常用这种方式来满足对技术人才的巨大渴求。",
+     "distractors": [
+      "它们的工程师团队被遣散，使它们成为众多“收购式招聘”案例中的两个；大公司常用这种方式来满足对技术人才的巨大渴求。",
+      "它们的工程师团队留了下来，但这属于“资产剥离”，大公司并不需要技术人才。",
+      "它们的工程师团队留了下来，使它们成为众多“收购式招聘”案例中的两个；大公司用这种方式来减少技术人才。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "To Microsoft’s critics, the fates of Wunderlist and Sunrise are examples of a remorseless drive by Big Tech to chew up any innovative companies that lie in their path.",
+     "correct": "在微软的批评者看来，Wunderlist和Sunrise的命运体现了大型科技公司无情地吞并任何挡路的创新型公司的冲动。",
+     "distractors": [
+      "在微软的批评者看来，Wunderlist和Sunrise的命运体现了大型科技公司扶持任何挡路的创新型公司的善意。",
+      "在微软的支持者看来，Wunderlist和Sunrise的命运体现了大型科技公司无情吞并创新型公司的冲动。",
+      "在微软的批评者看来，Wunderlist和Sunrise的命运体现了小型科技公司无情吞并大公司的冲动。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "“They bought the seedlings and closed them down,” complained Paul Arnold, a partner at San Francisco-based Switch Ventures, putting an end to businesses that might one day turn into competitors.",
+     "correct": "旧金山Switch Ventures的合伙人保罗·阿诺德抱怨说：“他们买下幼苗，然后把它们关掉。”这终结了一些有朝一日可能成为竞争对手的企业。",
+     "distractors": [
+      "旧金山Switch Ventures的合伙人保罗·阿诺德抱怨说：“他们买下幼苗，然后把它们培育壮大。”这帮助了一些有朝一日可能成为竞争对手的企业。",
+      "旧金山Switch Ventures的合伙人保罗·阿诺德称赞说：“他们买下幼苗，然后把它们关掉。”这终结了一些可能成为竞争对手的企业。",
+      "纽约Switch Ventures的合伙人保罗·阿诺德抱怨说：“他们买下幼苗，然后把它们关掉。”这终结了一些可能成为竞争对手的企业。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Microsoft declined to comment.",
+     "correct": "微软拒绝置评。",
+     "distractors": [
+      "微软同意置评。",
+      "微软发布了评论。",
+      "微软拒绝收购。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Like other start-up investors, Mr.",
+     "correct": "与其他初创企业投资者一样，……先生",
+     "distractors": [
+      "与其他初创企业投资者不同，……先生",
+      "与其他科技巨头一样，……先生",
+      "与许多普通员工一样，……先生"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "Arnold’s own business often depends on selling start-ups to larger tech companies, though he admits to mixed feelings about the result: “I think these things are good for me, if I put my selfish hat on.",
+     "correct": "阿诺德自己的生意常常依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+     "distractors": [
+      "阿诺德自己的生意从不依赖把初创企业卖给大型科技公司，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+      "阿诺德自己的生意常常依赖把大型科技公司卖给初创企业，尽管他承认对结果心情复杂：“如果我站在自私的角度看，我认为这些事对我有好处。",
+      "阿诺德自己的生意常常依赖把初创企业卖给大型科技公司，而且他毫不犹豫地认为：“这些事对社会有好处。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "But are they good for the American economy?",
+     "correct": "但它们对美国经济有好处吗？",
+     "distractors": [
+      "但它们对美国经济有害吗？",
+      "但它们对全球经济有好处吗？",
+      "而且它们对美国经济有好处吗？"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "I don’t know.”\n\nThe US Federal Trade Commission says it wants to find the answer to that question.",
+     "correct": "我不知道。”\n\n美国联邦贸易委员会表示，它希望找到这个问题的答案。",
+     "distractors": [
+      "我知道。”\n\n美国联邦贸易委员会表示，它希望找到这个问题的答案。",
+      "我不知道。”\n\n美国联邦贸易委员会表示，它不想找到这个问题的答案。",
+      "我不知道。”\n\n美国联邦通信委员会表示，它希望找到这个问题的答案。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "This week, it asked the five most valuable US tech companies for information about their many small acquisitions over the past decade.",
+     "correct": "本周，它要求美国市值最高的五家科技公司提供信息，说明它们过去十年间许多小型收购的情况。",
+     "distractors": [
+      "本周，它要求美国市值最低的五家科技公司提供信息，说明它们过去十年间许多小型收购的情况。",
+      "上周，它要求美国市值最高的五家科技公司提供信息，说明它们未来十年间许多小型收购的情况。",
+      "本周，它要求美国市值最高的五家科技公司提供信息，说明它们过去十年间所有大型收购的情况。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Although only a research project at this stage, the request has raised the prospect of regulators wading into early-stage tech markets that until now have been beyond their reach.",
+     "correct": "尽管目前这只是一个研究项目，但这一要求使监管机构有可能介入早期科技市场，而此类市场此前一直处于其监管范围之外。",
+     "distractors": [
+      "尽管目前这只是一个研究项目，但这一要求使监管机构不可能介入早期科技市场，而此类市场一直处于其监管范围之内。",
+      "因为目前这只是一个研究项目，这一要求使监管机构有可能介入早期科技市场。",
+      "尽管目前这只是一个研究项目，但这一要求使监管机构有可能介入成熟科技市场，而此类市场此前一直处于其监管范围之外。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "Given their combined market value of more than $5.5 trillion, rifling through such small deals—many of them much less prominent than Wunderlist and Sunrise—might seem beside the point.",
+     "correct": "鉴于这些公司合计市值超过5.5万亿美元，翻查这类小型交易——其中许多远不如Wunderlist和Sunrise引人注目——似乎无关紧要。",
+     "distractors": [
+      "鉴于这些公司合计市值超过5.5万亿美元，翻查这类小型交易——其中许多远不如Wunderlist和Sunrise引人注目——显得至关重要。",
+      "鉴于这些公司合计市值不足5.5万亿美元，翻查这类小型交易——其中许多远不如Wunderlist和Sunrise引人注目——似乎无关紧要。",
+      "鉴于这些公司合计市值超过5.5万亿美元，翻查这类大型交易——其中许多比Wunderlist和Sunrise更引人注目——似乎无关紧要。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "Between them, the five biggest tech companies have spent an average of only $3.4 billion a year on sub- $ 1 billion acquisitions over the past five years—a drop in the ocean compared with their massive financial reserves, and the more than $130 billion of venture capital that was invested in the US last year.",
+     "correct": "过去五年，这五大科技公司平均每年仅在10亿美元以下的收购上花费34亿美元——与它们庞大的财务储备以及去年投入美国的1300多亿美元风险资本相比，这只是沧海一粟。",
+     "distractors": [
+      "过去五年，这五大科技公司平均每年仅在10亿美元以下的收购上花费340亿美元——与它们的财务储备相比只是沧海一粟。",
+      "过去五年，这五大科技公司平均每年仅在10亿美元以上的收购上花费34亿美元——与它们的财务储备相比只是沧海一粟。",
+      "过去五年，这五大科技公司平均每年仅在10亿美元以下的收购上花费34亿美元——与它们的财务储备相比是一笔巨款。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "However, critics say the big companies use such deals to buy their most threatening potential competitors before their businesses have a chance to gain momentum, in some cases as part of a“ buy and kill”tactic to simply close them down.",
+     "correct": "然而，批评者说，大公司利用这类交易，在最有威胁的潜在竞争对手的业务尚未形成势头之前就将其买下；在某些情况下，这是“买入并扼杀”策略的一部分，目的就是直接把它们关掉。",
+     "distractors": [
+      "然而，批评者说，大公司利用这类交易，在最有威胁的潜在竞争对手的业务形成势头之后才将其买下；在某些情况下，这是“买入并扼杀”策略的一部分。",
+      "然而，批评者说，大公司利用这类交易扶持最有威胁的潜在竞争对手，帮助其业务形成势头。",
+      "然而，大公司说，批评者利用这类交易在竞争对手尚未形成势头之前将其买下，这是“买入并扼杀”策略的一部分。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ky2-2021-t4",
+   "year": 2021,
+   "textNum": 4,
+   "sentences": [
+    {
+     "index": 1,
+     "en": "We’re fairly good at judging people based on first impressions, thin slices of experience ranging from a glimpse of a photo to five-minute interaction, and deliberation can be not only extraneous but intrusive.",
+     "correct": "我们相当擅长根据第一印象——从瞥一眼照片到五分钟互动等点滴经验——来判断他人，而深思熟虑不仅多余，甚至可能造成干扰。",
+     "distractors": [
+      "我们不太擅长根据第一印象——从瞥一眼照片到五分钟互动等点滴经验——来判断他人，而深思熟虑不仅多余，甚至可能造成干扰。",
+      "我们相当擅长根据第一印象来判断他人，而深思熟虑不仅必要，而且大有帮助。",
+      "我们相当擅长根据长期观察来判断他人，而深思熟虑不仅多余，甚至可能造成干扰。"
+     ]
+    },
+    {
+     "index": 2,
+     "en": "In one study of the ability she called“thin slicing,” the late psychologist Nalini Ambady asked participants to watch silent 10-second video clips of professors and to rate the instructor’s overall effectiveness.",
+     "correct": "已故心理学家纳利尼·安巴迪在她称为“薄片判断”的能力研究中，让参与者观看教授们10秒钟的无声视频片段，并对授课者的总体教学效果进行评分。",
+     "distractors": [
+      "已故心理学家纳利尼·安巴迪让参与者观看教授们10秒钟的有声视频片段，并对授课者的总体教学效果进行评分。",
+      "已故心理学家纳利尼·安巴迪让参与者观看教授们10分钟的无声视频片段，并对授课者的总体教学效果进行评分。",
+      "心理学家纳利尼·安巴迪让参与者观看教授们10秒钟的无声视频片段，并对授课者的总体外貌进行评分。"
+     ]
+    },
+    {
+     "index": 3,
+     "en": "Their ratings correlated strongly with students’ end-of-semester ratings.",
+     "correct": "他们的评分与学生在学期末给出的评分高度相关。",
+     "distractors": [
+      "他们的评分与学生在学期初给出的评分高度相关。",
+      "他们的评分与学生在学期末给出的评分几乎没有关联。",
+      "他们的评分与教授自己给出的评分高度相关。"
+     ]
+    },
+    {
+     "index": 4,
+     "en": "Another set of participants had to count backward from 1,000 by nines as they watched the clips, occupying their conscious working memory.",
+     "correct": "另一组参与者在观看片段时，必须从1000开始每次减9地倒数，以此占用他们的有意识工作记忆。",
+     "distractors": [
+      "另一组参与者在观看片段时，必须从1000开始每次加9地正数，以此占用他们的有意识工作记忆。",
+      "另一组参与者在观看片段时，必须从100开始每次减9地倒数，以此清空他们的有意识工作记忆。",
+      "另一组参与者在观看片段后，必须从1000开始每次减9地倒数，但这并未占用工作记忆。"
+     ]
+    },
+    {
+     "index": 5,
+     "en": "Their ratings were just as accurate, demonstrating the intuitive nature of the social processing.",
+     "correct": "他们的评分同样准确，这表明社会信息加工具有直觉性。",
+     "distractors": [
+      "他们的评分远不如前一组准确，这表明社会信息加工具有直觉性。",
+      "他们的评分同样准确，这表明社会信息加工需要反复思考。",
+      "他们的评分同样准确，这表明社会信息加工与直觉无关。"
+     ]
+    },
+    {
+     "index": 6,
+     "en": "Critically, another group was asked to spend a minute writing down reasons for their judgment, before giving the rating.",
+     "correct": "关键在于，另一组被要求在给出评分前花一分钟写下他们判断的理由。",
+     "distractors": [
+      "关键在于，另一组被要求在给出评分后花一分钟写下他们判断的理由。",
+      "关键在于，另一组被要求花一小时写下他们判断的理由。",
+      "无关紧要的是，另一组被要求在给出评分前花一分钟写下理由。"
+     ]
+    },
+    {
+     "index": 7,
+     "en": "Accuracy dropped dramatically.",
+     "correct": "准确率大幅下降。",
+     "distractors": [
+      "准确率大幅上升。",
+      "准确率略有下降。",
+      "准确率保持不变。"
+     ]
+    },
+    {
+     "index": 8,
+     "en": "Ambady suspected that deliberation focused them on vivid but misleading cues, such as certain gestures or utterances, rather than letting the complex interplay of subtle signals form a holistic impression.",
+     "correct": "安巴迪怀疑，深思让他们把注意力集中在生动但具有误导性的线索上，例如某些手势或话语，而不是让微妙信号的复杂相互作用形成整体印象。",
+     "distractors": [
+      "安巴迪怀疑，深思让他们把注意力集中在生动但准确的线索上，例如某些手势或话语。",
+      "安巴迪确信，直觉让他们把注意力集中在生动但具有误导性的线索上。",
+      "安巴迪怀疑，深思帮助他们摆脱生动但具有误导性的线索，从而形成整体印象。"
+     ]
+    },
+    {
+     "index": 9,
+     "en": "She found similar interference when participants watched 15-second clips of pairs of people and judged whether they were strangers, friends, or dating partners.",
+     "correct": "她还发现，当参与者观看两人互动的15秒视频片段，并判断他们是陌生人、朋友还是恋人时，也会出现类似的干扰。",
+     "distractors": [
+      "她还发现，当参与者观看两人互动的50秒视频片段时，也会出现类似的干扰。",
+      "她没有发现，当参与者观看两人互动的15秒视频片段时会出现类似干扰。",
+      "她还发现，当参与者观看两人互动的15秒视频片段时，思考反而消除了所有干扰。"
+     ]
+    },
+    {
+     "index": 10,
+     "en": "Other research shows we’re better at detecting deception from thin slices when we rely on intuition instead of reflection.",
+     "correct": "其他研究表明，当我们依靠直觉而非反思时，更擅长从“薄片”信息中识别欺骗。",
+     "distractors": [
+      "其他研究表明，当我们依靠反思而非直觉时，更擅长从“薄片”信息中识别欺骗。",
+      "其他研究表明，当我们依靠直觉而非反思时，更不擅长识别欺骗。",
+      "其他研究表明，只有依靠反思，才能识别欺骗。"
+     ]
+    },
+    {
+     "index": 11,
+     "en": "“It’s as if you’re driving a stick shift,” says Judith Hall, a psychologist at Northeastern University, “and if you start thinking about it too much, you can’t remember what you’re doing.",
+     "correct": "东北大学心理学家朱迪思·霍尔说：“这就像你开手动挡汽车，如果你开始想得太多，就会忘记自己在做什么。",
+     "distractors": [
+      "东北大学心理学家朱迪思·霍尔说：“这就像你开手动挡汽车，即使你想得太多，也不会忘记自己在做什么。",
+      "哈佛大学心理学家朱迪思·霍尔说：“这就像你开自动挡汽车，如果你开始想得太多，就会忘记自己在做什么。",
+      "东北大学心理学家朱迪思·霍尔说：“这就像你开手动挡汽车，如果你开始想得太少，就会忘记自己在做什么。"
+     ]
+    },
+    {
+     "index": 12,
+     "en": "But if you go on automatic pilot, you’re fine.",
+     "correct": "但如果你进入自动驾驶状态，那就没问题。",
+     "distractors": [
+      "但如果你继续手动驾驶，那就没问题。",
+      "但如果你进入自动驾驶状态，就会出问题。",
+      "但如果你完全停止思考，就会出大问题。"
+     ]
+    },
+    {
+     "index": 13,
+     "en": "Much of our social life is like that.”\n\nThinking too much can also harm our ability to form preferences.",
+     "correct": "我们的社交生活大多如此。”\n\n思考过多也会损害我们形成偏好的能力。",
+     "distractors": [
+      "我们的社交生活大多如此。”\n\n思考过多会增强我们形成偏好的能力。",
+      "我们的社交生活完全不同。”\n\n思考过多也会损害我们形成偏好的能力。",
+      "我们的社交生活大多如此。”\n\n思考过少也会损害我们形成偏好的能力。"
+     ]
+    },
+    {
+     "index": 14,
+     "en": "College students’ ratings of strawberry jams and college courses aligned better with experts’ opinions when the students weren't asked to analyze their rationale.",
+     "correct": "当学生未被要求分析自己的理由时，他们对草莓酱和大学课程的评分与专家意见更为一致。",
+     "distractors": [
+      "当学生被要求分析自己的理由时，他们对草莓酱和大学课程的评分与专家意见更为一致。",
+      "当学生未被要求分析自己的理由时，他们对草莓酱和大学课程的评分与专家意见更不一致。",
+      "当学生未被要求分析自己的理由时，他们对草莓酱和大学课程的评分与普通人的意见更为一致。"
+     ]
+    },
+    {
+     "index": 15,
+     "en": "And people made car-buying decisions that were both objectively better and more personally satisfying when asked to focus on their feelings rather than on details, but only if the decision was complex—when they had a lot of information to process.",
+     "correct": "当被要求关注自己的感受而非细节时，人们做出的购车决定既在客观上更好，也让他们个人更满意——但前提是决定本身复杂，即他们需要处理大量信息。",
+     "distractors": [
+      "当被要求关注细节而非感受时，人们做出的购车决定既更好也更满意。",
+      "当被要求关注自己的感受时，人们做出的购车决定客观上更好，但个人更不满意——只要决定复杂。",
+      "无论决定是否复杂，当人们关注感受而非细节时，购车决定都更好。"
+     ]
+    },
+    {
+     "index": 16,
+     "en": "Intuition’s special powers are unleashed only in certain circumstances.",
+     "correct": "直觉的特殊力量只在某些情形下才会释放。",
+     "distractors": [
+      "直觉的特殊力量在任何情形下都会释放。",
+      "直觉的特殊力量只在某些情形下才会被抑制。",
+      "理性的特殊力量只在某些情形下才会释放。"
+     ]
+    },
+    {
+     "index": 17,
+     "en": "In one study, participants completed a battery of eight tasks, including four that tapped reflective thinking (discerning rules, comprehending vocabulary) and four that tapped intuition and creativity (generating new products or figures of speech).Then they rated the degree to which they had used intuition (“gut feelings,” “ hunches,” “my heart”).Use of their gut hurt their performance on the first four tasks, as expected, and helped them on the rest.",
+     "correct": "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维（辨别规则、理解词汇），另外四项考察直觉和创造力（提出新产品或修辞表达）。随后他们评价自己使用直觉（“直觉感受”“预感”“内心”）的程度。正如预期，使用直觉损害了他们在前四项任务上的表现，却帮助了他们在其余任务上的表现。",
+     "distractors": [
+      "在一项研究中，参与者完成了一组八项任务，其中四项考察反思性思维，另外四项考察直觉和创造力。随后他们评价自己使用直觉的程度。正如预期，使用直觉帮助了他们在前四项任务上的表现，却损害了他们在其余任务上的表现。",
+      "在一项研究中，参与者完成了一组八项任务。随后他们评价自己使用直觉的程度。正如预期，使用直觉损害了他们在所有八项任务上的表现。",
+      "在一项研究中，参与者完成了一组四项任务，其中两项考察反思性思维，另外两项考察直觉。随后他们评价自己使用直觉的程度。正如预期，使用直觉帮助了他们在所有任务上的表现。"
+     ]
+    },
+    {
+     "index": 18,
+     "en": "Sometimes the heart is smarter than the head.",
+     "correct": "有时候，心比头脑更聪明。",
+     "distractors": [
+      "有时候，头脑比心更聪明。",
+      "心永远比头脑更聪明。",
+      "心从不比头脑更聪明。"
+     ]
+    }
+   ]
+  }
+ ]
+}

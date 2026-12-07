@@ -6,11 +6,30 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
-> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据）。
+> 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，并修复 Android 6 下载兼容。
 
-## [1.9.1] · 应用内更新 + 不透明弹窗 - 2026-12-08（待 QA/发布）
+## [1.9.2] · 逐句翻译改版 + 森林重绘 + 正式书面隐私政策 - 2026-12-08（待 QA/发布）
 
-> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.1.apk` 656,063 字节，versionCode 12，SHA-256 `488551DBB79331F5D6A86B37D940DE509767515707C9F97CE3894C9353265662`；GitHub tag/Release 尚未创建（v1.9.0 为最新已发布版本）。
+> 状态：**本地构建，待 QA/发布，尚未发布**。`dist/ciya-1.9.2.apk` 926,554 字节，versionCode 13，SHA-256 `A92D1A318710AAE8569E8151E11C222A66869FBD19836D7D9EBA1FB50ACEDA56`；v1.9.1 为最新已发布版本（tag `v1.9.1`），tag/Release 待 QA 通过后创建。
+
+### 变更
+
+- 考研英语二由「阅读 + 理解题」改为**逐句中文翻译四选一**：68 篇阅读按句切分共 **1,263 句**；每句四选一，选择后即时判对错并标出正确项，显示本句进度（第 n/N 句）与本篇得分，可下一句 / 查看本篇结果 / 下一篇；句中点击单词仍可查释义与发音
+- 词汇森林视觉重绘：分层山丘、晨雾、太阳/月光、远中近三层森林、主树、小径、花与萤火，深色模式为夜空；幼苗态放大展示，深色/多树截图验证通过；静态风景烘焙位图，仅主树冠/草叶/光点动态
+- 隐私政策改为正式书面版本：应用内隐私页与 GitHub Pages 隐私政策统一结构（引言 / 适用范围 / 处理原则 / 本地保存 / 联网与第三方 / 权限 / 数据安全 / 保存与删除 / 未成年人 / 政策更新 / 联系方式 / 生效日期），版本 1.9.2、日期 2026-12-08，内容与 App `privacy_body` 一致
+- 更新弹窗精简：检查更新弹窗的 Release 说明去除 Markdown 标记（`#` / `*` / 反引号）、合并多余空行并限制为 180 字符，避免超长弹窗
+
+### 修复
+
+- Android 6 下载兼容：更新包下载读取大小由 `getContentLengthLong()` 改为 API 23 可用的 `getContentLength()`，避免 Android 6.0 上异常；SHA-256 / 100MB / 重定向白名单校验不变
+
+### 数据
+
+- 包名/签名不变，versionCode 13；**未改 SharedPreferences 结构、权限列表与词库/词书**（仍为 6 项权限、含 `REQUEST_INSTALL_PACKAGES`）；新增只读资源 `assets/exam_sentences.json`（68 篇 / 1,263 句，871,701 字节），原 `exam2.json` 保留为历史资源；v1.9.1 → v1.9.2 覆盖安装保留学习数据（待 QA 最终确认）
+
+## [1.9.1] · 应用内更新 + 不透明弹窗 - 2026-12-08
+
+> 状态：**已发布（2026-12-08）**。`dist/ciya-1.9.1.apk` 656,063 字节，versionCode 12，SHA-256 `488551DBB79331F5D6A86B37D940DE509767515707C9F97CE3894C9353265662`；GitHub Release：[v1.9.1](https://github.com/1219020260/zhanci/releases/tag/v1.9.1)。
 
 ### 新增
 
@@ -31,7 +50,7 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 ### 数据
 
-- 包名/签名不变，versionCode 12；**未改 SharedPreferences 结构与词库**；v1.9.0 → v1.9.1 覆盖安装保留学习数据（待 QA 最终确认）
+- 包名/签名不变，versionCode 12；**未改 SharedPreferences 结构与词库**；v1.9.0 → v1.9.1 覆盖安装保留学习数据（已随 v1.9.1 发布）
 - 新的更新提示版本会触发一次「安全与隐私更新」确认（`notice_version` 机制不变）
 
 ## [1.9.0] · 考研英语二真题 + 安全加固 - 2026-12-07
@@ -207,9 +226,10 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-> v1.9.0 已于 2026-12-07 发布：[tag v1.9.0](https://github.com/1219020260/zhanci/releases/tag/v1.9.0)；v1.9.1 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.8.0 未单独发版、无 tag。
+> v1.9.1 已于 2026-12-08 发布：[tag v1.9.1](https://github.com/1219020260/zhanci/releases/tag/v1.9.1)；v1.9.0 已于 2026-12-07 发布；v1.9.2 为本地构建、待 QA/发布，tag/Release 尚未创建；v1.8.0 未单独发版、无 tag。
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.0...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.9.1...HEAD
+- [1.9.2]: https://github.com/1219020260/zhanci/compare/v1.9.1...v1.9.2
 - [1.9.1]: https://github.com/1219020260/zhanci/compare/v1.9.0...v1.9.1
 - [1.9.0]: https://github.com/1219020260/zhanci/compare/v1.7.0...v1.9.0
 - [1.7.0]: https://github.com/1219020260/zhanci/compare/v1.6.0...v1.7.0

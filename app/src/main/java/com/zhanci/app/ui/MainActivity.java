@@ -448,7 +448,7 @@ public class MainActivity extends Activity {
         btnPracticeExam.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(MainActivity.this, ExamActivity.class));
+                startActivity(new Intent(MainActivity.this, ExamSentenceActivity.class));
                 Ui.seamlessForward(MainActivity.this);
             }
         });
@@ -1223,8 +1223,10 @@ public class MainActivity extends Activity {
                             getString(R.string.update_latest, versionName()));
                 } else {
                     String notes = result.notes == null ? "" : result.notes.trim();
-                    if (notes.length() > 500) {
-                        notes = notes.substring(0, 500) + "…";
+                    notes = notes.replace("#", "").replace("*", "").replace("`", "");
+                    notes = notes.replaceAll("\n{2,}", "\n").trim();
+                    if (notes.length() > 180) {
+                        notes = notes.substring(0, 180) + "…";
                     }
                     OppoDialog.confirm(MainActivity.this,
                             getString(R.string.update_found, result.latestTag),
