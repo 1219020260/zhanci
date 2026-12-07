@@ -16,7 +16,7 @@
 
 - 两版**同包名 `com.zhanci.app`、同签名、同 versionCode 15**：直接覆盖安装即可换版本，学习数据保留；换版前建议在「我的 → 数据备份」导出一次，**不要卸载**。
 - 同一 App 版本两版使用同一 versionCode；目标包 versionCode 更低时系统会拒绝降级，需先导出 → 卸载 → 安装 → 导入。
-- **小米澎湃OS 版是 Beta**：包含 HyperOS 大屏/折叠/键鼠/画中画/播控/多尺寸小部件适配，相关场景仍待真机验证；与 OPPO 版内容同源，默认语言随系统（非中文显示英文，中文显示中文）。
+- **小米澎湃OS 版是 Beta**：兼容大屏/折叠/键鼠/画中画/播控/多尺寸小部件，相关场景仍待真机验证；与 OPPO 版内容同源，默认语言随系统（非中文显示英文，中文显示中文）。
 - 两版不能同时安装（同包名）。详细规则见 [docs/EDITIONS.md](docs/EDITIONS.md)。
 
 - 安装包：OPPO 版 [dist/ciya-1.9.4.apk](dist/ciya-1.9.4.apk)（926,554 字节）；HyperOS Beta [ciya-1.9.4-hyperos.apk](https://github.com/1219020260/zhanci/releases/download/v1.9.4-hyperos/ciya-1.9.4-hyperos.apk)（1,000,897 字节）
