@@ -1,0 +1,508 @@
+{
+  "id": "workbook",
+  "source": "2、【单词页】练习册配套单词页.pdf",
+  "totalPages": 37,
+  "lessonCount": 73,
+  "pageWordCounts": [
+    {
+      "page": 1,
+      "lessons": [
+        "Lesson 1"
+      ],
+      "words": 40,
+      "defs": 40,
+      "consistent": true,
+      "uniqueOnPage": 40
+    },
+    {
+      "page": 2,
+      "lessons": [
+        "Lesson 2",
+        "Lesson 3"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 3,
+      "lessons": [
+        "Lesson 4",
+        "Lesson 5"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 4,
+      "lessons": [
+        "Lesson 6",
+        "Lesson 7"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 5,
+      "lessons": [
+        "Lesson 8",
+        "Lesson 9"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 6,
+      "lessons": [
+        "Lesson 10",
+        "Lesson 11"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 7,
+      "lessons": [
+        "Lesson 12",
+        "Lesson 13"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 8,
+      "lessons": [
+        "Lesson 14",
+        "Lesson 15"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 9,
+      "lessons": [
+        "Lesson 16",
+        "Lesson 17"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 10,
+      "lessons": [
+        "Lesson 18",
+        "Lesson 19"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 11,
+      "lessons": [
+        "Lesson 20",
+        "Lesson 21"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 12,
+      "lessons": [
+        "Lesson 22",
+        "Lesson 23"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 13,
+      "lessons": [
+        "Lesson 24",
+        "Lesson 25"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 14,
+      "lessons": [
+        "Lesson 26",
+        "Lesson 27"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 15,
+      "lessons": [
+        "Lesson 28",
+        "Lesson 29"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 16,
+      "lessons": [
+        "Lesson 30",
+        "Lesson 31"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 17,
+      "lessons": [
+        "Lesson 32",
+        "Lesson 33"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 18,
+      "lessons": [
+        "Lesson 34",
+        "Lesson 35"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 19,
+      "lessons": [
+        "Lesson 36",
+        "Lesson 37"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 20,
+      "lessons": [
+        "Lesson 38",
+        "Lesson 39"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 21,
+      "lessons": [
+        "Lesson 40",
+        "Lesson 41"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 22,
+      "lessons": [
+        "Lesson 42",
+        "Lesson 43"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 23,
+      "lessons": [
+        "Lesson 44",
+        "Lesson 45"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 24,
+      "lessons": [
+        "Lesson 46",
+        "Lesson 47"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 25,
+      "lessons": [
+        "Lesson 48",
+        "Lesson 49"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 26,
+      "lessons": [
+        "Lesson 50",
+        "Lesson 51"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 27,
+      "lessons": [
+        "Lesson 52",
+        "Lesson 53"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 28,
+      "lessons": [
+        "Lesson 54",
+        "Lesson 55"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 29,
+      "lessons": [
+        "Lesson 56",
+        "Lesson 57"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 30,
+      "lessons": [
+        "Lesson 58",
+        "Lesson 59"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 31,
+      "lessons": [
+        "Lesson 60",
+        "Lesson 61"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 32,
+      "lessons": [
+        "Lesson 62",
+        "Lesson 63"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 33,
+      "lessons": [
+        "Lesson 64",
+        "Lesson 65"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 34,
+      "lessons": [
+        "Lesson 66",
+        "Lesson 67"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 35,
+      "lessons": [
+        "Lesson 68",
+        "Lesson 69"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 36,
+      "lessons": [
+        "Lesson 70",
+        "Lesson 71"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    },
+    {
+      "page": 37,
+      "lessons": [
+        "Lesson 72",
+        "Lesson 73"
+      ],
+      "words": 80,
+      "defs": 80,
+      "consistent": true,
+      "uniqueOnPage": 80
+    }
+  ],
+  "totalEntries": 2920,
+  "uniqueTerms": 2920,
+  "duplicateEntries": 0,
+  "duplicateTerms": [],
+  "wordsPerPageRange": [
+    40,
+    80
+  ],
+  "meaningsPerLesson": [
+    40
+  ],
+  "posDistribution": {
+    "n.": 1865,
+    "v.": 1226,
+    "adj.": 686,
+    "adv.": 92,
+    "prep.": 18,
+    "conj.": 5,
+    "pron.": 4,
+    "num.": 2
+  },
+  "meaningLength": {
+    "min": 1,
+    "max": 43,
+    "avg": 15.9,
+    "gt60": 0
+  },
+  "normalizations": {
+    "properNounsLowercased": [
+      {
+        "page": 33,
+        "from": "Christian",
+        "to": "christian"
+      },
+      {
+        "page": 36,
+        "from": "Thanksgiving",
+        "to": "thanksgiving"
+      }
+    ],
+    "posMapping": {
+      "a.": "adj.",
+      "ad.": "adv.",
+      "vt.": "v.",
+      "vi.": "v.",
+      "aux.": "v."
+    },
+    "npbspRemoved": true,
+    "separator": "；",
+    "variantSpellingsMovedToNote": 65,
+    "collocationsMovedToNote": 52,
+    "sourceTypoFixes": [
+      {
+        "term": "wire",
+        "fixes": [
+          {
+            "from": "用用导线",
+            "to": "用导线"
+          }
+        ]
+      },
+      {
+        "term": "backward",
+        "fixes": [
+          {
+            "from": "向后的的",
+            "to": "向后的"
+          }
+        ]
+      },
+      {
+        "term": "damn",
+        "fixes": [
+          {
+            "from": "遣责",
+            "to": "谴责"
+          }
+        ]
+      }
+    ]
+  },
+  "suspiciousCount": 0,
+  "suspicious": [],
+  "checks": {
+    "allPagesWordsEqualDefs": true,
+    "eachLessonHas40Words": true,
+    "lessonsSequential1to73": true,
+    "allTermsLowercase": true,
+    "allHaveChineseMeaning": true,
+    "noLessonNoiseInMeaning": true,
+    "noFooterNoise": true,
+    "noVariantPrefixInMeaning": true,
+    "posValuesAllowed": true
+  }
+}

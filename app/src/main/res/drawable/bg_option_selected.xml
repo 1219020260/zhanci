@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 底部 Sheet 单选：选中态品牌浅绿 + 绿描边 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/brand_soft" />
+    <corners android:radius="20dp" />
+    <stroke android:width="2dp" android:color="@color/brand" />
+</shape>

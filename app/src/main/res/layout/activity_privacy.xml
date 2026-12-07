@@ -10,6 +10,8 @@
         android:id="@+id/top_bar"
         android:layout_width="match_parent"
         android:layout_height="56dp"
+        android:background="@color/bg"
+        android:elevation="0dp"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingLeft="10dp"
@@ -36,6 +38,7 @@
     </LinearLayout>
 
     <ScrollView
+        android:id="@+id/sv_privacy"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
@@ -59,14 +62,14 @@
                 android:textColor="@color/text_tertiary"
                 android:textSize="11sp" />
 
-            <TextView
-                android:id="@+id/tv_privacy"
+            <!-- 正文按空行拆成独立段落，运行时按段落错峰入场（文案不变） -->
+            <LinearLayout
+                android:id="@+id/ll_privacy_body"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:lineSpacingMultiplier="1.5"
-                android:textColor="@color/text_primary"
-                android:textSize="14sp" />
+                android:clipChildren="false"
+                android:orientation="vertical" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

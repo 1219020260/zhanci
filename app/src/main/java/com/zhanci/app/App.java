@@ -5,12 +5,16 @@ import android.app.Application;
 import com.zhanci.app.data.DeckRepository;
 import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
+
+import java.util.ArrayList;
+import java.util.List;
 import com.zhanci.app.util.Haptics;
 
 public class App extends Application {
 
     private static App instance;
     private Store store;
+    private List<Deck> decks = new ArrayList<>();
     private Deck deck;
 
     @Override
@@ -18,7 +22,8 @@ public class App extends Application {
         super.onCreate();
         instance = this;
         store = new Store(this);
-        deck = DeckRepository.load(this);
+        decks = DeckRepository.loadAll(this);
+        selectDeckInternal(store.selectedDeck());
         Haptics.init(this);
         Haptics.setEnabled(store.haptic());
     }
@@ -33,5 +38,28 @@ public class App extends Application {
 
     public Deck deck() {
         return deck;
+    }
+
+    public List<Deck> decks() {
+        return decks;
+    }
+
+    public void selectDeck(String id) {
+        selectDeckInternal(id);
+        store.setSelectedDeck(deck == null ? "notes" : deck.id);
+    }
+
+    private void selectDeckInternal(String id) {
+        if (decks.isEmpty()) {
+            deck = null;
+            return;
+        }
+        for (Deck d : decks) {
+            if (d.id.equals(id)) {
+                deck = d;
+                return;
+            }
+        }
+        deck = decks.get(0);
     }
 }

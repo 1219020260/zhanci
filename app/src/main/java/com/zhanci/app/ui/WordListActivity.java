@@ -21,6 +21,7 @@ import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.model.Word;
 import com.zhanci.app.model.WordState;
+import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
 
 import java.util.ArrayList;
@@ -41,6 +42,8 @@ public class WordListActivity extends Activity {
     private TextView countView;
     private final List<Row> rows = new ArrayList<>();
     private WordAdapter adapter;
+    /** 首次进入的短窗口内，列表行错峰浮入；滚动复用的行不再重播。 */
+    private long entranceUntil;
 
     private static class Row {
         int type;
@@ -82,10 +85,28 @@ public class WordListActivity extends Activity {
         findViewById(R.id.btn_back).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                Anim.slideBack(WordListActivity.this);
                 finish();
             }
         });
         rebuild("");
+        entranceUntil = android.os.SystemClock.uptimeMillis() + 700L;
+        Anim.riseIn(findViewById(R.id.top_bar), 0L);
+        Anim.riseIn(search, 60L);
+        View listContainer = (View) listView.getParent();
+        if (listContainer != null) {
+            Anim.riseIn(listContainer, 110L);
+        }
+    }
+
+    /** 列表首次显示时行内容自上而下错峰浮入（最多前 16 行、前 8 个错峰档）。 */
+    private void animateRow(View view, int position) {
+        if (view == null) {
+            return;
+        }
+        if (android.os.SystemClock.uptimeMillis() < entranceUntil && position < 16) {
+            Anim.riseIn(view, Math.min(position, 8) * 35L);
+        }
     }
 
     private void rebuild(String query) {
@@ -112,7 +133,8 @@ public class WordListActivity extends Activity {
             List<Word> pageWords = pages.get(page);
             Row section = new Row();
             section.type = TYPE_SECTION;
-            section.title = getString(R.string.word_list_page_header, page, "手写原稿");
+            String sourceName = "workbook".equals(deck.id) ? "练习册" : "手写原稿";
+            section.title = getString(R.string.word_list_page_header, page, sourceName);
             section.count = pageWords.size();
             rows.add(section);
             for (Word word : pageWords) {
@@ -131,9 +153,6 @@ public class WordListActivity extends Activity {
 
     private void showWord(Word word) {
         StringBuilder msg = new StringBuilder();
-        if (!word.phonetic.isEmpty()) {
-            msg.append(word.phonetic).append("\n\n");
-        }
         if (!word.pos.isEmpty()) {
             msg.append(word.pos).append("  ");
         }
@@ -150,11 +169,9 @@ public class WordListActivity extends Activity {
         if (word.page > 0) {
             msg.append("\n\n手写原稿 P").append(word.page);
         }
-        new AlertDialog.Builder(this)
-                .setTitle(word.term)
-                .setMessage(msg.toString())
-                .setPositiveButton(R.string.ok, null)
-                .show();
+        OppoSheet.content(this, word.term,
+                word.phonetic.isEmpty() ? null : word.phonetic,
+                msg.toString(), "知道了");
     }
 
     private class WordAdapter extends BaseAdapter {
@@ -190,20 +207,27 @@ public class WordListActivity extends Activity {
             LayoutInflater inflater = LayoutInflater.from(WordListActivity.this);
             if (row.type == TYPE_SECTION) {
                 View view = convertView;
+                boolean created = false;
                 if (view == null || view.getTag() == null || !(view.getTag() instanceof String)) {
                     view = inflater.inflate(R.layout.item_word_section, parent, false);
                     view.setTag("section");
+                    created = true;
                 }
                 TextView title = view.findViewById(R.id.tv_section);
                 TextView count = view.findViewById(R.id.tv_section_count);
                 title.setText(row.title);
                 count.setText(row.count + " 个词");
+                if (created) {
+                    animateRow(view, position);
+                }
                 return view;
             }
             View view = convertView;
+            boolean created = false;
             if (view == null || !(view.getTag() instanceof String)) {
                 view = inflater.inflate(R.layout.item_word, parent, false);
                 view.setTag("word");
+                created = true;
             }
             final Word word = row.word;
             TextView term = view.findViewById(R.id.tv_term);
@@ -244,6 +268,9 @@ public class WordListActivity extends Activity {
                     showWord(word);
                 }
             });
+            if (created) {
+                animateRow(view, position);
+            }
             return view;
         }
     }

@@ -17,6 +17,8 @@ work/
 dist/*.apk
 !dist/zhanci-1.1.0.apk
 !dist/zhanci-1.2.0.apk
+!dist/zhanci-1.3.0.apk
+!dist/zhanci-1.4.0.apk
 dist/*.idsig
 dist/*-source.zip
 dist/斩词*.apk
@@ -25,3 +27,5 @@ dist/斩词*.apk
 .DS_Store
 Thumbs.db
 desktop.ini
+content/workbook_raw.json
+dist/*.mp4

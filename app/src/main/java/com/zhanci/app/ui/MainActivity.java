@@ -23,6 +23,7 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
+import android.widget.ScrollView;
 import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.TimePicker;
@@ -33,6 +34,7 @@ import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.text.SimpleDateFormat;
 import java.util.Date;
+import java.util.List;
 import java.util.Locale;
 
 import com.zhanci.app.App;
@@ -40,6 +42,7 @@ import com.zhanci.app.R;
 import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.reminder.ReminderScheduler;
+import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.view.HeatmapView;
@@ -64,6 +67,19 @@ public class MainActivity extends Activity {
     private TextView[] navLabels;
     private View[] panels;
     private int currentTab;
+    private boolean tabShown;
+
+    // 动画状态：只有数值真正变化时才滚动 / 重播，避免回到前台反复入场
+    private int shownRingLearned = -1;
+    private int shownRingGoal = -1;
+    private int shownHomeStatLearned = -1;
+    private int shownHomeStatMastered = -1;
+    private int shownHomeStatDays = -1;
+    private int shownBookPercent = -1;
+    private int shownStatsLearned = -1;
+    private int shownStatsMastered = -1;
+    private int shownStatsAccuracy = -1;
+    private int shownStatsDays = -1;
 
     private View panelHome;
     private View panelBooks;
@@ -85,12 +101,14 @@ public class MainActivity extends Activity {
     private TextView tvStatMastered;
     private TextView tvStatDays;
 
+    private FrameLayout btnSwitchBook;
     private TextView tvBookEmoji;
     private TextView tvBookName;
     private TextView tvBookSub;
     private TextView tvBookProgress;
     private TextView tvBookPercent;
     private TextView tvBookSource;
+    private TextView tvBookSourceTitle;
     private ProgressBar bookProgress;
     private TextView btnWordList;
     private TextView btnPracticeChoice;
@@ -190,6 +208,7 @@ public class MainActivity extends Activity {
                 }
             });
         }
+        Anim.pressFeedback(navItems);
     }
 
     private void bindHome() {
@@ -248,15 +267,19 @@ public class MainActivity extends Activity {
                 }
             }
         });
+        Anim.pressFeedback(btnStart, panelHome.findViewById(R.id.card_review),
+                panelHome.findViewById(R.id.card_spell));
     }
 
     private void bindBooks() {
+        btnSwitchBook = panelBooks.findViewById(R.id.btn_switch_book);
         tvBookEmoji = panelBooks.findViewById(R.id.tv_book_emoji);
         tvBookName = panelBooks.findViewById(R.id.tv_book_name);
         tvBookSub = panelBooks.findViewById(R.id.tv_book_sub);
         tvBookProgress = panelBooks.findViewById(R.id.tv_book_progress);
         tvBookPercent = panelBooks.findViewById(R.id.tv_book_percent);
         tvBookSource = panelBooks.findViewById(R.id.tv_book_source);
+        tvBookSourceTitle = panelBooks.findViewById(R.id.tv_book_source_title);
         bookProgress = panelBooks.findViewById(R.id.book_progress);
         btnWordList = panelBooks.findViewById(R.id.btn_word_list);
         btnPracticeChoice = panelBooks.findViewById(R.id.btn_practice_choice);
@@ -266,6 +289,7 @@ public class MainActivity extends Activity {
             @Override
             public void onClick(View v) {
                 startActivity(new Intent(MainActivity.this, WordListActivity.class));
+                Anim.slideForward(MainActivity.this);
             }
         });
         if (btnPracticeChoice != null) {
@@ -291,6 +315,22 @@ public class MainActivity extends Activity {
                     }
                 }
             });
+        }
+        if (btnSwitchBook != null) {
+            btnSwitchBook.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    showDeckPicker();
+                }
+            });
+            Anim.pressFeedback(btnSwitchBook);
+        }
+        Anim.pressFeedback(btnWordList);
+        if (btnPracticeChoice != null) {
+            Anim.pressFeedback(btnPracticeChoice);
+        }
+        if (btnPracticeSpell != null) {
+            Anim.pressFeedback(btnPracticeSpell);
         }
     }
 
@@ -404,6 +444,7 @@ public class MainActivity extends Activity {
             @Override
             public void onClick(View v) {
                 startActivity(new Intent(MainActivity.this, PrivacyActivity.class));
+                Anim.slideForward(MainActivity.this);
             }
         });
         panelProfile.findViewById(R.id.row_about).setOnClickListener(new View.OnClickListener() {
@@ -418,6 +459,7 @@ public class MainActivity extends Activity {
                 confirmClear();
             }
         });
+        Anim.pressFeedback(panelProfile.findViewById(R.id.card_profile));
     }
 
     private void exportLearningData() {
@@ -501,13 +543,11 @@ public class MainActivity extends Activity {
                 Ui.toast(this, getString(R.string.backup_import_fail));
                 return;
             }
-            new AlertDialog.Builder(this)
-                    .setTitle(R.string.backup_import)
-                    .setMessage(R.string.backup_import_confirm)
-                    .setNegativeButton(R.string.cancel, null)
-                    .setPositiveButton(R.string.confirm, new DialogInterface.OnClickListener() {
+            OppoDialog.confirm(this, getString(R.string.backup_import),
+                    getString(R.string.backup_import_confirm), getString(R.string.confirm), false,
+                    new OppoDialog.OnAction() {
                         @Override
-                        public void onClick(DialogInterface dialog, int which) {
+                        public void onAction() {
                             if (store.importBackup(json)) {
                                 ReminderScheduler.schedule(MainActivity.this);
                                 Haptics.setEnabled(store.haptic());
@@ -517,8 +557,7 @@ public class MainActivity extends Activity {
                                 Ui.toast(MainActivity.this, getString(R.string.backup_import_fail));
                             }
                         }
-                    })
-                    .show();
+                    });
         }
     }
 
@@ -544,16 +583,17 @@ public class MainActivity extends Activity {
     }
 
     private void showReminderTimePicker() {
-        new TimePickerDialog(this, new TimePickerDialog.OnTimeSetListener() {
-            @Override
-            public void onTimeSet(TimePicker view, int hourOfDay, int minute) {
-                store.setReminderTime(hourOfDay, minute);
-                if (store.reminderEnabled()) {
-                    ReminderScheduler.schedule(MainActivity.this);
-                }
-                updateReminderRows();
-            }
-        }, store.reminderHour(), store.reminderMinute(), true).show();
+        OppoTimePicker.show(this, store.reminderHour(), store.reminderMinute(),
+                new OppoTimePicker.OnTimePicked() {
+                    @Override
+                    public void onTimePicked(int hourOfDay, int minute) {
+                        store.setReminderTime(hourOfDay, minute);
+                        if (store.reminderEnabled()) {
+                            ReminderScheduler.schedule(MainActivity.this);
+                        }
+                        updateReminderRows();
+                    }
+                });
     }
 
     private void pinWidget() {
@@ -565,11 +605,8 @@ public class MainActivity extends Activity {
                     PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
             manager.requestPinAppWidget(provider, null, successPi);
         } else {
-            new AlertDialog.Builder(this)
-                    .setTitle(R.string.widget_add)
-                    .setMessage(R.string.widget_add_tip)
-                    .setPositiveButton(R.string.ok, null)
-                    .show();
+            OppoDialog.message(this, getString(R.string.widget_add),
+                    getString(R.string.widget_add_tip));
         }
     }
 
@@ -591,25 +628,14 @@ public class MainActivity extends Activity {
     }
 
     private void showNicknameDialog() {
-        final EditText input = new EditText(this);
-        input.setSingleLine(true);
-        input.setInputType(InputType.TYPE_CLASS_TEXT);
-        input.setText(store.nickname());
-        input.setSelection(input.getText().length());
-        input.setHint(R.string.name_hint);
-        input.setPadding(Ui.dp(this, 20), Ui.dp(this, 10), Ui.dp(this, 20), Ui.dp(this, 10));
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.edit_name)
-                .setView(input)
-                .setNegativeButton(R.string.cancel, null)
-                .setPositiveButton(R.string.save, new DialogInterface.OnClickListener() {
+        OppoDialog.input(this, getString(R.string.edit_name), getString(R.string.name_hint),
+                store.nickname(), new OppoDialog.OnInput() {
                     @Override
-                    public void onClick(DialogInterface dialog, int which) {
-                        store.setNickname(input.getText().toString());
+                    public void onInput(String text) {
+                        store.setNickname(text);
                         refreshProfile();
                     }
-                })
-                .show();
+                });
     }
 
     private void showGoalDialog() {
@@ -621,90 +647,201 @@ public class MainActivity extends Activity {
                 checked = i;
             }
         }
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.goal_dialog_title)
-                .setSingleChoiceItems(labels, checked, new DialogInterface.OnClickListener() {
+        OppoSheet.choice(this, getString(R.string.goal_dialog_title), "每天想斩多少个词？",
+                labels, checked, new OppoSheet.OnChoice() {
                     @Override
-                    public void onClick(DialogInterface dialog, int which) {
-                        store.setGoal(goals[which]);
-                        dialog.dismiss();
+                    public void onChoice(int index) {
+                        store.setGoal(goals[index]);
                         refreshAll();
                     }
-                })
-                .setNegativeButton(R.string.cancel, null)
-                .show();
+                });
+    }
+
+    /** 切换词书：用统一的 OPPO 底部弹层列出全部词书，显示名称、词数与当前选中项。 */
+    private void showDeckPicker() {
+        final List<Deck> decks = app.decks();
+        if (decks == null || decks.isEmpty() || deck == null) {
+            Ui.toast(this, getString(R.string.deck_picker_empty));
+            return;
+        }
+        if (decks.size() < 2) {
+            Ui.toast(this, getString(R.string.deck_picker_single, deck.name));
+            return;
+        }
+        String[] labels = new String[decks.size()];
+        int checked = 0;
+        for (int i = 0; i < decks.size(); i++) {
+            Deck item = decks.get(i);
+            boolean current = deck.id.equals(item.id);
+            labels[i] = getString(current ? R.string.deck_option_current : R.string.deck_option,
+                    item.emoji, item.name, item.words.size());
+            if (current) {
+                checked = i;
+            }
+        }
+        OppoSheet.choice(this, getString(R.string.deck_picker_title),
+                getString(R.string.deck_picker_sub), labels, checked,
+                new OppoSheet.OnChoice() {
+                    @Override
+                    public void onChoice(int index) {
+                        if (index < 0 || index >= decks.size()) {
+                            return;
+                        }
+                        switchDeck(decks.get(index));
+                    }
+                });
+    }
+
+    /** 应用词书切换：更新 App/Store 选择，同步首页、词书、统计、提醒与桌面小组件。 */
+    private void switchDeck(Deck target) {
+        if (target == null || (deck != null && target.id.equals(deck.id))) {
+            return;
+        }
+        app.selectDeck(target.id);
+        deck = app.deck();
+        if (deck == null) {
+            return;
+        }
+        resetShownValues();
+        refreshAll();
+        ReminderScheduler.schedule(this);
+        WidgetUpdater.updateAll(this);
+        Ui.toast(this, getString(R.string.deck_switched, deck.name));
+    }
+
+    /** 词书切换后重置「数值滚动」基准，让新词书的数据直接以终值刷新，不从旧值滚过去。 */
+    private void resetShownValues() {
+        shownRingLearned = -1;
+        shownRingGoal = -1;
+        shownHomeStatLearned = -1;
+        shownHomeStatMastered = -1;
+        shownHomeStatDays = -1;
+        shownBookPercent = -1;
+        shownStatsLearned = -1;
+        shownStatsMastered = -1;
+        shownStatsAccuracy = -1;
+        shownStatsDays = -1;
     }
 
     private void showPrivacyConsentDialog() {
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.privacy_title)
-                .setMessage("本应用完全离线运行，不收集、不上传任何个人信息。同意后，学习记录才会保存在本机；不同意也可以继续浏览和练习，但记录不会保存。")
-                .setNegativeButton("暂不同意", null)
-                .setNeutralButton("查看全文", new DialogInterface.OnClickListener() {
+        OppoDialog.neutral(this, getString(R.string.privacy_title),
+                "本应用完全离线运行，不收集、不上传任何个人信息。同意后，学习记录才会保存在本机；不同意也可以继续浏览和练习，但记录不会保存。",
+                "查看全文", new OppoDialog.OnAction() {
                     @Override
-                    public void onClick(DialogInterface dialog, int which) {
+                    public void onAction() {
                         startActivity(new Intent(MainActivity.this, PrivacyActivity.class));
+                        Anim.slideForward(MainActivity.this);
                     }
-                })
-                .setPositiveButton("同意并开启记录", new DialogInterface.OnClickListener() {
+                },
+                "暂不同意", "同意并开启记录", false, new OppoDialog.OnAction() {
                     @Override
-                    public void onClick(DialogInterface dialog, int which) {
+                    public void onAction() {
                         store.acceptPrivacy();
                         refreshAll();
                         Ui.toast(MainActivity.this, "已开启本地学习记录");
                     }
-                })
-                .show();
+                });
     }
 
     private void showAboutDialog() {
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.about_app)
-                .setMessage(getString(R.string.about_text, versionName(), deck.words.size()))
-                .setPositiveButton(R.string.ok, null)
-                .show();
+        OppoDialog.message(this, getString(R.string.about_app),
+                getString(R.string.about_text, versionName(), deck.words.size()));
     }
 
     private void confirmClear() {
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.clear_data)
-                .setMessage(R.string.clear_data_confirm)
-                .setNegativeButton(R.string.cancel, null)
-                .setPositiveButton(R.string.confirm, new DialogInterface.OnClickListener() {
+        OppoDialog.confirm(this, getString(R.string.clear_data),
+                getString(R.string.clear_data_confirm), getString(R.string.confirm), true,
+                new OppoDialog.OnAction() {
                     @Override
-                    public void onClick(DialogInterface dialog, int which) {
+                    public void onAction() {
                         store.resetLearning();
                         refreshAll();
                         Ui.toast(MainActivity.this, getString(R.string.clear_data_done));
                     }
-                })
-                .show();
+                });
     }
 
     private void startLearning(String mode) {
         Intent intent = new Intent(this, LearnActivity.class);
         intent.putExtra(LearnActivity.EXTRA_MODE, mode);
         startActivity(intent);
+        Anim.slideForward(this);
     }
 
     private void selectTab(int index) {
+        if (tabShown && index == currentTab) {
+            // 重复点击当前 tab：只做一次呼吸反馈，不重播整页入场
+            Anim.navSelected(navItems[index], navIcons[index]);
+            return;
+        }
+        View oldPanel = tabShown ? panels[currentTab] : null;
         currentTab = index;
+        // 先取消上一轮未完成的切页动画，避免旧动画把面板留在半透明状态
+        for (View panel : panels) {
+            panel.animate().cancel();
+            panel.setAlpha(1f);
+            panel.setTranslationY(0f);
+            panel.setScaleX(1f);
+            panel.setScaleY(1f);
+        }
         for (int i = 0; i < panels.length; i++) {
-            panels[i].setVisibility(i == index ? View.VISIBLE : View.GONE);
+            if (i != index && panels[i] != oldPanel) {
+                panels[i].setVisibility(View.GONE);
+            }
+        }
+        panels[index].setVisibility(View.VISIBLE);
+        Anim.switchPanels(oldPanel, panels[index]);
+        ViewGroup content = panelContent(panels[index]);
+        if (content != null) {
+            Anim.enterChildren(content, index == 0 && !tabShown ? 60L : 45L);
         }
         int active = Ui.color(this, R.color.brand);
         int inactive = Ui.color(this, R.color.nav_inactive);
-        for (int i = 0; i < navIcons.length; i++) {
+        for (int i = 0; i < navItems.length; i++) {
             boolean selected = i == index;
             navItems[i].setSelected(selected);
             navItems[i].setBackgroundResource(selected ? R.drawable.bg_nav_item_selected : 0);
             navIcons[i].setColorFilter(selected ? active : inactive, PorterDuff.Mode.SRC_IN);
             navLabels[i].setTextColor(selected ? active : inactive);
             navLabels[i].setTypeface(null, selected ? Typeface.BOLD : Typeface.NORMAL);
-            navIcons[i].animate().scaleX(selected ? 1.08f : 1f).scaleY(selected ? 1.08f : 1f)
-                    .setDuration(160).start();
+            if (selected) {
+                Anim.navSelected(navItems[i], navIcons[i]);
+            } else {
+                Anim.navUnselected(navItems[i], navIcons[i]);
+            }
         }
         refreshAll();
+        if (index == 2 && heatmap != null) {
+            heatmap.revealIfPending();
+        }
+        tabShown = true;
+    }
+
+    /** ScrollView 面板的实际内容容器（用于子元素错峰入场）。 */
+    private ViewGroup panelContent(View panel) {
+        if (panel instanceof ScrollView) {
+            View child = ((ScrollView) panel).getChildAt(0);
+            if (child instanceof ViewGroup) {
+                return (ViewGroup) child;
+            }
+        }
+        if (panel instanceof ViewGroup) {
+            return (ViewGroup) panel;
+        }
+        return null;
+    }
+
+    /** 数值有变化才滚动，否则保持（避免每次刷新都重播）。 */
+    private int countOrAnim(TextView view, int previous, int value) {
+        if (view == null) {
+            return value;
+        }
+        if (previous != value) {
+            Anim.countUp(view, previous < 0 ? 0 : previous, value, "%d");
+        } else if (previous < 0) {
+            view.setText(String.valueOf(value));
+        }
+        return value;
     }
 
     @Override
@@ -745,7 +882,12 @@ public class MainActivity extends Activity {
         }
         tvDeckName.setText(deck.name);
         ring.setProgress(goal == 0 ? 0f : Math.min(1f, learned / (float) goal));
-        tvRingNum.setText(learned + "/" + goal);
+        if (shownRingLearned != learned || shownRingGoal != goal) {
+            Anim.countUp(tvRingNum, shownRingLearned < 0 ? 0 : shownRingLearned,
+                    learned, "%d/" + goal);
+            shownRingLearned = learned;
+            shownRingGoal = goal;
+        }
         if (remaining > 0) {
             tvPlanRemain.setText(getString(R.string.today_plan_remain, remaining));
             btnStart.setText(R.string.start_learn);
@@ -756,9 +898,12 @@ public class MainActivity extends Activity {
         tvPlanSub.setText("目标 " + goal + " 词 · 待复习 " + due + " 个");
         tvReviewSub.setText(due > 0 ? due + " 个词待复习" : getString(R.string.review_none));
         tvGuestNotice.setVisibility(store.isGuest() ? View.VISIBLE : View.GONE);
-        tvStatLearned.setText(String.valueOf(store.learnedCount(deck)));
-        tvStatMastered.setText(String.valueOf(store.masteredCount(deck)));
-        tvStatDays.setText(String.valueOf(store.studyDayCount()));
+        shownHomeStatLearned = countOrAnim(tvStatLearned, shownHomeStatLearned,
+                store.learnedCount(deck));
+        shownHomeStatMastered = countOrAnim(tvStatMastered, shownHomeStatMastered,
+                store.masteredCount(deck));
+        shownHomeStatDays = countOrAnim(tvStatDays, shownHomeStatDays,
+                store.studyDayCount());
     }
 
     private void refreshBooks() {
@@ -771,10 +916,22 @@ public class MainActivity extends Activity {
         tvBookEmoji.setText(deck.emoji);
         tvBookName.setText(deck.name);
         tvBookSub.setText(deck.subtitle);
-        bookProgress.setProgress(percent);
+        Anim.progressTo(bookProgress, percent);
         tvBookProgress.setText(getString(R.string.book_progress, learned, total));
-        tvBookPercent.setText(percent + "%");
-        tvBookSource.setText(getString(R.string.book_source, total) + "，保留原稿页码。");
+        if (shownBookPercent != percent) {
+            Anim.countUp(tvBookPercent, shownBookPercent < 0 ? 0 : shownBookPercent,
+                    percent, "%d%%");
+            shownBookPercent = percent;
+        } else if (shownBookPercent < 0) {
+            tvBookPercent.setText(percent + "%");
+        }
+        if ("workbook".equals(deck.id)) {
+            tvBookSourceTitle.setText("来自练习册配套单词页");
+            tvBookSource.setText(getString(R.string.book_source_workbook, total) + "，按 Lesson 页码整理。");
+        } else {
+            tvBookSourceTitle.setText("来自你的手写笔记");
+            tvBookSource.setText(getString(R.string.book_source, total) + "，保留原稿页码。");
+        }
     }
 
     private void refreshStats() {
@@ -785,19 +942,32 @@ public class MainActivity extends Activity {
         int mastered = store.masteredCount(deck);
         int learning = store.learningCount(deck);
         int fresh = Math.max(0, total - mastered - learning);
-        tvStatsLearned.setText(String.valueOf(store.learnedCount(deck)));
-        tvStatsMastered.setText(String.valueOf(mastered));
+        shownStatsLearned = countOrAnim(tvStatsLearned, shownStatsLearned,
+                store.learnedCount(deck));
+        shownStatsMastered = countOrAnim(tvStatsMastered, shownStatsMastered, mastered);
         int totalAnswers = store.totalAnswers();
-        tvStatsAccuracy.setText(totalAnswers == 0 ? "—" : store.accuracyPercent() + "%");
-        tvStatsDays.setText(String.valueOf(store.studyDayCount()));
+        if (totalAnswers == 0) {
+            tvStatsAccuracy.setText("—");
+            shownStatsAccuracy = -1;
+        } else {
+            int accuracy = store.accuracyPercent();
+            if (shownStatsAccuracy != accuracy) {
+                Anim.countUp(tvStatsAccuracy, shownStatsAccuracy < 0 ? 0 : shownStatsAccuracy,
+                        accuracy, "%d%%");
+            } else if (shownStatsAccuracy < 0) {
+                tvStatsAccuracy.setText(accuracy + "%");
+            }
+            shownStatsAccuracy = accuracy;
+        }
+        shownStatsDays = countOrAnim(tvStatsDays, shownStatsDays, store.studyDayCount());
         heatmap.setCounts(store.recentCounts(35));
 
         tvMasteryMastered.setText(mastered + " 词");
         tvMasteryLearning.setText(learning + " 词");
         tvMasteryNew.setText(fresh + " 词");
-        barMastered.setProgress(total == 0 ? 0 : Math.round(mastered * 100f / total));
-        barLearning.setProgress(total == 0 ? 0 : Math.round(learning * 100f / total));
-        barNew.setProgress(total == 0 ? 0 : Math.round(fresh * 100f / total));
+        Anim.progressTo(barMastered, total == 0 ? 0 : Math.round(mastered * 100f / total));
+        Anim.progressTo(barLearning, total == 0 ? 0 : Math.round(learning * 100f / total));
+        Anim.progressTo(barNew, total == 0 ? 0 : Math.round(fresh * 100f / total));
         if (tvMemoryStrength != null) {
             tvMemoryStrength.setText("🧠 端侧记忆模型 · 平均记忆强度 "
                     + store.averageMemoryStrength(deck) + "% · 薄弱词 "

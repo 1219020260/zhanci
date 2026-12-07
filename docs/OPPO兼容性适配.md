@@ -1,7 +1,7 @@
 # OPPO / ColorOS 兼容性与上架适配调研（离线背单词 App「斩词」）
 
 - 调研时间：2026-12-07；调研对象：OPPO 开放平台文档中心 https://open.oppomobile.com/documentation/page/center
-- App 现状：原生 Java，包名 com.zhanci.app，应用名「斩词」1.0.0，minSdk 23 / targetSdk 35，纯离线、无 uses-permission、无第三方 SDK；含选词 / 拼写（自绘键盘）/ 复习（SRS）/ 统计。
+- App 现状：原生 Java，包名 com.zhanci.app，应用名「斩词」1.4.0，minSdk 23 / targetSdk 35，纯离线、无 uses-permission、无第三方 SDK；含选词 / 拼写（自绘键盘）/ 复习（SRS）/ 统计。
 - 取数方式（该站是 Vue SPA，直接抓 HTML 只有空壳）：① 无头 Chrome 渲染真实页面取正文；② 站内 JSON 接口取目录 / 检索结果：/wiki/new-doc/index.json、/wiki/new-doc/room-list.json?doc_id=...、/newsearch/wiki/index.json?keyword=...；③ 必要时用 web 搜索交叉验证 Android 侧行为（Google/OPPO 双源）。
 - 可信度标注：★=关键项；【原文】=逐字读到文档正文；【推断】=基于文档/平台机制的合理推断，OPPO 文档未逐字说明。
 
@@ -288,3 +288,16 @@
 - **其他 v1.1.0 特性保留**：桌面小组件、每日提醒、线性马达、端侧记忆模型、选词发音。
 - **权限未变化**：POST_NOTIFICATIONS / RECEIVE_BOOT_COMPLETED / VIBRATE；无网络、存储等敏感权限。
 - 仍待 OPPO 真机验证：ColorOS 15/16/17 的通知到达率、自启动限制、桌面小组件尺寸/圆角、TTS 英文语音、数据备份在不同文件管理器中的表现。
+
+## 9. v1.4.0 练习册词书 / 系统键盘 / 动效与弹窗（2026-12-07）
+
+- **第二词书**：新增《练习册配套单词》37 页 / 73 Lesson / 2920 词（content/workbook/deck.json），与 965 条手写词库分开；词书页「切换词书」入口切换，首页/词表/统计/桌面小组件同步；学习状态按英文 term 共享，升级不清空旧数据。
+- **拼写系统键盘**：移除自绘 QWERTY，改用隐藏 EditText 承接系统输入并设置 textVisiblePassword + IME_FLAG_FORCE_ASCII，实测 Gboard 直接弹英文 QWERTY；每个字母一个圆角框，提示/自动判分/错误重考保留。注意这是系统输入法能力，不保证所有第三方输入法都强制英文，但主流输入法已验证。
+- **拼写语音**：拼写页新增「听发音」，自动发音开启时进入拼写题自动读一次英文；结果页「再听一遍」。
+- **OPPO 风格菜单**：不再使用原生 AlertDialog / TimePickerDialog；统一为 OppoDialog / OppoSheet / OppoTimePicker（圆角卡片、pill 按钮、底部 Sheet、自定义时/分选择），覆盖每日目标、昵称、退出、清除记录、隐私同意、导入确认、提醒时间、单词详情。
+- **动效**：页面/标签、学习卡、选项 stagger、对错反馈、拼写字母框、进度环/进度条、结果页彩带、统计热力图、引导页/隐私页；遵循系统 animator duration scale 与「减少动态效果」。
+- **悬浮导航**：底部导航为悬浮胶囊，选中项浅绿胶囊高亮。
+- **隐私政策公网 URL**：GitHub Pages 已托管 https://1219020260.github.io/zhanci/privacy-policy.html （公开静态 HTML，HTTP 200）。OPPO 上架时请以商店审核要求为准；若商店不接受 github.io 域名，可迁移到自有域名/对象存储静态站点，页面内容不变。
+- **权限未变**：POST_NOTIFICATIONS / RECEIVE_BOOT_COMPLETED / VIBRATE；无 INTERNET、存储等权限。所有词库、学习数据与语音均本地处理。
+- **升级数据安全**：v1.3.0 → v1.4.0 覆盖安装实测保留学习进度、打卡、提醒时间、小组件；签名/包名/versionCode 规则不变（v1.4.0 = versionCode 5）。
+- 仍待 OPPO 真机验证：ColorOS 15/16/17 通知到达率、自启动、TTS 英文音色、系统输入法兼容性、桌面小组件尺寸/圆角、GitHub Pages 在商店审核中的可接受性。

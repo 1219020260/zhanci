@@ -9,9 +9,13 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import com.zhanci.app.R;
+import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Ui;
 
+/**
+ * 自绘拼写键盘：从底部弹升时三排按键依次浮出；按键按下有 0.9 的按压反馈。
+ */
 public class LetterKeyboardView extends LinearLayout {
 
     public interface KeyListener {
@@ -34,6 +38,13 @@ public class LetterKeyboardView extends LinearLayout {
 
     public void setKeyListener(KeyListener listener) {
         keyListener = listener;
+    }
+
+    /** 键盘出现时：三排按键自下而上错峰浮出。 */
+    public void animateIn() {
+        for (int i = 0; i < getChildCount(); i++) {
+            Anim.riseIn(getChildAt(i), i * 45L);
+        }
     }
 
     private void init() {
@@ -97,6 +108,7 @@ public class LetterKeyboardView extends LinearLayout {
         if (special) {
             key.setContentDescription(getContext().getString(R.string.learn_delete));
         }
+        Anim.pressFeedback(0.90f, key);
         return key;
     }
 }

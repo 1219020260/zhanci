@@ -15,7 +15,7 @@
 
 **请不要在公开 issue 中披露漏洞细节。**
 
-1. **首选**：GitHub 私密漏洞报告 —— 仓库 Security 页 → ⟨BT⟩Report a vulnerability⟨BT⟩：
+1. **首选**：GitHub 私密漏洞报告 —— 仓库 Security 页 → `Report a vulnerability`：
    <https://github.com/1219020260/zhanci/security/advisories/new>
 2. **备选**：如果无法使用上述渠道，请创建一个**不含任何细节**的 issue，仅说明「有安全问题需要私密渠道」，维护者会主动联系你。
 
@@ -44,8 +44,8 @@
 
 ## 签名密钥（重要）
 
-- 签名密钥**永远不入库**：⟨BT⟩.toolchain/keystore/⟨BT⟩、⟨BT⟩*.jks⟨BT⟩、⟨BT⟩*.keystore⟨BT⟩ 已被 ⟨BT⟩.gitignore⟨BT⟩ 忽略；构建脚本在密钥缺失时默认拒绝自动生成新密钥。
-- 每次 push / PR 都会运行 ⟨BT⟩.github/workflows/repository-checks.yml⟨BT⟩，扫描被跟踪文件中的密钥、私钥块与手写原图，命中即失败。
+- 签名密钥**永远不入库**：`.toolchain/keystore/`、`*.jks`、`*.keystore` 已被 `.gitignore` 忽略；构建脚本在密钥缺失时默认拒绝自动生成新密钥。
+- 每次 push / PR 都会运行 `.github/workflows/repository-checks.yml`，扫描被跟踪文件中的密钥、私钥块与手写原图，命中即失败。
 - 如果你**发现**仓库中出现签名密钥、密码或私密材料：请通过上面的私密渠道报告，**不要 fork、传播或用于签名**；维护者将轮换密钥并清理泄露内容。
 - 自行构建分支版本请使用你自己的密钥；正式发布包只由维护者用固定密钥签名。
 
@@ -61,6 +61,6 @@
 
 ## 安全设计说明
 
-- App 未申请 ⟨BT⟩INTERNET⟨BT⟩ 权限，无网络能力；仅申请通知（可选）、开机广播、震动等本地权限。
-- 学习数据仅保存在应用私有 ⟨BT⟩SharedPreferences⟨BT⟩，无云同步、无自动备份。
+- App 未申请 `INTERNET` 权限，无网络能力；仅申请通知（可选）、开机广播、震动等本地权限。
+- 学习数据仅保存在应用私有 `SharedPreferences`，无云同步、无自动备份。
 - 仓库不含签名密钥；CI 不接收任何 secrets，也不需要 secrets。

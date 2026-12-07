@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 前进转场：新页面自右侧轻滑入 + 淡入，OPPO 式轻快收尾 -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/decelerate_quint">
+    <translate
+        android:duration="280"
+        android:fromXDelta="22%p"
+        android:toXDelta="0" />
+    <alpha
+        android:duration="240"
+        android:fromAlpha="0.55"
+        android:toAlpha="1.0" />
+</set>

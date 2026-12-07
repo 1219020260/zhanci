@@ -12,7 +12,9 @@ import org.json.JSONObject;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.nio.charset.Charset;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 
 public final class DeckRepository {
 
@@ -21,10 +23,35 @@ public final class DeckRepository {
     private DeckRepository() {
     }
 
+    public static List<Deck> loadAll(Context context) {
+        List<Deck> decks = new ArrayList<>();
+        Deck notes = loadAsset(context, "deck.json");
+        if (notes != null && !notes.words.isEmpty()) {
+            decks.add(notes);
+        }
+        Deck workbook = loadAsset(context, "workbook.json");
+        if (workbook != null && !workbook.words.isEmpty()) {
+            decks.add(workbook);
+        }
+        if (decks.isEmpty()) {
+            Deck fallback = fallback();
+            fallback.index();
+            decks.add(fallback);
+        }
+        return decks;
+    }
+
     public static Deck load(Context context) {
-        Deck deck = null;
+        Deck notes = loadAsset(context, "deck.json");
+        if (notes != null) {
+            return notes;
+        }
+        return fallback();
+    }
+
+    private static Deck loadAsset(Context context, String name) {
         try {
-            InputStream is = context.getAssets().open("deck.json");
+            InputStream is = context.getAssets().open(name);
             ByteArrayOutputStream bos = new ByteArrayOutputStream();
             byte[] buf = new byte[8192];
             int read;
@@ -32,16 +59,13 @@ public final class DeckRepository {
                 bos.write(buf, 0, read);
             }
             is.close();
-            String json = bos.toString("UTF-8");
-            deck = parse(json);
+            Deck deck = parse(bos.toString("UTF-8"));
+            deck.index();
+            return deck;
         } catch (Exception e) {
-            Log.e(TAG, "load deck failed", e);
+            Log.e(TAG, "load " + name + " failed", e);
+            return null;
         }
-        if (deck == null || deck.words.isEmpty()) {
-            deck = fallback();
-        }
-        deck.index();
-        return deck;
     }
 
     public static Deck parse(String json) throws Exception {

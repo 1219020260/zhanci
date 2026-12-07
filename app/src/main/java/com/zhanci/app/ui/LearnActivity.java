@@ -2,18 +2,30 @@ package com.zhanci.app.ui;
 
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.text.Editable;
+import android.text.InputFilter;
+import android.text.InputType;
+import android.text.TextWatcher;
+import android.view.KeyEvent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.WindowInsets;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputMethodManager;
+import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
+import android.widget.ScrollView;
 import android.widget.TextView;
 
 import com.zhanci.app.App;
@@ -23,11 +35,11 @@ import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.model.Word;
 import com.zhanci.app.model.WordState;
+import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.view.ConfettiView;
-import com.zhanci.app.view.LetterKeyboardView;
 import com.zhanci.app.view.LetterSlotsView;
 import com.zhanci.app.widget.WidgetUpdater;
 
@@ -55,8 +67,9 @@ public class LearnActivity extends Activity {
     private FrameLayout contentFrame;
     private ProgressBar progressBar;
     private TextView counterView;
-    private LetterKeyboardView keyboard;
     private final Handler handler = new Handler(Looper.getMainLooper());
+    /** 同步输入框时临时屏蔽 TextWatcher，避免自我递归。 */
+    private boolean suppressSpellWatcher;
 
     private final List<Item> queue = new ArrayList<>();
     private int index;
@@ -120,7 +133,21 @@ public class LearnActivity extends Activity {
         contentFrame = findViewById(R.id.content_frame);
         progressBar = findViewById(R.id.learn_progress);
         counterView = findViewById(R.id.tv_counter);
-        keyboard = findViewById(R.id.keyboard);
+        // 系统键盘弹出时（API 30+）让内容区自动让出 IME 高度，避免输入框被遮挡
+        contentFrame.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+            @Override
+            public WindowInsets onApplyWindowInsets(View v, WindowInsets insets) {
+                int bottom = 0;
+                if (Build.VERSION.SDK_INT >= 30) {
+                    bottom = insets.getInsets(WindowInsets.Type.ime()).bottom;
+                }
+                if (v.getPaddingBottom() != bottom) {
+                    v.setPadding(v.getPaddingLeft(), v.getPaddingTop(), v.getPaddingRight(), bottom);
+                }
+                return insets;
+            }
+        });
+        contentFrame.requestApplyInsets();
         speaker = new Speaker(this);
         contentFrame.postDelayed(new Runnable() {
             @Override
@@ -142,7 +169,6 @@ public class LearnActivity extends Activity {
             finish();
             return;
         }
-        setupKeyboard();
         updateTop();
         showCurrent();
     }
@@ -181,51 +207,69 @@ public class LearnActivity extends Activity {
         }
     }
 
-    private void setupKeyboard() {
-        keyboard.setKeyListener(new LetterKeyboardView.KeyListener() {
-            @Override
-            public void onLetter(char letter) {
-                if (currentItem == null || !currentItem.spell || answeredCurrent) {
-                    return;
-                }
-                if (typed.length() >= currentItem.word.term.length()) {
-                    return;
-                }
-                typed += letter;
-                updateSlots();
-                maybeAutoCheck();
-            }
-
-            @Override
-            public void onDelete() {
-                if (currentItem == null || !currentItem.spell || answeredCurrent) {
-                    return;
-                }
-                if (!typed.isEmpty()) {
-                    typed = typed.substring(0, typed.length() - 1);
-                    updateSlots();
-                }
-            }
-        });
-    }
-
-    private void updateSlots() {
-        LetterSlotsView slots = contentFrame.findViewById(R.id.slots);
-        if (slots != null) {
-            slots.setTyped(typed);
-        }
-    }
-
     private void updateTop() {
         int total = Math.max(1, queue.size());
         progressBar.setMax(total);
-        progressBar.setProgress(Math.min(index, total));
+        Anim.progressTo(progressBar, Math.min(index, total));
         int shown = Math.min(index + 1, total);
         counterView.setText(shown + " / " + total);
     }
 
-    private void setKeyboardVisible(boolean visible) {
-        keyboard.setVisibility(visible ? View.VISIBLE : View.GONE);
+    /** 弹出系统键盘（英文布局）。 */
+    private void showSystemKeyboard(final EditText input) {
+        if (input == null) {
+            return;
+        }
+        input.requestFocus();
+        input.setSelection(input.getText().length());
+        input.postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                if (isFinishing()) {
+                    return;
+                }
+                try {
+                    InputMethodManager imm = (InputMethodManager)
+                            getSystemService(Context.INPUT_METHOD_SERVICE);
+                    if (imm != null) {
+                        imm.showSoftInput(input, InputMethodManager.SHOW_IMPLICIT);
+                    }
+                } catch (Throwable ignored) {
+                }
+            }
+        }, 160L);
+        // 兼容部分机型 adjustNothing 不自动上移：把输入框滚到键盘上方的安全位置
+        input.postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                View phase = contentFrame.getChildAt(0);
+                if (phase instanceof ScrollView) {
+                    int target = Math.max(0,
+                            input.getTop() - Ui.dp(LearnActivity.this, 150));
+                    ((ScrollView) phase).smoothScrollTo(0, target);
+                }
+            }
+        }, 360L);
+    }
+
+    /** 收起系统键盘（进入反馈 / 结果 / 退出时）。 */
+    private void hideSystemKeyboard() {
+        try {
+            InputMethodManager imm = (InputMethodManager)
+                    getSystemService(Context.INPUT_METHOD_SERVICE);
+            View focus = getCurrentFocus();
+            if (imm != null) {
+                if (focus != null) {
+                    imm.hideSoftInputFromWindow(focus.getWindowToken(), 0);
+                } else if (contentFrame != null) {
+                    imm.hideSoftInputFromWindow(contentFrame.getWindowToken(), 0);
+                }
+            }
+            if (focus != null) {
+                focus.clearFocus();
+            }
+        } catch (Throwable ignored) {
+        }
     }
 
     private View inflatePhase(int layoutId) {
@@ -233,6 +277,7 @@ public class LearnActivity extends Activity {
         contentFrame.removeAllViews();
         contentFrame.addView(view, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        Anim.phaseIn(view);
         return view;
     }
 
@@ -247,15 +292,13 @@ public class LearnActivity extends Activity {
         typed = "";
         lastRequeued = false;
         lastAnswerText = "";
+        hideSystemKeyboard();
         updateTop();
         if (currentItem.spell) {
-            setKeyboardVisible(true);
             showSpell();
         } else if (currentItem.isNew && !currentItem.redo) {
-            setKeyboardVisible(false);
             showLearnCard();
         } else {
-            setKeyboardVisible(false);
             questionType = QUESTION_EN_ZH;
             if (MODE_CHOICE.equals(mode) && !currentItem.isNew) {
                 questionType = (index % 2 == 0) ? QUESTION_EN_ZH : QUESTION_ZH_EN;
@@ -273,10 +316,14 @@ public class LearnActivity extends Activity {
         View view = inflatePhase(R.layout.view_learn_card);
         Word word = currentItem.word;
         ((TextView) view.findViewById(R.id.tv_tag)).setText(tagText(getString(R.string.learn_new_tag)));
-        ((TextView) view.findViewById(R.id.tv_emoji)).setText(word.emojiOr("📖"));
+        TextView emoji = view.findViewById(R.id.tv_emoji);
+        emoji.setText(word.emojiOr("📖"));
+        Anim.pop(emoji);
         TextView pageView = view.findViewById(R.id.tv_page);
         if (word.page > 0) {
-            pageView.setText(getString(R.string.learn_page_tag, word.page));
+            pageView.setText("workbook".equals(deck.id)
+                    ? "练习册 P" + word.page
+                    : getString(R.string.learn_page_tag, word.page));
             pageView.setVisibility(View.VISIBLE);
         } else {
             pageView.setVisibility(View.GONE);
@@ -323,6 +370,18 @@ public class LearnActivity extends Activity {
                 showChoice();
             }
         });
+        // 学习卡：emoji 弹入后，标签/单词/词性/释义/例句/按钮依次错峰上浮
+        Anim.staggerIn(45L, view.findViewById(R.id.tv_tag),
+                view.findViewById(R.id.tv_term),
+                (View) posView.getParent(),
+                view.findViewById(R.id.tv_meaning),
+                exampleCard,
+                view.findViewById(R.id.btn_remember));
+        if (pageView.getVisibility() == View.VISIBLE) {
+            Anim.pop(pageView, 220L);
+        }
+        Anim.pressFeedback(view.findViewById(R.id.btn_speak),
+                view.findViewById(R.id.btn_remember));
         if (store.autoSpeak()) {
             speaker.speak(word.term);
         }
@@ -380,6 +439,7 @@ public class LearnActivity extends Activity {
             optionView.setMinHeight(Ui.dp(this, 56));
             optionView.setClickable(true);
             optionView.setFocusable(true);
+            Anim.pressFeedback(optionView);
             if (!enToZh) {
                 optionView.setTypeface(android.graphics.Typeface.create("sans-serif-medium",
                         android.graphics.Typeface.NORMAL));
@@ -398,6 +458,14 @@ public class LearnActivity extends Activity {
                 }
             });
         }
+        Anim.staggerOptions(optionsContainer);
+        // 题干先落位，四个选项随后依次滑入
+        Anim.staggerIn(40L, view.findViewById(R.id.tv_tag),
+                view.findViewById(R.id.tv_prompt),
+                view.findViewById(R.id.tv_question_word),
+                view.findViewById(R.id.tv_question_phonetic));
+        Anim.riseIn(choiceSpeak, 170L);
+        Anim.pressFeedback(choiceSpeak);
     }
 
     private List<Option> buildOptions(Word word, boolean enToZh) {
@@ -441,7 +509,7 @@ public class LearnActivity extends Activity {
                 optionView.setBackgroundResource(R.drawable.bg_option_wrong);
                 optionView.setTextColor(Ui.color(this, R.color.red));
             } else {
-                optionView.setAlpha(0.55f);
+                optionView.animate().alpha(0.5f).setDuration(180L).start();
             }
         }
         if (store.haptic()) {
@@ -450,6 +518,11 @@ public class LearnActivity extends Activity {
             } else {
                 Haptics.error();
             }
+        }
+        if (chosen.correct) {
+            Anim.pulse(chosenView);
+        } else {
+            Anim.shake(container);
         }
         record(chosen.correct);
         handler.postDelayed(new Runnable() {
@@ -497,25 +570,138 @@ public class LearnActivity extends Activity {
             }
             exampleView.setText(example);
         }
-        final LetterSlotsView slots = view.findViewById(R.id.slots);
-        slots.setWord(word.term);
-        slots.setTyped("");
         final TextView hintTip = view.findViewById(R.id.tv_hint_tip);
+        final LetterSlotsView slots = view.findViewById(R.id.slots);
+        if (slots != null) {
+            slots.setWord(word.term);
+            slots.setTyped("");
+            Anim.riseIn(slots, 150L);
+            slots.animateIn();
+        }
+        final EditText input = view.findViewById(R.id.et_spell);
+        if (input != null) {
+            // 隐藏输入源：系统英文键盘（可见密码 + 禁止联想 + 强制 ASCII）
+            input.setImeOptions(EditorInfo.IME_ACTION_DONE | EditorInfo.IME_FLAG_FORCE_ASCII);
+            input.setRawInputType(InputType.TYPE_CLASS_TEXT
+                    | InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD
+                    | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+            input.setSingleLine(true);
+            input.setFilters(new InputFilter[]{
+                    new InputFilter.LengthFilter(word.term.length())});
+            suppressSpellWatcher = true;
+            input.setText("");
+            suppressSpellWatcher = false;
+            input.addTextChangedListener(new TextWatcher() {
+                @Override
+                public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+                }
+
+                @Override
+                public void onTextChanged(CharSequence s, int start, int before, int count) {
+                }
+
+                @Override
+                public void afterTextChanged(Editable s) {
+                    if (suppressSpellWatcher) {
+                        return;
+                    }
+                    String raw = s == null ? "" : s.toString();
+                    int max = word.term.length();
+                    StringBuilder builder = new StringBuilder(raw.length());
+                    for (int i = 0; i < raw.length() && builder.length() < max; i++) {
+                        char ch = raw.charAt(i);
+                        if (ch >= 'a' && ch <= 'z') {
+                            builder.append(ch);
+                        } else if (ch >= 'A' && ch <= 'Z') {
+                            builder.append((char) (ch - 'A' + 'a'));
+                        }
+                    }
+                    String cleaned = builder.toString();
+                    if (!cleaned.equals(raw)) {
+                        suppressSpellWatcher = true;
+                        input.setText(cleaned);
+                        input.setSelection(cleaned.length());
+                        suppressSpellWatcher = false;
+                    }
+                    typed = cleaned;
+                    if (slots != null) {
+                        slots.setTyped(cleaned);
+                        slots.setResult(null);
+                    }
+                    hintTip.setText(cleaned.length() == 0
+                            ? "输完自动检查"
+                            : "已输入 " + cleaned.length() + " / " + max);
+                    maybeAutoCheck();
+                }
+            });
+            input.setOnEditorActionListener(new TextView.OnEditorActionListener() {
+                @Override
+                public boolean onEditorAction(TextView v, int actionId, KeyEvent event) {
+                    if (actionId == EditorInfo.IME_ACTION_DONE) {
+                        maybeAutoCheck();
+                        return true;
+                    }
+                    return false;
+                }
+            });
+            showSystemKeyboard(input);
+        }
+        final EditText inputView = input;
+        if (slots != null) {
+            slots.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    showSystemKeyboard(inputView);
+                }
+            });
+        }
+        // 点击页面空白处同样唤起系统键盘（按钮区域由按钮自己消费点击）
+        final View clickArea;
+        if (view instanceof ScrollView && ((ScrollView) view).getChildAt(0) != null) {
+            clickArea = ((ScrollView) view).getChildAt(0);
+        } else {
+            clickArea = view;
+        }
+        clickArea.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                showSystemKeyboard(inputView);
+            }
+        });
+        final TextView hintTipView = hintTip;
         view.findViewById(R.id.btn_hint).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                if (answeredCurrent || typed.length() >= word.term.length()) {
+                if (answeredCurrent || inputView == null
+                        || typed.length() >= word.term.length()) {
                     return;
                 }
                 Haptics.tick();
-                typed += word.term.toLowerCase().charAt(typed.length());
-                slots.setTyped(typed);
-                hintTip.setText("已提示 " + typed.length() + " 个字母");
-                maybeAutoCheck();
+                String next = typed + word.term.toLowerCase().charAt(typed.length());
+                inputView.setText(next);
+                inputView.setSelection(next.length());
+                hintTipView.setText("已提示 " + next.length() + " 个字母");
             }
         });
-        currentItem = queue.get(index);
-        setKeyboardVisible(true);
+        View speakButton = view.findViewById(R.id.btn_spell_speak);
+        speakButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                speaker.speak(word.term);
+            }
+        });
+        // 拼写页：emoji 弹入，释义 / 系统输入框 / 提示按钮依次出现
+        Anim.pop(view.findViewById(R.id.tv_spell_emoji));
+        Anim.staggerIn(45L, view.findViewById(R.id.tv_tag),
+                view.findViewById(R.id.tv_spell_meaning),
+                metaView,
+                view.findViewById(R.id.tv_spell_example));
+        Anim.riseIn((View) view.findViewById(R.id.btn_hint).getParent(), 220L);
+        Anim.pressFeedback(view.findViewById(R.id.btn_hint), speakButton);
+        if (store.autoSpeak()) {
+            // 进入拼写题自动朗读一次（只读英文单词）
+            speaker.speak(word.term);
+        }
     }
 
     private void maybeAutoCheck() {
@@ -529,25 +715,29 @@ public class LearnActivity extends Activity {
         final boolean correct = typed.equalsIgnoreCase(currentItem.word.term);
         lastAnswerText = typed;
         record(correct);
+        if (store.haptic()) {
+            if (correct) {
+                Haptics.confirm();
+            } else {
+                Haptics.error();
+            }
+        }
         LetterSlotsView slots = contentFrame.findViewById(R.id.slots);
         if (slots != null) {
-            if (store.haptic()) {
-                if (correct) {
-                    Haptics.confirm();
-                } else {
-                    Haptics.error();
-                }
-            }
-            if (!correct) {
+            slots.setResult(correct);
+            if (correct) {
+                Anim.pulse(slots);
+            } else {
                 slots.shake();
             }
         }
+        hideSystemKeyboard();
         handler.postDelayed(new Runnable() {
             @Override
             public void run() {
                 showFeedback(correct);
             }
-        }, correct ? 220L : 420L);
+        }, correct ? 260L : 520L);
     }
 
     private void record(boolean correct) {
@@ -576,10 +766,12 @@ public class LearnActivity extends Activity {
 
     private void showFeedback(boolean correct) {
         handler.removeCallbacksAndMessages(null);
-        setKeyboardVisible(false);
+        hideSystemKeyboard();
         View view = inflatePhase(R.layout.view_feedback);
         Word word = currentItem.word;
-        ((TextView) view.findViewById(R.id.tv_fb_emoji)).setText(correct ? "✅" : "❌");
+        TextView fbEmoji = view.findViewById(R.id.tv_fb_emoji);
+        fbEmoji.setText(correct ? "✅" : "❌");
+        Anim.pop(fbEmoji);
         ((TextView) view.findViewById(R.id.tv_fb_title)).setText(
                 correct ? R.string.learn_correct : R.string.learn_wrong);
         TextView sub = view.findViewById(R.id.tv_fb_sub);
@@ -629,6 +821,17 @@ public class LearnActivity extends Activity {
                 showCurrent();
             }
         });
+        // 反馈页：emoji 弹入后，标题/说明/单词/释义/例句依次上浮，按钮最后落位
+        Anim.staggerIn(45L, view.findViewById(R.id.tv_fb_title),
+                view.findViewById(R.id.tv_fb_sub),
+                view.findViewById(R.id.tv_fb_word),
+                phonetic,
+                view.findViewById(R.id.tv_fb_meaning),
+                exampleCard);
+        Anim.riseIn(view.findViewById(R.id.btn_fb_speak), 300L);
+        Anim.riseIn(view.findViewById(R.id.btn_fb_continue), 350L);
+        Anim.pressFeedback(view.findViewById(R.id.btn_fb_speak),
+                view.findViewById(R.id.btn_fb_continue));
         if (store.autoSpeak()) {
             speaker.speak(word.term);
         }
@@ -637,7 +840,7 @@ public class LearnActivity extends Activity {
     private void showSummary() {
         summaryShown = true;
         handler.removeCallbacksAndMessages(null);
-        setKeyboardVisible(false);
+        hideSystemKeyboard();
         if (!timeAdded) {
             timeAdded = true;
             long elapsed = System.currentTimeMillis() - startedAt;
@@ -645,13 +848,18 @@ public class LearnActivity extends Activity {
         }
         inflatePhase(R.layout.view_summary);
         View view = contentFrame.getChildAt(0);
-        progressBar.setProgress(progressBar.getMax());
-        counterView.setText("完成");
-        boolean goalDone = store.learnedToday() >= store.goal();
-        int goal = store.goal();
+        TextView emoji = view.findViewById(R.id.tv_summary_emoji);
         TextView title = view.findViewById(R.id.tv_summary_title);
         TextView sub = view.findViewById(R.id.tv_summary_sub);
-        TextView emoji = view.findViewById(R.id.tv_summary_emoji);
+        View statsColumn = (View) view.findViewById(R.id.tv_sum_new).getParent();
+        final View statsCard = statsColumn.getParent() instanceof View
+                ? (View) statsColumn.getParent() : statsColumn;
+        View homeButton = view.findViewById(R.id.btn_summary_home);
+        View againButton = view.findViewById(R.id.btn_summary_again);
+        final View spellButton = view.findViewById(R.id.btn_summary_spell);
+
+        boolean goalDone = store.learnedToday() >= store.goal();
+        int goal = store.goal();
         if (goalDone) {
             title.setText(R.string.summary_goal_done);
             emoji.setText("🎉");
@@ -665,28 +873,18 @@ public class LearnActivity extends Activity {
             emoji.setText("⚡");
             sub.setText(R.string.summary_practice_sub);
         }
-        ((TextView) view.findViewById(R.id.tv_sum_new)).setText(String.valueOf(newLearned));
-        ((TextView) view.findViewById(R.id.tv_sum_review)).setText(String.valueOf(reviewed));
-        int accuracy = answered == 0 ? 0 : Math.round(correctAnswers * 100f / answered);
-        ((TextView) view.findViewById(R.id.tv_sum_acc)).setText(accuracy + "%");
-        long elapsed = System.currentTimeMillis() - startedAt;
-        int seconds = (int) Math.max(0, elapsed / 1000L);
-        ((TextView) view.findViewById(R.id.tv_sum_time)).setText(
-                seconds >= 60 ? (seconds / 60) + "分" + (seconds % 60) + "秒" : seconds + "秒");
-        TextView streak = view.findViewById(R.id.tv_sum_streak);
-        if (store.currentStreak() > 0) {
-            streak.setText("🔥 已连续打卡 " + store.currentStreak() + " 天");
-        } else {
-            streak.setText("完成今日目标即可打卡");
-        }
+
+        Anim.progressTo(progressBar, progressBar.getMax());
+        counterView.setText("完成");
+
         view.findViewById(R.id.btn_summary_home).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                Anim.slideBack(LearnActivity.this);
                 finish();
             }
         });
-        View again = view.findViewById(R.id.btn_summary_again);
-        again.setOnClickListener(new View.OnClickListener() {
+        againButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 if (MODE_LEARN.equals(mode)) {
@@ -699,13 +897,13 @@ public class LearnActivity extends Activity {
                     } else {
                         Ui.toast(LearnActivity.this, "今天的任务已经完成啦");
                     }
+                    Anim.slideBack(LearnActivity.this);
                     finish();
                 } else {
                     recreate();
                 }
             }
         });
-        View spellButton = view.findViewById(R.id.btn_summary_spell);
         if (!MODE_SPELL.equals(mode) && store.learnedCount(deck) > 0) {
             spellButton.setVisibility(View.VISIBLE);
             spellButton.setOnClickListener(new View.OnClickListener() {
@@ -713,22 +911,46 @@ public class LearnActivity extends Activity {
                 public void onClick(View v) {
                     startActivity(new Intent(LearnActivity.this, LearnActivity.class)
                             .putExtra(EXTRA_MODE, MODE_SPELL));
+                    Anim.slideBack(LearnActivity.this);
                     finish();
                 }
             });
         }
+
+        // 结果页：emoji 弹入 → 标题/副标题/统计卡/按钮依次上浮 → 数字滚动
+        Anim.pop(emoji);
+        Anim.staggerIn(55L, title, sub, statsCard, homeButton, againButton);
+        if (spellButton.getVisibility() == View.VISIBLE) {
+            Anim.riseIn(spellButton, 275L);
+        }
+        int accuracy = answered == 0 ? 0 : Math.round(correctAnswers * 100f / answered);
+        Anim.countUp((TextView) view.findViewById(R.id.tv_sum_new), 0, newLearned, "%d", 190L);
+        Anim.countUp((TextView) view.findViewById(R.id.tv_sum_review), 0, reviewed, "%d", 260L);
+        Anim.countUp((TextView) view.findViewById(R.id.tv_sum_acc), 0, accuracy, "%d%%", 330L);
+        long elapsed = System.currentTimeMillis() - startedAt;
+        int seconds = (int) Math.max(0, elapsed / 1000L);
+        ((TextView) view.findViewById(R.id.tv_sum_time)).setText(
+                seconds >= 60 ? (seconds / 60) + "分" + (seconds % 60) + "秒" : seconds + "秒");
+        TextView streak = view.findViewById(R.id.tv_sum_streak);
+        if (store.currentStreak() > 0) {
+            streak.setText("🔥 已连续打卡 " + store.currentStreak() + " 天");
+        } else {
+            streak.setText("完成今日目标即可打卡");
+        }
+        Anim.pressFeedback(homeButton, againButton, spellButton);
+
         if (goalDone || !MODE_LEARN.equals(mode)) {
-            ConfettiView confetti = new ConfettiView(this);
+            final ConfettiView confetti = new ConfettiView(this);
             contentFrame.addView(confetti, new FrameLayout.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
             confetti.setClickable(false);
+            final boolean strong = goalDone;
             confetti.post(new Runnable() {
                 @Override
                 public void run() {
-                    // ConfettiView 自身的 burst 由视图尺寸就绪后触发
-                    View child = contentFrame.getChildAt(contentFrame.getChildCount() - 1);
-                    if (child instanceof ConfettiView) {
-                        ((ConfettiView) child).burst();
+                    // 尺寸就绪后再绽放；目标达成时多一波彩带，但粒子数固定，不卡顿
+                    if (contentFrame.indexOfChild(confetti) >= 0) {
+                        confetti.burst(strong ? 2 : 1);
                     }
                 }
             });
@@ -736,21 +958,22 @@ public class LearnActivity extends Activity {
     }
 
     private void confirmExit() {
+        hideSystemKeyboard();
         if (summaryShown || answered == 0) {
+            Anim.slideBack(this);
             finish();
             return;
         }
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.learn_exit_title)
-                .setMessage(R.string.learn_exit_msg)
-                .setNegativeButton(R.string.learn_continue_study, null)
-                .setPositiveButton(R.string.learn_exit, new DialogInterface.OnClickListener() {
+        OppoDialog.confirmWithCancel(this, getString(R.string.learn_exit_title),
+                getString(R.string.learn_exit_msg),
+                getString(R.string.learn_continue_study), getString(R.string.learn_exit), true,
+                new OppoDialog.OnAction() {
                     @Override
-                    public void onClick(DialogInterface dialog, int which) {
+                    public void onAction() {
+                        Anim.slideBack(LearnActivity.this);
                         finish();
                     }
-                })
-                .show();
+                });
     }
 
     @Override

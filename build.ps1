@@ -23,6 +23,11 @@ if (Test-Path $finalDeck) {
 } else {
     Write-Host 'deck.json: using sample assets/deck.json'
 }
+$workbookDeck = Join-Path $ROOT 'content\workbook\deck.json'
+if (Test-Path $workbookDeck) {
+    Copy-Item $workbookDeck (Join-Path $APP 'src\main\assets\workbook.json') -Force
+    Write-Host 'workbook.json: using content/workbook/deck.json'
+}
 
 if (Test-Path $BUILD) { Remove-Item $BUILD -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $BUILD, (Join-Path $BUILD 'gen'), (Join-Path $BUILD 'classes'), (Join-Path $BUILD 'dex'), $DIST | Out-Null
@@ -41,8 +46,8 @@ if ($LASTEXITCODE -ne 0) { throw 'aapt2 compile failed' }
 
 Write-Host '== aapt2 link =='
 $linkArgs = @('link', '-o', $unsigned, '-I', $PLATFORM, '--manifest', $manifest, '--java', $gen,
-    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '3',
-    '--version-name', '1.2.0', '-A', $assets, '--auto-add-overlay', $resZip)
+    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '5',
+    '--version-name', '1.4.0', '-A', $assets, '--auto-add-overlay', $resZip)
 & $aapt2 @linkArgs
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
 
@@ -86,7 +91,7 @@ if (-not (Test-Path $ks)) {
     if ($LASTEXITCODE -ne 0) { throw 'keytool failed' }
 }
 
-$outApk = Join-Path $DIST 'zhanci-1.2.0.apk'
+$outApk = Join-Path $DIST 'zhanci-1.4.0.apk'
 Write-Host '== apksigner =='
 & (Join-Path $BT 'apksigner.bat') sign --ks $ks --ks-key-alias 'zhanci' --ks-pass "pass:$ksPass" --key-pass "pass:$ksPass" --out $outApk (Join-Path $BUILD 'app-aligned.apk')
 if ($LASTEXITCODE -ne 0) { throw 'apksigner failed' }

@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">斩词</string>
     <string name="app_slogan">把单词，一刀斩下</string>
-    <string name="app_version">1.2.0</string>
+    <string name="app_version">1.4.0</string>
 
     <string name="tab_home">首页</string>
     <string name="tab_books">词书</string>
@@ -42,11 +42,21 @@
     <string name="daily_quote_zh">每天进步一点点，日积月累就是大成就。</string>
 
     <string name="my_books">我的词书</string>
-    <string name="my_books_sub">词条来自你的手写单词本</string>
+    <string name="my_books_sub">词条来自手写笔记与练习册</string>
     <string name="current_book">当前词书</string>
+    <string name="switch_book">切换词书</string>
+    <string name="switch_book_desc">当前词书，点击切换</string>
+    <string name="deck_picker_title">切换词书</string>
+    <string name="deck_picker_sub">切换后，首页、词表、统计和桌面小组件都会同步为这本词书</string>
+    <string name="deck_option">%1$s %2$s · %3$d 词</string>
+    <string name="deck_option_current">%1$s %2$s · %3$d 词 · 当前</string>
+    <string name="deck_switched">已切换到「%1$s」</string>
+    <string name="deck_picker_empty">还没有可用的词书</string>
+    <string name="deck_picker_single">当前只有「%1$s」一本词书</string>
     <string name="view_word_list">查看词表</string>
     <string name="book_progress">%1$d / %2$d 词</string>
     <string name="book_source">来源：32 页手写笔记 · 已离线收入 %1$d 个词条</string>
+    <string name="book_source_workbook">来源：37 页练习册 · 已收录 %1$d 个词条</string>
     <string name="book_local">完全离线，学习记录只保存在本机</string>
 
     <string name="stats_title">学习统计</string>

@@ -12,6 +12,7 @@
         android:id="@+id/onboard_content"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:clipChildren="false"
         android:orientation="vertical"
         android:paddingLeft="24dp"
         android:paddingTop="36dp"
@@ -19,12 +20,14 @@
         android:paddingBottom="30dp">
 
         <ImageView
+            android:id="@+id/iv_onboard_logo"
             android:layout_width="92dp"
             android:layout_height="92dp"
             android:contentDescription="@string/app_name"
             android:src="@mipmap/ic_launcher" />
 
         <LinearLayout
+            android:id="@+id/ll_onboard_titles"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="18dp"
@@ -51,6 +54,7 @@
         </LinearLayout>
 
         <TextView
+            android:id="@+id/tv_onboard_title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="30dp"
@@ -61,6 +65,7 @@
             android:textSize="27sp" />
 
         <TextView
+            android:id="@+id/tv_onboard_desc"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
@@ -70,6 +75,7 @@
             android:textSize="13sp" />
 
         <LinearLayout
+            android:id="@+id/card_onboard_book"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="22dp"
@@ -124,6 +130,7 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/card_onboard_features"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
@@ -233,6 +240,7 @@
         </LinearLayout>
 
         <TextView
+            android:id="@+id/tv_onboard_goal"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
@@ -242,6 +250,7 @@
             android:textSize="17sp" />
 
         <TextView
+            android:id="@+id/tv_onboard_goal_hint"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="3dp"
@@ -250,9 +259,11 @@
             android:textSize="11sp" />
 
         <LinearLayout
+            android:id="@+id/ll_onboard_chips"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
+            android:clipChildren="false"
             android:orientation="horizontal">
 
             <TextView
@@ -325,6 +336,7 @@
             android:textSize="12sp" />
 
         <TextView
+            android:id="@+id/tv_onboard_footer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"

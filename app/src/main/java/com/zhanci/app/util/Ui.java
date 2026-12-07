@@ -171,6 +171,20 @@ public final class Ui {
         view.requestApplyInsets();
     }
 
+    public static void slideForward(Activity activity) {
+        try {
+            activity.overridePendingTransition(R.anim.slide_in_right, R.anim.fade_out);
+        } catch (Exception ignored) {
+        }
+    }
+
+    public static void slideBack(Activity activity) {
+        try {
+            activity.overridePendingTransition(R.anim.slide_in_left, R.anim.fade_in);
+        } catch (Exception ignored) {
+        }
+    }
+
     public static void toast(Context context, CharSequence text) {
         Toast.makeText(context, text, Toast.LENGTH_SHORT).show();
     }
