@@ -35,6 +35,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.text.SimpleDateFormat;
+import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.List;
@@ -50,6 +51,7 @@ import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
 import com.zhanci.app.view.FluidBackgroundView;
+import com.zhanci.app.view.ForestView;
 import com.zhanci.app.view.HeatmapView;
 import com.zhanci.app.view.RingView;
 import com.zhanci.app.widget.WidgetUpdater;
@@ -105,6 +107,10 @@ public class MainActivity extends Activity {
     private TextView tvStatLearned;
     private TextView tvStatMastered;
     private TextView tvStatDays;
+    private ForestView forestView;
+    private TextView tvForestCount;
+    private TextView tvForestSub;
+    private UpdateNoticeDialog updateNoticeDialog;
 
     private static final String[][] QUOTES = {
             {"A little progress each day adds up to big results.", "每天进步一点点，日积月累就是大成就。"},
@@ -151,6 +157,7 @@ public class MainActivity extends Activity {
     private TextView btnPracticeChoice;
     private TextView btnPracticeSpell;
     private TextView btnPracticeTranslate;
+    private TextView btnPracticeExam;
 
     private TextView tvStatsLearned;
     private TextView tvStatsMastered;
@@ -218,6 +225,7 @@ public class MainActivity extends Activity {
         bindStats();
         bindProfile();
         selectTab(0);
+        maybeShowUpdateNotice();
     }
 
     private void bindBottomNav() {
@@ -275,6 +283,16 @@ public class MainActivity extends Activity {
         tvStatLearned = panelHome.findViewById(R.id.tv_stat_learned);
         tvStatMastered = panelHome.findViewById(R.id.tv_stat_mastered);
         tvStatDays = panelHome.findViewById(R.id.tv_stat_days);
+        forestView = panelHome.findViewById(R.id.forest_view);
+        tvForestCount = panelHome.findViewById(R.id.tv_forest_count);
+        tvForestSub = panelHome.findViewById(R.id.tv_forest_sub);
+        panelHome.findViewById(R.id.card_forest).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                selectTab(2);
+            }
+        });
+        Anim.pressFeedback(panelHome.findViewById(R.id.card_forest));
         quoteCard = panelHome.findViewById(R.id.quote_card);
         tvQuoteEn = panelHome.findViewById(R.id.tv_quote_en);
         tvQuoteZh = panelHome.findViewById(R.id.tv_quote_zh);
@@ -394,6 +412,7 @@ public class MainActivity extends Activity {
         btnPracticeChoice = panelBooks.findViewById(R.id.btn_practice_choice);
         btnPracticeSpell = panelBooks.findViewById(R.id.btn_practice_spell);
         btnPracticeTranslate = panelBooks.findViewById(R.id.btn_practice_translate);
+        btnPracticeExam = panelBooks.findViewById(R.id.btn_practice_exam);
 
         btnWordList.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -419,6 +438,13 @@ public class MainActivity extends Activity {
             @Override
             public void onClick(View v) {
                 startActivity(new Intent(MainActivity.this, TranslationActivity.class));
+                Ui.seamlessForward(MainActivity.this);
+            }
+        });
+        btnPracticeExam.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(MainActivity.this, ExamActivity.class));
                 Ui.seamlessForward(MainActivity.this);
             }
         });
@@ -665,9 +691,15 @@ public class MainActivity extends Activity {
                 }
                 BufferedReader reader = new BufferedReader(new InputStreamReader(in, "UTF-8"));
                 StringBuilder sb = new StringBuilder();
-                String line;
-                while ((line = reader.readLine()) != null) {
-                    sb.append(line).append('\n');
+                char[] buf = new char[4096];
+                int read;
+                long total = 0;
+                while ((read = reader.read(buf)) > 0) {
+                    total += read;
+                    if (total > 2L * 1024L * 1024L) {
+                        throw new IllegalStateException("backup too large");
+                    }
+                    sb.append(buf, 0, read);
                 }
                 reader.close();
                 json = sb.toString();
@@ -774,20 +806,58 @@ public class MainActivity extends Activity {
     }
 
     private void showGoalDialog() {
-        final int[] goals = {10, 20, 30, 50};
-        String[] labels = {"10 词 / 天", "20 词 / 天", "30 词 / 天", "50 词 / 天"};
-        int checked = 1;
-        for (int i = 0; i < goals.length; i++) {
-            if (goals[i] == store.goal()) {
-                checked = i;
+        final int[] presets = {10, 20, 30, 50};
+        final int current = store.goal();
+        final java.util.List<Integer> values = new java.util.ArrayList<>();
+        final java.util.List<String> labels = new java.util.ArrayList<>();
+        int checked = -1;
+        for (int preset : presets) {
+            values.add(preset);
+            labels.add(preset + " 词 / 天");
+            if (preset == current) {
+                checked = values.size() - 1;
             }
         }
+        if (!values.contains(current)) {
+            values.add(current);
+            labels.add(current + " 词 / 天（当前）");
+            checked = values.size() - 1;
+        }
+        values.add(-1);
+        labels.add(getString(R.string.goal_custom));
+        final int customIndex = values.size() - 1;
         OppoSheet.choice(this, getString(R.string.goal_dialog_title), "每天想培育多少个词？",
-                labels, checked, new OppoSheet.OnChoice() {
+                labels.toArray(new String[0]), checked, new OppoSheet.OnChoice() {
                     @Override
                     public void onChoice(int index) {
-                        store.setGoal(goals[index]);
+                        if (index == customIndex) {
+                            showCustomGoalDialog();
+                            return;
+                        }
+                        store.setGoal(values.get(index));
                         refreshAll();
+                    }
+                });
+    }
+
+    private void showCustomGoalDialog() {
+        OppoDialog.input(this, getString(R.string.goal_dialog_title),
+                getString(R.string.goal_input_hint), String.valueOf(store.goal()),
+                new OppoDialog.OnInput() {
+                    @Override
+                    public void onInput(String text) {
+                        try {
+                            int goal = Integer.parseInt(text.trim());
+                            if (goal < 1) {
+                                Ui.toast(MainActivity.this, getString(R.string.goal_invalid));
+                                return;
+                            }
+                            store.setGoal(goal);
+                            refreshAll();
+                            Ui.toast(MainActivity.this, getString(R.string.daily_goal_value, goal));
+                        } catch (Exception e) {
+                            Ui.toast(MainActivity.this, getString(R.string.goal_invalid));
+                        }
                     }
                 });
     }
@@ -994,6 +1064,7 @@ public class MainActivity extends Activity {
         WidgetUpdater.updateAll(this);
         refreshAll();
         startQuoteRotation();
+        maybeShowUpdateNotice();
     }
 
     @Override
@@ -1051,6 +1122,16 @@ public class MainActivity extends Activity {
                 store.masteredCount(deck));
         shownHomeStatDays = countOrAnim(tvStatDays, shownHomeStatDays,
                 store.studyDayCount());
+        int totalLearned = store.learnedCount(deck);
+        int totalMastered = store.masteredCount(deck);
+        if (forestView != null) {
+            forestView.setData(totalLearned, totalMastered);
+            int trees = Math.max(1, Math.min(12, totalLearned / 10));
+            tvForestCount.setText(totalLearned < 10
+                    ? getString(R.string.forest_count_young)
+                    : getString(R.string.forest_count_trees, trees));
+            tvForestSub.setText(getString(R.string.forest_sub, totalLearned, totalMastered));
+        }
     }
 
     private void refreshBooks() {
@@ -1123,6 +1204,10 @@ public class MainActivity extends Activity {
     }
 
     private void checkForUpdate() {
+        if (store.isGuest()) {
+            Ui.toast(this, getString(R.string.guest_network));
+            return;
+        }
         Ui.toast(this, getString(R.string.update_checking));
         UpdateChecker.check(this, new UpdateChecker.Callback() {
             @Override
@@ -1154,6 +1239,37 @@ public class MainActivity extends Activity {
                 }
             }
         });
+    }
+
+    private void maybeShowUpdateNotice() {
+        if (store == null || isFinishing()) {
+            return;
+        }
+        final String current = getString(R.string.app_version);
+        if (current.equals(store.noticeVersion())) {
+            return;
+        }
+        if (updateNoticeDialog != null && updateNoticeDialog.isShowing()) {
+            return;
+        }
+        updateNoticeDialog = new UpdateNoticeDialog(this, current, new UpdateNoticeDialog.Listener() {
+            @Override
+            public void onAgree() {
+                store.setNoticeVersion(current);
+            }
+
+            @Override
+            public void onDecline() {
+                finishAffinity();
+            }
+
+            @Override
+            public void onPrivacy() {
+                startActivity(new Intent(MainActivity.this, PrivacyActivity.class));
+                Ui.slideForward(MainActivity.this);
+            }
+        });
+        updateNoticeDialog.show();
     }
 
     private void refreshProfile() {

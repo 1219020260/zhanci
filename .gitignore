@@ -33,3 +33,5 @@ dist/*.mp4
 !dist/ciya-1.5.0.apk
 !dist/ciya-1.6.0.apk
 !dist/ciya-1.7.0.apk
+!dist/ciya-1.8.0.apk
+!dist/ciya-1.9.0.apk

@@ -1,0 +1,1050 @@
+{
+  "exam": "考研英语二",
+  "extractedAt": "2026-12-07",
+  "generatedAt": "2026-12-07",
+  "outputFile": "content/exam/kaoyan2.json",
+  "totals": {
+    "years": 17,
+    "passages": 68,
+    "questions": 340,
+    "passagesPerYear": 4,
+    "questionsPerPassage": 5
+  },
+  "yearRange": {
+    "min": 2010,
+    "max": 2026,
+    "continuous": true,
+    "count": 17,
+    "missingYears": []
+  },
+  "perYear": [
+    {
+      "year": 2010,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2011,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 4,
+        "B": 6,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2012,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2013,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 4,
+        "B": 6,
+        "C": 6,
+        "D": 4,
+        "total": 20
+      }
+    },
+    {
+      "year": 2014,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2015,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2016,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2017,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 4,
+        "B": 5,
+        "C": 4,
+        "D": 7,
+        "total": 20
+      }
+    },
+    {
+      "year": 2018,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 6,
+        "B": 4,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2019,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 2,
+        "B": 7,
+        "C": 4,
+        "D": 7,
+        "total": 20
+      }
+    },
+    {
+      "year": 2020,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 8,
+        "total": 20
+      }
+    },
+    {
+      "year": 2021,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 6,
+        "B": 7,
+        "C": 5,
+        "D": 2,
+        "total": 20
+      }
+    },
+    {
+      "year": 2022,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2023,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 6,
+        "B": 5,
+        "C": 4,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2024,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 4,
+        "D": 6,
+        "total": 20
+      }
+    },
+    {
+      "year": 2025,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5,
+        "total": 20
+      }
+    },
+    {
+      "year": 2026,
+      "passages": 4,
+      "questions": 20,
+      "textNums": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "questionNumRanges": [
+        "21–25",
+        "26–30",
+        "31–35",
+        "36–40"
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 6,
+        "D": 4,
+        "total": 20
+      }
+    }
+  ],
+  "missing": {
+    "years": [],
+    "passages": [],
+    "textNums": [],
+    "questions": [],
+    "fields": [],
+    "emptyContent": [],
+    "emptyStems": [],
+    "emptyOptions": [],
+    "answersOutsideOptions": [],
+    "summary": "无缺失：2010–2026 连续 17 年、每年 4 篇（textNum 1–4）、每篇 5 题，共 68 篇 340 题，字段完整"
+  },
+  "answerDistribution": {
+    "A": 79,
+    "B": 90,
+    "C": 83,
+    "D": 88,
+    "total": 340,
+    "byYear": [
+      {
+        "year": 2010,
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2011,
+        "A": 4,
+        "B": 6,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2012,
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2013,
+        "A": 4,
+        "B": 6,
+        "C": 6,
+        "D": 4
+      },
+      {
+        "year": 2014,
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2015,
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2016,
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2017,
+        "A": 4,
+        "B": 5,
+        "C": 4,
+        "D": 7
+      },
+      {
+        "year": 2018,
+        "A": 6,
+        "B": 4,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2019,
+        "A": 2,
+        "B": 7,
+        "C": 4,
+        "D": 7
+      },
+      {
+        "year": 2020,
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 8
+      },
+      {
+        "year": 2021,
+        "A": 6,
+        "B": 7,
+        "C": 5,
+        "D": 2
+      },
+      {
+        "year": 2022,
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "D": 5
+      },
+      {
+        "year": 2023,
+        "A": 6,
+        "B": 5,
+        "C": 4,
+        "D": 5
+      },
+      {
+        "year": 2024,
+        "A": 5,
+        "B": 5,
+        "C": 4,
+        "D": 6
+      },
+      {
+        "year": 2025,
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      {
+        "year": 2026,
+        "A": 5,
+        "B": 5,
+        "C": 6,
+        "D": 4
+      }
+    ]
+  },
+  "duplicates": {
+    "passageIds": [],
+    "passageContents": [],
+    "questionNumbersWithinPassage": [],
+    "optionsWithinQuestion": [],
+    "repeatedGenericStems": [
+      {
+        "stem": "The most appropriate title for this text would be.",
+        "passages": [
+          "ky2-2011-t2 q30",
+          "ky2-2013-t2 q30"
+        ],
+        "differentOptions": true,
+        "differentAnswers": true,
+        "note": "通用标题设问题干（\"最合适的标题是\"），选项与答案均不同，属正常命题复用，非重复题"
+      },
+      {
+        "stem": "The most suitable title for this text would be.",
+        "passages": [
+          "ky2-2017-t3 q35",
+          "ky2-2020-t2 q30"
+        ],
+        "differentOptions": true,
+        "differentAnswers": false,
+        "note": "通用标题设问题干（\"最合适的标题是\"），两题选项不同（本组答案恰好相同），属正常命题复用，非重复题"
+      }
+    ],
+    "summary": "重复检测通过：0 重复 id、0 重复文章、0 完全重复题目、0 重复题号、0 题内重复选项；仅 2 组通用标题设问题干文字相同（选项不同，答案可相同，属正常命题复用）",
+    "fullQuestionDuplicates": 0
+  },
+  "contentLength": {
+    "unit": "字符（含空格与段落换行符；按 Unicode 码点计）",
+    "min": 2066,
+    "max": 2815,
+    "mean": 2452.9,
+    "median": 2447,
+    "minPassage": "ky2-2011-t2",
+    "maxPassage": "ky2-2022-t2",
+    "words": {
+      "min": 329,
+      "max": 461,
+      "mean": 402
+    },
+    "paragraphs": {
+      "min": 4,
+      "max": 10,
+      "mean": 5.9
+    }
+  },
+  "topics": {
+    "经济": 15,
+    "教育": 15,
+    "科技": 10,
+    "环境": 9,
+    "社会": 6,
+    "健康": 5,
+    "心理": 4,
+    "法律": 2,
+    "其他": 1,
+    "文化": 1
+  },
+  "difficulties": {
+    "简单": 29,
+    "中等": 22,
+    "困难": 17
+  },
+  "questionNumbering": {
+    "pattern": "第 1 篇 21–25；第 2 篇 26–30；第 3 篇 31–35；第 4 篇 36–40",
+    "consistentAcrossYears": true,
+    "perTextNum": [
+      {
+        "textNum": 1,
+        "range": "21–25",
+        "first": 21,
+        "last": 25
+      },
+      {
+        "textNum": 2,
+        "range": "26–30",
+        "first": 26,
+        "last": 30
+      },
+      {
+        "textNum": 3,
+        "range": "31–35",
+        "first": 31,
+        "last": 35
+      },
+      {
+        "textNum": 4,
+        "range": "36–40",
+        "first": 36,
+        "last": 40
+      }
+    ]
+  },
+  "encoding": {
+    "charset": "UTF-8",
+    "bom": false,
+    "newline": "LF",
+    "crCount": 0,
+    "tabCount": 0,
+    "indent": 2,
+    "bytes": 320802,
+    "sha256": "1a0b3d9a09766826dca5f36d92512582762098366a184d1afacf51a8fd25b63d"
+  },
+  "cleaning": {
+    "applied": [
+      "统一换行为 LF（原文无改动）",
+      "逐行去除行首/行尾空白（无改动）",
+      "合并连续空格/制表符（无改动）",
+      "3 个以上连续换行压缩为 1 个空行（无改动）",
+      "去除标点前的多余空格",
+      "保留原段落换行（段落之间 \n\n）"
+    ],
+    "contentChangedPassages": [
+      {
+        "id": "ky2-2020-t1",
+        "field": "content",
+        "removedChars": 1,
+        "before": "she says .",
+        "after": "she says."
+      },
+      {
+        "id": "ky2-2020-t2",
+        "field": "content",
+        "removedChars": 1,
+        "before": "trade in them .They",
+        "after": "trade in them.They"
+      }
+    ],
+    "stemChanges": 0,
+    "optionChanges": 0,
+    "otherFieldChanges": 0,
+    "paragraphsPreserved": true,
+    "note": "只做空白规范化，不改写文字、拼写、标点符号、引号方向、大小写与段落顺序；题干与选项与整理前数据逐字一致，答案数组与逐题答案一致"
+  },
+  "appCompatibility": {
+    "assetFile": "app/src/main/assets/exam2.json（构建时由 build.ps1 从 content/exam/kaoyan2.json 复制）",
+    "loadedBy": "app/src/main/java/com/zhanci/app/data/ExamRepository.java",
+    "requiredFields": [
+      "passages[].id",
+      "passages[].year",
+      "passages[].textNum",
+      "passages[].topic",
+      "passages[].difficulty",
+      "passages[].content",
+      "passages[].questions[].num",
+      "passages[].questions[].stem",
+      "passages[].questions[].options",
+      "passages[].questions[].answer"
+    ],
+    "status": "字段与 App 读取逻辑一致；answers 为冗余速查字段，App 判分读取 questions[].answer"
+  },
+  "checks": [
+    {
+      "name": "文件为合法 JSON（UTF-8 解析成功）",
+      "pass": true,
+      "detail": "JSON.parse 成功"
+    },
+    {
+      "name": "无 BOM",
+      "pass": true,
+      "detail": "前 3 字节非 BOM"
+    },
+    {
+      "name": "顶层字段齐全（extractedAt/exam/years/passages）",
+      "pass": true,
+      "detail": "extractedAt/exam/years/passages 均存在"
+    },
+    {
+      "name": "years 为 2010–2026 连续 17 年",
+      "pass": true,
+      "detail": "years=2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026"
+    },
+    {
+      "name": "passages 数量为 68",
+      "pass": true,
+      "detail": "68 篇"
+    },
+    {
+      "name": "每年恰好 4 篇",
+      "pass": true,
+      "detail": "2010:4 2011:4 2012:4 2013:4 2014:4 2015:4 2016:4 2017:4 2018:4 2019:4 2020:4 2021:4 2022:4 2023:4 2024:4 2025:4 2026:4"
+    },
+    {
+      "name": "每年 textNum 为 1–4 各 1 篇",
+      "pass": true,
+      "detail": "17 年 × 4 篇"
+    },
+    {
+      "name": "每篇 5 道题",
+      "pass": true,
+      "detail": "68 篇 × 5 题"
+    },
+    {
+      "name": "总题数 340",
+      "pass": true,
+      "detail": "340 题"
+    },
+    {
+      "name": "题号按篇递增（21–25/26–30/31–35/36–40）且跨年一致",
+      "pass": true,
+      "detail": "2010–2026 全部一致"
+    },
+    {
+      "name": "id 唯一且格式为 ky2-YYYY-tN",
+      "pass": true,
+      "detail": "68 个唯一 id"
+    },
+    {
+      "name": "answers 数组与逐题 answer 顺序一致",
+      "pass": true,
+      "detail": "68/68 一致"
+    },
+    {
+      "name": "answer 均为 A/B/C/D",
+      "pass": true,
+      "detail": "340/340"
+    },
+    {
+      "name": "answer 对应 options 序号（A.=options[0] … D.=options[3]）",
+      "pass": true,
+      "detail": "340/340"
+    },
+    {
+      "name": "每题 4 个选项且保留 A./B./C./D. 前缀",
+      "pass": true,
+      "detail": "1360 个选项"
+    },
+    {
+      "name": "content/题干/选项/话题/难度均非空",
+      "pass": true,
+      "detail": "无空字段"
+    },
+    {
+      "name": "每题 4 个选项内容互不重复",
+      "pass": true,
+      "detail": "340/340"
+    },
+    {
+      "name": "无重复文章（规范化内容唯一）",
+      "pass": true,
+      "detail": "68/68 唯一"
+    },
+    {
+      "name": "无完全重复题目（题干+选项+答案）",
+      "pass": true,
+      "detail": "0 组"
+    },
+    {
+      "name": "每篇内题号不重复",
+      "pass": true,
+      "detail": "68/68"
+    },
+    {
+      "name": "content 空白已规范化（无 CR/制表符/双空格/行尾空格/标点前空格）",
+      "pass": true,
+      "detail": "68/68"
+    },
+    {
+      "name": "content 保留原段落（空行分隔）且以句末标点/引号结尾",
+      "pass": true,
+      "detail": "段落数 4–10"
+    },
+    {
+      "name": "答案分布合计 340",
+      "pass": true,
+      "detail": "A/B/C/D 合计 340"
+    },
+    {
+      "name": "68 篇阅读全部提取、无缺失",
+      "pass": true,
+      "detail": "68/68"
+    },
+    {
+      "name": "文件无 CR、无 BOM、无制表符",
+      "pass": true,
+      "detail": "UTF-8 / LF / 无 BOM"
+    }
+  ],
+  "sampleReview": [
+    {
+      "id": "ky2-2010-t1",
+      "year": 2010,
+      "textNum": 1,
+      "topic": "经济",
+      "difficulty": "简单",
+      "contentChars": 2216,
+      "contentWords": 390,
+      "paragraphs": 5,
+      "questions": 5,
+      "answers": [
+        "D",
+        "A",
+        "B",
+        "C",
+        "C"
+      ],
+      "contentSha256_16": "a875a4c12f9cb4bd",
+      "originalMatch": true,
+      "contentCharsDeltaVsOriginal": 0,
+      "originalAnswersMatch": true
+    },
+    {
+      "id": "ky2-2015-t3",
+      "year": 2015,
+      "textNum": 3,
+      "topic": "教育",
+      "difficulty": "简单",
+      "contentChars": 2415,
+      "contentWords": 408,
+      "paragraphs": 5,
+      "questions": 5,
+      "answers": [
+        "D",
+        "A",
+        "D",
+        "A",
+        "B"
+      ],
+      "contentSha256_16": "fdeb3d2004689826",
+      "originalMatch": true,
+      "contentCharsDeltaVsOriginal": 0,
+      "originalAnswersMatch": true
+    },
+    {
+      "id": "ky2-2020-t1",
+      "year": 2020,
+      "textNum": 1,
+      "topic": "科技",
+      "difficulty": "中等",
+      "contentChars": 2417,
+      "contentWords": 415,
+      "paragraphs": 7,
+      "questions": 5,
+      "answers": [
+        "A",
+        "D",
+        "B",
+        "C",
+        "D"
+      ],
+      "contentSha256_16": "de213e011f97eb83",
+      "originalMatch": true,
+      "contentCharsDeltaVsOriginal": -1,
+      "originalAnswersMatch": true
+    },
+    {
+      "id": "ky2-2022-t2",
+      "year": 2022,
+      "textNum": 2,
+      "topic": "经济",
+      "difficulty": "简单",
+      "contentChars": 2815,
+      "contentWords": 461,
+      "paragraphs": 8,
+      "questions": 5,
+      "answers": [
+        "D",
+        "A",
+        "C",
+        "D",
+        "A"
+      ],
+      "contentSha256_16": "610f695b85117de5",
+      "originalMatch": true,
+      "contentCharsDeltaVsOriginal": 0,
+      "originalAnswersMatch": true
+    },
+    {
+      "id": "ky2-2026-t1",
+      "year": 2026,
+      "textNum": 1,
+      "topic": "经济",
+      "difficulty": "简单",
+      "contentChars": 2417,
+      "contentWords": 411,
+      "paragraphs": 7,
+      "questions": 5,
+      "answers": [
+        "D",
+        "C",
+        "A",
+        "A",
+        "C"
+      ],
+      "contentSha256_16": "820ca456579ce703",
+      "originalMatch": true,
+      "contentCharsDeltaVsOriginal": 0,
+      "originalAnswersMatch": true
+    }
+  ],
+  "notes": [
+    "共 68 篇 / 340 题，覆盖 2010–2026 年每年 4 篇（textNum 1–4）、每篇 5 题，字段完整无缺失。",
+    "正文中的原始排版差异见 originalTextAnomalies，均保持原样未改写。",
+    "抽样 5 篇（2010-t1、2015-t3、2020-t1、2022-t2、2026-t1）逐字段对照整理前数据，结果全部 originalMatch: true。"
+  ],
+  "originalTextAnomalies": {
+    "note": "以下均为原始数据自身的排版差异，本次仅做空白规范化、未改写；如需出版级排版，应人工校对。",
+    "items": [
+      {
+        "type": "反引号（2022 年 4 篇把右引号 ” 用作左引号）",
+        "description": "左引号位置用了右引号 ”（且前有空格），英文引号方向有误",
+        "occurrences": 6,
+        "passages": [
+          "ky2-2022-t1",
+          "ky2-2022-t2",
+          "ky2-2022-t3",
+          "ky2-2022-t4"
+        ],
+        "examples": [
+          "sire to protect the environment. Young adults ”really care about the planet,” sa",
+          "ohn Brunnquell, president of Egg Innovations. ”They are absolutely altering the ",
+          "veyed 2000 adults between 40 to 79. Six in 10 ”unretirees“ are increasing their "
+        ],
+        "handling": "保留原样"
+      },
+      {
+        "type": "闭合引号前多余空格",
+        "description": "句号/逗号后、闭合引号 ” 前多一个空格",
+        "occurrences": 2,
+        "passages": [
+          "ky2-2015-t3",
+          "ky2-2019-t1"
+        ],
+        "examples": [
+          " and this is their team and they want to win. ”\n\nThese terms are also intended t",
+          "ther child’s deprivation.\n\n“That’s good news, ” Malti says. “We can be prosocial"
+        ],
+        "handling": "保留原样"
+      },
+      {
+        "type": "句末标点后缺空格",
+        "description": "句号/问号后直接接下一句大写单词，缺空格",
+        "occurrences": 3,
+        "passages": [
+          "ky2-2020-t2",
+          "ky2-2021-t4"
+        ],
+        "examples": [
+          "ybe even how the company should trade in them.They also need better public relat",
+          "generating new products or figures of speech).Then they rated the degree to whic",
+          "tion (“gut feelings,” “ hunches,” “my heart”).Use of their gut hurt their perfor"
+        ],
+        "handling": "保留原样"
+      },
+      {
+        "type": "全角标点（中文输入法符号）",
+        "description": "正文混入全角括号（）、全角美元符号 ＄",
+        "occurrences": 3,
+        "passages": [
+          "ky2-2015-t4",
+          "ky2-2018-t3"
+        ],
+        "examples": [
+          "working part-time. This figure is now 830,000（4.4 percent）above its year ago lev",
+          "-time. This figure is now 830,000（4.4 percent）above its year ago level.\n\nBefore ",
+          "f the upmarket grocery chain Whole Foods for ＄ 13.5bn, but two years ago Faceboo"
+        ],
+        "handling": "保留原样"
+      },
+      {
+        "type": "软连字符 U+00AD",
+        "description": "单词中间含不可见软连字符（Denverbased / decisionmaking / coauthors）",
+        "occurrences": 3,
+        "passages": [
+          "ky2-2022-t1",
+          "ky2-2022-t3",
+          "ky2-2022-t4"
+        ],
+        "examples": [
+          "ess” says Brown, who harvests eggs for Denver­ based Nest Fresh Eggs and is addi",
+          "ate user interfaces to influence the decision­ making ability of users. Brignull",
+          "hinks, was rational argument, although his co­ authors say reason might play a b"
+        ],
+        "handling": "保留原样"
+      }
+    ]
+  }
+}

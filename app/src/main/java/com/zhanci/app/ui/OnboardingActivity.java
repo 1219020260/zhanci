@@ -107,6 +107,7 @@ public class OnboardingActivity extends Activity {
             @Override
             public void onClick(View v) {
                 store.startGuestMode();
+                store.setNoticeVersion(getString(R.string.app_version));
                 startActivity(new Intent(OnboardingActivity.this, MainActivity.class));
                 finish();
             }
@@ -125,6 +126,7 @@ public class OnboardingActivity extends Activity {
                     return;
                 }
                 store.completeOnboarding(selectedGoal, true);
+                store.setNoticeVersion(getString(R.string.app_version));
                 Intent intent = new Intent(OnboardingActivity.this, MainActivity.class);
                 startActivity(intent);
                 Anim.slideForward(OnboardingActivity.this);

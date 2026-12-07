@@ -76,7 +76,6 @@ public class Speaker {
         stopPlayback();
         boolean online = onlineEnabled();
         boolean net = hasNetwork();
-        Log.i(TAG, "speak=" + text + " online=" + online + " net=" + net);
         if (online && net && WORD.matcher(text.trim()).matches()) {
             playOnline(onlineUrl(text.trim()), text.trim(), id);
         } else {
@@ -86,7 +85,8 @@ public class Speaker {
 
     private boolean onlineEnabled() {
         try {
-            return App.get(context).store().onlineSpeak();
+            return App.get(context).store().onlineSpeak()
+                    && !App.get(context).store().isGuest();
         } catch (Throwable ignored) {
             return false;
         }
@@ -123,7 +123,6 @@ public class Speaker {
     }
 
     private void playOnline(String audioUrl, final String word, final int id) {
-        Log.i(TAG, "online audio: " + audioUrl);
         try {
             releasePlayer();
             player = new MediaPlayer();

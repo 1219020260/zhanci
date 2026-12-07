@@ -47,6 +47,7 @@ public class Store {
     private final Map<String, DayStat> days = new TreeMap<>();
 
     private int goal = 20;
+    private String noticeVersion = "";
     private String nickname = "词芽园丁";
     private boolean autoSpeak = true;
     private boolean onlineSpeak = false;
@@ -70,6 +71,7 @@ public class Store {
 
     private void load() {
         goal = sp.getInt("goal", 20);
+        noticeVersion = sp.getString("notice_version", "");
         nickname = sp.getString("nickname", "词芽园丁");
         if ("单词猎人".equals(nickname) || "斩词用户".equals(nickname)) {
             nickname = "词芽园丁";
@@ -121,6 +123,7 @@ public class Store {
         }
         sp.edit()
                 .putInt("goal", goal)
+                .putString("notice_version", noticeVersion)
                 .putString("nickname", nickname)
                 .putBoolean("auto_speak", autoSpeak)
                 .putBoolean("online_speak", onlineSpeak)
@@ -180,8 +183,26 @@ public class Store {
         return goal;
     }
 
+    /** 供系统内存查杀前快速落盘（只写本机）。 */
+    public void flush() {
+        saveMeta();
+        saveStates();
+        saveDays();
+    }
+
+    public String noticeVersion() {
+        return noticeVersion;
+    }
+
+    public void setNoticeVersion(String version) {
+        noticeVersion = version == null ? "" : version;
+        // 即使访客模式也记录已读的更新提示版本，避免每次冷启动重复弹窗；其他学习数据仍不落盘。
+        sp.edit().putString("notice_version", noticeVersion).apply();
+        saveMeta();
+    }
+
     public void setGoal(int value) {
-        goal = Math.max(5, Math.min(100, value));
+        goal = Math.max(1, value);
         saveMeta();
     }
 
@@ -725,7 +746,7 @@ public class Store {
             states.putAll(newStates);
             days.clear();
             days.putAll(newDays);
-            goal = Math.max(5, Math.min(100, root.optInt("goal", goal)));
+            goal = Math.max(1, root.optInt("goal", goal));
             String name = root.optString("nickname", nickname);
             if (!name.trim().isEmpty()) {
                 nickname = name.trim();
@@ -743,7 +764,10 @@ public class Store {
             saveStates();
             saveDays();
             return true;
-        } catch (Exception e) {
+        } catch (Throwable e) {
+            // 审计 L-5：深层嵌套 JSON 可能抛 StackOverflowError（Error 不是 Exception），
+            // 这里兜底为导入失败，宁可返回 false 也不让主线程崩溃。
+            // 所有内存数据只在解析/校验通过后才写入，异常时保持原数据不变。
             return false;
         }
     }

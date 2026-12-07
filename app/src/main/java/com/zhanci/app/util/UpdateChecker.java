@@ -62,15 +62,25 @@ public final class UpdateChecker {
                     StringBuilder body = new StringBuilder();
                     BufferedReader reader = new BufferedReader(
                             new InputStreamReader(connection.getInputStream(), "UTF-8"));
-                    String line;
-                    while ((line = reader.readLine()) != null) {
-                        body.append(line);
+                    char[] buf = new char[4096];
+                    int read;
+                    while ((read = reader.read(buf)) > 0) {
+                        if (body.length() + read > 512 * 1024) {
+                            throw new IllegalStateException("response too large");
+                        }
+                        body.append(buf, 0, read);
                     }
                     reader.close();
                     JSONObject json = new JSONObject(body.toString());
                     String tag = json.optString("tag_name", "");
                     String pageUrl = json.optString("html_url", "https://github.com/1219020260/zhanci/releases");
+                    if (!pageUrl.startsWith("https://github.com/1219020260/zhanci/releases/")) {
+                        pageUrl = "https://github.com/1219020260/zhanci/releases";
+                    }
                     String notes = json.optString("body", "");
+                    if (notes.length() > 1000) {
+                        notes = notes.substring(0, 1000);
+                    }
                     String current = currentVersion(context);
                     result = new Result(compare(tag, current) > 0, tag, pageUrl, notes, null);
                 } catch (Throwable e) {
