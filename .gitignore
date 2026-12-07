@@ -38,3 +38,4 @@ dist/*.mp4
 !dist/ciya-1.9.2.apk
 .workbuddy/
 !dist/ciya-1.9.3.apk
+!dist/ciya-1.9.4.apk

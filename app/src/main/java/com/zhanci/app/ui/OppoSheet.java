@@ -68,6 +68,14 @@ public final class OppoSheet {
                 close(dialog, root, null);
             }
         });
+        if (labels != null && labels.length > 8) {
+            View scroll = root.findViewById(R.id.sheet_scroll);
+            if (scroll != null) {
+                int maxHeight = (int) (activity.getResources().getDisplayMetrics().heightPixels * 0.54f);
+                scroll.getLayoutParams().height = maxHeight;
+                scroll.requestLayout();
+            }
+        }
         show(activity, dialog, root, content);
     }
 
@@ -161,6 +169,14 @@ public final class OppoSheet {
             return;
         }
         styleWindow(dialog);
+        View scroll = root.findViewById(R.id.sheet_scroll);
+        if (scroll != null && staggerContent != null) {
+            int maxHeight = (int) (activity.getResources().getDisplayMetrics().heightPixels * 0.56f);
+            if (staggerContent.getHeight() > maxHeight) {
+                scroll.getLayoutParams().height = maxHeight;
+                scroll.requestLayout();
+            }
+        }
         Anim.sheetIn(root);
         if (staggerContent != null && staggerContent.getChildCount() > 0) {
             Anim.staggerOptions(staggerContent);
