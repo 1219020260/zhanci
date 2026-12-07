@@ -174,6 +174,7 @@ public final class OppoSheet {
         }
         window.setBackgroundDrawable(new ColorDrawable(0));
         window.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
+            Ui.enableWindowBlur(window);
         window.setWindowAnimations(0);
         WindowManager.LayoutParams params = window.getAttributes();
         params.dimAmount = 0.45f;

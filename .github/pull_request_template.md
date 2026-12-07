@@ -15,7 +15,7 @@
 - [ ] 已运行 `python .github/scripts/validate_repo.py`（或等 CI）并通过
 - [ ] 没有提交 keystore / 签名密码 / 手写原图 / `.toolchain/` / `work/` 等私有内容
 - [ ] 没有修改版本号、versionCode、签名配置，也没有改动 Release / tag
-- [ ] 保持完全离线：没有新增网络权限、第三方 SDK、广告或统计
+- [ ] 核心学习离线；新增联网/第三方 SDK 必须更新隐私政策并说明数据流向
 - [ ] 词库改动遵循 [CONTRIBUTING.md](CONTRIBUTING.md) 的数据规则（UTF-8 JSON、保留页码、释义为中文）
 - [ ] 涉及界面/交互的改动已在真机或模拟器验证，并附截图或录屏
 

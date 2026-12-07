@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        本应用坚持**完全离线、无网络权限、无广告与第三方 SDK**。涉及云同步、账号、联网 AI、广告、统计 SDK 的建议恕不接受；
+        本应用坚持**核心离线、无广告与第三方广告 SDK**。可选联网已有在线真人发音/检查更新；涉及云同步、账号、联网 AI、广告、统计 SDK 的建议需先评估隐私与合规。
         与离线学习、复习算法、无障碍、ColorOS 适配相关的改进非常欢迎。
   - type: checkboxes
     id: preflight

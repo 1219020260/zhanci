@@ -6,6 +6,25 @@
 Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥**发布，否则已安装用户无法覆盖升级。历史版本可从
 [Releases](https://github.com/1219020260/zhanci/releases) 下载。
 
+## [1.7.0] · 可选联网与系统能力替代 - 2026-12-07
+
+### 新增
+
+- 「在线真人发音」（默认关闭）：对单个英文单词通过有道词典发音服务获取真人音频，失败/断网自动回退系统 TTS；不发送学习记录
+- 「检查更新」：手动向 GitHub Releases 查询最新版本，发现新版本可打开下载页
+- Android 12+ 弹窗窗口模糊（系统支持时），不支持时回退现有半透明玻璃材质
+- 本地「灵感主题」：流体背景色相按日期轻微变化，作为 AI 主题的本地替代
+- 设置页新增在线发音开关与版本检查入口
+
+### 权限
+
+- 新增 INTERNET / ACCESS_NETWORK_STATE，仅用于上述可选功能；核心词库、复习与记录仍在本机
+- 隐私政策/应用内隐私页同步更新联网说明与数据流向
+
+### 数据
+
+- 包名/签名不变，versionCode 9；v1.6.0 → v1.7.0 覆盖安装保留学习数据
+
 ## [1.6.0] · ColorOS 17 流体设计 - 2026-12-07
 
 ### 变更 / 新增
@@ -114,7 +133,8 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 版本对比：
 
-- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.6.0...HEAD
+- [Unreleased]: https://github.com/1219020260/zhanci/compare/v1.7.0...HEAD
+- [1.7.0]: https://github.com/1219020260/zhanci/compare/v1.6.0...v1.7.0
 - [1.6.0]: https://github.com/1219020260/zhanci/compare/v1.5.0...v1.6.0
 - [1.5.0]: https://github.com/1219020260/zhanci/compare/v1.4.1...v1.5.0
 - [1.4.1]: https://github.com/1219020260/zhanci/compare/v1.4.0...v1.4.1

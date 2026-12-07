@@ -74,6 +74,6 @@ body:
     id: extra
     attributes:
       label: 截图 / 日志 / 补充信息
-      description: 可直接拖拽截图。请勿粘贴 keystore、密码等敏感内容；App 完全离线，没有网络请求日志。
+      description: 可直接拖拽截图。请勿粘贴 keystore、密码等敏感内容；核心学习离线；在线真人发音/检查更新为可选联网功能。
     validations:
       required: false

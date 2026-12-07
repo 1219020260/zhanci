@@ -171,6 +171,20 @@ public final class Ui {
         view.requestApplyInsets();
     }
 
+    /** Android 12+ 系统窗口模糊（若设备支持）；不支持时保留现有半透明玻璃材质。 */
+    public static void enableWindowBlur(Window window) {
+        if (window == null || Build.VERSION.SDK_INT < 31) {
+            return;
+        }
+        try {
+            WindowManager.LayoutParams params = window.getAttributes();
+            params.flags |= WindowManager.LayoutParams.FLAG_BLUR_BEHIND;
+            window.setAttributes(params);
+            window.setBackgroundBlurRadius(dp(window.getContext(), 24));
+        } catch (Throwable ignored) {
+        }
+    }
+
     public static void slideForward(Activity activity) {
         try {
             activity.overridePendingTransition(R.anim.slide_in_right, R.anim.fade_out);

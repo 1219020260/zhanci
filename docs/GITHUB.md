@@ -10,7 +10,7 @@
 | 仓库 | <https://github.com/1219020260/zhanci> |
 | 可见性 | Public |
 | 默认分支 | `main` |
-| 描述 | 词芽 WordSprout · 完全离线的 Android 背单词应用：ColorOS 17 流体设计、选词 / 拼写 / 考研翻译 / SRS、桌面小组件与每日提醒 |
+| 描述 | 词芽 WordSprout · 核心离线 + 可选联网的 Android 背单词应用：ColorOS 17 流体设计、选词 / 拼写 / 考研翻译 / SRS、桌面小组件与每日提醒 |
 | Homepage | <https://1219020260.github.io/zhanci/> |
 | Topics | `android`、`vocabulary`、`offline`、`appwidget`、`tts`、`oppo` |
 | Issues / Wiki | 开启 / 关闭 |
@@ -20,7 +20,7 @@
 
 ```bash
 gh repo edit 1219020260/zhanci \
-  --description "词芽 · 完全离线的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI" \
+  --description "词芽 · 核心离线 + 可选联网的 Android 背单词应用：选词 / 拼写 / SRS 复习、桌面小组件与每日提醒，OPPO 风格 UI" \
   --homepage "https://1219020260.github.io/zhanci/" \
   --add-topic oppo
 ```
@@ -114,7 +114,7 @@ gh run view -R 1219020260/zhanci --log
 
 | 版本 | tag | GitHub Release | 说明 |
 | --- | --- | --- | --- |
-| v1.6.0 | ✅ `v1.6.0` | ✅（Latest） | ColorOS 17 流体设计 + 流体图标；APK + source zip |
+| v1.7.0 | ✅ `v1.7.0` | ✅（Latest） | 可选联网真人发音/检查更新、弹窗模糊、ColorOS 17 流体；APK + source zip |
 | v1.5.0 | ✅ `v1.5.0` | ✅ | 词芽品牌升级 + 考研翻译 + OPPO 通知规范；APK + source zip |
 | v1.4.1 | ✅ `v1.4.1` | ✅ | 移除单词配图、首页鼓励轮播；APK + source zip |
 | v1.4.0 | ✅ `v1.4.0` | ✅ | 练习册 2920 词第二词书、系统键盘、OPPO 弹窗/动效；APK + source zip |
@@ -129,7 +129,7 @@ gh run view -R 1219020260/zhanci --log
 3. Windows 本地构建，`apksigner verify --verbose` 通过；用旧版本 **`adb install -r`** 覆盖安装，确认学习数据保留。
 4. 打 tag 并推送：`git tag -a v1.5.0 -m "词芽 v1.5.0" && git push origin v1.5.0`。
 5. 创建 Release 并上传 APK 与源码包：
-   `gh release create v1.6.0 dist/ciya-1.6.0.apk dist/ciya-1.6.0-source.zip --title "词芽 v1.5.0" --notes-file work/release-notes/v1.6.0.md`
+   `gh release create v1.7.0 dist/ciya-1.7.0.apk dist/ciya-1.7.0-source.zip --title "词芽 v1.5.0" --notes-file work/release-notes/v1.7.0.md`
 6. 回归检查：Release 资产可下载、README 下载链接、CHANGELOG、Pages 隐私 URL。
 
 **禁止**：删除或重打已发布 tag、对 `main` 强推、修改历史版本资产、更换正式签名密钥（更换会导致老用户无法覆盖升级）。
@@ -139,7 +139,7 @@ gh run view -R 1219020260/zhanci --log
 - **签名密钥永不入库**：key 只存在维护者本地 `.toolchain/keystore/zhanci.jks`；密码只通过环境变量 `ZHANCI_KS_PASS` 传入。`.gitignore` 已忽略 `.toolchain/`、`keystore/`、`*.jks`、`*.keystore`。
 - **手写原图永不入库**：`单词/`、`work/` 已忽略；仓库只保留转录后的 JSON（见 [content/SCHEMA.md](../content/SCHEMA.md)）。
 - **CI 不接收 secrets**，工作流权限仅 `contents: read`，checkout 不保留凭据（`persist-credentials: false`）。
-- **不新增网络权限 / 第三方 SDK / 广告统计**，这是应用对用户的隐私承诺。
+- **联网仅限可选在线真人发音与更新检查**，不引入广告/统计 SDK；核心学习数据不联网。
 - 若怀疑密钥泄露：立即通过 [SECURITY.md](../SECURITY.md) 的私密渠道报告，由维护者评估轮换与发布说明；**不要**把密钥贴到 issue/PR 或用于其他仓库。
 - 每次修改 `.gitignore` 或新增二进制文件前，先跑一遍 `python .github/scripts/validate_repo.py`。
 

@@ -48,6 +48,7 @@ import com.zhanci.app.reminder.ReminderScheduler;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.util.UpdateChecker;
 import com.zhanci.app.view.FluidBackgroundView;
 import com.zhanci.app.view.HeatmapView;
 import com.zhanci.app.view.RingView;
@@ -169,6 +170,8 @@ public class MainActivity extends Activity {
     private TextView tvGoalValue;
     private Switch switchSpeak;
     private Switch switchHaptic;
+    private Switch switchOnlineSpeak;
+    private View rowCheckUpdate;
     private Switch switchReminder;
     private TextView tvReminderTime;
     private View rowReminderTime;
@@ -469,6 +472,8 @@ public class MainActivity extends Activity {
         tvGoalValue = panelProfile.findViewById(R.id.tv_goal_value);
         switchSpeak = panelProfile.findViewById(R.id.switch_speak);
         switchHaptic = panelProfile.findViewById(R.id.switch_haptic);
+        switchOnlineSpeak = panelProfile.findViewById(R.id.switch_online_speak);
+        rowCheckUpdate = panelProfile.findViewById(R.id.row_check_update);
         switchReminder = panelProfile.findViewById(R.id.switch_reminder);
         tvReminderTime = panelProfile.findViewById(R.id.tv_reminder_time);
         rowReminderTime = panelProfile.findViewById(R.id.row_reminder_time);
@@ -477,6 +482,7 @@ public class MainActivity extends Activity {
 
         switchSpeak.setChecked(store.autoSpeak());
         switchHaptic.setChecked(store.haptic());
+        switchOnlineSpeak.setChecked(store.onlineSpeak());
 
         panelProfile.findViewById(R.id.card_profile).setOnClickListener(new View.OnClickListener() {
             @Override
@@ -501,6 +507,21 @@ public class MainActivity extends Activity {
             public void onClick(View v) {
                 store.setHaptic(switchHaptic.isChecked());
                 Haptics.setEnabled(switchHaptic.isChecked());
+            }
+        });
+        switchOnlineSpeak.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                store.setOnlineSpeak(switchOnlineSpeak.isChecked());
+                Ui.toast(MainActivity.this, switchOnlineSpeak.isChecked()
+                        ? "在线真人发音已开启，词库词条会联网获取真人读音"
+                        : "已关闭在线真人发音，使用系统语音");
+            }
+        });
+        rowCheckUpdate.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                checkForUpdate();
             }
         });
         switchReminder.setOnClickListener(new View.OnClickListener() {
@@ -839,7 +860,7 @@ public class MainActivity extends Activity {
 
     private void showPrivacyConsentDialog() {
         OppoDialog.neutral(this, getString(R.string.privacy_title),
-                "本应用完全离线运行，不收集、不上传任何个人信息。同意后，学习记录才会保存在本机；不同意也可以继续浏览和练习，但记录不会保存。",
+                "核心学习在本机离线运行，不收集、不上传任何个人信息；可选联网真人发音/检查更新。同意后，学习记录才会保存在本机；不同意也可以继续浏览和练习，但记录不会保存。",
                 "查看全文", new OppoDialog.OnAction() {
                     @Override
                     public void onAction() {
@@ -1099,6 +1120,40 @@ public class MainActivity extends Activity {
                     + store.averageMemoryStrength(deck) + "% · 薄弱词 "
                     + store.weakCount(deck) + " 个（优先复习，本地计算）");
         }
+    }
+
+    private void checkForUpdate() {
+        Ui.toast(this, getString(R.string.update_checking));
+        UpdateChecker.check(this, new UpdateChecker.Callback() {
+            @Override
+            public void onResult(UpdateChecker.Result result) {
+                if (result.error != null) {
+                    Ui.toast(MainActivity.this, getString(R.string.update_failed));
+                } else if (!result.hasUpdate) {
+                    OppoDialog.message(MainActivity.this, getString(R.string.check_update),
+                            getString(R.string.update_latest, versionName()));
+                } else {
+                    String notes = result.notes == null ? "" : result.notes.trim();
+                    if (notes.length() > 500) {
+                        notes = notes.substring(0, 500) + "…";
+                    }
+                    OppoDialog.confirm(MainActivity.this,
+                            getString(R.string.update_found, result.latestTag),
+                            notes.isEmpty() ? getString(R.string.check_update_sub) : notes,
+                            getString(R.string.update_go), false, new OppoDialog.OnAction() {
+                                @Override
+                                public void onAction() {
+                                    try {
+                                        startActivity(new Intent(Intent.ACTION_VIEW,
+                                                Uri.parse(result.latestUrl)));
+                                    } catch (Exception ignored) {
+                                        Ui.toast(MainActivity.this, result.latestUrl);
+                                    }
+                                }
+                            });
+                }
+            }
+        });
     }
 
     private void refreshProfile() {

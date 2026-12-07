@@ -49,6 +49,7 @@ public class Store {
     private int goal = 20;
     private String nickname = "词芽园丁";
     private boolean autoSpeak = true;
+    private boolean onlineSpeak = false;
     private boolean haptic = true;
     private boolean onboarded = false;
     private boolean consent = false;
@@ -74,6 +75,7 @@ public class Store {
             nickname = "词芽园丁";
         }
         autoSpeak = sp.getBoolean("auto_speak", true);
+        onlineSpeak = sp.getBoolean("online_speak", false);
         haptic = sp.getBoolean("haptic", true);
         onboarded = sp.getBoolean("onboarded", false);
         consent = sp.getBoolean("consent", false);
@@ -121,6 +123,7 @@ public class Store {
                 .putInt("goal", goal)
                 .putString("nickname", nickname)
                 .putBoolean("auto_speak", autoSpeak)
+                .putBoolean("online_speak", onlineSpeak)
                 .putBoolean("haptic", haptic)
                 .putBoolean("onboarded", onboarded)
                 .putBoolean("consent", consent)
@@ -199,6 +202,15 @@ public class Store {
 
     public void setAutoSpeak(boolean value) {
         autoSpeak = value;
+        saveMeta();
+    }
+
+    public boolean onlineSpeak() {
+        return onlineSpeak;
+    }
+
+    public void setOnlineSpeak(boolean value) {
+        onlineSpeak = value;
         saveMeta();
     }
 
@@ -645,6 +657,7 @@ public class Store {
             root.put("goal", goal);
             root.put("nickname", nickname);
             root.put("auto_speak", autoSpeak);
+            root.put("online_speak", onlineSpeak);
             root.put("haptic", haptic);
             root.put("streak", streak);
             root.put("best_streak", bestStreak);
@@ -718,6 +731,7 @@ public class Store {
                 nickname = name.trim();
             }
             autoSpeak = root.optBoolean("auto_speak", autoSpeak);
+            onlineSpeak = root.optBoolean("online_speak", onlineSpeak);
             haptic = root.optBoolean("haptic", haptic);
             streak = root.optInt("streak", 0);
             bestStreak = root.optInt("best_streak", 0);

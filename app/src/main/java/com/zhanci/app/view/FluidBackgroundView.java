@@ -15,6 +15,8 @@ import com.zhanci.app.R;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
 
+import java.util.Calendar;
+
 /**
  * ColorOS 17「流体设计」氛围背景：极光/流体色块缓慢漂移。
  * 只负责装饰，不拦截触摸；系统关闭动画或减少动态效果时保持静态。
@@ -48,6 +50,15 @@ public class FluidBackgroundView extends View {
                 Ui.color(getContext(), R.color.aurora_blue),
                 Ui.color(getContext(), R.color.aurora_violet)
         };
+        // 本地「灵感主题」：色相随日期轻微偏移，每天有细微变化，不依赖云端 AI。
+        int day = Calendar.getInstance().get(Calendar.DAY_OF_YEAR);
+        float hueShift = ((day % 5) - 2) * 4.5f;
+        float[] hsv = new float[3];
+        for (int i = 0; i < colors.length; i++) {
+            Color.colorToHSV(colors[i], hsv);
+            hsv[0] = (hsv[0] + hueShift + 360f) % 360f;
+            colors[i] = Color.HSVToColor(Color.alpha(colors[i]), hsv);
+        }
         float radius = Math.max(width, height) * 0.72f;
         for (int i = 0; i < shaders.length; i++) {
             int center = colors[i];
