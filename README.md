@@ -2,32 +2,32 @@
 
 一个**核心离线 + 可选联网**的 Android 背单词应用：选词、拼写、考研句子翻译、考研英语二逐句翻译、间隔复习，配桌面小组件、每日提醒、端侧记忆模型与应用内更新。界面采用 OPPO/ColorOS 风格的绿色、圆角、大卡片、悬浮导航与轻动效。
 
-## 先选版本：OPPO 版 还是 小米澎湃OS 大屏版？
+## 先选版本：OPPO 版 还是 小米澎湃OS 版？
 
 同一个词芽，两个安装包，**包名、签名、学习数据格式相同**：可以互相覆盖安装、学习数据保留；区别是系统适配、默认语言与 Beta 成熟度。
 
 | 你的设备 / 系统 | 推荐版本 | 版本标识 | 下载 |
 | --- | --- | --- | --- |
 | **OPPO / 一加 / realme**（ColorOS / realme UI / OxygenOS），普通屏或大屏 | ✅ **OPPO/ColorOS 版（默认，稳定）** | `1.9.4`（versionCode 15） | [下载 APK（OPPO 版）](https://github.com/1219020260/zhanci/releases/download/v1.9.4/ciya-1.9.4.apk) |
-| **小米 / Redmi / POCO 平板、折叠屏**（澎湃OS / HyperOS / MIUI） | ✅ **小米澎湃OS 大屏版（Beta）** | `1.9.4-hyperos`（versionCode 15） | [下载 APK（HyperOS 版）](https://github.com/1219020260/zhanci/releases/download/v1.9.4-hyperos/ciya-1.9.4-hyperos.apk) |
-| 小米 / Redmi / POCO **直板手机（普通屏）** | 推荐 OPPO 版；需要画中画 / 播控 / 多尺寸小部件 / 键鼠时可选大屏版 | 二选一 | 见上两行 |
+| **小米 / Redmi / POCO**（澎湃OS / HyperOS / MIUI，含平板 / 折叠 / 直板） | ✅ **小米澎湃OS 版（Beta）** | `1.9.4-hyperos`（versionCode 15） | [下载 APK（HyperOS 版）](https://github.com/1219020260/zhanci/releases/download/v1.9.4-hyperos/ciya-1.9.4-hyperos.apk) |
+| 小米 / Redmi / POCO **直板手机（普通屏）** | 求稳选 OPPO 版；想用 HyperOS 适配、画中画 / 播控 / 多尺寸小部件 / 键鼠时选小米澎湃OS 版（Beta） | 二选一 | 见上两行 |
 | 其他品牌 Android 6.0+ 手机 | OPPO 版 | `1.9.4` | 见上 |
 | 不确定 | OPPO 版 | `1.9.4` | 见上 |
 
 - 两版**同包名 `com.zhanci.app`、同签名、同 versionCode 15**：直接覆盖安装即可换版本，学习数据保留；换版前建议在「我的 → 数据备份」导出一次，**不要卸载**。
 - 同一 App 版本两版使用同一 versionCode；目标包 versionCode 更低时系统会拒绝降级，需先导出 → 卸载 → 安装 → 导入。
-- **HyperOS 大屏版是 Beta**：折叠/平板/键鼠/画中画/播控/多尺寸小部件仍待真机验证；与 OPPO 版内容同源，默认语言随系统（非中文显示英文，中文显示中文）。
+- **小米澎湃OS 版是 Beta**：包含 HyperOS 大屏/折叠/键鼠/画中画/播控/多尺寸小部件适配，相关场景仍待真机验证；与 OPPO 版内容同源，默认语言随系统（非中文显示英文，中文显示中文）。
 - 两版不能同时安装（同包名）。详细规则见 [docs/EDITIONS.md](docs/EDITIONS.md)。
 
 - 安装包：OPPO 版 [dist/ciya-1.9.4.apk](dist/ciya-1.9.4.apk)（926,554 字节）；HyperOS Beta [ciya-1.9.4-hyperos.apk](https://github.com/1219020260/zhanci/releases/download/v1.9.4-hyperos/ciya-1.9.4-hyperos.apk)（1,000,897 字节）
 - 包名：`com.zhanci.app` ｜ 版本：`1.9.4`（versionCode 15）｜ 签名：v1 + v2 + v3
-- 公开仓库：https://github.com/1219020260/zhanci ｜ **最新稳定版：v1.9.4** — [Releases](https://github.com/1219020260/zhanci/releases) · [tag v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4)；小米大屏 Beta：[v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)
+- 公开仓库：https://github.com/1219020260/zhanci ｜ **最新稳定版：v1.9.4** — [Releases](https://github.com/1219020260/zhanci/releases) · [tag v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4)；小米澎湃OS 版 Beta：[v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)
 - 隐私政策：https://1219020260.github.io/zhanci/privacy-policy.html
 - 两本词书：`考研阅读手记` **965 条** + `练习册配套单词` **2920 条**，可在「词书 → 切换词书」切换
 - 考研翻译：60 道句子翻译四选一；考研英语二逐句翻译：2010–2026（17 年）**68 篇 / 1,281 句**
 - SHA-256（v1.9.4 APK）：`C8A9C0B2DB5CE97B6768F63572F722E245DDE61E4B8D024094041A033BA81119`
 
-> **发布状态**：v1.9.4 已于 2026-12-08 发布（[tag v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4)，Latest）；小米澎湃OS 大屏 Beta [v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本。
+> **发布状态**：v1.9.4 已于 2026-12-08 发布（[tag v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4)，Latest）；小米澎湃OS 版 Beta [v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本。
 
 > 包名与 GitHub 仓库名沿用 `zhanci`，是为了让老用户能**覆盖安装并保留学习数据**、历史下载链接不失效；App 内品牌、图标与主题已全面改为「词芽」。
 
@@ -92,7 +92,7 @@
    - 应用内更新下载完成后，系统会要求允许「词芽」安装未知应用；授权后经系统安装器确认安装，不需要卸载。
 4. 桌面小组件：「我的 → 添加桌面小组件」，或长按桌面找「词芽 · 今日计划」。
 5. **更新**：直接覆盖安装（同包名、同签名），**不要卸载**；学习数据会保留。
-6. v1.9.4 已发布，可从上表或 [GitHub Release v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4) 下载；旧版 App 内「我的 → 检查更新」可直接下载安装。HyperOS 大屏 Beta 见 [v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。
+6. v1.9.4 已发布，可从上表或 [GitHub Release v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4) 下载；旧版 App 内「我的 → 检查更新」可直接下载安装。小米澎湃OS 版 Beta 见 [v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。
 
 ## 更新与学习数据安全
 
@@ -177,7 +177,7 @@ $sb = [scriptblock]::Create((Get-Content -Raw .\build.ps1))
 
 ## 已验证 / 待验证
 
-v1.9.4（**已发布，Latest**）：年份选择弹层可滚动到 2022–2026、隐私政策细化（联网触发/系统 TTS/IP/访客）、逐句翻译（68 篇 / 1,281 句）、森林视觉重绘、应用内更新与覆盖安装数据保留；HyperOS 大屏 Beta 同版本发布。
+v1.9.4（**已发布，Latest**）：年份选择弹层可滚动到 2022–2026、隐私政策细化（联网触发/系统 TTS/IP/访客）、逐句翻译（68 篇 / 1,281 句）、森林视觉重绘、应用内更新与覆盖安装数据保留；小米澎湃OS 版 Beta 同版本发布。
 
 v1.9.3 **已于 2026-12-08 发布（历史版本）**：修复 2019 区间切分/截断，逐句翻译最终 68 篇 / 1,281 句；森林重绘、正式书面隐私政策、更新弹窗精简、Android 6 下载兼容。
 

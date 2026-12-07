@@ -112,12 +112,12 @@ gh run view -R 1219020260/zhanci --log
 
 ## 四、Release 与 Tag 规则
 
-> 当前状态（2026-12-08）：**v1.9.4 已发布（Latest）**；小米澎湃OS 大屏 Beta `v1.9.4-hyperos` 已发布为 Pre-release；v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本；v1.8.0 为内部构建、未单独发版。
+> 当前状态（2026-12-08）：**v1.9.4 已发布（Latest）**；小米澎湃OS 版 Beta `v1.9.4-hyperos` 已发布为 Pre-release；v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本；v1.8.0 为内部构建、未单独发版。
 
 | 版本 | tag | GitHub Release | 说明 |
 | --- | --- | --- | --- |
 | v1.9.4 | ✅ [`v1.9.4`](https://github.com/1219020260/zhanci/releases/tag/v1.9.4) | ✅（Latest） | 年份弹层可滚动到 2022–2026；隐私细化联网触发/系统 TTS/IP/访客；APK 926,554 字节 / vc15 |
-| v1.9.4-hyperos | ✅ [`v1.9.4-hyperos`](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos) | ✅ Pre-release（HyperOS Beta） | 小米澎湃OS 大屏版：大屏/折叠/键鼠/PiP/播控/小部件；同包名/签名/vc15；1,000,897 字节；未真机验证，Beta |
+| v1.9.4-hyperos | ✅ [`v1.9.4-hyperos`](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos) | ✅ Pre-release（HyperOS Beta） | 小米澎湃OS 版：大屏/折叠/键鼠/PiP/播控/小部件；同包名/签名/vc15；1,000,897 字节；未真机验证，Beta |
 | v1.9.3 | ✅ [`v1.9.3`](https://github.com/1219020260/zhanci/releases/tag/v1.9.3) | ✅（Latest） | 修复 2019 区间切分/截断，逐句翻译最终 68 篇 / 1,281 句（v1.9.2 首版 1,284 句）；APK 926,554 字节（SHA-256 见 CHANGELOG v1.9.3）+ source zip |
 | v1.9.2 | ✅ [`v1.9.2`](https://github.com/1219020260/zhanci/releases/tag/v1.9.2) | ✅ | 逐句翻译改版（68 篇 / 1,284 句）、森林视觉重绘、正式书面隐私政策、更新弹窗精简、Android 6 下载兼容；APK 926,554 字节（SHA-256 见 CHANGELOG v1.9.2）+ source zip |
 | v1.9.1 | ✅ [`v1.9.1`](https://github.com/1219020260/zhanci/releases/tag/v1.9.1) | ✅ | 应用内下载 APK 并调起系统安装器（SHA-256 / 包名 / versionCode / 签名校验、未知来源授权、可取消）、全部弹窗改为不透明背景；APK 656,063 字节（SHA-256 见 CHANGELOG v1.9.1）+ source zip |
@@ -163,7 +163,7 @@ gh run view -R 1219020260/zhanci --log
 - 被跟踪文件 221 个（v1.9.0 发版提交前）；v1.9.0 提交新增 `Exam*`、`ForestView`、`UpdateNoticeDialog`、`exam2.json`、`network_security_config.xml` 等（历史截图 `13-exam.png` 已从当前树移除），数量以 `git ls-files` 实测为准。
 - v1.9.1 已发布（tag `v1.9.1` / Release Latest，APK 656,063 字节、SHA-256 488551DB… 见 CHANGELOG v1.9.1）；v1.9.0 为上一版本；v1.8.0 为内部构建产物、未单独发版。
 - v1.9.2 已发布（tag `v1.9.2` / Release Latest，926,554 字节、SHA-256 见 CHANGELOG v1.9.2）；v1.9.1、v1.9.0 为历史版本。
-- v1.9.4 已发布（tag `v1.9.4` / Release Latest，926,554 字节 / vc15）；小米 HyperOS 大屏 Beta `v1.9.4-hyperos` 为 Pre-release；v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本。
+- v1.9.4 已发布（tag `v1.9.4` / Release Latest，926,554 字节 / vc15）；小米澎湃OS 版 Beta `v1.9.4-hyperos` 为 Pre-release；v1.9.3、v1.9.2、v1.9.1、v1.9.0 为历史版本。
 - v1.9.4 待提交内容：年份弹层滚动修复（`ExamSentenceActivity`/`OppoSheet`）、隐私政策细化文案（`strings.xml`/`docs/privacy-policy.html`）、`ciya-1.9.4.apk` 等；逐句数据仍为 68 篇 / 1,281 句。
 - 现有 git 历史中**未发现**任何 `.jks` / `.keystore` / 私钥 / 手写原图路径；图片均为启动图标、小组件预览与商店截图。
 - 仓库中签名字样只出现在文档/构建脚本的说明里（不含真实密钥）。

@@ -2,7 +2,7 @@
 
 本文档说明「词芽」后续版本如何安全升级，确保用户更新后学习数据仍在。
 
-> 当前版本：v1.9.4（versionCode 15，[GitHub Release v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4)，已发布）；小米澎湃OS 大屏 Beta：[v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。v1.9.3 为历史版本；v1.9.1、v1.9.0 为历史版本；v1.9.0 为上一版本；v1.8.0 为内部构建、未单独发版；发版后本文档的版本号随新版本更新。
+> 当前版本：v1.9.4（versionCode 15，[GitHub Release v1.9.4](https://github.com/1219020260/zhanci/releases/tag/v1.9.4)，已发布）；小米澎湃OS 版 Beta：[v1.9.4-hyperos](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos)。v1.9.3 为历史版本；v1.9.1、v1.9.0 为历史版本；v1.9.0 为上一版本；v1.8.0 为内部构建、未单独发版；发版后本文档的版本号随新版本更新。
 
 ## 1. 为什么覆盖安装不会丢数据
 
