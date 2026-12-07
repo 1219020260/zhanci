@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题（请勿公开细节）
+    url: https://github.com/1219020260/zhanci/security/advisories/new
+    about: 签名密钥、隐私、权限等安全问题请走 GitHub 私密漏洞报告，详见 SECURITY.md
+  - name: 贡献与构建指南
+    url: https://github.com/1219020260/zhanci/blob/main/CONTRIBUTING.md
+    about: 了解构建方式、词库数据规则和 PR 流程

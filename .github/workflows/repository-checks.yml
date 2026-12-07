@@ -1,0 +1,30 @@
+name: Repository Checks
+
+# 轻量、离线、只读的仓库校验：不构建 APK（构建依赖维护者的本地 Windows 工具链）。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate JSON, decks, docs and secret hygiene
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run repository validation
+        run: python .github/scripts/validate_repo.py

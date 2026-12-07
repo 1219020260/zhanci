@@ -1,0 +1,79 @@
+name: Bug 报告
+description: 报告闪退、显示异常、数据丢失等可复现问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索已有 issue，避免重复。
+        **涉及签名密钥、隐私、权限等安全问题请勿在此公开**，请按 [SECURITY.md](../blob/main/SECURITY.md) 的私密渠道报告。
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 issue，确认这不是重复问题
+          required: true
+        - label: 我确认这不是安全问题（安全问题请走私密渠道）
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本
+      description: 见「我的」页面底部或 APK 文件名
+      placeholder: v1.2.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备与系统版本
+      placeholder: OPPO Find X8 / ColorOS 15（Android 15）
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 受影响的功能
+      options:
+        - 学习 / 选词
+        - 拼写
+        - 复习与统计
+        - 桌面小组件
+        - 每日提醒 / 通知
+        - 词表 / 词库内容
+        - 设置 / 数据备份
+        - 安装 / 升级
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 出现……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图 / 日志 / 补充信息
+      description: 可直接拖拽截图。请勿粘贴 keystore、密码等敏感内容；App 完全离线，没有网络请求日志。
+    validations:
+      required: false
