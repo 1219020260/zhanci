@@ -31,9 +31,6 @@
 
 > 包名与 GitHub 仓库名沿用 `zhanci`，是为了让老用户能**覆盖安装并保留学习数据**、历史下载链接不失效；App 内品牌、图标与主题已全面改为「词芽」。
 
-![首页 · 我的词汇森林](dist/screenshots/01-home.png)
-
-> 首页即「我的词汇森林」（v1.9.4 重绘版）：每 10 个学过的词长成一棵树，已掌握的词结金色果实；分层山丘、晨雾、主树、小径、花草与萤火，点击卡片直达统计。
 
 ## 主题：把单词种成森林
 
@@ -71,18 +68,42 @@
 - **数据备份**：导出/导入 JSON（系统文件选择器，SAF），换机/重装/换签名前使用。
 - **隐私**：不收集/不上传学习记录、昵称或设备信息；可选联网仅访问有道（真人发音 / 在线释义）与 GitHub Releases；无广告、无第三方广告 SDK；核心数据只在本机。完整条款见正式书面[隐私政策](https://1219020260.github.io/zhanci/privacy-policy.html)。
 
-| 词书 / 切换 | 考研翻译 | 解析 |
-| --- | --- | --- |
-| ![](dist/screenshots/07-books.png) | ![](dist/screenshots/11-translation.png) | ![](dist/screenshots/12-translation-explain.png) |
+## 界面预览
 
-| 拼写（系统英文键盘 + 字母框） | 我的 | 桌面小组件 |
-| --- | --- | --- |
-| ![](dist/screenshots/08-spell-system.png) | ![](dist/screenshots/06-profile.png) | ![](dist/screenshots/04-widget.png) |
+> 均为 v1.9.4 真机截图；README 只展示小尺寸缩略图，点击可看原图。
 
-| 考研英语二逐句翻译（68 篇 / 1,281 句） | 词汇森林视觉重绘 | 安全与隐私更新确认 |
-| --- | --- | --- |
-| ![](dist/screenshots/14-exam-sentence.png) | ![](dist/screenshots/15-forest.png) | ![](dist/screenshots/16-update-notice.png) |
+| 词汇森林 | 考研英语二逐句翻译 | 安全与隐私更新 |
+|:---:|:---:|:---:|
+| <a href="dist/screenshots/15-forest.png"><img src="dist/screenshots/15-forest.png" width="260" alt="词汇森林"></a> | <a href="dist/screenshots/14-exam-sentence.png"><img src="dist/screenshots/14-exam-sentence.png" width="260" alt="逐句翻译"></a> | <a href="dist/screenshots/16-update-notice.png"><img src="dist/screenshots/16-update-notice.png" width="260" alt="安全与隐私更新"></a> |
 
+
+## 小米澎湃OS 版（Beta）
+
+词芽为小米 / Redmi / POCO 的 HyperOS（澎湃OS）设备提供独立构建。**它不是「大屏专版」，而是 HyperOS 版**，在普通直板、折叠屏、平板、键鼠和 PiP 场景下做兼容；大屏只是其中一类使用场景。
+
+- 下载：[ciya-1.9.4-hyperos.apk](https://github.com/1219020260/zhanci/releases/download/v1.9.4-hyperos/ciya-1.9.4-hyperos.apk) ｜ [Release（Pre-release/Beta）](https://github.com/1219020260/zhanci/releases/tag/v1.9.4-hyperos) ｜ [hyperos 分支](https://github.com/1219020260/zhanci/tree/hyperos)
+- 版本：versionCode 15 / versionName `1.9.4-hyperos`；与 OPPO 版同包名、同签名、同 versionCode，可覆盖安装切换，学习数据保留。
+
+### 适配内容
+
+| 场景 | 适配 |
+| --- | --- |
+| 响应式窗口 | 600dp / 840dp 断点；窗口变化时切换单列 / 侧栏 / 双列首页（`WindowSize`、`panel_home_wide.xml`） |
+| 折叠屏 | 折叠姿态与折痕/悬停区域处理，内容避开折痕（`FoldPosture`） |
+| 键鼠 | 键盘方向键/回车/快捷键、鼠标悬停态；桌面级操作（`Input`、`shortcuts.xml`） |
+| 画中画 | 单词浮窗 PiP（`WordPipActivity`，`supportsPictureInPicture`） |
+| 媒体播控 | 发音与 MediaSession/耳机键播控同步（`PronounceSession`、`MediaActionReceiver`） |
+| 小部件 | 2×2 / 4×2 / 4×4 多尺寸桌面小组件，monochrome 图标与快捷方式 |
+| 多窗口/无障碍 | resizeable、无竖屏锁定、TalkBack 标签、字体缩放与 WCAG 对比度校色 |
+| 语言 | 默认英文 + `values-zh` 中文；系统非中文时显示英文，中文系统显示中文 |
+| 内容 | 与 OPPO 版同源的逐句翻译（68 篇 / 1,281 句）、词汇森林、SRS、正式隐私政策、应用内更新 |
+
+### 与 OPPO 版的差异
+
+- **定位**：OPPO/ColorOS 版是默认稳定版；HyperOS 版是面向小米设备的 Beta，含 HyperOS 大屏/折叠/键鼠/PiP/播控/小部件适配。
+- **更新隔离**：HyperOS 版 App 内检查更新只接受 `-hyperos` Release，不会串到 OPPO 版；OPPO 版只认正式 Latest。
+- **成熟度**：HyperOS 版为 Beta；折叠/平板/键鼠/PiP/播控/小部件等场景仍需真机验证，遇到问题可覆盖回 OPPO 稳定版。
+- 两版不能同时安装；换版前建议在「我的 → 数据备份」导出一次，**不要卸载**。
 
 ## 安装
 
