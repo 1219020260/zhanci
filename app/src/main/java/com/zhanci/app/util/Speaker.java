@@ -302,6 +302,7 @@ public class Speaker {
             public void run() {
                 if (id == requestId && player == null) {
                     audioFocus.abandon();
+                    PronounceSession.get(context).onFinished();
                 }
             }
         });

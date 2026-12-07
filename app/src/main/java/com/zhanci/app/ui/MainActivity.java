@@ -362,10 +362,13 @@ public class MainActivity extends Activity {
                 (FrameLayout.LayoutParams) contentArea.getLayoutParams();
         FrameLayout.LayoutParams navParams =
                 (FrameLayout.LayoutParams) bottomNavContainer.getLayoutParams();
+        FrameLayout.LayoutParams railParams =
+                (FrameLayout.LayoutParams) navRail.getLayoutParams();
         int widthPx = WindowSize.widthPx(this);
         int heightPx = WindowSize.heightPx(this);
         areaParams.bottomMargin = 0;
         areaParams.rightMargin = 0;
+        railParams.bottomMargin = Ui.dp(this, 8);
         navParams.width = FrameLayout.LayoutParams.MATCH_PARENT;
         navParams.gravity = Gravity.BOTTOM;
 
@@ -385,11 +388,15 @@ public class MainActivity extends Activity {
                 int top = hinge.top - crease / 2;
                 if (top > heightPx * 0.28f && top < heightPx * 0.72f) {
                     areaParams.bottomMargin = Math.max(0, heightPx - top);
+                    // 侧边导航也不能跨折痕
+                    railParams.bottomMargin = Math.max(Ui.dp(this, 8),
+                            Math.max(0, heightPx - top) + Ui.dp(this, 8));
                 }
             }
         }
         contentArea.setLayoutParams(areaParams);
         bottomNavContainer.setLayoutParams(navParams);
+        navRail.setLayoutParams(railParams);
     }
 
     private void bindBottomNav() {

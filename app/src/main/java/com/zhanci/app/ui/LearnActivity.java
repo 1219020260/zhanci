@@ -72,6 +72,7 @@ public class LearnActivity extends Activity {
 
     private FrameLayout contentFrame;
     private LinearLayout learnBody;
+    private View learnTopBar;
     private LinearLayout hoverDock;
     private FoldPosture fold;
     private ProgressBar progressBar;
@@ -159,6 +160,7 @@ public class LearnActivity extends Activity {
         Ui.padVertical(findViewById(R.id.root));
         contentFrame = findViewById(R.id.content_frame);
         learnBody = findViewById(R.id.learn_body);
+        learnTopBar = findViewById(R.id.learn_top_bar);
         hoverDock = findViewById(R.id.hover_dock);
         Ui.adaptiveContentWidth(this, contentFrame, 720);
         progressBar = findViewById(R.id.learn_progress);
@@ -340,6 +342,7 @@ public class LearnActivity extends Activity {
             dockParams.weight = 0f;
             dockParams.leftMargin = 0;
             dockParams.topMargin = 0;
+            setTopBarRightMargin(0);
             contentFrame.setLayoutParams(contentParams);
             hoverDock.setLayoutParams(dockParams);
             hoverDock.setVisibility(View.GONE);
@@ -366,6 +369,7 @@ public class LearnActivity extends Activity {
             dockParams.weight = 0f;
             dockParams.leftMargin = Ui.dp(this, 8);
             dockParams.topMargin = 0;
+            setTopBarRightMargin(rightWidth + Ui.dp(this, 8));
             hoverDock.setOrientation(LinearLayout.VERTICAL);
         } else {
             int lowerHeight = WindowSize.heightPx(this) - (hinge.top + crease / 2) - location[1];
@@ -381,11 +385,24 @@ public class LearnActivity extends Activity {
             dockParams.weight = 0f;
             dockParams.leftMargin = 0;
             dockParams.topMargin = Ui.dp(this, 8);
+            setTopBarRightMargin(0);
             hoverDock.setOrientation(LinearLayout.VERTICAL);
         }
         contentFrame.setLayoutParams(contentParams);
         hoverDock.setLayoutParams(dockParams);
         hoverDock.setVisibility(View.VISIBLE);
+    }
+
+    private void setTopBarRightMargin(int margin) {
+        if (learnTopBar == null) {
+            return;
+        }
+        LinearLayout.LayoutParams params =
+                (LinearLayout.LayoutParams) learnTopBar.getLayoutParams();
+        if (params.rightMargin != margin) {
+            params.rightMargin = margin;
+            learnTopBar.setLayoutParams(params);
+        }
     }
 
     /** 悬停态下把当前阶段的主要操作镜像到折痕另一侧，内容区保持可读。 */

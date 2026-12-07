@@ -96,7 +96,7 @@ public final class PronounceSession {
 
     public void onFinished() {
         playing = false;
-        publishState();
+        publish();
     }
 
     public void handleCommand(String cmd) {
