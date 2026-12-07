@@ -16,6 +16,7 @@ work/
 # 自动生成 / 重复产物
 dist/*.apk
 !dist/zhanci-1.1.0.apk
+!dist/zhanci-1.2.0.apk
 dist/*.idsig
 dist/*-source.zip
 dist/斩词*.apk

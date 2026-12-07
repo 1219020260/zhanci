@@ -630,6 +630,107 @@ public class Store {
         }
     }
 
+    /**
+     * 导出学习数据为 JSON，用于换机、重装或切换签名前的备份。
+     */
+    public String exportBackup() {
+        try {
+            JSONObject root = new JSONObject();
+            root.put("app", "zhanci");
+            root.put("schema", 1);
+            root.put("exported_at", System.currentTimeMillis());
+            root.put("goal", goal);
+            root.put("nickname", nickname);
+            root.put("auto_speak", autoSpeak);
+            root.put("haptic", haptic);
+            root.put("streak", streak);
+            root.put("best_streak", bestStreak);
+            root.put("last_goal_day", lastGoalDay);
+            root.put("reminder_enabled", reminderEnabled);
+            root.put("reminder_hour", reminderHour);
+            root.put("reminder_minute", reminderMinute);
+            JSONObject st = new JSONObject();
+            for (Map.Entry<String, WordState> e : states.entrySet()) {
+                st.put(e.getKey(), e.getValue().toJson());
+            }
+            JSONObject d = new JSONObject();
+            for (Map.Entry<String, DayStat> e : days.entrySet()) {
+                DayStat ds = e.getValue();
+                JSONObject o = new JSONObject();
+                o.put("n", ds.newWords);
+                o.put("r", ds.reviews);
+                o.put("c", ds.correct);
+                o.put("t", ds.total);
+                o.put("s", ds.seconds);
+                d.put(e.getKey(), o);
+            }
+            root.put("states", st);
+            root.put("days", d);
+            return root.toString(2);
+        } catch (JSONException e) {
+            return null;
+        }
+    }
+
+    /**
+     * 从备份 JSON 恢复数据；只接受本应用导出的格式，恢复前保留原数据直到校验通过。
+     */
+    public boolean importBackup(String json) {
+        try {
+            JSONObject root = new JSONObject(json);
+            if (!"zhanci".equals(root.optString("app"))) {
+                return false;
+            }
+            JSONObject st = root.optJSONObject("states");
+            JSONObject d = root.optJSONObject("days");
+            if (st == null || d == null) {
+                return false;
+            }
+            Map<String, WordState> newStates = new HashMap<>();
+            Iterator<String> stKeys = st.keys();
+            while (stKeys.hasNext()) {
+                String key = stKeys.next();
+                newStates.put(key, WordState.fromJson(st.getJSONObject(key)));
+            }
+            Map<String, DayStat> newDays = new TreeMap<>();
+            Iterator<String> dKeys = d.keys();
+            while (dKeys.hasNext()) {
+                String key = dKeys.next();
+                JSONObject o = d.getJSONObject(key);
+                DayStat ds = new DayStat();
+                ds.newWords = o.optInt("n", 0);
+                ds.reviews = o.optInt("r", 0);
+                ds.correct = o.optInt("c", 0);
+                ds.total = o.optInt("t", 0);
+                ds.seconds = o.optInt("s", 0);
+                newDays.put(key, ds);
+            }
+            states.clear();
+            states.putAll(newStates);
+            days.clear();
+            days.putAll(newDays);
+            goal = Math.max(5, Math.min(100, root.optInt("goal", goal)));
+            String name = root.optString("nickname", nickname);
+            if (!name.trim().isEmpty()) {
+                nickname = name.trim();
+            }
+            autoSpeak = root.optBoolean("auto_speak", autoSpeak);
+            haptic = root.optBoolean("haptic", haptic);
+            streak = root.optInt("streak", 0);
+            bestStreak = root.optInt("best_streak", 0);
+            lastGoalDay = root.optInt("last_goal_day", 0);
+            reminderEnabled = root.optBoolean("reminder_enabled", false);
+            reminderHour = Math.max(0, Math.min(23, root.optInt("reminder_hour", 20)));
+            reminderMinute = Math.max(0, Math.min(59, root.optInt("reminder_minute", 0)));
+            saveMeta();
+            saveStates();
+            saveDays();
+            return true;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
     public void resetLearning() {
         states.clear();
         days.clear();

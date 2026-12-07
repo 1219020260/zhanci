@@ -41,8 +41,8 @@ if ($LASTEXITCODE -ne 0) { throw 'aapt2 compile failed' }
 
 Write-Host '== aapt2 link =='
 $linkArgs = @('link', '-o', $unsigned, '-I', $PLATFORM, '--manifest', $manifest, '--java', $gen,
-    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '2',
-    '--version-name', '1.1.0', '-A', $assets, '--auto-add-overlay', $resZip)
+    '--min-sdk-version', '23', '--target-sdk-version', '35', '--version-code', '3',
+    '--version-name', '1.2.0', '-A', $assets, '--auto-add-overlay', $resZip)
 & $aapt2 @linkArgs
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
 
@@ -71,19 +71,22 @@ Write-Host '== zipalign =='
 & (Join-Path $BT 'zipalign.exe') -p -f 4 (Join-Path $BUILD 'app-unaligned.apk') (Join-Path $BUILD 'app-aligned.apk')
 if ($LASTEXITCODE -ne 0) { throw 'zipalign failed' }
 
-# 签名密钥不进入仓库：默认放在 .toolchain/keystore/zhanci.jks（已在 .gitignore 中忽略）
+# Signing key is not committed; kept in .toolchain/keystore/zhanci.jks (ignored).
 $ksPass = $env:ZHANCI_KS_PASS
 if (-not $ksPass) { throw 'Set env:ZHANCI_KS_PASS before building (keystore password)' }
 $keystoreDir = Join-Path $TOOLCHAIN 'keystore'
 New-Item -ItemType Directory -Force -Path $keystoreDir | Out-Null
 $ks = Join-Path $keystoreDir 'zhanci.jks'
 if (-not (Test-Path $ks)) {
-    Write-Host '== generate signing key =='
+    if ($env:ZHANCI_ALLOW_NEW_KEY -ne '1') {
+        throw "Signing key not found: $ks. Refusing to create a new key because it would break over-the-air updates. Set ZHANCI_ALLOW_NEW_KEY=1 to generate a new key intentionally."
+    }
+    Write-Host '== generate signing key (new key: existing installs cannot be upgraded) =='
     & (Join-Path $JDK 'bin\keytool.exe') -genkeypair -keystore $ks -storepass $ksPass -keypass $ksPass -alias 'zhanci' -keyalg RSA -keysize 2048 -validity 10000 -dname 'CN=ZhanCi, OU=Study, O=ZhanCi, L=Beijing, ST=Beijing, C=CN' 2>&1
     if ($LASTEXITCODE -ne 0) { throw 'keytool failed' }
 }
 
-$outApk = Join-Path $DIST 'zhanci-1.1.0.apk'
+$outApk = Join-Path $DIST 'zhanci-1.2.0.apk'
 Write-Host '== apksigner =='
 & (Join-Path $BT 'apksigner.bat') sign --ks $ks --ks-key-alias 'zhanci' --ks-pass "pass:$ksPass" --key-pass "pass:$ksPass" --out $outApk (Join-Path $BUILD 'app-aligned.apk')
 if ($LASTEXITCODE -ne 0) { throw 'apksigner failed' }
@@ -93,7 +96,6 @@ Write-Host '== verify =='
 if ($LASTEXITCODE -ne 0) { throw 'apksigner verify failed' }
 & $aapt2 dump badging $outApk | Select-Object -First 8
 
-Copy-Item $outApk (Join-Path $DIST '斩词-1.1.0.apk') -Force
 Write-Host ''
 Write-Host "APK: $outApk"
 Write-Host "SIZE: $((Get-Item $outApk).Length) bytes"

@@ -3,6 +3,7 @@ package com.zhanci.app.ui;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.PendingIntent;
+import android.net.Uri;
 import android.app.TimePickerDialog;
 import android.appwidget.AppWidgetManager;
 import android.content.ComponentName;
@@ -26,6 +27,14 @@ import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.TimePicker;
 
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStream;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Locale;
+
 import com.zhanci.app.App;
 import com.zhanci.app.R;
 import com.zhanci.app.data.Store;
@@ -41,6 +50,8 @@ import com.zhanci.app.widget.ZhanCiWidgetProvider;
 public class MainActivity extends Activity {
 
     private static final int REQUEST_NOTIFICATIONS = 501;
+    private static final int REQUEST_EXPORT_BACKUP = 601;
+    private static final int REQUEST_IMPORT_BACKUP = 602;
 
     private App app;
     private Store store;
@@ -126,7 +137,7 @@ public class MainActivity extends Activity {
         contentFrame = findViewById(R.id.content_frame);
         bottomNav = findViewById(R.id.bottom_nav);
         Ui.padTop(contentFrame);
-        Ui.padBottom(bottomNav);
+        Ui.padBottom(findViewById(R.id.bottom_nav_container));
 
         LayoutInflater inflater = LayoutInflater.from(this);
         panelHome = inflater.inflate(R.layout.panel_home, contentFrame, false);
@@ -377,6 +388,18 @@ public class MainActivity extends Activity {
                 pinWidget();
             }
         });
+        panelProfile.findViewById(R.id.row_export).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                exportLearningData();
+            }
+        });
+        panelProfile.findViewById(R.id.row_import).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                importLearningData();
+            }
+        });
         panelProfile.findViewById(R.id.row_privacy).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -395,6 +418,108 @@ public class MainActivity extends Activity {
                 confirmClear();
             }
         });
+    }
+
+    private void exportLearningData() {
+        if (store.isGuest()) {
+            Ui.toast(this, getString(R.string.backup_guest));
+            return;
+        }
+        Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+        intent.addCategory(Intent.CATEGORY_OPENABLE);
+        intent.setType("application/json");
+        String filename = "zhanci-backup-"
+                + new SimpleDateFormat("yyyyMMdd-HHmm", Locale.US).format(new Date()) + ".json";
+        intent.putExtra(Intent.EXTRA_TITLE, filename);
+        try {
+            startActivityForResult(intent, REQUEST_EXPORT_BACKUP);
+        } catch (Exception e) {
+            Ui.toast(this, getString(R.string.backup_export_fail));
+        }
+    }
+
+    private void importLearningData() {
+        if (store.isGuest()) {
+            Ui.toast(this, getString(R.string.backup_guest));
+            return;
+        }
+        Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        intent.addCategory(Intent.CATEGORY_OPENABLE);
+        intent.setType("*/*");
+        try {
+            startActivityForResult(intent, REQUEST_IMPORT_BACKUP);
+        } catch (Exception e) {
+            Ui.toast(this, getString(R.string.backup_import_fail));
+        }
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (resultCode != RESULT_OK || data == null) {
+            return;
+        }
+        Uri uri = data.getData();
+        if (uri == null) {
+            return;
+        }
+        if (requestCode == REQUEST_EXPORT_BACKUP) {
+            try {
+                String json = store.exportBackup();
+                if (json == null) {
+                    throw new IllegalStateException("export null");
+                }
+                OutputStream out = getContentResolver().openOutputStream(uri);
+                if (out == null) {
+                    throw new IllegalStateException("no stream");
+                }
+                out.write(json.getBytes("UTF-8"));
+                out.close();
+                Ui.toast(this, getString(R.string.backup_export_ok));
+            } catch (Exception e) {
+                Ui.toast(this, getString(R.string.backup_export_fail));
+            }
+        } else if (requestCode == REQUEST_IMPORT_BACKUP) {
+            final String json;
+            try {
+                InputStream in = getContentResolver().openInputStream(uri);
+                if (in == null) {
+                    throw new IllegalStateException("no stream");
+                }
+                BufferedReader reader = new BufferedReader(new InputStreamReader(in, "UTF-8"));
+                StringBuilder sb = new StringBuilder();
+                String line;
+                while ((line = reader.readLine()) != null) {
+                    sb.append(line).append('\n');
+                }
+                reader.close();
+                json = sb.toString();
+                if (json.trim().isEmpty()) {
+                    throw new IllegalStateException("empty");
+                }
+            } catch (Exception e) {
+                Ui.toast(this, getString(R.string.backup_import_fail));
+                return;
+            }
+            new AlertDialog.Builder(this)
+                    .setTitle(R.string.backup_import)
+                    .setMessage(R.string.backup_import_confirm)
+                    .setNegativeButton(R.string.cancel, null)
+                    .setPositiveButton(R.string.confirm, new DialogInterface.OnClickListener() {
+                        @Override
+                        public void onClick(DialogInterface dialog, int which) {
+                            if (store.importBackup(json)) {
+                                ReminderScheduler.schedule(MainActivity.this);
+                                Haptics.setEnabled(store.haptic());
+                                refreshAll();
+                                Ui.toast(MainActivity.this, getString(R.string.backup_import_ok));
+                            } else {
+                                Ui.toast(MainActivity.this, getString(R.string.backup_import_fail));
+                            }
+                        }
+                    })
+                    .show();
+        }
     }
 
     private void enableReminder() {
@@ -571,6 +696,8 @@ public class MainActivity extends Activity {
         int inactive = Ui.color(this, R.color.nav_inactive);
         for (int i = 0; i < navIcons.length; i++) {
             boolean selected = i == index;
+            navItems[i].setSelected(selected);
+            navItems[i].setBackgroundResource(selected ? R.drawable.bg_nav_item_selected : 0);
             navIcons[i].setColorFilter(selected ? active : inactive, PorterDuff.Mode.SRC_IN);
             navLabels[i].setTextColor(selected ? active : inactive);
             navLabels[i].setTypeface(null, selected ? Typeface.BOLD : Typeface.NORMAL);
@@ -691,6 +818,9 @@ public class MainActivity extends Activity {
             tvProfileSub.setText("今天也要斩几个词");
         }
         tvGoalValue.setText(getString(R.string.daily_goal_value, store.goal()));
+        switchSpeak.setChecked(store.autoSpeak());
+        switchHaptic.setChecked(store.haptic());
+        Haptics.setEnabled(store.haptic());
         tvFooter.setText(getString(R.string.footer_version, versionName()));
     }
 
