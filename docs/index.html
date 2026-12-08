@@ -6,11 +6,13 @@
 <title>词芽 WordSprout</title>
 <style>
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #F2FBF6; color: #1F2A24; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
-  .card { max-width: 640px; padding: 48px 40px; background: #FFFFFF; border: 1px solid #DDF1E5; border-radius: 28px; box-shadow: 0 20px 60px rgba(0, 120, 75, .08); }
+  .card { max-width: 760px; padding: 44px 40px; background: #FFFFFF; border: 1px solid #DDF1E5; border-radius: 28px; box-shadow: 0 20px 60px rgba(0, 120, 75, .08); }
   .brand { color: #00A86B; font-weight: 800; letter-spacing: .04em; }
   h1 { margin: 12px 0 8px; font-size: 32px; }
-  p { color: #5D6B63; line-height: 1.8; }
-  a { display: inline-block; margin: 10px 14px 0 0; padding: 10px 18px; border-radius: 999px; background: #E4F7EC; color: #007A4D; text-decoration: none; font-weight: 600; }
+  h2 { margin: 26px 0 10px; font-size: 19px; }
+  p, li { color: #5D6B63; line-height: 1.8; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  a { display: inline-block; margin: 10px 12px 0 0; padding: 10px 18px; border-radius: 999px; background: #E4F7EC; color: #007A4D; text-decoration: none; font-weight: 600; }
   a.primary { background: #00A86B; color: #FFFFFF; }
   footer { margin-top: 28px; color: #9AA9A0; font-size: 12px; }
 </style>
@@ -18,14 +20,32 @@
 <body>
   <main class="card">
     <div class="brand">词芽 · WordSprout</div>
-    <h1>把每一个词，种成一片森林。</h1>
-    <p>每天长出一个新词。核心离线的 Android 背单词应用：首页词汇森林、每日目标、选词、拼写、考研翻译、考研英语二逐句翻译、间隔复习，桌面小组件与每日提醒；可选在线真人发音、真题在线释义与检查更新（可在应用内下载 APK 并调起系统安装器，校验 SHA-256 与签名）。词库与学习记录只保存在本机。</p>
-    <a class="primary" href="https://github.com/1219020260/zhanci">GitHub 仓库</a>
+    <h1>每天长出一个新词。</h1>
+    <p>把背单词做成养成游戏的 Android 应用：选词、拼写、考研句子翻译、考研英语二逐句翻译、SRS 复习与词汇森林。核心离线，可选联网；无广告、无统计 SDK。</p>
+    <a class="primary" href="https://github.com/1219020260/zhanci/releases/download/v1.10.0/ciya-1.10.0.apk">下载 Android APK（v1.10.0）</a>
+    <a href="https://github.com/1219020260/zhanci">GitHub 仓库</a>
     <a href="privacy-policy.html">隐私政策</a>
-    <p style="margin:16px 0 0;font-size:13px;color:#5D6B63;"><b>一个安装包，自动适配：</b>启动时识别小米 / Redmi / POCO 与 OPPO / 一加 / realme，自动启用对应的系统适配（澎湃OS 折叠悬停、ColorOS 后台策略、大屏断点、键鼠、PiP、播控）。同包名同签名，可覆盖安装并保留学习数据。</p>
-    <a class="primary" href="https://github.com/1219020260/zhanci/releases">下载最新版本</a>
-    <a href="EDITIONS.md">版本与品牌适配说明</a>
-    <footer>v1.10.0 统一版已合并至 main（待发布） · 当前稳定版 v1.9.4 · 正式书面隐私政策 · 无广告 · 不收集个人信息</footer>
+
+    <h2>主要功能</h2>
+    <ul>
+      <li><b>词书</b>：手写笔记 965 条 + 练习册配套 2,920 条，可随时切换。</li>
+      <li><b>选词 / 拼写</b>：四选一认词；系统英文键盘逐字母拼写，自动判分与提示防作弊。</li>
+      <li><b>考研句子翻译</b>：60 道长难句四选一，覆盖易混词与同义替换。</li>
+      <li><b>考研英语二逐句翻译</b>：2010–2026、68 篇阅读、1,281 句；即时判对错，句中单词可点查词义与发音。</li>
+      <li><b>词汇森林</b>：每 10 个词长成一棵树，掌握的词结金色果实；分层山丘、晨雾、花与萤火。</li>
+      <li><b>自定义每日目标</b>：任意大于 0 的整数、不设上限；SRS + 本地记忆模型安排复习。</li>
+      <li><b>桌面组件与提醒</b>：今日计划小组件、每日学习提醒、统计与打卡。</li>
+      <li><b>应用内更新</b>：直接下载并调起系统安装器，校验 SHA-256、包名、版本与签名。</li>
+      <li><b>隐私</b>：核心离线；可选联网仅真人发音、真题查词与检查更新；每次更新强制安全与隐私确认。</li>
+    </ul>
+
+    <h2>手机适配</h2>
+    <p>单一 APK，Android 6.0+；启动时自动识别品牌与 ROM，按系统启用对应通知、后台与折叠/大屏/键鼠等适配。不需要按品牌选安装包，学习数据保留。</p>
+
+    <h2>安装提示</h2>
+    <p>直接覆盖旧版即可，<b>不要卸载</b>；换机或重装前建议先在「我的 → 数据备份」导出 JSON。v1.10.0 已合并此前 OPPO 版与小米澎湃OS 版，旧小米版用户也可直接收到统一包。</p>
+
+    <footer>v1.10.0 · Android 6.0+ · 核心离线 · 无广告 · 不收集个人信息</footer>
   </main>
 </body>
 </html>
