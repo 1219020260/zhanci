@@ -63,12 +63,15 @@ public class LearnActivity extends Activity {
     public static final String MODE_REVIEW = "review";
     public static final String MODE_SPELL = "spell";
     public static final String MODE_CHOICE = "choice";
+    public static final String EXTRA_TERMS = "terms";
+    public static final String MODE_BOOK = "book";
 
     private App app;
     private Store store;
     private Deck deck;
     private Speaker speaker;
     private String mode = MODE_LEARN;
+    private String[] extraTerms;
 
     private FrameLayout contentFrame;
     private LinearLayout learnBody;
@@ -159,6 +162,7 @@ public class LearnActivity extends Activity {
         store = app.store();
         deck = app.deck();
         mode = getIntent().getStringExtra(EXTRA_MODE);
+        extraTerms = getIntent().getStringArrayExtra(EXTRA_TERMS);
         if (mode == null) {
             mode = MODE_LEARN;
         }
@@ -608,6 +612,29 @@ public class LearnActivity extends Activity {
     }
 
     private void buildSession() {
+        if (extraTerms != null && extraTerms.length > 0) {
+            java.util.Set<String> seen = new java.util.HashSet<>();
+            for (String term : extraTerms) {
+                if (term == null || term.trim().isEmpty() || !seen.add(term)) {
+                    continue;
+                }
+                com.zhanci.app.model.Word found = null;
+                for (com.zhanci.app.model.Deck d : app.decks()) {
+                    com.zhanci.app.model.Word w = d.byTerm.get(term);
+                    if (w != null) {
+                        found = w;
+                        break;
+                    }
+                }
+                if (found != null) {
+                    queue.add(new Item(found, false, false, false));
+                }
+            }
+            if (queue.isEmpty()) {
+                Ui.toast(this, getString(R.string.learn_empty_practice));
+            }
+            return;
+        }
         if (MODE_LEARN.equals(mode)) {
             for (Word word : store.newWordsForToday(deck, 40)) {
                 queue.add(new Item(word, true, false, false));
@@ -1254,6 +1281,21 @@ public class LearnActivity extends Activity {
         } else {
             exampleEn.setText(word.example);
             exampleZh.setText(word.exampleZh);
+        }
+        final android.widget.TextView bookmark = view.findViewById(R.id.btn_fb_bookmark);
+        if (bookmark != null) {
+            final boolean[] marked = {store.isBookmarked(word.term)};
+            bookmark.setText(marked[0] ? "★ 已加入生词本" : "☆ 加入生词本");
+            bookmark.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    marked[0] = store.toggleBookmark(word.term);
+                    bookmark.setText(marked[0] ? "★ 已加入生词本" : "☆ 加入生词本");
+                    Anim.pulse(bookmark);
+                    Ui.toast(LearnActivity.this, getString(marked[0]
+                            ? R.string.bookmarked : R.string.unbookmarked));
+                }
+            });
         }
         view.findViewById(R.id.btn_fb_speak).setOnClickListener(new View.OnClickListener() {
             @Override

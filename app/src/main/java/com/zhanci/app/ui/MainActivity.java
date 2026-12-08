@@ -48,6 +48,7 @@ import java.util.Locale;
 import com.zhanci.app.App;
 import com.zhanci.app.R;
 import com.zhanci.app.data.Store;
+import com.zhanci.app.data.CustomDeckRepository;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.reminder.ReminderScheduler;
 import com.zhanci.app.util.Anim;
@@ -72,6 +73,7 @@ public class MainActivity extends Activity {
     private static final int REQUEST_NOTIFICATIONS = 501;
     private static final int REQUEST_EXPORT_BACKUP = 601;
     private static final int REQUEST_IMPORT_BACKUP = 602;
+    private static final int REQUEST_IMPORT_DECK = 603;
     private static final String STATE_TAB = "hyperos_current_tab";
 
     private App app;
@@ -179,6 +181,9 @@ public class MainActivity extends Activity {
     private TextView btnPracticeSpell;
     private TextView btnPracticeTranslate;
     private TextView btnPracticeExam;
+    private TextView btnWordBook;
+    private TextView btnWrongBook;
+    private TextView btnImportDeck;
 
     private TextView tvStatsLearned;
     private TextView tvStatsMastered;
@@ -658,6 +663,9 @@ public class MainActivity extends Activity {
         btnPracticeSpell = panelBooks.findViewById(R.id.btn_practice_spell);
         btnPracticeTranslate = panelBooks.findViewById(R.id.btn_practice_translate);
         btnPracticeExam = panelBooks.findViewById(R.id.btn_practice_exam);
+        btnWordBook = panelBooks.findViewById(R.id.btn_word_book);
+        btnWrongBook = panelBooks.findViewById(R.id.btn_wrong_book);
+        btnImportDeck = panelBooks.findViewById(R.id.btn_import_deck);
 
         btnWordList.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -707,6 +715,37 @@ public class MainActivity extends Activity {
                     }
                 }
             });
+        }
+        if (btnWordBook != null) {
+            btnWordBook.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    startActivity(new Intent(MainActivity.this, WordBookActivity.class)
+                            .putExtra("mode", "bookmark"));
+                    Anim.slideForward(MainActivity.this);
+                }
+            });
+        }
+        if (btnWrongBook != null) {
+            btnWrongBook.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    startActivity(new Intent(MainActivity.this, WordBookActivity.class)
+                            .putExtra("mode", "wrong"));
+                    Anim.slideForward(MainActivity.this);
+                }
+            });
+        }
+        if (btnImportDeck != null) {
+            btnImportDeck.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    importCustomDeck();
+                }
+            });
+        }
+        if (btnWordBook != null) {
+            Anim.pressFeedback(btnWordBook, btnWrongBook, btnImportDeck);
         }
         if (btnSwitchBook != null) {
             btnSwitchBook.setOnClickListener(new View.OnClickListener() {
@@ -932,7 +971,9 @@ public class MainActivity extends Activity {
         if (uri == null) {
             return;
         }
-        if (requestCode == REQUEST_EXPORT_BACKUP) {
+        if (requestCode == REQUEST_IMPORT_DECK) {
+            importDeckFromUri(uri);
+        } else if (requestCode == REQUEST_EXPORT_BACKUP) {
             try {
                 String json = store.exportBackup();
                 if (json == null) {
@@ -991,6 +1032,67 @@ public class MainActivity extends Activity {
                             }
                         }
                     });
+        }
+    }
+
+    private void importCustomDeck() {
+        if (store.isGuest()) {
+            Ui.toast(this, getString(R.string.import_deck_guest));
+            return;
+        }
+        Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        intent.addCategory(Intent.CATEGORY_OPENABLE);
+        intent.setType("*/*");
+        try {
+            startActivityForResult(intent, REQUEST_IMPORT_DECK);
+        } catch (Exception e) {
+            Ui.toast(this, getString(R.string.import_deck_fail));
+        }
+    }
+
+    private void importDeckFromUri(Uri uri) {
+        try {
+            String name = "自定义词书";
+            android.database.Cursor cursor = getContentResolver().query(uri, null, null, null, null);
+            if (cursor != null) {
+                try {
+                    int index = cursor.getColumnIndex(android.provider.OpenableColumns.DISPLAY_NAME);
+                    if (index >= 0 && cursor.moveToFirst()) {
+                        String found = cursor.getString(index);
+                        if (found != null && !found.trim().isEmpty()) {
+                            name = found.trim();
+                        }
+                    }
+                } finally {
+                    cursor.close();
+                }
+            }
+            java.io.InputStream in = getContentResolver().openInputStream(uri);
+            if (in == null) {
+                throw new java.io.IOException("no stream");
+            }
+            java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream();
+            byte[] buf = new byte[4096];
+            int read;
+            long total = 0L;
+            while ((read = in.read(buf)) > 0) {
+                total += read;
+                if (total > 2L * 1024L * 1024L) {
+                    throw new IllegalStateException("too large");
+                }
+                bos.write(buf, 0, read);
+            }
+            in.close();
+            String content = bos.toString("UTF-8");
+            com.zhanci.app.model.Deck imported = CustomDeckRepository.parseImport(content, name);
+            CustomDeckRepository.save(this, imported);
+            app.reloadDecks();
+            app.selectDeck(imported.id);
+            deck = app.deck();
+            refreshAll();
+            Ui.toast(this, getString(R.string.import_deck_ok, imported.name, imported.words.size()));
+        } catch (Throwable e) {
+            Ui.toast(this, getString(R.string.import_deck_fail));
         }
     }
 

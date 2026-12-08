@@ -44,6 +44,11 @@ public class App extends Application {
         return decks;
     }
 
+    public void reloadDecks() {
+        decks = DeckRepository.loadAll(this);
+        selectDeckInternal(store.selectedDeck());
+    }
+
     public void selectDeck(String id) {
         selectDeckInternal(id);
         store.setSelectedDeck(deck == null ? "notes" : deck.id);

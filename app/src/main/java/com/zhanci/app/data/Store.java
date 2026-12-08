@@ -7,6 +7,7 @@ import com.zhanci.app.model.Deck;
 import com.zhanci.app.model.Word;
 import com.zhanci.app.model.WordState;
 
+import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
@@ -18,6 +19,8 @@ import java.util.Date;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -29,6 +32,11 @@ public class Store {
 
     public static final int MAX_LEVEL = 6;
     private static final String PREFS = "zhanci";
+    private static final String KEY_BOOKMARKS = "bookmarks";
+    private static final String KEY_BOOKMARKS_ORDER = "bookmarks_order";
+    private static final String KEY_WRONG_TERMS = "wrong_terms";
+    private static final String KEY_WRONG_ORDER = "wrong_terms_order";
+    private static final String KEY_WRONG_TIMES = "wrong_times";
 
     public static class DayStat {
         public int newWords;
@@ -45,6 +53,12 @@ public class Store {
     private final SharedPreferences sp;
     private final Map<String, WordState> states = new HashMap<>();
     private final Map<String, DayStat> days = new TreeMap<>();
+    /** 生词本：按收藏先后保序，key 为 Word.term 原串（大小写敏感）。 */
+    private final Set<String> bookmarks = new LinkedHashSet<>();
+    /** 错题本：按答错先后保序，key 为 Word.term 原串。 */
+    private final Set<String> wrongTerms = new LinkedHashSet<>();
+    /** 错题最近一次答错时间（毫秒），与 wrongTerms 同步维护。 */
+    private final Map<String, Long> wrongTimes = new LinkedHashMap<>();
 
     private int goal = 20;
     private String noticeVersion = "";
@@ -115,6 +129,87 @@ public class Store {
             }
         } catch (JSONException ignored) {
         }
+        loadBookmarks();
+        loadWrong();
+    }
+
+    private void loadBookmarks() {
+        bookmarks.clear();
+        Set<String> saved = new HashSet<>();
+        try {
+            Set<String> stored = sp.getStringSet(KEY_BOOKMARKS, Collections.<String>emptySet());
+            if (stored != null) {
+                for (String term : stored) {
+                    if (term != null && !term.isEmpty()) {
+                        saved.add(term);
+                    }
+                }
+            }
+        } catch (RuntimeException ignored) {
+            // 旧版本/损坏数据不影响启动
+        }
+        try {
+            JSONArray order = new JSONArray(sp.getString(KEY_BOOKMARKS_ORDER, "[]"));
+            for (int i = 0; i < order.length(); i++) {
+                String term = order.optString(i, "");
+                if (saved.remove(term)) {
+                    bookmarks.add(term);
+                }
+            }
+        } catch (JSONException ignored) {
+        } catch (RuntimeException ignored) {
+        }
+        bookmarks.addAll(saved);
+    }
+
+    private void loadWrong() {
+        wrongTerms.clear();
+        wrongTimes.clear();
+        Set<String> saved = new HashSet<>();
+        try {
+            Set<String> stored = sp.getStringSet(KEY_WRONG_TERMS, Collections.<String>emptySet());
+            if (stored != null) {
+                for (String term : stored) {
+                    if (term != null && !term.isEmpty()) {
+                        saved.add(term);
+                    }
+                }
+            }
+        } catch (RuntimeException ignored) {
+        }
+        // 顺序数组优先（重启后仍保持答错先后）；老数据没有 order 数组时退化为 wrong_times 的 JSON 顺序。
+        try {
+            JSONArray order = new JSONArray(sp.getString(KEY_WRONG_ORDER, "[]"));
+            for (int i = 0; i < order.length(); i++) {
+                String term = order.optString(i, "");
+                if (saved.remove(term)) {
+                    wrongTerms.add(term);
+                }
+            }
+        } catch (JSONException ignored) {
+        } catch (RuntimeException ignored) {
+        }
+        try {
+            JSONObject times = new JSONObject(sp.getString(KEY_WRONG_TIMES, "{}"));
+            Iterator<String> keys = times.keys();
+            while (keys.hasNext()) {
+                String term = keys.next();
+                wrongTimes.put(term, times.optLong(term, 0L));
+                if (saved.remove(term)) {
+                    wrongTerms.add(term);
+                }
+            }
+        } catch (JSONException ignored) {
+        } catch (RuntimeException ignored) {
+        }
+        wrongTerms.addAll(saved);
+        long now = System.currentTimeMillis();
+        for (String term : wrongTerms) {
+            if (!wrongTimes.containsKey(term)) {
+                wrongTimes.put(term, now);
+            }
+        }
+        wrongTimes.keySet().retainAll(wrongTerms);
     }
 
     private void saveMeta() {
@@ -179,6 +274,43 @@ public class Store {
         sp.edit().putString("days", o.toString()).apply();
     }
 
+    /** 生词本持久化：StringSet + 顺序数组（SharedPreferences 的 StringSet 不保证迭代顺序）。 */
+    private void saveBookmarks() {
+        if (guest) {
+            return;
+        }
+        JSONArray order = new JSONArray();
+        for (String term : bookmarks) {
+            order.put(term);
+        }
+        sp.edit()
+                .putStringSet(KEY_BOOKMARKS, new HashSet<>(bookmarks))
+                .putString(KEY_BOOKMARKS_ORDER, order.toString())
+                .apply();
+    }
+
+    /** 错题本持久化：StringSet + 顺序数组 + term→最近答错时间 JSON。 */
+    private void saveWrong() {
+        if (guest) {
+            return;
+        }
+        JSONObject times = new JSONObject();
+        JSONArray order = new JSONArray();
+        try {
+            for (String term : wrongTerms) {
+                order.put(term);
+                Long time = wrongTimes.get(term);
+                times.put(term, time == null ? System.currentTimeMillis() : time.longValue());
+            }
+        } catch (JSONException ignored) {
+        }
+        sp.edit()
+                .putStringSet(KEY_WRONG_TERMS, new HashSet<>(wrongTerms))
+                .putString(KEY_WRONG_ORDER, order.toString())
+                .putString(KEY_WRONG_TIMES, times.toString())
+                .apply();
+    }
+
     public int goal() {
         return goal;
     }
@@ -188,6 +320,8 @@ public class Store {
         saveMeta();
         saveStates();
         saveDays();
+        saveBookmarks();
+        saveWrong();
     }
 
     public String noticeVersion() {
@@ -274,6 +408,8 @@ public class Store {
         saveMeta();
         saveStates();
         saveDays();
+        saveBookmarks();
+        saveWrong();
     }
 
     public void completeOnboarding(int goal, boolean agreed) {
@@ -368,6 +504,92 @@ public class Store {
             }
         }
         return count;
+    }
+
+    // ------------------------------------------------------------------
+    // 生词本 / 错题本（v1.11）
+    // 词条统一使用 Word.term 原串作为 key（大小写敏感，不做小写化），与 states 的 key 规则一致。
+    // 返回的集合都是副本；迭代顺序为收藏 / 答错先后（跨进程重启也保持）。
+    // ------------------------------------------------------------------
+
+    public boolean isBookmarked(String term) {
+        return term != null && bookmarks.contains(term);
+    }
+
+    /** 切换生词本；返回 true 表示本次已加入，false 表示本次取消或词条为空。 */
+    public boolean toggleBookmark(String term) {
+        if (term == null || term.trim().isEmpty()) {
+            return false;
+        }
+        boolean added;
+        if (bookmarks.contains(term)) {
+            bookmarks.remove(term);
+            added = false;
+        } else {
+            bookmarks.add(term);
+            added = true;
+        }
+        saveBookmarks();
+        return added;
+    }
+
+    /** 生词本副本，迭代顺序为收藏先后。 */
+    public Set<String> bookmarkedTerms() {
+        return new LinkedHashSet<>(bookmarks);
+    }
+
+    public int bookmarkedCount() {
+        return bookmarks.size();
+    }
+
+    public void clearBookmarks() {
+        if (bookmarks.isEmpty()) {
+            return;
+        }
+        bookmarks.clear();
+        saveBookmarks();
+    }
+
+    public boolean isWrongWord(String term) {
+        return term != null && wrongTerms.contains(term);
+    }
+
+    /** 错题本副本，迭代顺序为进入错题本的先后（答对移除后再次答错会排到末尾）。 */
+    public Set<String> wrongTerms() {
+        return new LinkedHashSet<>(wrongTerms);
+    }
+
+    public int wrongCount() {
+        return wrongTerms.size();
+    }
+
+    /** 最近一次答错时间（毫秒），不在错题本中返回 0。 */
+    public long wrongTime(String term) {
+        if (term == null) {
+            return 0L;
+        }
+        Long time = wrongTimes.get(term);
+        return time == null ? 0L : time.longValue();
+    }
+
+    public void removeWrong(String term) {
+        if (term == null) {
+            return;
+        }
+        boolean removed = wrongTerms.remove(term);
+        boolean removedTime = wrongTimes.remove(term) != null;
+        if (removed || removedTime) {
+            saveWrong();
+        }
+    }
+
+    public void clearWrong() {
+        if (wrongTerms.isEmpty() && wrongTimes.isEmpty()) {
+            return;
+        }
+        wrongTerms.clear();
+        wrongTimes.clear();
+        saveWrong();
     }
 
     public int dueCount(Deck deck) {
@@ -610,6 +832,7 @@ public class Store {
             states.put(word.term, st);
         }
         int t = today();
+        boolean wrongBookChanged = false;
         if (correct) {
             st.correct++;
             st.level = Srs.nextLevel(st.level, true);
@@ -617,10 +840,20 @@ public class Store {
                 st.level = 1;
             }
             st.due = t + Srs.adaptiveInterval(st, st.level);
+            // 答对即视为已纠正：移出错题本
+            boolean hadTerm = wrongTerms.remove(word.term);
+            boolean hadTime = wrongTimes.remove(word.term) != null;
+            if (hadTerm || hadTime) {
+                wrongBookChanged = true;
+            }
         } else {
             st.wrong++;
             st.level = Srs.nextLevel(st.level, false);
             st.due = t + 1;
+            // 答错：加入错题本并记录最近错误时间
+            wrongTerms.add(word.term);
+            wrongTimes.put(word.term, System.currentTimeMillis());
+            wrongBookChanged = true;
         }
         st.seen++;
         st.last = System.currentTimeMillis();
@@ -631,6 +864,9 @@ public class Store {
         }
         saveStates();
         saveDays();
+        if (wrongBookChanged) {
+            saveWrong();
+        }
     }
 
     public void countNewWord() {
@@ -686,6 +922,21 @@ public class Store {
             root.put("reminder_enabled", reminderEnabled);
             root.put("reminder_hour", reminderHour);
             root.put("reminder_minute", reminderMinute);
+            JSONArray bm = new JSONArray();
+            for (String term : bookmarks) {
+                bm.put(term);
+            }
+            root.put("bookmarks", bm);
+            JSONArray wt = new JSONArray();
+            for (String term : wrongTerms) {
+                wt.put(term);
+            }
+            root.put("wrong_terms", wt);
+            JSONObject wtt = new JSONObject();
+            for (Map.Entry<String, Long> e : wrongTimes.entrySet()) {
+                wtt.put(e.getKey(), e.getValue());
+            }
+            root.put("wrong_times", wtt);
             JSONObject st = new JSONObject();
             for (Map.Entry<String, WordState> e : states.entrySet()) {
                 st.put(e.getKey(), e.getValue().toJson());
@@ -760,9 +1011,38 @@ public class Store {
             reminderEnabled = root.optBoolean("reminder_enabled", false);
             reminderHour = Math.max(0, Math.min(23, root.optInt("reminder_hour", 20)));
             reminderMinute = Math.max(0, Math.min(59, root.optInt("reminder_minute", 0)));
+            JSONArray bm = root.optJSONArray("bookmarks");
+            if (bm != null) {
+                bookmarks.clear();
+                for (int i = 0; i < bm.length(); i++) {
+                    String term = bm.optString(i, "");
+                    if (term != null && !term.trim().isEmpty()) {
+                        bookmarks.add(term.trim());
+                    }
+                }
+            }
+            JSONArray wt = root.optJSONArray("wrong_terms");
+            if (wt != null) {
+                wrongTerms.clear();
+                for (int i = 0; i < wt.length(); i++) {
+                    String term = wt.optString(i, "");
+                    if (term != null && !term.trim().isEmpty()) {
+                        wrongTerms.add(term.trim());
+                    }
+                }
+                wrongTimes.keySet().retainAll(wrongTerms);
+                JSONObject wtt = root.optJSONObject("wrong_times");
+                long now = System.currentTimeMillis();
+                for (String term : wrongTerms) {
+                    long time = wtt == null ? 0L : wtt.optLong(term, 0L);
+                    wrongTimes.put(term, time > 0L ? time : now);
+                }
+            }
             saveMeta();
             saveStates();
             saveDays();
+            saveBookmarks();
+            saveWrong();
             return true;
         } catch (Throwable e) {
             // 审计 L-5：深层嵌套 JSON 可能抛 StackOverflowError（Error 不是 Exception），
@@ -778,9 +1058,16 @@ public class Store {
         streak = 0;
         bestStreak = 0;
         lastGoalDay = 0;
+        // 生词本是用户主动收藏，保留；错题本来自答题结果，随学习进度一起清空。
+        boolean hadWrong = !wrongTerms.isEmpty() || !wrongTimes.isEmpty();
+        wrongTerms.clear();
+        wrongTimes.clear();
         saveStates();
         saveDays();
         saveMeta();
+        if (hadWrong) {
+            saveWrong();
+        }
     }
 
     public int today() {

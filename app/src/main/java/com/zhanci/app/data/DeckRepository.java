@@ -33,6 +33,7 @@ public final class DeckRepository {
         if (workbook != null && !workbook.words.isEmpty()) {
             decks.add(workbook);
         }
+        decks.addAll(CustomDeckRepository.loadAll(context));
         if (decks.isEmpty()) {
             Deck fallback = fallback();
             fallback.index();

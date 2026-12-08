@@ -100,6 +100,13 @@
             android:windowSoftInputMode="adjustResize" />
 
         <activity
+            android:name=".ui.WordBookActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="false"
+            android:theme="@style/Theme.ZhanCi"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".ui.WordListActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density|keyboard|keyboardHidden|navigation"
             android:exported="false"
