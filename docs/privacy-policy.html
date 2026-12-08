@@ -52,8 +52,8 @@
   <ol>
     <li><strong>在线真人发音（默认关闭）：</strong>您开启后，本应用将当前英文单词发送至有道词典发音服务（dict.youdao.com）以获取真人音频，不发送学习记录、昵称或设备信息；失败时回退系统 TTS。</li>
     <li><strong>真题在线释义：</strong>非访客模式下，您在考研英语二文章中点击未被本地词书收录的单词时，本应用将该单词发送至有道词典查询服务（dict.youdao.com）以获取中文释义，不发送学习记录。</li>
-    <li><strong>检查更新与应用内更新：</strong>本应用访问 GitHub API 及 GitHub Releases（api.github.com、github.com）获取公开版本信息并下载安装包；下载重定向仅限 *.githubusercontent.com；不上传学习记录。安装前校验文件 SHA-256、包名、版本号及签名证书；安装由系统安装器完成，不静默安装。</li>
-    <li><strong>网络传输信息：</strong>本应用使用 HTTPS 传输，未接入广告、统计或推送 SDK。联网请求会向服务方传输 IP 地址、请求时间及必要的 User-Agent/查询内容；有道与 GitHub 服务可能位于中国境外，其信息处理受各自隐私政策约束。</li>
+    <li><strong>检查更新与应用内更新：</strong>本应用访问 Gitee 更新清单（gitee.com）获取公开版本信息，失败时回退 GitHub Releases（api.github.com、github.com）并下载安装包；下载重定向仅限 *.giteeusercontent.com 与 *.githubusercontent.com；不上传学习记录。安装前校验文件 SHA-256、包名、版本号及签名证书；安装由系统安装器完成，不静默安装。</li>
+    <li><strong>网络传输信息：</strong>本应用使用 HTTPS 传输，未接入广告、统计或推送 SDK。联网请求会向服务方传输 IP 地址、请求时间及必要的 User-Agent/查询内容；有道、Gitee 与 GitHub 服务可能位于中国境外，其信息处理受各自隐私政策约束。</li>
     <li><strong>系统 TTS：</strong>默认使用设备系统文字转语音引擎在本机朗读单词/句子，不向本应用服务器上传内容；系统 TTS 由设备厂商或所安装语音引擎提供，其数据处理行为受对应提供方的隐私政策约束。</li>
   </ol>
 

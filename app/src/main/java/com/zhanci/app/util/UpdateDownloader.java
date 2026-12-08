@@ -48,7 +48,9 @@ public final class UpdateDownloader {
             public void run() {
                 File part = null;
                 try {
-                    if (url == null || !url.startsWith("https://github.com/1219020260/zhanci/releases/download/")) {
+                    boolean gitee = url != null && url.startsWith("https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/");
+                    boolean github = url != null && url.startsWith("https://github.com/1219020260/zhanci/releases/download/");
+                    if (!gitee && !github) {
                         throw new IllegalStateException("下载地址不受信任");
                     }
                     if (expectedSha256 == null || expectedSha256.length() != 64) {
@@ -56,7 +58,8 @@ public final class UpdateDownloader {
                     }
                     URL parsed = new URL(url);
                     if (!"https".equalsIgnoreCase(parsed.getProtocol())
-                            || !"github.com".equalsIgnoreCase(parsed.getHost())) {
+                            || (!"github.com".equalsIgnoreCase(parsed.getHost())
+                            && !"gitee.com".equalsIgnoreCase(parsed.getHost()))) {
                         throw new IllegalStateException("下载地址不受信任");
                     }
                     File dir = new File(context.getCacheDir(), "update");
@@ -82,7 +85,9 @@ public final class UpdateDownloader {
                     String finalHost = finalUrl == null ? "" : finalUrl.getHost();
                     if (!"https".equalsIgnoreCase(finalUrl == null ? "" : finalUrl.getProtocol())
                             || !("github.com".equalsIgnoreCase(finalHost)
-                            || finalHost.toLowerCase(Locale.US).endsWith(".githubusercontent.com"))) {
+                            || "gitee.com".equalsIgnoreCase(finalHost)
+                            || finalHost.toLowerCase(Locale.US).endsWith(".githubusercontent.com")
+                            || finalHost.toLowerCase(Locale.US).endsWith(".giteeusercontent.com"))) {
                         throw new IllegalStateException("下载被重定向到不受信任的主机");
                     }
                     // getContentLengthLong() 需 API 24，minSdk 23 用 getContentLength() 兜底。

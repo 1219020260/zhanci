@@ -49,3 +49,5 @@ build-check/
 
 !dist/ciya-1.11.0.apk
 !dist/ciya-1.11.1.apk
+
+!dist/ciya-1.11.2.apk

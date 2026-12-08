@@ -6,13 +6,13 @@
 
 <p align="center"><b>每天长出一个新词。</b><br>一个把背单词做成养成游戏的 Android 应用：选词、拼写、考研翻译、词汇森林与 SRS 复习。</p>
 
-> **v1.11.1 新增生词本、错题本、自定义词书导入。**  
+> **v1.11.2 新增国内 Gitee 更新源，生词本 / 错题本 / 自定义词书继续保留。**  
 > 启动时自动识别品牌与 ROM，按系统启用对应适配；**不需要再按手机品牌选包**。同包名、同签名，可直接覆盖 v1.9.4 / v1.9.4-hyperos，学习数据保留。
 
 ## 下载
 
-- **APK（推荐）**：[ciya-1.11.1.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.1/ciya-1.10.0.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.10.0)
-- 大小：1,021,456 字节 ｜ SHA-256：`D154A92C7DB73A749FEF98B5BA545515CF5FEEB66147254229812167DBF335AB`
+- **APK（推荐）**：[ciya-1.11.2.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.2/ciya-1.11.2.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.11.2)
+- 大小：1,025,552 字节 ｜ SHA-256：`60A52D7233196947A51670928E8AAB4403B08517A3CC937CE28ABC00B2FB0325`
 - 要求：Android 6.0+（minSdk 23 / targetSdk 35）｜ 包名 `com.zhanci.app`
 - 从 v1.9.4 或 v1.9.4-hyperos 覆盖安装即可，**不要卸载**；建议先在「我的 → 数据备份」导出一次 JSON。
 - 源码包：见同一 Release 的 `ciya-1.10.0-source.zip`。
@@ -77,13 +77,13 @@
 
 ### 应用内更新
 - 「我的 → 检查更新」发现新版本后，可在 App 内直接下载 APK 并调起系统安装器。
-- 下载前校验 GitHub Release 的 SHA-256、固定 GitHub 域名、100MB 上限与重定向白名单。
+- 优先请求国内 Gitee 更新源，失败时回退 GitHub；下载前校验 SHA-256、固定域名白名单、100MB 上限与重定向。
 - 安装前校验包名、更高 versionCode、与当前安装包相同的签名证书；任一失败即阻止安装。
 - 首次使用需在系统中允许「词芽」安装未知应用；不会静默安装。
 
 ### 隐私与安全
 - **核心学习能力离线**：词库、进度、昵称、设置只保存在本机；无广告、无统计 SDK。
-- 可选联网仅三类：在线真人发音、真题未收录单词在线释义、检查/应用内更新；目前仅访问有道与 GitHub，均使用 HTTPS。
+- 可选联网仅三类：在线真人发音、真题未收录单词在线释义、检查/应用内更新；目前仅访问有道、Gitee 与 GitHub，均使用 HTTPS。
 - 权限仅 6 项：通知（可选）、开机广播、震动、INTERNET、ACCESS_NETWORK_STATE、REQUEST_INSTALL_PACKAGES（仅用于主动更新）。
 - 每次版本更新会弹出「安全与隐私更新」，需同意后继续；正式书面隐私政策见 [隐私政策](https://1219020260.github.io/zhanci/privacy-policy.html)。
 - 支持导出 / 导入学习数据 JSON（系统文件选择器），换机或重装前使用。
