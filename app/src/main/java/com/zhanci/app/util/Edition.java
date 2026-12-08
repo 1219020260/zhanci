@@ -1,30 +1,31 @@
 package com.zhanci.app.util;
 
 /**
- * 版别常量：同一个应用（com.zhanci.app）的两个发行版共用包名、签名与数据目录，
- * 通过 Release 的 tag/资产后缀区分，避免应用内更新串版。
+ * 发行标识。
  *
- * <p>OPPO/ColorOS 版在 main 分支构建，发布 tag 形如 v1.9.2、资产 ciya-1.9.2.apk；
- * 小米澎湃OS（HyperOS）大屏版在本分支构建，发布 tag 形如 v1.9.2-hyperos、
- * 资产 ciya-1.9.2-hyperos.apk。</p>
+ * <p>v1.10.0 起不再分「OPPO 版 / 小米版」两个安装包：统一包 {@code com.zhanci.app}
+ * 在运行期通过 {@link DeviceBrand} 识别品牌并启用对应适配；发布仍走正式 tag
+ * （{@code vX.Y.Z}）与资产 {@code ciya-X.Y.Z.apk}。</p>
+ *
+ * <p>历史版别常量保留，仅用于兼容旧 Release（{@code vX.Y.Z-hyperos} /
+ * {@code ciya-X.Y.Z-hyperos.apk}）的更新检查。</p>
  */
 public final class Edition {
 
-    /** OPPO/ColorOS 版的发布标识。 */
+    /** 统一包（当前发行形态）。 */
+    public static final String UNIFIED = "unified";
+    /** 历史：OPPO/ColorOS 版。 */
     public static final String OPPO = "oppo";
-    /** 小米澎湃OS（HyperOS）大屏版的发布标识。 */
+    /** 历史：小米澎湃OS 版。 */
     public static final String HYPEROS = "hyperos";
 
-    /** 当前构建的版别；本分支固定为 {@link #HYPEROS}。 */
-    public static final String ID = HYPEROS;
+    public static final String ID = UNIFIED;
 
-    /** Release tag 后缀，例如 {@code -hyperos}。 */
-    public static final String TAG_SUFFIX = "-" + ID;
-    /** Release 安装包资产后缀，例如 {@code -hyperos.apk}。 */
-    public static final String APK_SUFFIX = "-" + ID + ".apk";
+    /** 统一包沿用正式 tag，不再带版别后缀。 */
+    public static final String TAG_SUFFIX = "";
+    public static final String APK_SUFFIX = ".apk";
 
-    /** 版别展示名，用于设置页/关于页（不随系统语言变化）。 */
-    public static final String DISPLAY_NAME = "HyperOS";
+    public static final String DISPLAY_NAME = "Unified";
 
     private Edition() {
     }

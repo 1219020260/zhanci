@@ -18,9 +18,9 @@ import java.util.Locale;
 /**
  * 通过 GitHub Releases 检查更新（仅联网获取版本信息，不上传任何学习数据）。
  *
- * <p>版别过滤（应用内更新安全）：本构建是小米澎湃OS（HyperOS）大屏版，
- * 只查询 tag 以 {@code -hyperos} 结尾、且资产名以 {@code -hyperos.apk} 结尾的 Release，
- * 因此不会把 OPPO/ColorOS 版当成更新下载下来；OPPO 版也不会选中小米版。</p>
+ * <p>统一包（v1.10.0 起）：同时接受正式 tag（{@code vX.Y.Z}）与历史版别 tag
+ * （{@code vX.Y.Z-hyperos}），按语义版本取最高；同版本优先正式 tag。
+ * 这样旧的小米版用户能收到统一包更新，统一包用户也只会在有更高版本时被提示。</p>
  *
  * <p>{@code /releases} 列表包含 prerelease（小米版按发布方案使用 pre-release），
  * 这里按版本号取最高的匹配 Release；下载阶段仍由 {@link UpdateDownloader}
@@ -35,8 +35,7 @@ public final class UpdateChecker {
             "https://github.com/1219020260/zhanci/releases";
     private static final String DOWNLOAD_PREFIX =
             "https://github.com/1219020260/zhanci/releases/download/";
-    private static final String TAG_SUFFIX = Edition.TAG_SUFFIX;
-    private static final String APK_SUFFIX = Edition.APK_SUFFIX;
+    private static final String APK_PREFIX = "ciya-";
 
     public interface Callback {
         void onResult(Result result);
@@ -100,7 +99,7 @@ public final class UpdateChecker {
                     JSONArray releases = new JSONArray(body.toString());
                     JSONObject best = null;
                     String bestTag = null;
-                    // 只考虑本版别（-hyperos）的 release，并取版本号最高的一条。
+                    // 统一包：正式 tag 与历史 -hyperos tag 都可参与，取版本最高的一条。
                     for (int i = 0; i < releases.length(); i++) {
                         JSONObject release = releases.optJSONObject(i);
                         if (release == null || release.optBoolean("draft", false)) {
@@ -110,7 +109,8 @@ public final class UpdateChecker {
                         if (!isEditionTag(tag)) {
                             continue;
                         }
-                        if (best == null || compare(tag, bestTag) > 0) {
+                        int cmp = best == null ? 1 : compare(tag, bestTag);
+                        if (cmp > 0 || (cmp == 0 && isStableTag(tag) && !isStableTag(bestTag))) {
                             best = release;
                             bestTag = tag;
                         }
@@ -132,6 +132,8 @@ public final class UpdateChecker {
                         String apkUrl = null;
                         String apkSha = null;
                         long apkSize = 0L;
+                        String tagVersion = tagVersion(bestTag);
+                        int bestScore = -1;
                         JSONArray assets = best.optJSONArray("assets");
                         if (assets != null) {
                             for (int i = 0; i < assets.length(); i++) {
@@ -143,16 +145,29 @@ public final class UpdateChecker {
                                 String assetUrl = asset.optString("browser_download_url", "");
                                 String digest = asset.optString("digest", "");
                                 long size = asset.optLong("size", 0L);
-                                if (!name.endsWith(APK_SUFFIX)
+                                if (!name.startsWith(APK_PREFIX)
+                                        || !name.endsWith(".apk")
                                         || !assetUrl.startsWith(DOWNLOAD_PREFIX)
                                         || !digest.toLowerCase(Locale.US).startsWith("sha256:")
                                         || size <= 0L || size > 100L * 1024L * 1024L) {
                                     continue;
                                 }
-                                apkUrl = assetUrl;
-                                apkSha = digest.substring("sha256:".length()).trim();
-                                apkSize = size;
-                                break;
+                                // 同一 Release 可能同时挂统一包与历史 -hyperos 包：优先版本号精确匹配的正式包
+                                int score = 0;
+                                if (!tagVersion.isEmpty() && name.equals("ciya-" + tagVersion + ".apk")) {
+                                    score = 3;
+                                } else if (!tagVersion.isEmpty()
+                                        && name.startsWith("ciya-" + tagVersion)) {
+                                    score = 2;
+                                } else if (!name.contains("-hyperos")) {
+                                    score = 1;
+                                }
+                                if (score > bestScore) {
+                                    bestScore = score;
+                                    apkUrl = assetUrl;
+                                    apkSha = digest.substring("sha256:".length()).trim();
+                                    apkSize = size;
+                                }
                             }
                         }
                         result = new Result(compare(bestTag, current) > 0, bestTag, pageUrl,
@@ -177,9 +192,38 @@ public final class UpdateChecker {
         }, "ciya-update-check").start();
     }
 
-    /** tag 是否属于当前版别（例如 v1.9.2-hyperos）。 */
+    /** 是否是可用于更新的 tag：v1.9.4 或历史 v1.9.4-hyperos。 */
     private static boolean isEditionTag(String tag) {
-        return tag != null && tag.toLowerCase(Locale.US).endsWith(TAG_SUFFIX);
+        if (tag == null) {
+            return false;
+        }
+        String clean = tag.trim().toLowerCase(Locale.US);
+        if (clean.startsWith("v")) {
+            clean = clean.substring(1);
+        }
+        if (clean.endsWith("-hyperos")) {
+            clean = clean.substring(0, clean.length() - "-hyperos".length());
+        }
+        return clean.matches("\\d+(\\.\\d+){1,2}");
+    }
+
+    /** v1.9.4 / v1.9.4-hyperos → 1.9.4；无法解析时返回空串。 */
+    private static String tagVersion(String tag) {
+        if (tag == null) {
+            return "";
+        }
+        String clean = tag.trim().toLowerCase(Locale.US);
+        if (clean.startsWith("v")) {
+            clean = clean.substring(1);
+        }
+        if (clean.endsWith("-hyperos")) {
+            clean = clean.substring(0, clean.length() - "-hyperos".length());
+        }
+        return clean;
+    }
+
+    private static boolean isStableTag(String tag) {
+        return tag != null && !tag.toLowerCase(Locale.US).endsWith("-hyperos");
     }
 
     private static String currentVersion(Context context) {

@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- 版别常量（与 util/Edition.java 对应）：本分支构建小米澎湃OS（HyperOS）大屏版。
-         OPPO/ColorOS 版在 main 分支构建，使用 tag vX.Y.Z 与 ciya-X.Y.Z.apk；
-         本版使用 tag vX.Y.Z-hyperos 与 ciya-X.Y.Z-hyperos.apk，避免应用内更新串版。 -->
-    <string name="edition_name" translatable="false">HyperOS</string>
-    <string name="edition_id" translatable="false">hyperos</string>
-    <string name="edition_release_suffix" translatable="false">-hyperos</string>
+    <!-- 统一包：v1.10.0 起 OPPO/小米合并为一个 APK，运行期按品牌启用适配。
+         发布仍使用正式 tag vX.Y.Z 与 ciya-X.Y.Z.apk。 -->
+    <string name="edition_name" translatable="false">Unified</string>
+    <string name="edition_id" translatable="false">unified</string>
+    <string name="edition_release_suffix" translatable="false"></string>
 </resources>

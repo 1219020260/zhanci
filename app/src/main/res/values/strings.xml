@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">WordSprout</string>
     <string name="app_slogan">A new word, every day</string>
-    <string name="app_version">1.9.4</string>
+    <string name="app_version">1.10.0</string>
     <string name="update_notice_title">Security &amp; privacy update</string>
     <string name="update_notice_sub">WordSprout v%1$s · Please read before continuing</string>
     <string name="update_notice_update_title">What\'s new</string>
@@ -195,7 +195,7 @@ remember for longer</string>
     <string name="privacy_title">Privacy policy</string>
     <string name="privacy_updated">Last updated: December 8, 2026</string>
     <string name="about_title">About WordSprout</string>
-    <string name="about_text">WordSprout v%1$s\n\nA vocabulary app with an offline core (online human pronunciation, update checks, exam word look-ups and in-app updates are optional). The word library comes from handwritten notes and workbooks: %2$d entries in total.\n\n· Choice: pick one of four to recognise words quickly\n· Spelling: use your phone\'s English keyboard to spell from the meaning\n· Translation: Kaoyan sentence translation multiple choice, drilling confusable words and synonym swaps, plus sentence-by-sentence translation for Kaoyan English II\n· Review: scheduling based on spaced repetition\n\nThe core library and learning records never go online; online human pronunciation, update checks, in-app updates and online definitions for exam words need a connection and never send your learning records. No ads, no third-party ad SDK. All learning records are stored only on this device.\n\nHyperOS large-screen edition: tuned for Xiaomi/Redmi/POCO tablets and foldables, external keyboards and mice, picture-in-picture and media controls; the UI is English by default (a Chinese system shows Chinese). Compatible with Android 6.0 and above.</string>
+    <string name="about_text">WordSprout v%1$s\n\nA vocabulary app with an offline core (online human pronunciation, update checks, exam word look-ups and in-app updates are optional). The word library comes from handwritten notes and workbooks: %2$d entries in total.\n\n· Choice: pick one of four to recognise words quickly\n· Spelling: use your phone\'s English keyboard to spell from the meaning\n· Translation: Kaoyan sentence translation multiple choice, drilling confusable words and synonym swaps, plus sentence-by-sentence translation for Kaoyan English II\n· Review: scheduling based on spaced repetition\n\nThe core library and learning records never go online; online human pronunciation, update checks, in-app updates and online definitions for exam words need a connection and never send your learning records. No ads, no third-party ad SDK. All learning records are stored only on this device.\n\nOne unified app since v1.10.0: the same APK detects Xiaomi/Redmi/POCO, OPPO/OnePlus/realme and other brands at runtime, then enables the matching adaptation (HyperOS fold and hinge, ColorOS battery guidance, large-screen breakpoints, keyboard and mouse, picture-in-picture and media controls). Compatible with Android 6.0 and above.</string>
 
     <string name="name_hint">Enter a nickname</string>
     <string name="goal_dialog_title">Daily goal</string>
@@ -302,4 +302,11 @@ remember for longer</string>
     <string name="update_install_failed">Installation not completed</string>
     <string name="update_open_release">Open Releases</string>
     <string name="update_security_tip">After download the file\'s SHA-256 and the installer signature are verified; only apps with the same package name, same signature and a higher version are installed.</string>
+    <string name="footer_device">%1$s\n%2$s</string>
+    <string name="brand_hint_hyperos">HyperOS: Settings → Apps → Manage apps → WordSprout → Battery saver → No restrictions; allow autostart and notifications</string>
+    <string name="brand_hint_miui">MIUI: Settings → Apps → Manage apps → WordSprout → Battery saver → No restrictions; allow autostart and notifications</string>
+    <string name="brand_hint_coloros">ColorOS / realme UI: Settings → Battery → App battery management → WordSprout → Allow background activity; allow autostart and notifications</string>
+    <string name="brand_hint_originos">OriginOS: Settings → Battery → Background power management → WordSprout → Allow high background power use; allow autostart</string>
+    <string name="brand_hint_magic">MagicOS: Settings → Battery → App launch → WordSprout → Manage manually; allow autostart and background activity</string>
+    <string name="brand_hint_generic">Settings → Battery / Apps → WordSprout → Allow background activity and notifications</string>
 </resources>

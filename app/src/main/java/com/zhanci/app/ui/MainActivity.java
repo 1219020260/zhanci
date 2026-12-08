@@ -51,6 +51,7 @@ import com.zhanci.app.data.Store;
 import com.zhanci.app.model.Deck;
 import com.zhanci.app.reminder.ReminderScheduler;
 import com.zhanci.app.util.Anim;
+import com.zhanci.app.util.DeviceBrand;
 import com.zhanci.app.util.FoldPosture;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Input;
@@ -1214,8 +1215,10 @@ public class MainActivity extends Activity {
     }
 
     private void showAboutDialog() {
-        OppoDialog.message(this, getString(R.string.about_app),
-                getString(R.string.about_text, versionName(), deck.words.size()));
+        String body = getString(R.string.about_text, versionName(), deck.words.size())
+                + "\n\n" + DeviceBrand.deviceLabel(this)
+                + "\n" + DeviceBrand.backgroundHint(this);
+        OppoDialog.message(this, getString(R.string.about_app), body);
     }
 
     private void confirmClear() {
@@ -1738,7 +1741,9 @@ public class MainActivity extends Activity {
         switchSpeak.setChecked(store.autoSpeak());
         switchHaptic.setChecked(store.haptic());
         Haptics.setEnabled(store.haptic());
-        tvFooter.setText(getString(R.string.footer_version, versionName()));
+        tvFooter.setText(getString(R.string.footer_version, versionName())
+                + "\n" + getString(R.string.footer_device,
+                DeviceBrand.deviceLabel(this), DeviceBrand.backgroundHint(this)));
     }
 
     private String versionName() {

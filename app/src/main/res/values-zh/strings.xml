@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">词芽</string>
     <string name="app_slogan">每天，长出一个新词</string>
-    <string name="app_version">1.9.4</string>
+    <string name="app_version">1.10.0</string>
     <string name="update_notice_title">安全与隐私更新</string>
     <string name="update_notice_sub">词芽 v%1$s · 请阅读后继续</string>
     <string name="update_notice_update_title">本次更新</string>
@@ -207,7 +207,7 @@
     <string name="privacy_title">隐私政策</string>
     <string name="privacy_updated">更新日期：2026 年 12 月 8 日</string>
     <string name="about_title">关于词芽</string>
-    <string name="about_text">词芽 v%1$s\n\n一个核心离线的背单词应用（可选联网真人发音、检查更新、真题查词、应用内更新）。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换；考研英语二逐句翻译\n· 复习：基于间隔重复安排复习\n\n核心词库与学习记录不联网；在线真人发音、更新检查、应用内更新、真题在线释义需联网，且不发送学习记录。无广告、无第三方广告 SDK。所有学习记录仅保存在本机。\n\n小米澎湃OS（HyperOS）大屏版：已针对小米/Redmi/POCO 平板、折叠屏、外接键鼠、画中画与播控做适配；默认英文界面（中文系统显示中文）。兼容 Android 6.0 及以上。</string>
+    <string name="about_text">词芽 v%1$s\n\n一个核心离线的背单词应用（可选联网真人发音、检查更新、真题查词、应用内更新）。词库来自手写笔记与练习册，共 %2$d 个词条。\n\n· 选词：四选一快速认词\n· 拼写：手机系统英文键盘，根据释义拼出单词\n· 翻译：考研句子翻译四选一，训练易混词与同义替换；考研英语二逐句翻译\n· 复习：基于间隔重复安排复习\n\n核心词库与学习记录不联网；在线真人发音、更新检查、应用内更新、真题在线释义需联网，且不发送学习记录。无广告、无第三方广告 SDK。所有学习记录仅保存在本机。\n\n单一安装包（v1.10.0 起）：同一个 APK 在运行期识别小米/Redmi/POCO、OPPO/一加/realme 等品牌机型，自动启用澎湃OS 折叠悬停、ColorOS 后台提示、大屏断点、键鼠、画中画与播控等对应适配。兼容 Android 6.0 及以上。</string>
 
     <string name="name_hint">输入昵称</string>
     <string name="goal_dialog_title">每日目标</string>
@@ -302,4 +302,11 @@
     <string name="backup_import_fail">文件格式不正确，导入失败</string>
     <string name="backup_guest">请先同意隐私政策，再使用数据备份</string>
     <string name="backup_hint">更新 App 不会清空学习记录；换机/重装前建议先导出备份</string>
+    <string name="footer_device">%1$s\n%2$s</string>
+    <string name="brand_hint_hyperos">HyperOS：设置 → 应用设置 → 应用管理 → 词芽 → 省电策略选「无限制」，并允许自启动与通知</string>
+    <string name="brand_hint_miui">MIUI：设置 → 应用设置 → 应用管理 → 词芽 → 省电策略选「无限制」，并允许自启动与通知</string>
+    <string name="brand_hint_coloros">ColorOS / realme UI：设置 → 电池 → 应用耗电管理 → 词芽 → 允许后台运行，并允许自启动与通知</string>
+    <string name="brand_hint_originos">OriginOS：设置 → 电池 → 后台耗电管理 → 词芽 → 允许后台高耗电，并允许自启动</string>
+    <string name="brand_hint_magic">MagicOS：设置 → 电池 → 启动管理 → 词芽 → 手动管理，允许自启动/关联启动/后台活动</string>
+    <string name="brand_hint_generic">设置 → 电池 / 应用管理 → 词芽 → 允许后台运行，并允许通知</string>
 </resources>

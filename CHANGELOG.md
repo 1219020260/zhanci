@@ -8,6 +8,28 @@ Android 的 `versionCode` 单调递增，且必须使用**同一把签名密钥*
 
 > 关于「离线」的口径：v1.1.0–v1.4.1 条目中的「完全离线/无 INTERNET」描述的是**当时版本**。自 v1.7.0 起应用为「核心离线 + 可选联网」（在线真人发音、检查更新），v1.9.0 新增真题在线释义，v1.9.1 增加应用内下载/安装更新（仅访问 GitHub Release，不发送学习数据），v1.9.2 真题改为逐句翻译、森林视觉重绘、隐私政策改为正式书面版本，v1.9.3 修复 2019 区间切分，v1.9.4 修复年份弹层滚动并细化隐私说明。
 
+## [1.10.0] · 双版合并：单包 + 运行期品牌自适应 - 2026-12-08（本地构建，未发布）
+
+> 状态：**本地构建，未打 tag、未发 Release**。在 `hyperos`（已合并 main v1.9.4）基础上，把 OPPO/ColorOS 版与小米澎湃OS 版合并为一个安装包：`versionCode 16` / `versionName 1.10.0`，同包名同签名，可直接覆盖 v1.9.4 与 v1.9.4-hyperos 并保留学习数据。预览包为临时密钥，仅供验收。
+
+### 新增
+
+- **运行期品牌识别** `util/DeviceBrand`：读取 `Build` 与系统属性（`ro.mi.os.version.name`、`ro.miui.ui.version.name`、`ro.build.version.opporom`、`ro.build.version.oplusrom`、`ro.coloros.version`），识别小米/Redmi/POCO、OPPO/一加/realme、vivo、荣耀、三星与其他品牌，不申请权限、不上传信息
+- 「我的」页脚与「关于」弹窗展示识别到的机型 + ROM，并给出该品牌的后台保活/通知设置路径（HyperOS / MIUI / ColorOS / OriginOS / MagicOS / 通用）
+
+### 变更
+
+- **折叠悬停按品牌启用**：`FoldPosture` 仅在小米设备注册 `Settings.Global.display_features` 监听；其他品牌直接降级为普通单栏，不做无意义监听
+- **应用内更新通道合并**：同时接受正式 tag（`vX.Y.Z`）与历史版别 tag（`vX.Y.Z-hyperos`），按语义版本取最高，同版本优先正式 tag；旧小米版用户可直接收到统一包，统一包不会被旧 `-hyperos` 包串版
+- 发行标识 `Edition` 改为 `unified`，正式 tag/资产不再带版别后缀
+- 构建版本提升：`versionCode 15 → 16`、`versionName 1.9.4-hyperos → 1.10.0`，产物 `dist/ciya-1.10.0.apk`
+- 关于文案改为「单一安装包 + 运行期品牌自适应」口径
+
+### 保留（来自 main v1.9.4 与 hyperos）
+
+- 逐句翻译（68 篇 / 1,281 句）、词汇森林、年份弹层滚动修复、正式书面隐私、应用内下载安装更新
+- 600/840dp 断点、侧栏与双列首页、折叠悬停/折痕避让、键鼠快捷键、PiP 单词浮窗、媒体播控、2×2/4×2/4×4 小部件、monochrome 图标/快捷方式、英文默认 + `values-zh`
+
 ## [1.9.4-hyperos] · 小米澎湃OS 大屏版合并 main v1.9.4 - 2026-12-08（本地构建，未发布）
 
 > 状态：**本地合并 + 构建，未打 tag、未发 Release、未 push**。合并 main `38a656c`（v1.9.4，versionCode 15），在 v1.9.3-hyperos 基础上同步年份选择弹层滚动修复与隐私说明细化。产物 `work/github/ciya-1.9.4-hyperos.apk`：1,000,897 字节，SHA-256 `4BA87E68196738C797E469141490F01717E146BC5E6A3F45E9386C0C21950F96`，versionCode 15，versionName 1.9.4-hyperos，正式 keystore 签名（证书 SHA-256 `064bab40...`，与 OPPO 版相同）。

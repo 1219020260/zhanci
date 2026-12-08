@@ -65,7 +65,8 @@ public final class FoldPosture {
 
     public void start(Listener listener) {
         this.listener = listener;
-        if (Build.VERSION.SDK_INT < 29) {
+        // display_features 是小米 HyperOS / MIUI 的字段：其他品牌不注册无意义的监听
+        if (Build.VERSION.SDK_INT < 29 || !DeviceBrand.isXiaomi()) {
             notifyNow();
             return;
         }
