@@ -3,7 +3,7 @@
 | 项 | 值 |
 | --- | --- |
 | 被测应用 | 词芽 WordSprout，包名 `com.zhanci.app`，v1.9.0（versionCode 11） |
-| 工程 | worktree `C:/Users/12190/Desktop/Tomorrow-xiaomi`，分支 `feature/hyperos-large-screen` |
+| 工程 | 统一包 `main`（v1.10.0 起；原 HyperOS 分支已合入） |
 | 平台基线 | minSdk 23 / targetSdk 35；纯 Java，无 AndroidX、无第三方 SDK、无 WebView |
 | 依据文档 | 澎湃OS 开发者平台 pId=2040（UX 体验标准）、2041（UX 设计指南）、2164（断点适配逻辑）、2043（大屏适配技术指南）、2046（android T 无 AndroidX 悬停监听） |
 | 文档性质 | 验收用例与判定口径，**不是验收结论**。除注明外全部条目标「待验证」，任何「通过」须由测试同学执行后回填第 8 节 |

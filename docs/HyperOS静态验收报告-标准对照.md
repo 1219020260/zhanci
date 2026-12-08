@@ -6,7 +6,7 @@
 | 项 | 内容 |
 | --- | --- |
 | 工程 | `C:/Users/12190/Desktop/Tomorrow-xiaomi` |
-| 分支 / 提交 | `feature/hyperos-large-screen` @ `4059fae` |
+| 分支 / 提交 | `main`（v1.10.0 统一包；原始适配提交 `4059fae` 仍在历史中） |
 | 验收产物 | `dist/ciya-1.9.0-hyperos-preview.apk`（临时预览密钥签名） |
 | 依据标准 | [pId=2040 大屏应用 UX 体验标准](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2040)、[pId=2041 大屏 UX 设计指南](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2041)，辅以 [pId=2043 大屏适配技术指南](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2043)、[pId=2046 悬停监听](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2046) |
 | 验收方式 | 读源码 + 资源 + `aapt2 dump badging / xmltree / resources`（只读）；未修改任何代码/资源/清单 |

@@ -1,6 +1,6 @@
 # 小米澎湃OS 适配说明（大屏 / 折叠 / 平板 / 车机边界）
 
-> 分支：`feature/hyperos-large-screen`（独立自 `main`，基于 v1.9.0 界面与内容）
+> 发行：v1.10.0 起并入统一包 `main`（原 `hyperos` 分支已合并并删除，历史提交仍可通过 tag `v1.9.4-hyperos` 追溯）
 > 依据：小米澎湃OS开发者平台官方文档
 > - [大屏应用 UX 体验标准 pId=2040](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2040)
 > - [大屏应用 UX 设计指南 pId=2041](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2041)

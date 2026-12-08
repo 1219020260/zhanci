@@ -1,7 +1,7 @@
 # HyperOS 静态验收报告 · 资源与打包（只读审查）
 
 - 工程：`C:/Users/12190/Desktop/Tomorrow-xiaomi`
-- 分支 / 提交：`feature/hyperos-large-screen` / `4059fae`
+- 分支 / 提交：`main`（v1.10.0 统一包；原始适配提交 `4059fae`）
 - 审查对象：提交快照 + 构建产物 `dist/ciya-1.9.0-hyperos-preview.apk`
 - 审查方式：源码 grep 交叉比对 + `.toolchain/sdk/build-tools/35.0.0/aapt2.exe dump badging / dump resources / dump xmltree`（只读）
 - 审查人：general-purpose-2（资源/打包审查）
