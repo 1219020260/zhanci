@@ -828,7 +828,7 @@ public class LearnActivity extends Activity {
         view.findViewById(R.id.btn_speak).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                speaker.speak(word.term);
+                speaker.speak(word.term, true);
             }
         });
         view.findViewById(R.id.btn_remember).setOnClickListener(new View.OnClickListener() {
@@ -877,7 +877,7 @@ public class LearnActivity extends Activity {
             choiceSpeak.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    speaker.speak(word.term);
+                    speaker.speak(word.term, true);
                 }
             });
             if (store.autoSpeak()) {
@@ -1155,7 +1155,7 @@ public class LearnActivity extends Activity {
         speakButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                speaker.speak(word.term);
+                speaker.speak(word.term, true);
             }
         });
         // 拼写页：释义 / 系统输入框 / 提示按钮依次出现
@@ -1300,7 +1300,7 @@ public class LearnActivity extends Activity {
         view.findViewById(R.id.btn_fb_speak).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                speaker.speak(word.term);
+                speaker.speak(word.term, true);
             }
         });
         view.findViewById(R.id.btn_fb_continue).setOnClickListener(new View.OnClickListener() {

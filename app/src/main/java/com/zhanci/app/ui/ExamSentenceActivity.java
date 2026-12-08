@@ -329,7 +329,7 @@ public class ExamSentenceActivity extends Activity {
     private void openWordDetail(final String rawWord) {
         final String word = rawWord.toLowerCase();
         if (speaker != null) {
-            speaker.speak(rawWord);
+            speaker.speak(rawWord, true);
         }
         for (Deck deck : app.decks()) {
             for (Word w : deck.words) {

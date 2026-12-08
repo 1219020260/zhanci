@@ -204,6 +204,7 @@ public class MainActivity extends Activity {
     private Switch switchSpeak;
     private Switch switchHaptic;
     private Switch switchOnlineSpeak;
+    private View rowSpeech;
     private View rowCheckUpdate;
     private Switch switchReminder;
     private TextView tvReminderTime;
@@ -793,6 +794,7 @@ public class MainActivity extends Activity {
         switchSpeak = panelProfile.findViewById(R.id.switch_speak);
         switchHaptic = panelProfile.findViewById(R.id.switch_haptic);
         switchOnlineSpeak = panelProfile.findViewById(R.id.switch_online_speak);
+        rowSpeech = panelProfile.findViewById(R.id.row_speech);
         rowCheckUpdate = panelProfile.findViewById(R.id.row_check_update);
         panelProfile.findViewById(R.id.row_pip).setOnClickListener(new View.OnClickListener() {
             @Override
@@ -849,6 +851,14 @@ public class MainActivity extends Activity {
                         : "已关闭在线真人发音，使用系统语音");
             }
         });
+        if (rowSpeech != null) {
+            rowSpeech.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    showSpeechDialog();
+                }
+            });
+        }
         rowCheckUpdate.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -1669,6 +1679,48 @@ public class MainActivity extends Activity {
             tvMemoryStrength.setText("🧠 端侧记忆模型 · 平均记忆强度 "
                     + store.averageMemoryStrength(deck) + "% · 薄弱词 "
                     + store.weakCount(deck) + " 个（优先复习，本地计算）");
+        }
+    }
+
+    private void showSpeechDialog() {
+        OppoSheet.choice(this, "发音设置",
+                "系统语音不可用时，可安装英文语音，或开启在线真人发音",
+                new CharSequence[]{"测试发音（hello）", "打开系统文字转语音设置", "开启在线真人发音"},
+                -1, new OppoSheet.OnChoice() {
+                    @Override
+                    public void onChoice(int index) {
+                        if (index == 0) {
+                            final com.zhanci.app.util.Speaker tester =
+                                    new com.zhanci.app.util.Speaker(MainActivity.this);
+                            tester.speak("hello", true);
+                            new android.os.Handler(getMainLooper()).postDelayed(new Runnable() {
+                                @Override
+                                public void run() {
+                                    tester.shutdown();
+                                }
+                            }, 6000L);
+                        } else if (index == 1) {
+                            openTtsSettings();
+                        } else if (index == 2) {
+                            store.setOnlineSpeak(true);
+                            if (switchOnlineSpeak != null) {
+                                switchOnlineSpeak.setChecked(true);
+                            }
+                            Ui.toast(MainActivity.this, getString(R.string.speech_online_on));
+                        }
+                    }
+                });
+    }
+
+    private void openTtsSettings() {
+        try {
+            startActivity(new Intent("com.android.settings.TTS_SETTINGS"));
+        } catch (Throwable e) {
+            try {
+                startActivity(new Intent(android.provider.Settings.ACTION_SETTINGS));
+            } catch (Throwable ignored) {
+                Ui.toast(MainActivity.this, "无法打开系统设置");
+            }
         }
     }
 

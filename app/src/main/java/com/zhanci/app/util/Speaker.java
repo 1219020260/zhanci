@@ -13,6 +13,7 @@ import android.os.Looper;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.util.Log;
+import android.widget.Toast;
 
 import com.zhanci.app.App;
 import com.zhanci.app.system.PronounceSession;
@@ -52,6 +53,10 @@ public class Speaker {
     private MediaPlayer player;
     private int requestId;
     private volatile boolean ducked;
+    private boolean englishMissing;
+    private boolean warnedUnavailable;
+    private boolean warnedMissingEnglish;
+    private boolean onlineStarted;
 
     /** TTS 播报结束/出错 → 释放焦点，避免焦点泄漏。 */
     private final UtteranceProgressListener progress = new UtteranceProgressListener() {
@@ -219,6 +224,7 @@ public class Speaker {
     private void playOnline(String audioUrl, final String word, final int id) {
         try {
             releasePlayer();
+            onlineStarted = false;
             player = new MediaPlayer();
             player.setAudioAttributes(new AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_MEDIA)
@@ -238,6 +244,7 @@ public class Speaker {
                         } catch (Throwable ignored) {
                         }
                     }
+                    onlineStarted = true;
                     mp.start();
                 }
             });
@@ -262,6 +269,15 @@ public class Speaker {
                 }
             });
             player.prepareAsync();
+            main.postDelayed(new Runnable() {
+                @Override
+                public void run() {
+                    if (id == requestId && player != null && !onlineStarted) {
+                        releasePlayer();
+                        speakTts(word);
+                    }
+                }
+            }, 6000);
         } catch (Throwable e) {
             releasePlayer();
             speakTts(word);
@@ -274,21 +290,74 @@ public class Speaker {
             return;
         }
         if (failed) {
-            // TTS 不可用时不再占用焦点，避免异常路径泄漏。
             audioFocus.abandon();
+            warnUnavailable();
             return;
         }
         if (!ready) {
             pending = text;
+            main.postDelayed(new Runnable() {
+                @Override
+                public void run() {
+                    if (!ready) {
+                        failed = true;
+                        warnUnavailable();
+                        audioFocus.abandon();
+                    }
+                }
+            }, 4000);
             return;
+        }
+        if (englishMissing) {
+            warnMissingEnglish();
         }
         try {
             Bundle params = new Bundle();
-            // 只影响本次朗读的音量，不写系统音量；被临时共享焦点时压低而不是硬抢。
             params.putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, ducked ? DUCK_VOLUME : 1.0f);
-            tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, String.valueOf(requestId));
+            int result = tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, String.valueOf(requestId));
+            if (result == TextToSpeech.ERROR) {
+                warnUnavailable();
+                audioFocus.abandon();
+            }
         } catch (Exception ignored) {
+            warnUnavailable();
+            audioFocus.abandon();
         }
+    }
+
+    private boolean mediaVolumeZero() {
+        try {
+            AudioManager am = (AudioManager) context.getSystemService(Context.AUDIO_SERVICE);
+            return am != null && am.getStreamVolume(AudioManager.STREAM_MUSIC) == 0;
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
+    private void warnUnavailable() {
+        if (warnedUnavailable) {
+            return;
+        }
+        warnedUnavailable = true;
+        main.post(new Runnable() {
+            @Override
+            public void run() {
+                Toast.makeText(context, "系统语音不可用：请到「我的 → 发音设置」检查语音引擎，或开启在线真人发音", Toast.LENGTH_LONG).show();
+            }
+        });
+    }
+
+    private void warnMissingEnglish() {
+        if (warnedMissingEnglish) {
+            return;
+        }
+        warnedMissingEnglish = true;
+        main.post(new Runnable() {
+            @Override
+            public void run() {
+                Toast.makeText(context, "系统缺少英文语音：请在文字转语音设置中安装英文语音，或开启在线真人发音", Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     private void finishUtterance(String utteranceId) {

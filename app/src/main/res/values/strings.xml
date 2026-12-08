@@ -2,11 +2,11 @@
 <resources>
     <string name="app_name">WordSprout</string>
     <string name="app_slogan">A new word, every day</string>
-    <string name="app_version">1.11.2</string>
+    <string name="app_version">1.11.3</string>
     <string name="update_notice_title">Security &amp; privacy update</string>
     <string name="update_notice_sub">WordSprout v%1$s · Please read before continuing</string>
     <string name="update_notice_update_title">What\'s new</string>
-    <string name="update_notice_update_body">· Fixed the year picker sheet failing to scroll down to 2022–2026 on some screens\n· Refined privacy policy: network triggers, system TTS, IP/request headers and guest mode\n· Fixed sentence splitting in the sentence-by-sentence translation: sentences are no longer truncated or merged into one question\n· Privacy policy rewritten as a formal written version, explaining local data, network features, permissions and third-party services item by item\n· Download and install updates inside the app, with automatic SHA-256 and installer-signature verification\n· All dialogs now use an opaque background for clearer reading\n· Kaoyan English II: the 68 reading passages are now sentence-by-sentence Chinese translation multiple choice, and words in a sentence can be tapped for their definitions\n· Vocabulary forest, custom daily goal (no upper limit), spelling-hint anti-cheat and security hardening</string>
+    <string name="update_notice_update_body">· Fixed no sound on some devices: manual pronunciation now works in silent mode, and a new Profile → Pronunciation settings page helps test TTS/online speech\n· TXT custom decks support multi-word phrases such as give up\n· Word book, mistake book and custom deck import remain\n· Update checks now prefer the domestic Gitee source, with GitHub fallback\n· In-app updates verify SHA-256, package name, versionCode and signing certificate</string>
     <string name="update_notice_privacy_title">Security &amp; privacy</string>
     <string name="update_notice_privacy_body">· This app follows a local-first, minimum-necessary principle: learning records and settings are kept only on this device; no device identifiers, location, contacts, gallery, microphone, clipboard or account information is collected.\n· Network access is triggered only by your own actions: online human pronunciation, definitions for exam words not in the local deck, update checks and in-app updates; learning records are never uploaded.\n· Permissions are limited to: notifications (optional), boot broadcast, vibration, INTERNET / ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES (only to launch the system installer); no storage, location, contacts or microphone access.\n· In-app updates verify the installer\'s SHA-256, package name, version and signature; installation is completed by the system installer and never silent.\n· Hardening in this release: HTTPS only, allow-listed update links, 2 MB cap on backup import, overlay-tap protection, state flushed to disk before memory kill, debug logs removed.</string>
     <string name="update_notice_policy">View full privacy policy  ›</string>
@@ -90,6 +90,12 @@
     <string name="daily_goal">Daily goal</string>
     <string name="daily_goal_value">%1$d words / day</string>
     <string name="auto_speak">Pronounce words on open</string>
+    <string name="speech_settings">发音设置</string>
+    <string name="speech_settings_desc">系统语音 / 在线真人发音 / 测试</string>
+    <string name="speech_test">测试发音</string>
+    <string name="speech_open_settings">打开系统文字转语音设置</string>
+    <string name="speech_enable_online">开启在线真人发音</string>
+    <string name="speech_online_on">已开启在线真人发音</string>
     <string name="online_speak">Online human pronunciation</string>
     <string name="online_speak_desc">Fetch a real human recording online; falls back to system TTS when unavailable</string>
     <string name="guest_network">Guest mode is offline — please accept the privacy policy first</string>
