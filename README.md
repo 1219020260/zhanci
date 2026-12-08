@@ -7,15 +7,16 @@
 <p align="center"><b>每天长出一个新词。</b><br>一个把背单词做成养成游戏的 Android 应用：选词、拼写、考研翻译、词汇森林与 SRS 复习。</p>
 
 > **v1.11.2 新增国内 Gitee 更新源，生词本 / 错题本 / 自定义词书继续保留。**  
-> 启动时自动识别品牌与 ROM，按系统启用对应适配；**不需要再按手机品牌选包**。同包名、同签名，可直接覆盖 v1.9.4 / v1.9.4-hyperos，学习数据保留。
+> 单 APK 自动适配 OPPO/ColorOS、小米/澎湃OS 等 Android 6.0+ 设备；同包名、同签名，可直接覆盖 v1.11.1 / v1.11.0，学习数据保留。
 
 ## 下载
 
 - **APK（推荐）**：[ciya-1.11.2.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.2/ciya-1.11.2.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.11.2)
 - 大小：1,025,552 字节 ｜ SHA-256：`60A52D7233196947A51670928E8AAB4403B08517A3CC937CE28ABC00B2FB0325`
 - 要求：Android 6.0+（minSdk 23 / targetSdk 35）｜ 包名 `com.zhanci.app`
-- 从 v1.9.4 或 v1.9.4-hyperos 覆盖安装即可，**不要卸载**；建议先在「我的 → 数据备份」导出一次 JSON。
-- 源码包：见同一 Release 的 `ciya-1.10.0-source.zip`。
+- 国内镜像：[gitee.com/shen-zixiang999/zhanci](https://gitee.com/shen-zixiang999/zhanci)（App 内更新优先走 Gitee）
+- 从 v1.11.1 / v1.11.0 覆盖安装即可，**不要卸载**；建议先在「我的 → 数据备份」导出一次 JSON。
+- 源码包：见同一 Release 的 `ciya-1.11.2-source.zip`。
 
 ## 功能
 
