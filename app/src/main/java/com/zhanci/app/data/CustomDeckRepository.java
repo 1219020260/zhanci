@@ -26,7 +26,8 @@ import java.util.regex.Pattern;
  * <ul>
  *   <li>JSON：Deck 对象（同 assets/deck.json 结构）或 words 数组（也兼容单个 word 对象）；</li>
  *   <li>CSV：首行可选表头 term,meaning,pos,phonetic,example,exampleZh，逗号分隔，支持双引号转义；</li>
- *   <li>TXT：每行 "term 中文释义"（空白/Tab 分隔，term 为 ASCII 单词），# 开头的行为注释。</li>
+ *   <li>TXT：每行 "term 中文释义"（空白/Tab 分隔，term 为 ASCII 单词，兼容 "give up 放弃" 多词短语），
+ *       # 开头的行为注释。</li>
  * </ul>
  *
  * <p>无 AndroidX 依赖。读取类方法（loadAll/delete/count）不会把异常抛给界面；
@@ -58,6 +59,8 @@ public final class CustomDeckRepository {
 
     /** TXT 格式要求 term 为 ASCII 单词（允许连字符/撇号）。 */
     private static final Pattern ASCII_TERM = Pattern.compile("[A-Za-z][A-Za-z'\\-]*");
+    /** TXT 多词短语（"give up 放弃"）：首个非 ASCII 字符前若都是 ASCII 单词则按短语解析。 */
+    private static final Pattern ASCII_PHRASE = Pattern.compile("[A-Za-z][A-Za-z'\\- ]*");
 
     private static long lastIdMillis = 0L;
 
@@ -375,8 +378,20 @@ public final class CustomDeckRepository {
             if (term.isEmpty() || meaning.isEmpty() || !ASCII_TERM.matcher(term).matches()) {
                 continue;
             }
+            // 兼容 "give up 放弃" 这类短语行：释义以 ASCII 开头时，把到首个非 ASCII 字符前的部分都当作 term。
+            if (meaning.charAt(0) < 128 && Character.isLetter(meaning.charAt(0))) {
+                int firstNonAscii = firstNonAsciiIndex(line);
+                if (firstNonAscii > 0) {
+                    String prefix = line.substring(0, firstNonAscii).trim();
+                    String suffix = line.substring(firstNonAscii).trim();
+                    if (!suffix.isEmpty() && ASCII_PHRASE.matcher(prefix).matches()) {
+                        term = prefix;
+                        meaning = suffix;
+                    }
+                }
+            }
             deck.words.add(new Word(term, "", "", meaning, "", "", "",
-                    added / WORDS_PER_PAGE + 1, "word"));
+                    added / WORDS_PER_PAGE + 1, term.indexOf(' ') > 0 ? "phrase" : "word"));
             added++;
         }
         return deck;
@@ -466,7 +481,7 @@ public final class CustomDeckRepository {
         return value == null ? "" : value;
     }
 
-    /** SharedPreferences 的 StringSet 不保证顺序，用辅助 JSON 数组保留导入顺序（此处不涉及）。 */
+    /** 按 \r\n / \n / \r 切行，并去掉可能存在的 UTF-8 BOM。 */
     private static String[] splitLines(String content) {
         return stripBom(content).split("\\r\\n|\\n|\\r");
     }
@@ -490,6 +505,15 @@ public final class CustomDeckRepository {
             }
         }
         return "";
+    }
+
+    private static int firstNonAsciiIndex(String line) {
+        for (int i = 0; i < line.length(); i++) {
+            if (line.charAt(i) > 127) {
+                return i;
+            }
+        }
+        return -1;
     }
 
     private static int firstWhitespaceIndex(String line) {

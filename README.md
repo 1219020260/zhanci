@@ -6,13 +6,13 @@
 
 <p align="center"><b>每天长出一个新词。</b><br>一个把背单词做成养成游戏的 Android 应用：选词、拼写、考研翻译、词汇森林与 SRS 复习。</p>
 
-> **v1.11.0 新增生词本、错题本、自定义词书导入。**  
+> **v1.11.1 新增生词本、错题本、自定义词书导入。**  
 > 启动时自动识别品牌与 ROM，按系统启用对应适配；**不需要再按手机品牌选包**。同包名、同签名，可直接覆盖 v1.9.4 / v1.9.4-hyperos，学习数据保留。
 
 ## 下载
 
-- **APK（推荐）**：[ciya-1.11.0.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.0/ciya-1.10.0.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.10.0)
-- 大小：1,021,456 字节 ｜ SHA-256：`C45BE6243D1665FB201120C1E7D1521B8E0849D1425D953C85F94CF3683AD80F`
+- **APK（推荐）**：[ciya-1.11.1.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.1/ciya-1.10.0.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.10.0)
+- 大小：1,021,456 字节 ｜ SHA-256：`D154A92C7DB73A749FEF98B5BA545515CF5FEEB66147254229812167DBF335AB`
 - 要求：Android 6.0+（minSdk 23 / targetSdk 35）｜ 包名 `com.zhanci.app`
 - 从 v1.9.4 或 v1.9.4-hyperos 覆盖安装即可，**不要卸载**；建议先在「我的 → 数据备份」导出一次 JSON。
 - 源码包：见同一 Release 的 `ciya-1.10.0-source.zip`。
@@ -106,7 +106,7 @@
 3. 覆盖安装即可保留学习记录；**不要卸载**。
 4. 首次启动阅读并同意隐私政策；可选网络功能可随时关闭。
 
-> 从 v1.9.4 或 v1.9.4-hyperos 升级：同包名、同签名、versionCode 17；旧小米版用户可直接收到统一包，不会被旧 `-hyperos` 包串版。
+> 从 v1.9.4 或 v1.9.4-hyperos 升级：同包名、同签名、versionCode 18；旧小米版用户可直接收到统一包，不会被旧 `-hyperos` 包串版。
 
 ## 构建
 
