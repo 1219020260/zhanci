@@ -1,10 +1,10 @@
 {
-  "versionCode": 1000,
-  "versionName": "1.11.20",
-  "latestTag": "v1.11.20",
+  "versionCode": 1001,
+  "versionName": "1.11.21",
+  "latestTag": "v1.11.21",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.20.apk",
-  "sha256": "25ADC55DD34F7AE2A649DC36402A8A6AE980F2B5BFC3DD34A563DD2CC19A429B",
-  "size": 1231115,
-  "notes": "旧版更新器卡住了？这版手动升级包 versionCode 1000，一次覆盖。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.21.apk",
+  "sha256": "992DF73064691C804003D18A27B4538498348B879DA9F79E4C035EEB008D9961",
+  "size": 1235211,
+  "notes": "检查更新先看详情，确认「下载并安装」后才开始下载。"
 }

@@ -32,6 +32,7 @@ public class UpdateStoryActivity extends android.app.Activity {
     private TextView checkButton;
     private UpdateDownloader downloader;
     private UpdateDownloadDialog downloadDialog;
+    private UpdateChecker.Result pendingUpdate;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -95,7 +96,11 @@ public class UpdateStoryActivity extends android.app.Activity {
         checkButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                checkForUpdate();
+                if (pendingUpdate != null) {
+                    showUpdateDetails(pendingUpdate);
+                } else {
+                    checkForUpdate();
+                }
             }
         });
     }
@@ -153,12 +158,39 @@ public class UpdateStoryActivity extends android.app.Activity {
                     status.setText("已是最新版本");
                     checkButton.setText("再检查一次");
                 } else {
+                    pendingUpdate = result;
                     status.setText("发现新版本 " + result.latestTag);
-                    checkButton.setText("下载中…");
-                    startDownload(result);
+                    checkButton.setText("查看更新详情");
+                    showUpdateDetails(result);
                 }
             }
         });
+    }
+
+    /** 先完整展示版本号、更新说明与安装提示，用户确认后才开始下载。 */
+    private void showUpdateDetails(final UpdateChecker.Result result) {
+        String notes = result.notes == null ? "" : result.notes.trim();
+        notes = notes.replace("#", "").replace("*", "").replace("`", "");
+        notes = notes.replaceAll("\n{2,}", "\n").trim();
+        if (notes.length() > 1200) {
+            notes = notes.substring(0, 1200) + "…";
+        }
+        if (notes.isEmpty()) {
+            notes = "这次更新没有附带文字说明。";
+        }
+        String message = "最新版本：" + result.latestTag
+                + "\n\n" + notes
+                + "\n\n下载后会校验 SHA-256 与签名，再调起系统安装器。";
+        OppoDialog.confirmWithCancel(this, "发现新版本", message,
+                "稍后", "下载并安装", false, new OppoDialog.OnAction() {
+                    @Override
+                    public void onAction() {
+                        pendingUpdate = null;
+                        checkButton.setClickable(false);
+                        checkButton.setText("下载中…");
+                        startDownload(result);
+                    }
+                });
     }
 
     /** 不跳浏览器：走现有下载器，下载完成后校验签名并调起系统安装器。 */
