@@ -236,8 +236,8 @@ public class UpdateStoryActivity extends android.app.Activity {
         if (downloadDialog != null) {
             downloadDialog.dismiss();
         }
-        finish();
         Ui.slideBack(this);
+        finish();
     }
 
     @Override

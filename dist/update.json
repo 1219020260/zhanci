@@ -1,10 +1,10 @@
 {
-  "versionCode": 103,
-  "versionName": "1.11.16",
-  "latestTag": "v1.11.16",
+  "versionCode": 104,
+  "versionName": "1.11.17",
+  "latestTag": "v1.11.17",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.16.apk",
-  "sha256": "93BDE39EA152A6F599F7B5CE46B6D0E46784ECCDF599CDDF15437A16300F079F",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.17.apk",
+  "sha256": "3BFF7F6E6FD4BE42CB90693006058F93493EB2BA03B5A60EC50A2322BAD1F57B",
   "size": 1230974,
-  "notes": "更新页直接下载安装，不再跳浏览器；背景换成星夜与山脊。"
+  "notes": "更新页背景改成静态缓存，返回动画不再一卡一卡。"
 }

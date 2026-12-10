@@ -1,6 +1,7 @@
 package com.zhanci.app.view;
 
 import android.content.Context;
+import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.LinearGradient;
@@ -19,6 +20,9 @@ public class UpdateBackdropView extends View {
     private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint starPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Random random = new Random(20261211L);
+    private Bitmap cache;
+    private int cacheWidth;
+    private int cacheHeight;
 
     public UpdateBackdropView(Context context) {
         this(context, null);
@@ -36,6 +40,16 @@ public class UpdateBackdropView extends View {
         if (w <= 0 || h <= 0) {
             return;
         }
+        if (cache == null || cacheWidth != w || cacheHeight != h) {
+            cache = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
+            cacheWidth = w;
+            cacheHeight = h;
+            drawScene(new Canvas(cache), w, h);
+        }
+        canvas.drawBitmap(cache, 0, 0, null);
+    }
+
+    private void drawScene(Canvas canvas, int w, int h) {
         paint.setShader(new LinearGradient(0, 0, w * 0.4f, h,
                 new int[]{0xFF050914, 0xFF081625, 0xFF0D2530, 0xFF132D32},
                 new float[]{0f, 0.42f, 0.74f, 1f}, Shader.TileMode.CLAMP));
@@ -115,6 +129,21 @@ public class UpdateBackdropView extends View {
                 new int[]{color, transparent}, null, Shader.TileMode.CLAMP));
         canvas.drawCircle(cx, cy, radius, paint);
         paint.setShader(null);
+    }
+
+    @Override
+    protected void onSizeChanged(int w, int h, int oldw, int oldh) {
+        super.onSizeChanged(w, h, oldw, oldh);
+        cache = null;
+    }
+
+    @Override
+    protected void onDetachedFromWindow() {
+        if (cache != null && !cache.isRecycled()) {
+            cache.recycle();
+            cache = null;
+        }
+        super.onDetachedFromWindow();
     }
 
     private float dp(float value) {
