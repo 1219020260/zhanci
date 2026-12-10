@@ -14,6 +14,7 @@ public final class UpdateFileProvider extends ContentProvider {
 
     public static final String AUTHORITY = "com.zhanci.app.updates";
     public static final String APK_NAME = "ciya-update.apk";
+    private static final String PREFIX = "ciya-update-";
 
     @Override
     public boolean onCreate() {
@@ -22,14 +23,16 @@ public final class UpdateFileProvider extends ContentProvider {
 
     @Override
     public ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
-        if (uri == null || !APK_NAME.equals(uri.getLastPathSegment())) {
+        String name = uri == null ? null : uri.getLastPathSegment();
+        if (name == null || !name.startsWith(PREFIX) || !name.endsWith(".apk")
+                || name.contains("/") || name.contains("..")) {
             throw new FileNotFoundException("unknown update file");
         }
         if (getContext() == null) {
             throw new FileNotFoundException("no context");
         }
         File dir = new File(getContext().getCacheDir(), "update");
-        File file = new File(dir, APK_NAME);
+        File file = new File(dir, name);
         try {
             String dirPath = dir.getCanonicalPath();
             String filePath = file.getCanonicalPath();

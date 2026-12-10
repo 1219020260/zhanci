@@ -16,7 +16,7 @@ import java.util.Locale;
 public final class UpdateDownloader {
 
     private static final long MAX_BYTES = 100L * 1024L * 1024L;
-    private static final String FILE_NAME = "ciya-update.apk";
+    private static final String FILE_PREFIX = "ciya-update-";
 
     public interface Callback {
         void onProgress(int percent);
@@ -66,8 +66,9 @@ public final class UpdateDownloader {
                     if (!dir.exists() && !dir.mkdirs()) {
                         throw new IllegalStateException("无法创建下载目录");
                     }
-                    File target = new File(dir, FILE_NAME);
-                    part = new File(dir, FILE_NAME + ".part");
+                    String fileName = FILE_PREFIX + System.currentTimeMillis() + ".apk";
+                    File target = new File(dir, fileName);
+                    part = new File(dir, fileName + ".part");
                     if (part.exists() && !part.delete()) {
                         throw new IllegalStateException("无法清理旧下载");
                     }

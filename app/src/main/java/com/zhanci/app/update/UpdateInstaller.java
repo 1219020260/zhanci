@@ -97,8 +97,10 @@ public final class UpdateInstaller {
                 return;
             }
             Uri uri = Uri.parse("content://" + UpdateFileProvider.AUTHORITY + "/"
-                    + UpdateFileProvider.APK_NAME);
-            Intent intent = new Intent(Intent.ACTION_VIEW);
+                    + apk.getName());
+            UpdateDiagnostics.log(activity, "preflight PASS, launching installer uri=" + uri
+                    + " installed=" + installed.versionCode + " target=" + archive.versionCode);
+            Intent intent = new Intent(Intent.ACTION_INSTALL_PACKAGE);
             intent.setDataAndType(uri, "application/vnd.android.package-archive");
             intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
