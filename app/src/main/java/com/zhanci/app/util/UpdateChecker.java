@@ -43,6 +43,7 @@ public final class UpdateChecker {
 
     public static final class Result {
         public final boolean hasUpdate;
+        public final int latestVersionCode;
         public final String latestTag;
         public final String latestUrl;
         public final String notes;
@@ -51,9 +52,10 @@ public final class UpdateChecker {
         public final long apkSize;
         public final String error;
 
-        Result(boolean hasUpdate, String latestTag, String latestUrl, String notes,
+        Result(boolean hasUpdate, int latestVersionCode, String latestTag, String latestUrl, String notes,
                String apkUrl, String apkSha256, long apkSize, String error) {
             this.hasUpdate = hasUpdate;
+            this.latestVersionCode = latestVersionCode;
             this.latestTag = latestTag;
             this.latestUrl = latestUrl;
             this.notes = notes;
@@ -115,6 +117,7 @@ public final class UpdateChecker {
                     Base64.decode(encoded, Base64.DEFAULT), "UTF-8");
             JSONObject json = new JSONObject(manifestJson);
             String versionName = json.optString("versionName", "").trim();
+            int versionCode = json.optInt("versionCode", 0);
             String tag = json.optString("latestTag", "").trim();
             if (versionName.isEmpty()) {
                 return null;
@@ -139,11 +142,21 @@ public final class UpdateChecker {
                 notes = notes.substring(0, 1000);
             }
             String current = currentVersion(context);
+            int currentCode = currentVersionCode(context);
             int cmp = compare(versionName, current);
             if (cmp < 0) {
                 return null; // 国内源比当前旧时回退 GitHub，避免误报
             }
-            return new Result(cmp > 0, tag, pageUrl, notes, apkUrl, sha, size, null);
+            // 硬门槛：清单的 versionCode 必须高于已安装版本，防止旧缓存/旧 APK 再次触发安装。
+            if (versionCode <= 0 || versionCode < currentCode) {
+                return null; // 清单比当前版本旧：回退 GitHub，避免把旧包当成更新
+            }
+            if (versionCode == currentCode) {
+                return new Result(false, versionCode, tag, pageUrl, notes,
+                        null, null, 0L, null);
+            }
+            return new Result(cmp > 0 || versionCode > currentCode, versionCode,
+                    tag, pageUrl, notes, apkUrl, sha, size, null);
         } catch (Throwable e) {
             Log.w(TAG, "gitee manifest failed", e);
             return null;
@@ -188,7 +201,7 @@ public final class UpdateChecker {
             }
             String current = currentVersion(context);
             if (best == null) {
-                return new Result(false, current, GITHUB_RELEASES, null,
+                return new Result(false, 0, current, GITHUB_RELEASES, null,
                         null, null, 0L, null);
             }
             String pageUrl = best.optString("html_url", GITHUB_RELEASES);
@@ -237,11 +250,11 @@ public final class UpdateChecker {
                     }
                 }
             }
-            return new Result(compare(bestTag, current) > 0, bestTag, pageUrl,
+            return new Result(compare(bestTag, current) > 0, 0, bestTag, pageUrl,
                     notes, apkUrl, apkSha, apkSize, null);
         } catch (Throwable e) {
             Log.w(TAG, "github check failed", e);
-            return new Result(false, null, null, null, null, null, 0L, e.getMessage());
+            return new Result(false, 0, null, null, null, null, null, 0L, e.getMessage());
         } finally {
             if (connection != null) {
                 connection.disconnect();
@@ -295,6 +308,14 @@ public final class UpdateChecker {
 
     private static boolean isStableTag(String tag) {
         return tag != null && !tag.toLowerCase(Locale.US).endsWith("-hyperos");
+    }
+
+    private static int currentVersionCode(Context context) {
+        try {
+            return context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode;
+        } catch (Throwable ignored) {
+            return 0;
+        }
     }
 
     private static String currentVersion(Context context) {

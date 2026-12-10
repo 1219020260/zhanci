@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000000,
-  "versionName": "1.11.22",
-  "latestTag": "v1.11.22",
+  "versionCode": 2000000001,
+  "versionName": "1.11.23",
+  "latestTag": "v1.11.23",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.22.apk",
-  "sha256": "19B9D78A8069D76E35C76B98B81427244CBB7F68371699CF27937838F846696B",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.23.apk",
+  "sha256": "D9191634CAEE1FF800058ED8388FE6C3D7C46D8AF5F44AFABB2AE93FB01889F3",
   "size": 1235211,
-  "notes": "强制覆盖版：versionCode 2,000,000,000，一次装完。"
+  "notes": "以后更新清单必须比已安装版本高，旧缓存不能再骗你下载旧包。"
 }

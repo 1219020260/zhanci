@@ -2,11 +2,11 @@
 <resources>
     <string name="app_name">词芽</string>
     <string name="app_slogan">每天，长出一个新词</string>
-    <string name="app_version">1.11.22</string>
+    <string name="app_version">1.11.23</string>
     <string name="update_notice_title">安全与隐私更新</string>
     <string name="update_notice_sub">词芽 v%1$s · 请阅读后继续</string>
     <string name="update_notice_update_title">本次更新</string>
-    <string name="update_notice_update_body">· 手动升级包 versionCode 2,000,000,000，强制覆盖任何旧版\n· 更新前展示详情、顶部按钮固定、直接安装均保留</string>
+    <string name="update_notice_update_body">· 更新清单新增 versionCode 硬门槛：只有高于当前版本才会提示更新\n· 旧清单/旧缓存不会再触发下载旧包\n· versionCode 2,000,000,001</string>
     <string name="update_notice_privacy_title">安全与隐私</string>
     <string name="update_notice_privacy_body">· 本应用遵循本地优先、最小必要原则：学习记录与设置仅保存在本机，不收集设备标识、位置、通讯录、相册、麦克风、剪贴板或账号信息。\n· 联网仅在您主动操作时触发：在线真人发音、真题未收录单词释义、检查更新与应用内更新；不上传学习记录。\n· 权限仅有：通知（可选）、开机广播、震动、INTERNET / ACCESS_NETWORK_STATE、REQUEST_INSTALL_PACKAGES（仅用于调起系统安装器）；无存储、定位、通讯录、麦克风权限。\n· 应用内更新会校验安装包 SHA-256、包名、版本与签名，安装由系统安装器完成，不会静默安装。\n· 本次安全加固：仅 HTTPS、更新链接白名单、备份导入 2MB 限制、防界面遮挡点击、内存查杀前落盘、移除调试日志。</string>
     <string name="update_notice_policy">查看完整隐私政策  ›</string>
