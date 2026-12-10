@@ -1831,7 +1831,7 @@ public class MainActivity extends Activity {
                             updateDownloadDialog.setStatus(R.string.update_download_verifying);
                             updateDownloadDialog.dismiss();
                         }
-                        UpdateInstaller.verifyAndOpen(MainActivity.this, apk,
+                        UpdateInstaller.verifyAndOpen(MainActivity.this, apk, result.apkSha256, result.apkSize,
                                 new UpdateInstaller.Callback() {
                                     @Override
                                     public void onLaunched() {

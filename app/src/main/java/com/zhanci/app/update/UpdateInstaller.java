@@ -11,6 +11,8 @@ import android.net.Uri;
 import android.os.Build;
 import android.provider.Settings;
 
+import com.zhanci.app.util.UpdateDiagnostics;
+
 import java.io.File;
 import java.security.MessageDigest;
 import java.util.Locale;
@@ -27,18 +29,40 @@ public final class UpdateInstaller {
     private UpdateInstaller() {
     }
 
-    public static void verifyAndOpen(Activity activity, File apk, Callback callback) {
+    public static void verifyAndOpen(Activity activity, File apk, String expectedSha256,
+                                      long expectedSize, Callback callback) {
         try {
             if (apk == null || !apk.isFile() || apk.length() <= 0L) {
+                UpdateDiagnostics.log(activity, "hash check FAIL apk missing");
                 callback.onFailure("安装包不存在");
+                return;
+            }
+            if (expectedSha256 == null || expectedSha256.length() != 64) {
+                UpdateDiagnostics.log(activity, "hash check FAIL expected hash missing");
+                callback.onFailure("缺少安装包 SHA-256 校验值，已阻止安装");
+                return;
+            }
+            if (expectedSize > 0L && apk.length() != expectedSize) {
+                UpdateDiagnostics.log(activity, "hash check FAIL size actual=" + apk.length() + " expected=" + expectedSize);
+                callback.onFailure("安装包大小与清单不一致，已阻止安装");
+                return;
+            }
+            String actualSha = sha256File(apk);
+            UpdateDiagnostics.log(activity, "hash check actual=" + actualSha + " expected=" + expectedSha256);
+            if (actualSha == null || !actualSha.equalsIgnoreCase(expectedSha256)) {
+                apk.delete();
+                UpdateDiagnostics.log(activity, "hash check FAIL hash mismatch");
+                callback.onFailure("安装包 SHA-256 校验失败，已阻止安装");
                 return;
             }
             PackageManager pm = activity.getPackageManager();
             int flags = Build.VERSION.SDK_INT >= 28
                     ? PackageManager.GET_SIGNING_CERTIFICATES
                     : PackageManager.GET_SIGNATURES;
+            UpdateDiagnostics.log(activity, "preflight start " + UpdateDiagnostics.describeInstalled(activity));
             PackageInfo installed = pm.getPackageInfo(activity.getPackageName(), flags);
             PackageInfo archive = pm.getPackageArchiveInfo(apk.getAbsolutePath(), flags);
+            UpdateDiagnostics.log(activity, "preflight " + UpdateDiagnostics.describeApk(activity, apk));
             if (archive == null || archive.applicationInfo == null) {
                 callback.onFailure("安装包无法解析");
                 return;
@@ -50,6 +74,7 @@ public final class UpdateInstaller {
                 return;
             }
             if (archive.versionCode <= installed.versionCode) {
+                UpdateDiagnostics.log(activity, "preflight FAIL version installed=" + installed.versionCode + " archive=" + archive.versionCode);
                 callback.onFailure("安装包版本不高于当前版本");
                 return;
             }
@@ -57,6 +82,7 @@ public final class UpdateInstaller {
             String updateSigner = signerDigest(archive);
             if (currentSigner == null || updateSigner == null
                     || !currentSigner.equalsIgnoreCase(updateSigner)) {
+                UpdateDiagnostics.log(activity, "preflight FAIL signature");
                 callback.onFailure("安装包签名校验失败，已阻止安装");
                 return;
             }
@@ -81,6 +107,27 @@ public final class UpdateInstaller {
             callback.onLaunched();
         } catch (Throwable e) {
             callback.onFailure(e.getMessage() == null ? "打开安装器失败" : e.getMessage());
+        }
+    }
+
+    private static String sha256File(File file) {
+        try {
+            MessageDigest digest = MessageDigest.getInstance("SHA-256");
+            java.io.FileInputStream in = new java.io.FileInputStream(file);
+            byte[] buffer = new byte[8192];
+            int read;
+            while ((read = in.read(buffer)) > 0) {
+                digest.update(buffer, 0, read);
+            }
+            in.close();
+            byte[] hash = digest.digest();
+            StringBuilder out = new StringBuilder(hash.length * 2);
+            for (byte b : hash) {
+                out.append(String.format(Locale.US, "%02x", b));
+            }
+            return out.toString();
+        } catch (Throwable e) {
+            return null;
         }
     }
 

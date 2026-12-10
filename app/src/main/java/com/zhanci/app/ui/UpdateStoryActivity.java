@@ -15,6 +15,7 @@ import com.zhanci.app.update.UpdateInstaller;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
+import com.zhanci.app.util.UpdateDiagnostics;
 import com.zhanci.app.util.UpdateDownloader;
 
 import java.io.BufferedReader;
@@ -81,14 +82,20 @@ public class UpdateStoryActivity extends android.app.Activity {
         findViewById(R.id.tv_update_menu).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                OppoSheet.choice(UpdateStoryActivity.this, "更新来源", "选择查看或手动下载的入口",
-                        new CharSequence[]{"访问 Gitee 更新页", "访问 GitHub Releases"}, -1,
+                OppoSheet.choice(UpdateStoryActivity.this, "更新与诊断", "查看更新来源，或导出诊断信息",
+                        new CharSequence[]{"访问 Gitee 更新页", "访问 GitHub Releases", "查看更新诊断", "分享更新诊断"}, -1,
                         new OppoSheet.OnChoice() {
                             @Override
                             public void onChoice(int index) {
-                                openUrl(index == 0
-                                        ? "https://gitee.com/shen-zixiang999/zhanci"
-                                        : "https://github.com/1219020260/zhanci/releases");
+                                if (index == 0) {
+                                    openUrl("https://gitee.com/shen-zixiang999/zhanci");
+                                } else if (index == 1) {
+                                    openUrl("https://github.com/1219020260/zhanci/releases");
+                                } else if (index == 2) {
+                                    showDiagnostics();
+                                } else {
+                                    shareDiagnostics();
+                                }
                             }
                         });
             }
@@ -158,6 +165,10 @@ public class UpdateStoryActivity extends android.app.Activity {
                     status.setText("已是最新版本");
                     checkButton.setText("再检查一次");
                 } else {
+                    UpdateDiagnostics.log(UpdateStoryActivity.this,
+                            "check update found manifest=" + result.latestTag
+                                    + " code=" + result.latestVersionCode
+                                    + " current=" + currentVersion());
                     pendingUpdate = result;
                     status.setText("发现新版本 " + result.latestTag);
                     checkButton.setText("查看更新详情");
@@ -221,6 +232,9 @@ public class UpdateStoryActivity extends android.app.Activity {
                     }
                 });
         downloadDialog.show();
+        UpdateDiagnostics.log(this, "download start url=" + result.apkUrl
+                + " sha=" + result.apkSha256 + " size=" + result.apkSize
+                + " target=" + result.latestTag);
         downloader = new UpdateDownloader();
         downloader.download(this, result.apkUrl, result.apkSha256, result.apkSize,
                 new UpdateDownloader.Callback() {
@@ -233,12 +247,14 @@ public class UpdateStoryActivity extends android.app.Activity {
 
                     @Override
                     public void onSuccess(File apk) {
+                        UpdateDiagnostics.log(UpdateStoryActivity.this,
+                                "download done " + UpdateDiagnostics.describeApk(UpdateStoryActivity.this, apk));
                         if (downloadDialog != null) {
                             downloadDialog.setProgress(100);
                             downloadDialog.setStatus(R.string.update_download_verifying);
                             downloadDialog.dismiss();
                         }
-                        UpdateInstaller.verifyAndOpen(UpdateStoryActivity.this, apk,
+                        UpdateInstaller.verifyAndOpen(UpdateStoryActivity.this, apk, result.apkSha256, result.apkSize,
                                 new UpdateInstaller.Callback() {
                                     @Override
                                     public void onLaunched() {
@@ -246,6 +262,8 @@ public class UpdateStoryActivity extends android.app.Activity {
 
                                     @Override
                                     public void onFailure(String message) {
+                                        UpdateDiagnostics.log(UpdateStoryActivity.this,
+                                                "install preflight FAIL " + message);
                                         checkButton.setClickable(true);
                                         checkButton.setText("检查更新");
                                         OppoDialog.message(UpdateStoryActivity.this,
@@ -256,6 +274,8 @@ public class UpdateStoryActivity extends android.app.Activity {
 
                     @Override
                     public void onFailure(String message) {
+                        UpdateDiagnostics.log(UpdateStoryActivity.this,
+                                "download FAIL " + message);
                         if (downloadDialog != null) {
                             downloadDialog.dismiss();
                         }
@@ -291,6 +311,24 @@ public class UpdateStoryActivity extends android.app.Activity {
             startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
         } catch (Throwable e) {
             Ui.toast(this, "无法打开浏览器");
+        }
+    }
+
+    private void showDiagnostics() {
+        String report = UpdateDiagnostics.build(this);
+        OppoSheet.content(this, "更新诊断", "仅包含版本、设备与更新校验信息，不含学习数据",
+                report, "关闭");
+    }
+
+    private void shareDiagnostics() {
+        try {
+            Intent intent = new Intent(Intent.ACTION_SEND);
+            intent.setType("text/plain");
+            intent.putExtra(Intent.EXTRA_SUBJECT, "词芽更新诊断");
+            intent.putExtra(Intent.EXTRA_TEXT, UpdateDiagnostics.build(this));
+            startActivity(Intent.createChooser(intent, "分享更新诊断"));
+        } catch (Throwable e) {
+            Ui.toast(this, "无法打开分享面板");
         }
     }
 
