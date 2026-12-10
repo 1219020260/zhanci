@@ -6,17 +6,17 @@
 
 <p align="center"><b>每天长出一个新词。</b><br>一个把背单词做成养成游戏的 Android 应用：选词、拼写、考研翻译、词汇森林与 SRS 复习。</p>
 
-> **v1.11.19 修复铃声静音错误拦截自动朗读：TTS 只看媒体音量。**  
+> **v1.11.20 修复铃声静音错误拦截自动朗读：TTS 只看媒体音量。**  
 > 单 APK 自动适配 OPPO/ColorOS、小米/澎湃OS 等 Android 6.0+ 设备；同包名、同签名，可直接覆盖 v1.11.1 / v1.11.0，学习数据保留。
 
 ## 下载
 
-- **APK（推荐）**：[ciya-1.11.19.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.19/ciya-1.11.19.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.11.19)
-- 大小：1,025,552 字节 ｜ SHA-256：`09F935B9EF94331EDF9BF2EB3670713DF0B9952A5C7E9C03709F069A780CBD3D`
+- **APK（推荐）**：[ciya-1.11.20.apk](https://github.com/1219020260/zhanci/releases/download/v1.11.20/ciya-1.11.20.apk) ｜ [GitHub Release](https://github.com/1219020260/zhanci/releases/tag/v1.11.20)
+- 大小：1,025,552 字节 ｜ SHA-256：`25ADC55DD34F7AE2A649DC36402A8A6AE980F2B5BFC3DD34A563DD2CC19A429B`
 - 要求：Android 6.0+（minSdk 23 / targetSdk 35）｜ 包名 `com.zhanci.app`
 - 国内镜像：[gitee.com/shen-zixiang999/zhanci](https://gitee.com/shen-zixiang999/zhanci)（App 内更新优先走 Gitee）
 - 从 v1.11.1 / v1.11.0 覆盖安装即可，**不要卸载**；建议先在「我的 → 数据备份」导出一次 JSON。
-- 源码包：见同一 Release 的 `ciya-1.11.19-source.zip`。
+- 源码包：见同一 Release 的 `ciya-1.11.20-source.zip`。
 
 ## 功能
 
