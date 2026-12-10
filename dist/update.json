@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000010,
-  "versionName": "1.11.32",
-  "latestTag": "v1.11.32",
+  "versionCode": 2000000011,
+  "versionName": "1.11.33",
+  "latestTag": "v1.11.33",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.32.apk",
-  "sha256": "9BE8EA704D1CD06736930418E184D96D18B7D25F018590E9C8605C5C3083ED61",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.33.apk",
+  "sha256": "267B46D0DB9317A34CBC21056618E5153B77529A282266CC455E29BD92446423",
   "size": 1239624,
-  "notes": "恢复更新日志与小故事；更新弹窗同步展示。"
+  "notes": "检查更新已是最新时会明确提示；更新页保留日志与小故事。"
 }

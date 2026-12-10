@@ -128,6 +128,8 @@ public class UpdateStoryActivity extends android.app.Activity {
                 } else if (!result.hasUpdate) {
                     status.setText("已是最新版本");
                     checkButton.setText("再检查一次");
+                    OppoDialog.message(UpdateStoryActivity.this, "已是最新版本",
+                            "当前版本 v" + currentVersion() + " 已经是最新版本了。");
                 } else {
                     UpdateDiagnostics.log(UpdateStoryActivity.this,
                             "check update found manifest=" + result.latestTag

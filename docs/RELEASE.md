@@ -11,6 +11,15 @@
 5. 先上传 APK 并验证，再发布更新清单；顺序不能反。
 6. App 端必须先校验清单 versionCode 高于当前安装版本，才允许提示更新。
 
+## 文案要求
+
+**每次发版必须写一个 200 字以上的用户向小故事**，同时做到：
+
+1. 故事写入 `app/src/main/assets/update_story.txt`，App 的软件更新页与更新弹窗会读取；
+2. GitHub Release 正文同步这个故事，标题带一句轻松的小标题；
+3. `CHANGELOG.md` 保持书面格式，不写故事；
+4. 小故事要说明这次更新解决了什么，避免只写“优化体验”。
+
 ## 每次发布
 
 1. 修改 `strings.xml` 的 `app_version`、`build.ps1` 的 `--version-code` / `--version-name`；
