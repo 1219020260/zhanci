@@ -23,6 +23,7 @@ import com.zhanci.app.model.ExamSentencePassage;
 import com.zhanci.app.model.Word;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
+import com.zhanci.app.util.SoundFx;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
 
@@ -199,8 +200,10 @@ public class ExamSentenceActivity extends Activity {
         if (right) {
             correctCount++;
             Haptics.confirm();
+            SoundFx.correct();
         } else {
             Haptics.error();
+            SoundFx.wrong();
         }
         for (TextView option : optionViews) {
             option.setOnClickListener(null);

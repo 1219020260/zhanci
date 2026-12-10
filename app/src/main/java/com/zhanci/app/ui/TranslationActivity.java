@@ -16,6 +16,7 @@ import com.zhanci.app.data.TranslationRepository;
 import com.zhanci.app.model.TranslationItem;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Haptics;
+import com.zhanci.app.util.SoundFx;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.WindowSize;
@@ -213,6 +214,11 @@ public class TranslationActivity extends Activity {
             } else {
                 Haptics.error();
             }
+        }
+        if (correct) {
+            SoundFx.correct();
+        } else {
+            SoundFx.wrong();
         }
         for (TextView option : optionViews) {
             option.setOnClickListener(null);

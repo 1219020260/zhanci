@@ -9,6 +9,7 @@ import com.zhanci.app.model.Deck;
 import java.util.ArrayList;
 import java.util.List;
 import com.zhanci.app.util.Haptics;
+import com.zhanci.app.util.SoundFx;
 
 public class App extends Application {
 
@@ -26,6 +27,8 @@ public class App extends Application {
         selectDeckInternal(store.selectedDeck());
         Haptics.init(this);
         Haptics.setEnabled(store.haptic());
+        SoundFx.init(this);
+        SoundFx.setEnabled(store.answerSound());
     }
 
     public static App get(android.content.Context context) {

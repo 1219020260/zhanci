@@ -41,6 +41,7 @@ import com.zhanci.app.model.WordState;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.FoldPosture;
 import com.zhanci.app.util.Haptics;
+import com.zhanci.app.util.SoundFx;
 import com.zhanci.app.util.Input;
 import com.zhanci.app.util.Speaker;
 import com.zhanci.app.util.Ui;
@@ -988,6 +989,11 @@ public class LearnActivity extends Activity {
             }
         }
         if (chosen.correct) {
+            SoundFx.correct();
+        } else {
+            SoundFx.wrong();
+        }
+        if (chosen.correct) {
             Anim.pulse(chosenView);
         } else {
             Anim.shake(container);
@@ -1190,6 +1196,11 @@ public class LearnActivity extends Activity {
             } else {
                 Haptics.error();
             }
+        }
+        if (correct) {
+            SoundFx.correct();
+        } else {
+            SoundFx.wrong();
         }
         LetterSlotsView slots = contentFrame.findViewById(R.id.slots);
         if (slots != null) {

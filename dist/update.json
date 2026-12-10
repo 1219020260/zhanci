@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "1.11.6",
-  "latestTag": "v1.11.6",
+  "versionCode": 24,
+  "versionName": "1.11.7",
+  "latestTag": "v1.11.7",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.6.apk",
-  "sha256": "01357A0325BAA4140A81108430109F4410B20D84DE6CCB3770D4AC60D746B797",
-  "size": 1025552,
-  "notes": "小词换了新号码，故事继续：铃声静音不再拦它开口；自定义词书也能一起搬家。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.7.apk",
+  "sha256": "719D785DD7E6F02970C4BF834130C9033CFACD34B3E30EC38FB5047006A72CFE",
+  "size": 1218535,
+  "notes": "答题时多了两颗会发光的音效：答对上行铃音，答错轻柔下行；可在「我的」里关掉。"
 }

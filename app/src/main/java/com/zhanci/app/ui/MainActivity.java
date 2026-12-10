@@ -56,6 +56,7 @@ import com.zhanci.app.util.DeviceBrand;
 import com.zhanci.app.util.FoldPosture;
 import com.zhanci.app.util.Haptics;
 import com.zhanci.app.util.Input;
+import com.zhanci.app.util.SoundFx;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
 import com.zhanci.app.util.UpdateDownloader;
@@ -203,6 +204,7 @@ public class MainActivity extends Activity {
     private TextView tvGoalValue;
     private Switch switchSpeak;
     private Switch switchHaptic;
+    private Switch switchAnswerSound;
     private Switch switchOnlineSpeak;
     private View rowSpeech;
     private View rowCheckUpdate;
@@ -793,6 +795,7 @@ public class MainActivity extends Activity {
         tvGoalValue = panelProfile.findViewById(R.id.tv_goal_value);
         switchSpeak = panelProfile.findViewById(R.id.switch_speak);
         switchHaptic = panelProfile.findViewById(R.id.switch_haptic);
+        switchAnswerSound = panelProfile.findViewById(R.id.switch_answer_sound);
         switchOnlineSpeak = panelProfile.findViewById(R.id.switch_online_speak);
         rowSpeech = panelProfile.findViewById(R.id.row_speech);
         rowCheckUpdate = panelProfile.findViewById(R.id.row_check_update);
@@ -816,6 +819,9 @@ public class MainActivity extends Activity {
         switchSpeak.setChecked(store.autoSpeak());
         switchHaptic.setChecked(store.haptic());
         switchOnlineSpeak.setChecked(store.onlineSpeak());
+        if (switchAnswerSound != null) {
+            switchAnswerSound.setChecked(store.answerSound());
+        }
 
         panelProfile.findViewById(R.id.card_profile).setOnClickListener(new View.OnClickListener() {
             @Override
@@ -835,6 +841,18 @@ public class MainActivity extends Activity {
                 store.setAutoSpeak(switchSpeak.isChecked());
             }
         });
+        if (switchAnswerSound != null) {
+            switchAnswerSound.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    store.setAnswerSound(switchAnswerSound.isChecked());
+                    SoundFx.setEnabled(switchAnswerSound.isChecked());
+                    if (switchAnswerSound.isChecked()) {
+                        SoundFx.correct();
+                    }
+                }
+            });
+        }
         switchHaptic.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {

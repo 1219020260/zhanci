@@ -66,6 +66,7 @@ public class Store {
     private boolean autoSpeak = true;
     private boolean onlineSpeak = false;
     private boolean haptic = true;
+    private boolean answerSound = true;
     private boolean onboarded = false;
     private boolean consent = false;
     private boolean guest = false;
@@ -93,6 +94,7 @@ public class Store {
         autoSpeak = sp.getBoolean("auto_speak", true);
         onlineSpeak = sp.getBoolean("online_speak", false);
         haptic = sp.getBoolean("haptic", true);
+        answerSound = sp.getBoolean("answer_sound", true);
         onboarded = sp.getBoolean("onboarded", false);
         consent = sp.getBoolean("consent", false);
         guest = sp.getBoolean("guest", false);
@@ -223,6 +225,7 @@ public class Store {
                 .putBoolean("auto_speak", autoSpeak)
                 .putBoolean("online_speak", onlineSpeak)
                 .putBoolean("haptic", haptic)
+                .putBoolean("answer_sound", answerSound)
                 .putBoolean("onboarded", onboarded)
                 .putBoolean("consent", consent)
                 .putLong("consent_at", consentAt)
@@ -371,6 +374,15 @@ public class Store {
 
     public boolean haptic() {
         return haptic;
+    }
+
+    public boolean answerSound() {
+        return answerSound;
+    }
+
+    public void setAnswerSound(boolean value) {
+        answerSound = value;
+        saveMeta();
     }
 
     public void setHaptic(boolean value) {
@@ -916,6 +928,7 @@ public class Store {
             root.put("auto_speak", autoSpeak);
             root.put("online_speak", onlineSpeak);
             root.put("haptic", haptic);
+            root.put("answer_sound", answerSound);
             root.put("streak", streak);
             root.put("best_streak", bestStreak);
             root.put("last_goal_day", lastGoalDay);
@@ -1010,6 +1023,7 @@ public class Store {
             autoSpeak = root.optBoolean("auto_speak", autoSpeak);
             onlineSpeak = root.optBoolean("online_speak", onlineSpeak);
             haptic = root.optBoolean("haptic", haptic);
+            answerSound = root.optBoolean("answer_sound", answerSound);
             streak = root.optInt("streak", 0);
             bestStreak = root.optInt("best_streak", 0);
             lastGoalDay = root.optInt("last_goal_day", 0);
