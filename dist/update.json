@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "1.11.11",
-  "latestTag": "v1.11.11",
+  "versionCode": 29,
+  "versionName": "1.11.12",
+  "latestTag": "v1.11.12",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.11.apk",
-  "sha256": "F4E8D5D9178E8BC454CEA64446A568D03055296B7516253FB0996E87952FA191",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.12.apk",
+  "sha256": "1A148B8FB5A514CECFA8E18F0A90C3083202829FB8E7CE6F336309B12FDC4595",
   "size": 1226878,
-  "notes": "点「检查更新」不再弹小窗，直接走进小词的更新客厅。"
+  "notes": "这次更新源不再看缓存脸色：清单直接走 Gitee API，拿到的就是最新版。"
 }

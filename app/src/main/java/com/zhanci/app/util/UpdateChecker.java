@@ -4,6 +4,7 @@ import android.content.Context;
 import android.content.pm.PackageInfo;
 import android.os.Handler;
 import android.os.Looper;
+import android.util.Base64;
 import android.util.Log;
 
 import org.json.JSONArray;
@@ -23,7 +24,7 @@ public final class UpdateChecker {
 
     private static final String TAG = "UpdateChecker";
     private static final String GITEE_MANIFEST =
-            "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/update.json";
+            "https://gitee.com/api/v5/repos/shen-zixiang999/zhanci/contents/dist/update.json?ref=main";
     private static final String GITEE_REPO =
             "https://gitee.com/shen-zixiang999/zhanci";
     private static final String GITEE_APK_PREFIX =
@@ -95,7 +96,7 @@ public final class UpdateChecker {
     private static Result checkGitee(Context context) {
         HttpURLConnection connection = null;
         try {
-            URL url = new URL(GITEE_MANIFEST + "?t=" + System.currentTimeMillis());
+            URL url = new URL(GITEE_MANIFEST);
             connection = (HttpURLConnection) url.openConnection();
             connection.setConnectTimeout(6000);
             connection.setReadTimeout(6000);
@@ -105,7 +106,14 @@ public final class UpdateChecker {
                 return null;
             }
             String body = readBody(connection, 128 * 1024);
-            JSONObject json = new JSONObject(body);
+            JSONObject api = new JSONObject(body);
+            String encoded = api.optString("content", "");
+            if (encoded.isEmpty()) {
+                return null;
+            }
+            String manifestJson = new String(
+                    Base64.decode(encoded, Base64.DEFAULT), "UTF-8");
+            JSONObject json = new JSONObject(manifestJson);
             String versionName = json.optString("versionName", "").trim();
             String tag = json.optString("latestTag", "").trim();
             if (versionName.isEmpty()) {
