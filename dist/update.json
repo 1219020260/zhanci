@@ -1,10 +1,10 @@
 {
-  "versionCode": 104,
-  "versionName": "1.11.17",
-  "latestTag": "v1.11.17",
+  "versionCode": 105,
+  "versionName": "1.11.18",
+  "latestTag": "v1.11.18",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.17.apk",
-  "sha256": "3BFF7F6E6FD4BE42CB90693006058F93493EB2BA03B5A60EC50A2322BAD1F57B",
-  "size": 1230974,
-  "notes": "更新页背景改成静态缓存，返回动画不再一卡一卡。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.18.apk",
+  "sha256": "6E7AEF68ECF44140B715C67CFCB42CC61E58F4521D98CF4FE3F2CC5FFA0DE848",
+  "size": 1231115,
+  "notes": "按钮按下去有水波纹和回弹，更新页进出也更柔和。"
 }

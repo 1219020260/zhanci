@@ -876,7 +876,7 @@ public class MainActivity extends Activity {
                 @Override
                 public void onClick(View v) {
                     startActivity(new Intent(MainActivity.this, UpdateStoryActivity.class));
-                    Ui.slideForward(MainActivity.this);
+                    Ui.updateForward(MainActivity.this);
                 }
             });
         }
@@ -892,7 +892,7 @@ public class MainActivity extends Activity {
             @Override
             public void onClick(View v) {
                 startActivity(new Intent(MainActivity.this, UpdateStoryActivity.class));
-                Ui.slideForward(MainActivity.this);
+                Ui.updateForward(MainActivity.this);
             }
         });
         switchReminder.setOnClickListener(new View.OnClickListener() {

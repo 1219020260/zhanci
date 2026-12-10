@@ -12,6 +12,7 @@ import com.zhanci.app.App;
 import com.zhanci.app.R;
 import com.zhanci.app.data.Store;
 import com.zhanci.app.update.UpdateInstaller;
+import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
 import com.zhanci.app.util.UpdateDownloader;
@@ -59,6 +60,11 @@ public class UpdateStoryActivity extends android.app.Activity {
         storyTitleView.setText(storyTitle);
         storyBody.setText(storyText);
 
+        Anim.pressFeedback(0.94f,
+                findViewById(R.id.btn_update_back),
+                findViewById(R.id.tv_update_menu),
+                findViewById(R.id.btn_update_close),
+                findViewById(R.id.btn_update_check));
         findViewById(R.id.btn_update_back).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -236,7 +242,7 @@ public class UpdateStoryActivity extends android.app.Activity {
         if (downloadDialog != null) {
             downloadDialog.dismiss();
         }
-        Ui.slideBack(this);
+        overridePendingTransition(R.anim.fade_in, R.anim.update_exit);
         finish();
     }
 

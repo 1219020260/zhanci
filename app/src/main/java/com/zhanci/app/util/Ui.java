@@ -248,6 +248,13 @@ public final class Ui {
         }
     }
 
+    public static void updateForward(Activity activity) {
+        try {
+            activity.overridePendingTransition(R.anim.update_enter, R.anim.fade_out);
+        } catch (Exception ignored) {
+        }
+    }
+
     public static void slideBack(Activity activity) {
         try {
             activity.overridePendingTransition(R.anim.slide_in_left, R.anim.fade_in);
