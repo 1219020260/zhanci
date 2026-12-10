@@ -1,10 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "1.11.10",
-  "latestTag": "v1.11.10",
+  "versionCode": 28,
+  "versionName": "1.11.11",
+  "latestTag": "v1.11.11",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.10.apk",
-  "sha256": "E3E0CD2473B56B6516D1C2D776D4009B69BE816038209FF12D5D07BE8FECD697",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.11.apk",
+  "sha256": "F4E8D5D9178E8BC454CEA64446A568D03055296B7516253FB0996E87952FA191",
   "size": 1226878,
-  "notes": "小词有了一间更新客厅：深色极光、大版本号，还有完整的小故事。"
+  "notes": "点「检查更新」不再弹小窗，直接走进小词的更新客厅。"
 }

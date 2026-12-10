@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">词芽</string>
     <string name="app_slogan">每天，长出一个新词</string>
-    <string name="app_version">1.11.10</string>
+    <string name="app_version">1.11.11</string>
     <string name="update_notice_title">安全与隐私更新</string>
     <string name="update_notice_sub">词芽 v%1$s · 请阅读后继续</string>
     <string name="update_notice_update_title">本次更新</string>

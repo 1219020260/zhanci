@@ -891,7 +891,8 @@ public class MainActivity extends Activity {
         rowCheckUpdate.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                checkForUpdate();
+                startActivity(new Intent(MainActivity.this, UpdateStoryActivity.class));
+                Ui.slideForward(MainActivity.this);
             }
         });
         switchReminder.setOnClickListener(new View.OnClickListener() {
