@@ -701,6 +701,14 @@
                         android:textSize="10sp" />
                 </LinearLayout>
 
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right"
+                    android:tint="@color/text_tertiary" />
+            </LinearLayout>
+
             <View
                 style="@style/Widget.ZhanCi.Divider"
                 android:importantForAccessibility="no" />
@@ -747,14 +755,6 @@
                         android:textColor="@color/text_tertiary"
                         android:textSize="11sp" />
                 </LinearLayout>
-
-                <ImageView
-                    android:layout_width="18dp"
-                    android:layout_height="18dp"
-                    android:importantForAccessibility="no"
-                    android:src="@drawable/ic_chevron_right"
-                    android:tint="@color/text_tertiary" />
-            </LinearLayout>
 
                 <ImageView
                     android:layout_width="18dp"

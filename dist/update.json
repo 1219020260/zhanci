@@ -1,10 +1,10 @@
 {
-  "versionCode": 100,
-  "versionName": "1.11.13",
-  "latestTag": "v1.11.13",
+  "versionCode": 101,
+  "versionName": "1.11.14",
+  "latestTag": "v1.11.14",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.13.apk",
-  "sha256": "FB9A380A39675C270D11359BB637E48C6DED56CE363C2E1608163AFBA57D419D",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.14.apk",
+  "sha256": "71A9A603160A7EF38F59143B8D66C870D4787D7122A4133EA599395C7F4AE2C4",
   "size": 1226878,
-  "notes": "小词把门牌号直接换到 100：这次终于能顺利覆盖安装啦。"
+  "notes": "「关于与隐私」里的大空洞补好了，检查更新和更新故事两行重新排整齐。"
 }
