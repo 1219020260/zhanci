@@ -2,11 +2,11 @@
 <resources>
     <string name="app_name">WordSprout</string>
     <string name="app_slogan">A new word, every day</string>
-    <string name="app_version">1.11.29</string>
+    <string name="app_version">1.11.31</string>
     <string name="update_notice_title">Security &amp; privacy update</string>
     <string name="update_notice_sub">WordSprout v%1$s · Please read before continuing</string>
     <string name="update_notice_update_title">What\'s new</string>
-    <string name="update_notice_update_body">· Install-pipeline verification build: unique APK file + dedicated installer entry\n· Upgrade from v1.11.28 to verify the new flow\n· versionCode 2,000,000,007</string>
+    <string name="update_notice_update_body">· Redesigned update dialog: dark card, version badge, notes and verification hint\n· Keep two-step Later / Download and install\n· Removed update story; version number is bold\n· versionCode 2,000,000,009</string>
     <string name="update_notice_privacy_title">Security &amp; privacy</string>
     <string name="update_notice_privacy_body">· This app follows a local-first, minimum-necessary principle: learning records and settings are kept only on this device; no device identifiers, location, contacts, gallery, microphone, clipboard or account information is collected.\n· Network access is triggered only by your own actions: online human pronunciation, definitions for exam words not in the local deck, update checks and in-app updates; learning records are never uploaded.\n· Permissions are limited to: notifications (optional), boot broadcast, vibration, INTERNET / ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES (only to launch the system installer); no storage, location, contacts or microphone access.\n· In-app updates verify the installer\'s SHA-256, package name, version and signature; installation is completed by the system installer and never silent.\n· Hardening in this release: HTTPS only, allow-listed update links, 2 MB cap on backup import, overlay-tap protection, state flushed to disk before memory kill, debug logs removed.</string>
     <string name="update_notice_policy">View full privacy policy  ›</string>
@@ -90,8 +90,6 @@
     <string name="daily_goal">Daily goal</string>
     <string name="daily_goal_value">%1$d words / day</string>
     <string name="auto_speak">Pronounce words on open</string>
-    <string name="update_story_entry">Update story</string>
-    <string name="update_story_desc">Step into the update room and read the latest story</string>
     <string name="speech_settings">发音设置</string>
     <string name="speech_settings_desc">系统语音 / 在线真人发音 / 测试</string>
     <string name="speech_test">测试发音</string>

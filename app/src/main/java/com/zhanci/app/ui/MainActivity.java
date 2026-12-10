@@ -207,7 +207,6 @@ public class MainActivity extends Activity {
     private Switch switchAnswerSound;
     private Switch switchOnlineSpeak;
     private View rowSpeech;
-    private View rowUpdateStory;
     private View rowCheckUpdate;
     private Switch switchReminder;
     private TextView tvReminderTime;
@@ -800,7 +799,6 @@ public class MainActivity extends Activity {
         switchOnlineSpeak = panelProfile.findViewById(R.id.switch_online_speak);
         rowSpeech = panelProfile.findViewById(R.id.row_speech);
         rowCheckUpdate = panelProfile.findViewById(R.id.row_check_update);
-        rowUpdateStory = panelProfile.findViewById(R.id.row_update_story);
         panelProfile.findViewById(R.id.row_pip).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -871,15 +869,6 @@ public class MainActivity extends Activity {
                         : "已关闭在线真人发音，使用系统语音");
             }
         });
-        if (rowUpdateStory != null) {
-            rowUpdateStory.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    startActivity(new Intent(MainActivity.this, UpdateStoryActivity.class));
-                    Ui.updateForward(MainActivity.this);
-                }
-            });
-        }
         if (rowSpeech != null) {
             rowSpeech.setOnClickListener(new View.OnClickListener() {
                 @Override

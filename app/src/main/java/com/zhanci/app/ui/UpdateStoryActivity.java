@@ -26,9 +26,6 @@ import java.io.InputStreamReader;
 public class UpdateStoryActivity extends android.app.Activity {
 
     private Store store;
-    private String latestVersion = "";
-    private String storyTitle = "";
-    private String storyText = "";
     private TextView status;
     private TextView checkButton;
     private UpdateDownloader downloader;
@@ -51,16 +48,10 @@ public class UpdateStoryActivity extends android.app.Activity {
         TextView versionSub = findViewById(R.id.tv_update_version_sub);
         TextView device = findViewById(R.id.tv_update_device);
 
-        loadStory();
-        version.setText(latestVersion.isEmpty() ? currentVersion() : latestVersion);
+        version.setText(currentVersion());
         device.setText(deviceName());
         versionSub.setText("当前版本 " + currentVersion() + " · 词芽 WordSprout");
-        status.setText(compare(latestVersion, currentVersion()) > 0 ? "发现新版本" : "已是最新版本");
-
-        TextView storyTitleView = findViewById(R.id.tv_update_story_title);
-        TextView storyBody = findViewById(R.id.tv_update_story);
-        storyTitleView.setText(storyTitle);
-        storyBody.setText(storyText);
+        status.setText("当前版本");
 
         Anim.pressFeedback(0.94f,
                 findViewById(R.id.btn_update_back),
@@ -112,40 +103,6 @@ public class UpdateStoryActivity extends android.app.Activity {
         });
     }
 
-    private void loadStory() {
-        try {
-            BufferedReader reader = new BufferedReader(new InputStreamReader(
-                    getAssets().open("update_story.txt"), "UTF-8"));
-            String line;
-            StringBuilder body = new StringBuilder();
-            boolean inBody = false;
-            while ((line = reader.readLine()) != null) {
-                if (line.startsWith("version=")) {
-                    latestVersion = line.substring("version=".length()).trim();
-                } else if (line.startsWith("title=")) {
-                    storyTitle = line.substring("title=".length()).trim();
-                } else if (line.startsWith("body=")) {
-                    inBody = true;
-                    body.append(line.substring("body=".length()));
-                } else if (inBody) {
-                    body.append('\n').append(line);
-                }
-            }
-            reader.close();
-            storyText = body.toString().trim();
-        } catch (Throwable ignored) {
-        }
-        if (latestVersion.isEmpty()) {
-            latestVersion = currentVersion();
-        }
-        if (storyTitle.isEmpty()) {
-            storyTitle = "本次更新";
-        }
-        if (storyText.isEmpty()) {
-            storyText = "这次更新没有留下文字，但小词还在词芽森林里等你。";
-        }
-    }
-
     private void checkForUpdate() {
         if (store.isGuest()) {
             Ui.toast(this, "访客模式不联网，请先同意隐私政策");
@@ -180,28 +137,15 @@ public class UpdateStoryActivity extends android.app.Activity {
 
     /** 先完整展示版本号、更新说明与安装提示，用户确认后才开始下载。 */
     private void showUpdateDetails(final UpdateChecker.Result result) {
-        String notes = result.notes == null ? "" : result.notes.trim();
-        notes = notes.replace("#", "").replace("*", "").replace("`", "");
-        notes = notes.replaceAll("\n{2,}", "\n").trim();
-        if (notes.length() > 1200) {
-            notes = notes.substring(0, 1200) + "…";
-        }
-        if (notes.isEmpty()) {
-            notes = "这次更新没有附带文字说明。";
-        }
-        String message = "最新版本：" + result.latestTag
-                + "\n\n" + notes
-                + "\n\n下载后会校验 SHA-256 与签名，再调起系统安装器。";
-        OppoDialog.confirmWithCancel(this, "发现新版本", message,
-                "稍后", "下载并安装", false, new OppoDialog.OnAction() {
-                    @Override
-                    public void onAction() {
-                        pendingUpdate = null;
-                        checkButton.setClickable(false);
-                        checkButton.setText("下载中…");
-                        startDownload(result);
-                    }
-                });
+        new UpdateDetailsDialog(this, result, new UpdateDetailsDialog.Listener() {
+            @Override
+            public void onDownload() {
+                pendingUpdate = null;
+                checkButton.setClickable(false);
+                checkButton.setText("下载中…");
+                startDownload(result);
+            }
+        }).show();
     }
 
     /** 不跳浏览器：走现有下载器，下载完成后校验签名并调起系统安装器。 */
