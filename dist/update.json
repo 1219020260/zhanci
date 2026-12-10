@@ -1,10 +1,10 @@
 {
-  "versionCode": 101,
-  "versionName": "1.11.14",
-  "latestTag": "v1.11.14",
+  "versionCode": 102,
+  "versionName": "1.11.15",
+  "latestTag": "v1.11.15",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.14.apk",
-  "sha256": "71A9A603160A7EF38F59143B8D66C870D4787D7122A4133EA599395C7F4AE2C4",
-  "size": 1226878,
-  "notes": "「关于与隐私」里的大空洞补好了，检查更新和更新故事两行重新排整齐。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.15.apk",
+  "sha256": "B9E22A0FB86BDA6AF36ED1A930ED4C82A892643B3A43022A3802CF68A38A03AC",
+  "size": 1230974,
+  "notes": "答对音效降八度、磨圆高频，不再扎耳朵。"
 }
