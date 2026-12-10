@@ -1035,6 +1035,8 @@ public class MainActivity extends Activity {
                             if (store.importBackup(json)) {
                                 ReminderScheduler.schedule(MainActivity.this);
                                 Haptics.setEnabled(store.haptic());
+                                app.reloadDecks();
+                                deck = app.deck();
                                 refreshAll();
                                 Ui.toast(MainActivity.this, getString(R.string.backup_import_ok));
                             } else {

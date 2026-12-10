@@ -57,6 +57,7 @@ public class Speaker {
     private boolean warnedUnavailable;
     private boolean warnedMissingEnglish;
     private boolean onlineStarted;
+    private boolean warnedSilentAuto;
 
     /** TTS 播报结束/出错 → 释放焦点，避免焦点泄漏。 */
     private final UtteranceProgressListener progress = new UtteranceProgressListener() {
@@ -164,12 +165,11 @@ public class Speaker {
             Log.i(TAG, "skip speaking: in call");
             return false;
         }
-        if (AudioFocus.isSilent(context)) {
-            boolean userOverride = userTap && autoSpeakEnabled();
-            if (!userOverride) {
-                Log.i(TAG, "skip speaking: ringer silent");
-                return false;
-            }
+        if (AudioFocus.isSilent(context) && !userTap) {
+            // 自动朗读尊重静音；用户主动点喇叭仍然出声，便于确认发音是否正常。
+            Log.i(TAG, "skip speaking: ringer silent (auto)");
+            warnSilentAuto();
+            return false;
         }
         return true;
     }
@@ -332,6 +332,19 @@ public class Speaker {
         } catch (Throwable ignored) {
             return false;
         }
+    }
+
+    private void warnSilentAuto() {
+        if (warnedSilentAuto) {
+            return;
+        }
+        warnedSilentAuto = true;
+        main.post(new Runnable() {
+            @Override
+            public void run() {
+                Toast.makeText(context, "当前为静音模式，自动朗读已暂停；点喇叭可手动发音", Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     private void warnUnavailable() {

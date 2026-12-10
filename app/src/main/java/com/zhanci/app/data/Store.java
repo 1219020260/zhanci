@@ -952,6 +952,11 @@ public class Store {
                 o.put("s", ds.seconds);
                 d.put(e.getKey(), o);
             }
+            try {
+                root.put("custom_decks", new JSONArray(sp.getString("custom_decks", "[]")));
+            } catch (Throwable ignored) {
+                root.put("custom_decks", new JSONArray());
+            }
             root.put("states", st);
             root.put("days", d);
             return root.toString(2);
@@ -1037,6 +1042,10 @@ public class Store {
                     long time = wtt == null ? 0L : wtt.optLong(term, 0L);
                     wrongTimes.put(term, time > 0L ? time : now);
                 }
+            }
+            JSONArray customDecks = root.optJSONArray("custom_decks");
+            if (customDecks != null) {
+                sp.edit().putString("custom_decks", customDecks.toString()).apply();
             }
             saveMeta();
             saveStates();
