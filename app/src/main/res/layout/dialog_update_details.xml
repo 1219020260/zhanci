@@ -92,13 +92,37 @@
             android:overScrollMode="never"
             android:scrollbars="none">
 
-            <TextView
-                android:id="@+id/tv_update_dialog_notes"
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:lineSpacingMultiplier="1.45"
-                android:textColor="#E1DAEE"
-                android:textSize="14sp" />
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_update_dialog_notes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingMultiplier="1.45"
+                    android:textColor="#E1DAEE"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tv_update_dialog_story_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:fontFamily="sans-serif-black"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/tv_update_dialog_story"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingMultiplier="1.5"
+                    android:textColor="#BDB4D0"
+                    android:textSize="13sp" />
+            </LinearLayout>
         </ScrollView>
 
         <TextView

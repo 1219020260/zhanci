@@ -14,6 +14,7 @@ import android.widget.TextView;
 import com.zhanci.app.R;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.UpdateChecker;
+import com.zhanci.app.util.UpdateStoryContent;
 
 /** 暗色更新详情弹窗：版本、更新内容、校验说明与操作按钮。 */
 public final class UpdateDetailsDialog {
@@ -25,7 +26,7 @@ public final class UpdateDetailsDialog {
     private final Dialog dialog;
 
     public UpdateDetailsDialog(final Activity activity, UpdateChecker.Result result,
-                               final Listener listener) {
+                               UpdateStoryContent content, final Listener listener) {
         dialog = new Dialog(activity);
         dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
         dialog.setContentView(R.layout.dialog_update_details);
@@ -55,6 +56,16 @@ public final class UpdateDetailsDialog {
             notes = "这次更新没有附带额外说明。";
         }
         notesView.setText(notes);
+
+        TextView storyTitle = dialog.findViewById(R.id.tv_update_dialog_story_title);
+        TextView storyBody = dialog.findViewById(R.id.tv_update_dialog_story);
+        if (content != null && !content.story.isEmpty()) {
+            storyTitle.setText(content.title);
+            storyBody.setText(content.story);
+        } else {
+            storyTitle.setVisibility(View.GONE);
+            storyBody.setVisibility(View.GONE);
+        }
 
         View close = dialog.findViewById(R.id.btn_update_dialog_close);
         View later = dialog.findViewById(R.id.btn_update_dialog_later);

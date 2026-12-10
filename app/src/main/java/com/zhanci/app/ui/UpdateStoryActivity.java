@@ -16,6 +16,7 @@ import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
 import com.zhanci.app.util.UpdateDiagnostics;
+import com.zhanci.app.util.UpdateStoryContent;
 import com.zhanci.app.util.UpdateDownloader;
 
 import java.io.BufferedReader;
@@ -30,6 +31,7 @@ public class UpdateStoryActivity extends android.app.Activity {
     private TextView checkButton;
     private UpdateDownloader downloader;
     private UpdateDownloadDialog downloadDialog;
+    private UpdateStoryContent storyContent;
     private UpdateChecker.Result pendingUpdate;
 
     @Override
@@ -51,6 +53,11 @@ public class UpdateStoryActivity extends android.app.Activity {
         version.setText(currentVersion());
         device.setText(deviceName());
         versionSub.setText("当前版本 " + currentVersion() + " · 词芽 WordSprout");
+        storyContent = UpdateStoryContent.load(this);
+        ((TextView) findViewById(R.id.tv_update_log)).setText(
+                storyContent.log.isEmpty() ? "本次更新没有附带日志。" : storyContent.log);
+        ((TextView) findViewById(R.id.tv_update_story_title)).setText(storyContent.title);
+        ((TextView) findViewById(R.id.tv_update_story)).setText(storyContent.story);
         status.setText("当前版本");
 
         Anim.pressFeedback(0.94f,
@@ -137,7 +144,7 @@ public class UpdateStoryActivity extends android.app.Activity {
 
     /** 先完整展示版本号、更新说明与安装提示，用户确认后才开始下载。 */
     private void showUpdateDetails(final UpdateChecker.Result result) {
-        new UpdateDetailsDialog(this, result, new UpdateDetailsDialog.Listener() {
+        new UpdateDetailsDialog(this, result, storyContent, new UpdateDetailsDialog.Listener() {
             @Override
             public void onDownload() {
                 pendingUpdate = null;
