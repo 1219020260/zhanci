@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "1.11.8",
-  "latestTag": "v1.11.8",
+  "versionCode": 26,
+  "versionName": "1.11.9",
+  "latestTag": "v1.11.9",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.8.apk",
-  "sha256": "A43FAF9252FF93681BFF1B27995252A2D59B453DDE4F38BA8721670ED79A3537",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.9.apk",
+  "sha256": "530520A3CE07AA19E3F837C2CAE8E85D980B5D367625C56C3FCE6A964FA7227A",
   "size": 1218535,
-  "notes": "小词换了个新门牌号：这次没有新功能，只是立下规矩——以后每次改动，都要换版本号。"
+  "notes": "更新源不再被缓存骗了：检查更新时会强制拿最新清单。"
 }

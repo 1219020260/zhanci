@@ -95,7 +95,7 @@ public final class UpdateChecker {
     private static Result checkGitee(Context context) {
         HttpURLConnection connection = null;
         try {
-            URL url = new URL(GITEE_MANIFEST);
+            URL url = new URL(GITEE_MANIFEST + "?t=" + System.currentTimeMillis());
             connection = (HttpURLConnection) url.openConnection();
             connection.setConnectTimeout(6000);
             connection.setReadTimeout(6000);
