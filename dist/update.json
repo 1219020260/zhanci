@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "1.11.5",
-  "latestTag": "v1.11.5",
+  "versionCode": 23,
+  "versionName": "1.11.6",
+  "latestTag": "v1.11.6",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.5.apk",
-  "sha256": "C2031701AC9CC3C9E6B2139B95C96B5723E4E6CDD18B68C0C61A69DBA20663BE",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.6.apk",
+  "sha256": "01357A0325BAA4140A81108430109F4410B20D84DE6CCB3770D4AC60D746B797",
   "size": 1025552,
-  "notes": "小词在静音模式下差点失声，现已找回嗓子：发音只看媒体音量，勾选自动朗读就会开口。"
+  "notes": "小词换了新号码，故事继续：铃声静音不再拦它开口；自定义词书也能一起搬家。"
 }
