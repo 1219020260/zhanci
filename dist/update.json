@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "1.11.12",
-  "latestTag": "v1.11.12",
+  "versionCode": 100,
+  "versionName": "1.11.13",
+  "latestTag": "v1.11.13",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.12.apk",
-  "sha256": "1A148B8FB5A514CECFA8E18F0A90C3083202829FB8E7CE6F336309B12FDC4595",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.13.apk",
+  "sha256": "FB9A380A39675C270D11359BB637E48C6DED56CE363C2E1608163AFBA57D419D",
   "size": 1226878,
-  "notes": "这次更新源不再看缓存脸色：清单直接走 Gitee API，拿到的就是最新版。"
+  "notes": "小词把门牌号直接换到 100：这次终于能顺利覆盖安装啦。"
 }
