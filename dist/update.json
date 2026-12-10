@@ -1,10 +1,10 @@
 {
-  "versionCode": 102,
-  "versionName": "1.11.15",
-  "latestTag": "v1.11.15",
+  "versionCode": 103,
+  "versionName": "1.11.16",
+  "latestTag": "v1.11.16",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.15.apk",
-  "sha256": "B9E22A0FB86BDA6AF36ED1A930ED4C82A892643B3A43022A3802CF68A38A03AC",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.16.apk",
+  "sha256": "93BDE39EA152A6F599F7B5CE46B6D0E46784ECCDF599CDDF15437A16300F079F",
   "size": 1230974,
-  "notes": "答对音效降八度、磨圆高频，不再扎耳朵。"
+  "notes": "更新页直接下载安装，不再跳浏览器；背景换成星夜与山脊。"
 }

@@ -11,10 +11,13 @@ import android.widget.TextView;
 import com.zhanci.app.App;
 import com.zhanci.app.R;
 import com.zhanci.app.data.Store;
+import com.zhanci.app.update.UpdateInstaller;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
+import com.zhanci.app.util.UpdateDownloader;
 
 import java.io.BufferedReader;
+import java.io.File;
 import java.io.InputStreamReader;
 
 /** 软件更新二级页：大版本号、当前版本卡片与最新一次更新的故事。 */
@@ -23,9 +26,11 @@ public class UpdateStoryActivity extends android.app.Activity {
     private Store store;
     private String latestVersion = "";
     private String storyTitle = "";
-    private String pendingDownloadUrl = null;
+    private String storyText = "";
     private TextView status;
     private TextView checkButton;
+    private UpdateDownloader downloader;
+    private UpdateDownloadDialog downloadDialog;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -84,16 +89,10 @@ public class UpdateStoryActivity extends android.app.Activity {
         checkButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                if (pendingDownloadUrl != null) {
-                    openUrl(pendingDownloadUrl);
-                    return;
-                }
                 checkForUpdate();
             }
         });
     }
-
-    private String storyText = "";
 
     private void loadStory() {
         try {
@@ -134,7 +133,6 @@ public class UpdateStoryActivity extends android.app.Activity {
             Ui.toast(this, "访客模式不联网，请先同意隐私政策");
             return;
         }
-        pendingDownloadUrl = null;
         checkButton.setClickable(false);
         checkButton.setText("检查中…");
         status.setText("正在检查更新…");
@@ -149,15 +147,95 @@ public class UpdateStoryActivity extends android.app.Activity {
                     status.setText("已是最新版本");
                     checkButton.setText("再检查一次");
                 } else {
-                    pendingDownloadUrl = result.latestUrl;
                     status.setText("发现新版本 " + result.latestTag);
-                    checkButton.setText("去下载");
+                    checkButton.setText("下载中…");
+                    startDownload(result);
                 }
             }
         });
     }
 
+    /** 不跳浏览器：走现有下载器，下载完成后校验签名并调起系统安装器。 */
+    private void startDownload(final UpdateChecker.Result result) {
+        if (result == null || result.apkUrl == null || result.apkSha256 == null) {
+            checkButton.setClickable(true);
+            checkButton.setText("检查更新");
+            OppoDialog.message(this, "更新失败", "这个版本没有可用的安装包");
+            return;
+        }
+        if (downloader != null) {
+            downloader.cancel();
+        }
+        if (downloadDialog != null && downloadDialog.isShowing()) {
+            downloadDialog.dismiss();
+        }
+        checkButton.setClickable(false);
+        downloadDialog = new UpdateDownloadDialog(this, result.latestTag,
+                new UpdateDownloadDialog.Listener() {
+                    @Override
+                    public void onCancel() {
+                        if (downloader != null) {
+                            downloader.cancel();
+                        }
+                        checkButton.setClickable(true);
+                        checkButton.setText("检查更新");
+                        Ui.toast(UpdateStoryActivity.this, "已取消更新");
+                    }
+                });
+        downloadDialog.show();
+        downloader = new UpdateDownloader();
+        downloader.download(this, result.apkUrl, result.apkSha256, result.apkSize,
+                new UpdateDownloader.Callback() {
+                    @Override
+                    public void onProgress(int percent) {
+                        if (downloadDialog != null && downloadDialog.isShowing()) {
+                            downloadDialog.setProgress(percent);
+                        }
+                    }
+
+                    @Override
+                    public void onSuccess(File apk) {
+                        if (downloadDialog != null) {
+                            downloadDialog.setProgress(100);
+                            downloadDialog.setStatus(R.string.update_download_verifying);
+                            downloadDialog.dismiss();
+                        }
+                        UpdateInstaller.verifyAndOpen(UpdateStoryActivity.this, apk,
+                                new UpdateInstaller.Callback() {
+                                    @Override
+                                    public void onLaunched() {
+                                    }
+
+                                    @Override
+                                    public void onFailure(String message) {
+                                        checkButton.setClickable(true);
+                                        checkButton.setText("检查更新");
+                                        OppoDialog.message(UpdateStoryActivity.this,
+                                                getString(R.string.update_install_failed), message);
+                                    }
+                                });
+                    }
+
+                    @Override
+                    public void onFailure(String message) {
+                        if (downloadDialog != null) {
+                            downloadDialog.dismiss();
+                        }
+                        checkButton.setClickable(true);
+                        checkButton.setText("重新下载");
+                        OppoDialog.message(UpdateStoryActivity.this,
+                                getString(R.string.update_download_failed), message);
+                    }
+                });
+    }
+
     private void finishPage() {
+        if (downloader != null) {
+            downloader.cancel();
+        }
+        if (downloadDialog != null) {
+            downloadDialog.dismiss();
+        }
         finish();
         Ui.slideBack(this);
     }
