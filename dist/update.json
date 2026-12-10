@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "1.11.7",
-  "latestTag": "v1.11.7",
+  "versionCode": 25,
+  "versionName": "1.11.8",
+  "latestTag": "v1.11.8",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.7.apk",
-  "sha256": "719D785DD7E6F02970C4BF834130C9033CFACD34B3E30EC38FB5047006A72CFE",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.8.apk",
+  "sha256": "A43FAF9252FF93681BFF1B27995252A2D59B453DDE4F38BA8721670ED79A3537",
   "size": 1218535,
-  "notes": "答题时多了两颗会发光的音效：答对上行铃音，答错轻柔下行；可在「我的」里关掉。"
+  "notes": "小词换了个新门牌号：这次没有新功能，只是立下规矩——以后每次改动，都要换版本号。"
 }
