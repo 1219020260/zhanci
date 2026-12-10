@@ -1,10 +1,10 @@
 {
-  "versionCode": 105,
-  "versionName": "1.11.18",
-  "latestTag": "v1.11.18",
+  "versionCode": 106,
+  "versionName": "1.11.19",
+  "latestTag": "v1.11.19",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.18.apk",
-  "sha256": "6E7AEF68ECF44140B715C67CFCB42CC61E58F4521D98CF4FE3F2CC5FFA0DE848",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.19.apk",
+  "sha256": "09F935B9EF94331EDF9BF2EB3670713DF0B9952A5C7E9C03709F069A780CBD3D",
   "size": 1231115,
-  "notes": "按钮按下去有水波纹和回弹，更新页进出也更柔和。"
+  "notes": "顶部返回和更多按钮固定住了，页面内容自己滚。"
 }
