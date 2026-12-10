@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000006,
-  "versionName": "1.11.28",
-  "latestTag": "v1.11.28",
+  "versionCode": 2000000007,
+  "versionName": "1.11.29",
+  "latestTag": "v1.11.29",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.28.apk",
-  "sha256": "47FECDB69D95615ABE4493C97C134398BEDEC32C2C2830E9E28C5B02228D0E4C",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.29.apk",
+  "sha256": "6C22F96A190A3F236A7195177A332EF49794531BD181059610DE916FF5555311",
   "size": 1235211,
-  "notes": "唯一文件名 + 专用安装入口，测试系统安装器是否仍误判。"
+  "notes": "从 v1.11.28 升到本版，验证唯一文件与专用安装入口。"
 }
