@@ -18,6 +18,7 @@ import android.widget.TextView;
 import com.zhanci.app.R;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
+import com.zhanci.app.view.NoticeIconView;
 
 /**
  * 每次版本更新后的必读确认：第一页更新日志，第二页安全与隐私。
@@ -43,7 +44,7 @@ public final class UpdateNoticeDialog {
     private Dialog dialog;
     private View root;
     private ScrollView bodyScroll;
-    private TextView icon;
+    private NoticeIconView icon;
     private TextView title;
     private TextView sub;
     private TextView step;
@@ -70,7 +71,7 @@ public final class UpdateNoticeDialog {
         root = LayoutInflater.from(activity).inflate(R.layout.dialog_update_notice, null);
         dialog.setContentView(root);
         bodyScroll = root.findViewById(R.id.notice_scroll);
-        icon = root.findViewById(R.id.tv_notice_icon);
+        icon = root.findViewById(R.id.notice_icon);
         title = root.findViewById(R.id.tv_notice_title);
         sub = root.findViewById(R.id.tv_notice_sub);
         step = root.findViewById(R.id.tv_notice_step);
@@ -152,7 +153,7 @@ public final class UpdateNoticeDialog {
     private void showPage(int target) {
         page = target;
         if (target == 0) {
-            icon.setText("🌱");
+            icon.setMode(0);
             title.setText(R.string.update_notice_update_title);
             body.setText(R.string.update_notice_update_body);
             step.setText("1 / 2");
@@ -160,7 +161,7 @@ public final class UpdateNoticeDialog {
             back.setText(R.string.update_notice_decline);
             primary.setText(R.string.update_notice_next);
         } else {
-            icon.setText("🛡️");
+            icon.setMode(1);
             title.setText(R.string.update_notice_title);
             body.setText(R.string.update_notice_privacy_body);
             step.setText("2 / 2");

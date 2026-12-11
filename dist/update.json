@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000016,
-  "versionName": "1.11.38",
-  "latestTag": "v1.11.38",
+  "versionCode": 2000000017,
+  "versionName": "1.11.39",
+  "latestTag": "v1.11.39",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.38.apk",
-  "sha256": "6423AAC922B5C1A440A40A5EE5A66183068ECC47FD544D3B3C2DD3DCBA23A2A0",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.39.apk",
+  "sha256": "5B0D88429CAE3094A699CA4B0D27068F3B753FA929DAC9330E7FCE4F6FD62A01",
   "size": 1243961,
-  "notes": "安全协议第一句固定为隐私首要任务。"
+  "notes": "更新提示顶部加入动态嫩芽/盾牌图标。"
 }
