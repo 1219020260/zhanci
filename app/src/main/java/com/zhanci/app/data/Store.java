@@ -30,7 +30,7 @@ import java.util.TreeMap;
 
 public class Store {
 
-    public static final int MAX_LEVEL = 6;
+    public static final int MAX_LEVEL = Srs.MAX_LEVEL;
     private static final String PREFS = "zhanci";
     private static final String KEY_BOOKMARKS = "bookmarks";
     private static final String KEY_BOOKMARKS_ORDER = "bookmarks_order";
@@ -606,10 +606,11 @@ public class Store {
 
     public int dueCount(Deck deck) {
         int t = today();
+        long now = System.currentTimeMillis();
         int count = 0;
         for (Word w : deck.words) {
             WordState s = states.get(w.term);
-            if (s != null && s.isLearned() && s.due <= t) {
+            if (s != null && s.isLearned() && s.isDue(now, t)) {
                 count++;
             }
         }
@@ -618,10 +619,11 @@ public class Store {
 
     public List<Word> dueWords(Deck deck, int limit) {
         int t = today();
+        long now = System.currentTimeMillis();
         List<Word> list = new ArrayList<>();
         for (Word w : deck.words) {
             WordState s = states.get(w.term);
-            if (s != null && s.isLearned() && s.due <= t) {
+            if (s != null && s.isLearned() && s.isDue(now, t)) {
                 list.add(w);
             }
         }
@@ -851,7 +853,9 @@ public class Store {
             if (st.level < 1) {
                 st.level = 1;
             }
-            st.due = t + Srs.adaptiveInterval(st, st.level);
+            long now = System.currentTimeMillis();
+            st.dueAt = Srs.nextDueAt(now, st.level);
+            st.due = t + Srs.intervalOf(st.level) - 1;
             // 答对即视为已纠正：移出错题本
             boolean hadTerm = wrongTerms.remove(word.term);
             boolean hadTime = wrongTimes.remove(word.term) != null;
@@ -860,8 +864,10 @@ public class Store {
             }
         } else {
             st.wrong++;
-            st.level = Srs.nextLevel(st.level, false);
-            st.due = t + 1;
+            st.level = 1;
+            long now = System.currentTimeMillis();
+            st.dueAt = now + Srs.intervalMinutes(1) * 60_000L;
+            st.due = t;
             // 答错：加入错题本并记录最近错误时间
             wrongTerms.add(word.term);
             wrongTimes.put(word.term, System.currentTimeMillis());

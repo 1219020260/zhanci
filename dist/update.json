@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000020,
-  "versionName": "1.11.42",
-  "latestTag": "v1.11.42",
+  "versionCode": 2000000021,
+  "versionName": "1.11.43",
+  "latestTag": "v1.11.43",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.42.apk",
-  "sha256": "34611EB219C07FE0D152EAACE358A851B8E4EB4F7D7BEB571224B6487E426ED5",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.43.apk",
+  "sha256": "EDBCB1FD523C21A7D1E588C98DE626AB12CC3A4A5D7F52F088D5F13D5CCC90F2",
   "size": 1432853,
-  "notes": "新增《考研大纲 5500》词书，5490 词/110 页。"
+  "notes": "复习调度改为艾宾浩斯节点；考研大纲5500适用。"
 }

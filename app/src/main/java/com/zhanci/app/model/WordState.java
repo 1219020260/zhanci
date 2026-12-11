@@ -7,13 +7,21 @@ public class WordState {
 
     public int level;
     public int due;
+    public long dueAt;
     public int seen;
     public int correct;
     public int wrong;
     public long last;
 
     public boolean isMastered() {
-        return level >= 5;
+        return level >= 8;
+    }
+
+    public boolean isDue(long now, int today) {
+        if (dueAt > 0L) {
+            return dueAt <= now;
+        }
+        return due <= today;
     }
 
     public boolean isLearned() {
@@ -25,6 +33,7 @@ public class WordState {
         try {
             o.put("l", level);
             o.put("d", due);
+            o.put("a", dueAt);
             o.put("s", seen);
             o.put("c", correct);
             o.put("w", wrong);
@@ -38,6 +47,7 @@ public class WordState {
         WordState s = new WordState();
         s.level = o.optInt("l", 0);
         s.due = o.optInt("d", 0);
+        s.dueAt = o.optLong("a", 0L);
         s.seen = o.optInt("s", 0);
         s.correct = o.optInt("c", 0);
         s.wrong = o.optInt("w", 0);
