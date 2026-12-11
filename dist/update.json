@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000012,
-  "versionName": "1.11.34",
-  "latestTag": "v1.11.34",
+  "versionCode": 2000000013,
+  "versionName": "1.11.35",
+  "latestTag": "v1.11.35",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.34.apk",
-  "sha256": "C49157E4D3CEF70834ABAE6D95C90AB5AD6EC635D27C29C6E4BF338B71E0D81C",
-  "size": 1239624,
-  "notes": "更新弹窗内容固定高度滚动，按钮始终可见。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.35.apk",
+  "sha256": "AB774F735FCDE47121B0577642AB72CF02EEDB010887443F79AFEA5F3EE2B832",
+  "size": 1239787,
+  "notes": "顶部横条改为渐隐雾面，按钮更轻。"
 }

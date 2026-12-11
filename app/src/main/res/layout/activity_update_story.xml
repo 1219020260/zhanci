@@ -17,21 +17,20 @@
             android:id="@+id/update_top_bar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="68dp"
-            android:background="#66070A14"
-            android:elevation="6dp"
+            android:minHeight="64dp"
+            android:background="@drawable/bg_update_top_scrim"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingLeft="16dp"
-            android:paddingTop="8dp"
-            android:paddingRight="16dp"
-            android:paddingBottom="8dp">
+            android:paddingLeft="18dp"
+            android:paddingTop="6dp"
+            android:paddingRight="18dp"
+            android:paddingBottom="12dp">
 
             <TextView
                 android:id="@+id/btn_update_back"
-                android:layout_width="44dp"
-                android:layout_height="44dp"
-                android:background="@drawable/bg_update_top"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_update_top_soft"
                 android:clickable="true"
                 android:contentDescription="返回"
                 android:focusable="true"
@@ -52,9 +51,9 @@
 
             <TextView
                 android:id="@+id/tv_update_menu"
-                android:layout_width="44dp"
-                android:layout_height="44dp"
-                android:background="@drawable/bg_update_top"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_update_top_soft"
                 android:clickable="true"
                 android:contentDescription="更多"
                 android:focusable="true"
