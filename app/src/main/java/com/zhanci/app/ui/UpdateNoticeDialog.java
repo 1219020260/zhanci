@@ -1,6 +1,7 @@
 package com.zhanci.app.ui;
 
 import android.app.Activity;
+import android.animation.ValueAnimator;
 import android.app.Dialog;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
@@ -12,13 +13,13 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.view.animation.AccelerateDecelerateInterpolator;
 import android.widget.FrameLayout;
+import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
 import com.zhanci.app.R;
 import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
-import com.zhanci.app.view.NoticeIconView;
 
 /**
  * 每次版本更新后的必读确认：第一页更新日志，第二页安全与隐私。
@@ -44,7 +45,8 @@ public final class UpdateNoticeDialog {
     private Dialog dialog;
     private View root;
     private ScrollView bodyScroll;
-    private NoticeIconView icon;
+    private ImageView icon;
+    private ValueAnimator iconAnimator;
     private TextView title;
     private TextView sub;
     private TextView step;
@@ -117,6 +119,7 @@ public final class UpdateNoticeDialog {
         });
         Anim.pressFeedback(primary, back, policy);
         showPage(0);
+        startIconAnimation();
 
         ViewGroup.LayoutParams rootParams = root.getLayoutParams();
         if (rootParams instanceof FrameLayout.LayoutParams) {
@@ -153,7 +156,7 @@ public final class UpdateNoticeDialog {
     private void showPage(int target) {
         page = target;
         if (target == 0) {
-            icon.setMode(0);
+            icon.setImageResource(R.drawable.ic_notice_leaf);
             title.setText(R.string.update_notice_update_title);
             body.setText(R.string.update_notice_update_body);
             step.setText("1 / 2");
@@ -161,7 +164,7 @@ public final class UpdateNoticeDialog {
             back.setText(R.string.update_notice_decline);
             primary.setText(R.string.update_notice_next);
         } else {
-            icon.setMode(1);
+            icon.setImageResource(R.drawable.ic_notice_shield);
             title.setText(R.string.update_notice_title);
             body.setText(R.string.update_notice_privacy_body);
             step.setText("2 / 2");
@@ -172,21 +175,37 @@ public final class UpdateNoticeDialog {
         if (bodyScroll != null) {
             bodyScroll.scrollTo(0, 0);
         }
-        Anim.pop(icon);
-        icon.animate().cancel();
+    }
+
+    private void startIconAnimation() {
+        if (icon == null) {
+            return;
+        }
+        if (iconAnimator != null) {
+            iconAnimator.cancel();
+        }
+        icon.setScaleX(1f);
+        icon.setScaleY(1f);
         icon.setTranslationY(0f);
-        icon.animate().translationY(-Ui.dp(activity, 4f))
-                .setDuration(Anim.isEnabled(activity) ? 520L : 1L)
-                .setInterpolator(new AccelerateDecelerateInterpolator())
-                .withEndAction(new Runnable() {
-                    @Override
-                    public void run() {
-                        icon.animate().translationY(0f)
-                                .setDuration(Anim.isEnabled(activity) ? 620L : 1L)
-                                .setInterpolator(new AccelerateDecelerateInterpolator())
-                                .start();
-                    }
-                }).start();
+        if (!Anim.isEnabled(activity)) {
+            return;
+        }
+        iconAnimator = ValueAnimator.ofFloat(0f, 1f);
+        iconAnimator.setDuration(1700L);
+        iconAnimator.setRepeatCount(ValueAnimator.INFINITE);
+        iconAnimator.setRepeatMode(ValueAnimator.REVERSE);
+        iconAnimator.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() {
+            @Override
+            public void onAnimationUpdate(ValueAnimator animation) {
+                float value = (float) animation.getAnimatedValue();
+                float scale = 1f + 0.055f * value;
+                icon.setScaleX(scale);
+                icon.setScaleY(scale);
+                icon.setTranslationY(-Ui.dp(activity, 3f) * value);
+                icon.setAlpha(0.88f + 0.12f * value);
+            }
+        });
+        iconAnimator.start();
     }
 
     private void applyWidth(Window window) {
@@ -248,6 +267,10 @@ public final class UpdateNoticeDialog {
     }
 
     public void dismiss() {
+        if (iconAnimator != null) {
+            iconAnimator.cancel();
+            iconAnimator = null;
+        }
         if (dialog != null && dialog.isShowing()) {
             dialog.dismiss();
         }

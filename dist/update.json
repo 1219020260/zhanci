@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000018,
-  "versionName": "1.11.40",
-  "latestTag": "v1.11.40",
+  "versionCode": 2000000019,
+  "versionName": "1.11.41",
+  "latestTag": "v1.11.41",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.40.apk",
-  "sha256": "69CD2F63CFB13C306A27383A991AFD02E1BF4A2073F0AD59D4B934D3BFFC306A",
-  "size": 1243961,
-  "notes": "下载进度弹窗加入动态图标并重排。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.41.apk",
+  "sha256": "51351266090F94EB33931E197F62A1D595F008E72806D1262CBFDFCF903CCA04",
+  "size": 1248465,
+  "notes": "动态标志改为矢量图+属性动画；按钮统一水波纹反馈。"
 }

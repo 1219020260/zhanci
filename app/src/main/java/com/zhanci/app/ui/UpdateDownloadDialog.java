@@ -1,6 +1,7 @@
 package com.zhanci.app.ui;
 
 import android.app.Activity;
+import android.animation.ValueAnimator;
 import android.app.Dialog;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
@@ -8,12 +9,12 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
+import android.widget.ImageView;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
 import com.zhanci.app.R;
 import com.zhanci.app.util.Anim;
-import com.zhanci.app.view.NoticeIconView;
 
 /** 应用内下载更新 APK 的进度弹窗（不透明、不可点外部关闭）。 */
 public final class UpdateDownloadDialog {
@@ -28,6 +29,7 @@ public final class UpdateDownloadDialog {
     private Dialog dialog;
     private ProgressBar progress;
     private TextView status;
+    private ValueAnimator iconAnimator;
 
     public UpdateDownloadDialog(Activity activity, String version, Listener listener) {
         this.activity = activity;
@@ -58,10 +60,29 @@ public final class UpdateDownloadDialog {
         }
         ((TextView) root.findViewById(R.id.tv_download_title))
                 .setText(activity.getString(R.string.update_download_title, version));
-        ((NoticeIconView) root.findViewById(R.id.download_icon)).setMode(0);
+        final ImageView icon = root.findViewById(R.id.download_icon);
+        icon.setImageResource(R.drawable.ic_notice_leaf);
+        if (Anim.isEnabled(activity)) {
+            iconAnimator = ValueAnimator.ofFloat(0f, 1f);
+            iconAnimator.setDuration(1500L);
+            iconAnimator.setRepeatCount(ValueAnimator.INFINITE);
+            iconAnimator.setRepeatMode(ValueAnimator.REVERSE);
+            iconAnimator.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() {
+                @Override
+                public void onAnimationUpdate(ValueAnimator animation) {
+                    float v = (float) animation.getAnimatedValue();
+                    icon.setScaleX(1f + 0.055f * v);
+                    icon.setScaleY(1f + 0.055f * v);
+                    icon.setTranslationY(-v * 2.5f * activity.getResources().getDisplayMetrics().density);
+                    icon.setAlpha(0.88f + 0.12f * v);
+                }
+            });
+            iconAnimator.start();
+        }
         status = root.findViewById(R.id.tv_download_status);
         progress = root.findViewById(R.id.update_progress);
         status.setText(R.string.update_download_preparing);
+        Anim.pressFeedback(root.findViewById(R.id.btn_download_cancel));
         root.findViewById(R.id.btn_download_cancel).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -101,6 +122,10 @@ public final class UpdateDownloadDialog {
     }
 
     public void dismiss() {
+        if (iconAnimator != null) {
+            iconAnimator.cancel();
+            iconAnimator = null;
+        }
         if (dialog != null && dialog.isShowing()) {
             dialog.dismiss();
         }
