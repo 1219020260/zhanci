@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000017,
-  "versionName": "1.11.39",
-  "latestTag": "v1.11.39",
+  "versionCode": 2000000018,
+  "versionName": "1.11.40",
+  "latestTag": "v1.11.40",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.39.apk",
-  "sha256": "5B0D88429CAE3094A699CA4B0D27068F3B753FA929DAC9330E7FCE4F6FD62A01",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.40.apk",
+  "sha256": "69CD2F63CFB13C306A27383A991AFD02E1BF4A2073F0AD59D4B934D3BFFC306A",
   "size": 1243961,
-  "notes": "更新提示顶部加入动态嫩芽/盾牌图标。"
+  "notes": "下载进度弹窗加入动态图标并重排。"
 }

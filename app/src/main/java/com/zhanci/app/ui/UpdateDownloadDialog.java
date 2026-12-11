@@ -13,6 +13,7 @@ import android.widget.TextView;
 
 import com.zhanci.app.R;
 import com.zhanci.app.util.Anim;
+import com.zhanci.app.view.NoticeIconView;
 
 /** 应用内下载更新 APK 的进度弹窗（不透明、不可点外部关闭）。 */
 public final class UpdateDownloadDialog {
@@ -57,6 +58,7 @@ public final class UpdateDownloadDialog {
         }
         ((TextView) root.findViewById(R.id.tv_download_title))
                 .setText(activity.getString(R.string.update_download_title, version));
+        ((NoticeIconView) root.findViewById(R.id.download_icon)).setMode(0);
         status = root.findViewById(R.id.tv_download_status);
         progress = root.findViewById(R.id.update_progress);
         status.setText(R.string.update_download_preparing);
