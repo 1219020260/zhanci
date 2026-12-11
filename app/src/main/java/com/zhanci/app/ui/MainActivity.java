@@ -59,6 +59,7 @@ import com.zhanci.app.util.Input;
 import com.zhanci.app.util.SoundFx;
 import com.zhanci.app.util.Ui;
 import com.zhanci.app.util.UpdateChecker;
+import com.zhanci.app.util.UpdateStoryContent;
 import com.zhanci.app.util.UpdateDownloader;
 import com.zhanci.app.update.UpdateInstaller;
 import com.zhanci.app.util.WindowSize;
@@ -133,6 +134,7 @@ public class MainActivity extends Activity {
     private TextView tvForestCount;
     private TextView tvForestSub;
     private UpdateNoticeDialog updateNoticeDialog;
+    private boolean autoUpdateChecked;
     private UpdateDownloader updateDownloader;
     private UpdateDownloadDialog updateDownloadDialog;
 
@@ -1875,6 +1877,7 @@ public class MainActivity extends Activity {
         }
         final String current = getString(R.string.app_version);
         if (current.equals(store.noticeVersion())) {
+            maybeAutoCheckUpdate();
             return;
         }
         if (updateNoticeDialog != null && updateNoticeDialog.isShowing()) {
@@ -1884,6 +1887,7 @@ public class MainActivity extends Activity {
             @Override
             public void onAgree() {
                 store.setNoticeVersion(current);
+                maybeAutoCheckUpdate();
             }
 
             @Override
@@ -1898,6 +1902,30 @@ public class MainActivity extends Activity {
             }
         });
         updateNoticeDialog.show();
+    }
+
+    /** 每次冷启动自动检查一次更新；只在已同意隐私协议且非访客时发起。 */
+    private void maybeAutoCheckUpdate() {
+        if (autoUpdateChecked || isFinishing() || store == null || store.isGuest() || !store.consentGiven()) {
+            return;
+        }
+        autoUpdateChecked = true;
+        UpdateChecker.check(this, new UpdateChecker.Callback() {
+            @Override
+            public void onResult(UpdateChecker.Result result) {
+                if (isFinishing() || result == null || !result.hasUpdate) {
+                    return;
+                }
+                new UpdateDetailsDialog(MainActivity.this, result,
+                        UpdateStoryContent.load(MainActivity.this),
+                        new UpdateDetailsDialog.Listener() {
+                            @Override
+                            public void onDownload() {
+                                startUpdateDownload(result);
+                            }
+                        }).show();
+            }
+        });
     }
 
     private void refreshProfile() {

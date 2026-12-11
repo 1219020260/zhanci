@@ -2,6 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fillViewport="true"
     android:clipToPadding="false"
     android:overScrollMode="never"
     android:scrollbars="none">
@@ -59,25 +60,33 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
             android:layout_marginTop="10dp"
-            android:background="@drawable/bg_tag"
+            android:background="@drawable/bg_speak_button"
             android:clickable="true"
             android:contentDescription="@string/learn_play"
             android:focusable="true"
             android:fontFamily="sans-serif-medium"
+            android:gravity="center"
             android:minHeight="48dp"
-            android:paddingLeft="14dp"
-            android:paddingTop="7dp"
-            android:paddingRight="14dp"
-            android:paddingBottom="7dp"
+            android:minWidth="112dp"
+            android:paddingLeft="18dp"
+            android:paddingTop="8dp"
+            android:paddingRight="18dp"
+            android:paddingBottom="8dp"
             android:text="🔊 听发音"
             android:textColor="@color/brand"
             android:textSize="12sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:importantForAccessibility="no" />
 
         <LinearLayout
             android:id="@+id/options_container"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="26dp"
+            android:layout_marginTop="18dp"
             android:orientation="vertical" />
     </LinearLayout>
 </ScrollView>

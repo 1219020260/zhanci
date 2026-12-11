@@ -13,6 +13,11 @@ public final class UpdateStoryContent {
     public String log = "";
     public String story = "";
 
+    private static String clean(String value) {
+        return value.replaceAll("(?m)^#{1,6}\\s*", "")
+                .replace("**", "").replace("`", "").trim();
+    }
+
     public static UpdateStoryContent load(Context context) {
         UpdateStoryContent content = new UpdateStoryContent();
         try {
@@ -45,8 +50,8 @@ public final class UpdateStoryContent {
                 }
             }
             reader.close();
-            content.log = log.toString().trim();
-            content.story = story.toString().trim();
+            content.log = clean(log.toString());
+            content.story = clean(story.toString());
         } catch (Throwable ignored) {
         }
         return content;

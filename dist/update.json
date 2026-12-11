@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000021,
-  "versionName": "1.11.43",
-  "latestTag": "v1.11.43",
+  "versionCode": 2000000023,
+  "versionName": "1.11.45",
+  "latestTag": "v1.11.45",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.43.apk",
-  "sha256": "EDBCB1FD523C21A7D1E588C98DE626AB12CC3A4A5D7F52F088D5F13D5CCC90F2",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.45.apk",
+  "sha256": "E9BE165B7FD1CBB3D2BA42E6370403C4CED18045D9CC3C4EF9525BE62DEB748C",
   "size": 1432853,
-  "notes": "复习调度改为艾宾浩斯节点；考研大纲5500适用。"
+  "notes": "启动自动检查更新；清理故事 Markdown；答题布局优化。"
 }
