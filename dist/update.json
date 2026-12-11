@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000015,
-  "versionName": "1.11.37",
-  "latestTag": "v1.11.37",
+  "versionCode": 2000000016,
+  "versionName": "1.11.38",
+  "latestTag": "v1.11.38",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.37.apk",
-  "sha256": "EC736533F9B0CF22D7BA3C93F02D6DC2B83D04A6D40CAD5A966F99CD70386248",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.38.apk",
+  "sha256": "6423AAC922B5C1A440A40A5EE5A66183068ECC47FD544D3B3C2DD3DCBA23A2A0",
   "size": 1243961,
-  "notes": "更新提示拆成更新日志/安全隐私两页，顶部标志动画。"
+  "notes": "安全协议第一句固定为隐私首要任务。"
 }
