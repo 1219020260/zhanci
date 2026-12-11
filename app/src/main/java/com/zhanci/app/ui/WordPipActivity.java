@@ -38,6 +38,8 @@ public class WordPipActivity extends Activity {
     private boolean inPip;
     private boolean pipRequested;
 
+    private View rootView;
+    private TextView tagView;
     private TextView termView;
     private TextView phoneticView;
     private TextView meaningView;
@@ -63,6 +65,8 @@ public class WordPipActivity extends Activity {
         setContentView(R.layout.activity_word_pip);
         Ui.edgeToEdge(this);
         WindowSize.applyOrientation(this, getResources().getConfiguration());
+        rootView = findViewById(R.id.pip_root);
+        tagView = findViewById(R.id.pip_tag);
         termView = findViewById(R.id.pip_term);
         phoneticView = findViewById(R.id.pip_phonetic);
         meaningView = findViewById(R.id.pip_meaning);
@@ -140,7 +144,7 @@ public class WordPipActivity extends Activity {
     private void enterPip() {
         try {
             PictureInPictureParams.Builder builder = new PictureInPictureParams.Builder();
-            builder.setAspectRatio(new Rational(16, 9));
+            builder.setAspectRatio(new Rational(4, 3));
             setPictureInPictureParams(builder.build());
             enterPictureInPictureMode(builder.build());
         } catch (Throwable ignored) {
@@ -158,6 +162,24 @@ public class WordPipActivity extends Activity {
         }
         if (exitView != null) {
             exitView.setVisibility(inPip ? View.GONE : View.VISIBLE);
+        }
+        if (rootView != null) {
+            int h = Ui.dp(this, isInPictureInPictureMode ? 8 : 16);
+            int w = Ui.dp(this, isInPictureInPictureMode ? 12 : 20);
+            rootView.setPadding(w, h, w, h);
+        }
+        if (tagView != null) {
+            tagView.setVisibility(isInPictureInPictureMode ? View.GONE : View.VISIBLE);
+        }
+        if (termView != null) {
+            termView.setTextSize(isInPictureInPictureMode ? 19 : 28);
+        }
+        if (phoneticView != null) {
+            phoneticView.setTextSize(isInPictureInPictureMode ? 10 : 12);
+        }
+        if (meaningView != null) {
+            meaningView.setTextSize(isInPictureInPictureMode ? 13 : 15);
+            meaningView.setMaxLines(isInPictureInPictureMode ? 3 : 2);
         }
         handler.removeCallbacks(rotate);
         if (inPip) {

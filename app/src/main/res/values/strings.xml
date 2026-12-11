@@ -2,11 +2,11 @@
 <resources>
     <string name="app_name">WordSprout</string>
     <string name="app_slogan">A new word, every day</string>
-    <string name="app_version">1.11.35</string>
+    <string name="app_version">1.11.36</string>
     <string name="update_notice_title">Security &amp; privacy update</string>
     <string name="update_notice_sub">WordSprout v%1$s · Please read before continuing</string>
     <string name="update_notice_update_title">What\'s new</string>
-    <string name="update_notice_update_body">· Update page top bar now uses a soft fade instead of a solid strip\n· Lighter circular back/more buttons and adjusted title spacing\n· versionCode 2,000,000,013</string>
+    <string name="update_notice_update_body">· Real frosted-glass update top bar\n· PiP window now 4:3 with compact layout, no clipping\n· Learn primary button pinned to bottom; pronunciation button restyled\n· versionCode 2,000,000,014</string>
     <string name="update_notice_privacy_title">Security &amp; privacy</string>
     <string name="update_notice_privacy_body">· This app follows a local-first, minimum-necessary principle: learning records and settings are kept only on this device; no device identifiers, location, contacts, gallery, microphone, clipboard or account information is collected.\n· Network access is triggered only by your own actions: online human pronunciation, definitions for exam words not in the local deck, update checks and in-app updates; learning records are never uploaded.\n· Permissions are limited to: notifications (optional), boot broadcast, vibration, INTERNET / ACCESS_NETWORK_STATE, REQUEST_INSTALL_PACKAGES (only to launch the system installer); no storage, location, contacts or microphone access.\n· In-app updates verify the installer\'s SHA-256, package name, version and signature; installation is completed by the system installer and never silent.\n· Hardening in this release: HTTPS only, allow-listed update links, 2 MB cap on backup import, overlay-tap protection, state flushed to disk before memory kill, debug logs removed.</string>
     <string name="update_notice_policy">View full privacy policy  ›</string>

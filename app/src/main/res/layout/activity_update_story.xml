@@ -5,6 +5,7 @@
     android:background="#0A0B18">
 
     <com.zhanci.app.view.UpdateBackdropView
+        android:id="@+id/update_backdrop"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 

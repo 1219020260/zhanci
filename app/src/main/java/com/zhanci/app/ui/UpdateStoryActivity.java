@@ -1,6 +1,11 @@
 package com.zhanci.app.ui;
 
 import android.content.Intent;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.drawable.BitmapDrawable;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -41,6 +46,7 @@ public class UpdateStoryActivity extends android.app.Activity {
         Ui.edgeToEdge(this);
         forceLightBars();
         setContentView(R.layout.activity_update_story);
+        applyGlassTopBar();
         Ui.padTop(findViewById(R.id.update_top_bar));
         Ui.padBottom(findViewById(R.id.update_content));
 
@@ -105,6 +111,40 @@ public class UpdateStoryActivity extends android.app.Activity {
                     showUpdateDetails(pendingUpdate);
                 } else {
                     checkForUpdate();
+                }
+            }
+        });
+    }
+
+    private void applyGlassTopBar() {
+        final View top = findViewById(R.id.update_top_bar);
+        final View backdrop = findViewById(R.id.update_backdrop);
+        if (top == null || backdrop == null) {
+            return;
+        }
+        top.post(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    int w = top.getWidth();
+                    int h = top.getHeight();
+                    if (w <= 0 || h <= 0) {
+                        return;
+                    }
+                    final float scale = 0.10f;
+                    int sw = Math.max(8, Math.round(w * scale));
+                    int sh = Math.max(8, Math.round(h * scale));
+                    Bitmap small = Bitmap.createBitmap(sw, sh, Bitmap.Config.ARGB_8888);
+                    Canvas smallCanvas = new Canvas(small);
+                    smallCanvas.scale(sw / (float) w, sh / (float) h);
+                    backdrop.draw(smallCanvas);
+                    Bitmap blurred = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
+                    Canvas out = new Canvas(blurred);
+                    Paint paint = new Paint(Paint.FILTER_BITMAP_FLAG);
+                    out.drawBitmap(small, null, new Rect(0, 0, w, h), paint);
+                    out.drawColor(0x4D070A14);
+                    top.setBackground(new BitmapDrawable(getResources(), blurred));
+                } catch (Throwable ignored) {
                 }
             }
         });
