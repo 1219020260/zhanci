@@ -33,6 +33,10 @@ public final class DeckRepository {
         if (workbook != null && !workbook.words.isEmpty()) {
             decks.add(workbook);
         }
+        Deck kaoyan = loadAsset(context, "kaoyan5500.json");
+        if (kaoyan != null && !kaoyan.words.isEmpty()) {
+            decks.add(kaoyan);
+        }
         decks.addAll(CustomDeckRepository.loadAll(context));
         if (decks.isEmpty()) {
             Deck fallback = fallback();

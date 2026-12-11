@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000019,
-  "versionName": "1.11.41",
-  "latestTag": "v1.11.41",
+  "versionCode": 2000000020,
+  "versionName": "1.11.42",
+  "latestTag": "v1.11.42",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.41.apk",
-  "sha256": "51351266090F94EB33931E197F62A1D595F008E72806D1262CBFDFCF903CCA04",
-  "size": 1248465,
-  "notes": "动态标志改为矢量图+属性动画；按钮统一水波纹反馈。"
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.42.apk",
+  "sha256": "34611EB219C07FE0D152EAACE358A851B8E4EB4F7D7BEB571224B6487E426ED5",
+  "size": 1432853,
+  "notes": "新增《考研大纲 5500》词书，5490 词/110 页。"
 }
