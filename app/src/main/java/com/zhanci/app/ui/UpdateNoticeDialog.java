@@ -10,6 +10,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowManager;
+import android.view.animation.AccelerateDecelerateInterpolator;
 import android.widget.FrameLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -19,11 +20,8 @@ import com.zhanci.app.util.Anim;
 import com.zhanci.app.util.Ui;
 
 /**
- * 每次版本更新后必须阅读并同意的安全/隐私与更新说明。
- *
- * <p>大屏适配：卡片宽度取 {@code min(窗口宽 - 2*24dp, 480dp)}（≥840dp 窗口放宽到 520dp）并居中，
- * 不再横向铺满；总高不超过窗口 78%，正文 ScrollView 按剩余空间收缩，同意/拒绝按钮始终可见；
- * 旋转、分屏、小窗尺寸变化后重算。
+ * 每次版本更新后的必读确认：第一页更新日志，第二页安全与隐私。
+ * 两页都看完并同意后才算完成。
  */
 public final class UpdateNoticeDialog {
 
@@ -35,11 +33,8 @@ public final class UpdateNoticeDialog {
         void onPrivacy();
     }
 
-    /** 正文区默认高度（dp），与 dialog_update_notice.xml 中的初始高度一致。 */
     private static final int BODY_HEIGHT_DP = 300;
-    /** 正文区最小高度（dp）：保证小窗下仍能读几行。 */
     private static final int BODY_MIN_DP = 96;
-    /** 卡片左右外边距（dp），与布局里的 layout_marginLeft/Right 一致（留给阴影）。 */
     private static final int CARD_SIDE_MARGIN_DP = 18;
 
     private final Activity activity;
@@ -48,6 +43,15 @@ public final class UpdateNoticeDialog {
     private Dialog dialog;
     private View root;
     private ScrollView bodyScroll;
+    private TextView icon;
+    private TextView title;
+    private TextView sub;
+    private TextView step;
+    private TextView body;
+    private TextView policy;
+    private TextView back;
+    private TextView primary;
+    private int page = 0;
 
     public UpdateNoticeDialog(Activity activity, String version, Listener listener) {
         this.activity = activity;
@@ -65,14 +69,59 @@ public final class UpdateNoticeDialog {
         dialog.setCanceledOnTouchOutside(false);
         root = LayoutInflater.from(activity).inflate(R.layout.dialog_update_notice, null);
         dialog.setContentView(root);
-        bodyScroll = findScrollView(root);
-        // 卡片左右各有 18dp 外边距（留给阴影），限宽后需要水平居中，否则会整体偏左。
+        bodyScroll = root.findViewById(R.id.notice_scroll);
+        icon = root.findViewById(R.id.tv_notice_icon);
+        title = root.findViewById(R.id.tv_notice_title);
+        sub = root.findViewById(R.id.tv_notice_sub);
+        step = root.findViewById(R.id.tv_notice_step);
+        body = root.findViewById(R.id.tv_notice_body);
+        policy = root.findViewById(R.id.btn_notice_policy);
+        back = root.findViewById(R.id.btn_notice_back);
+        primary = root.findViewById(R.id.btn_notice_primary);
+
+        sub.setText(activity.getString(R.string.update_notice_sub, version));
+        back.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (page == 0) {
+                    dismiss();
+                    if (listener != null) {
+                        listener.onDecline();
+                    }
+                } else {
+                    showPage(0);
+                }
+            }
+        });
+        primary.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (page == 0) {
+                    showPage(1);
+                } else {
+                    dismiss();
+                    if (listener != null) {
+                        listener.onAgree();
+                    }
+                }
+            }
+        });
+        policy.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (listener != null) {
+                    listener.onPrivacy();
+                }
+            }
+        });
+        Anim.pressFeedback(primary, back, policy);
+        showPage(0);
+
         ViewGroup.LayoutParams rootParams = root.getLayoutParams();
         if (rootParams instanceof FrameLayout.LayoutParams) {
             ((FrameLayout.LayoutParams) rootParams).gravity = Gravity.CENTER;
             root.setLayoutParams(rootParams);
         }
-
         Window window = dialog.getWindow();
         if (window != null) {
             window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
@@ -82,45 +131,9 @@ public final class UpdateNoticeDialog {
             params.dimAmount = 0.55f;
             params.gravity = Gravity.CENTER;
             window.setAttributes(params);
-            // 审计 L-4：安全提示弹窗过滤「被不可信悬浮窗遮挡时的触摸」，防止点击劫持。
             window.getDecorView().setFilterTouchesWhenObscured(true);
             applyWidth(window);
         }
-        ((TextView) root.findViewById(R.id.tv_notice_sub))
-                .setText(activity.getString(R.string.update_notice_sub, version));
-        ((TextView) root.findViewById(R.id.tv_notice_update))
-                .setText(R.string.update_notice_update_body);
-        ((TextView) root.findViewById(R.id.tv_notice_privacy))
-                .setText(R.string.update_notice_privacy_body);
-        root.findViewById(R.id.btn_notice_policy).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                if (listener != null) {
-                    listener.onPrivacy();
-                }
-            }
-        });
-        root.findViewById(R.id.btn_notice_decline).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                dismiss();
-                if (listener != null) {
-                    listener.onDecline();
-                }
-            }
-        });
-        root.findViewById(R.id.btn_notice_agree).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                dismiss();
-                if (listener != null) {
-                    listener.onAgree();
-                }
-            }
-        });
-        Anim.pressFeedback(root.findViewById(R.id.btn_notice_agree),
-                root.findViewById(R.id.btn_notice_decline),
-                root.findViewById(R.id.btn_notice_policy));
         dialog.show();
         window = dialog.getWindow();
         if (window != null) {
@@ -136,10 +149,45 @@ public final class UpdateNoticeDialog {
         Anim.dialogIn(root);
     }
 
-    /**
-     * 宽度：卡片宽 {@code min(窗口宽 - 2*24dp, 480dp/520dp)}，窗口宽 = 卡片宽 + 左右各 18dp
-     * （布局外边距，留给阴影），窗口居中，弹窗不再横向铺满大屏。
-     */
+    private void showPage(int target) {
+        page = target;
+        if (target == 0) {
+            icon.setText("🌱");
+            title.setText(R.string.update_notice_update_title);
+            body.setText(R.string.update_notice_update_body);
+            step.setText("1 / 2");
+            policy.setVisibility(View.GONE);
+            back.setText(R.string.update_notice_decline);
+            primary.setText(R.string.update_notice_next);
+        } else {
+            icon.setText("🛡️");
+            title.setText(R.string.update_notice_title);
+            body.setText(R.string.update_notice_privacy_body);
+            step.setText("2 / 2");
+            policy.setVisibility(View.VISIBLE);
+            back.setText(R.string.update_notice_back);
+            primary.setText(R.string.update_notice_agree);
+        }
+        if (bodyScroll != null) {
+            bodyScroll.scrollTo(0, 0);
+        }
+        Anim.pop(icon);
+        icon.animate().cancel();
+        icon.setTranslationY(0f);
+        icon.animate().translationY(-Ui.dp(activity, 4f))
+                .setDuration(Anim.isEnabled(activity) ? 520L : 1L)
+                .setInterpolator(new AccelerateDecelerateInterpolator())
+                .withEndAction(new Runnable() {
+                    @Override
+                    public void run() {
+                        icon.animate().translationY(0f)
+                                .setDuration(Anim.isEnabled(activity) ? 620L : 1L)
+                                .setInterpolator(new AccelerateDecelerateInterpolator())
+                                .start();
+                    }
+                }).start();
+    }
+
     private void applyWidth(Window window) {
         if (window == null) {
             return;
@@ -162,10 +210,6 @@ public final class UpdateNoticeDialog {
         fitBodyHeight();
     }
 
-    /**
-     * 高度：正文区（ScrollView）按「窗口 78% - 固定区高度」收缩，超出部分在正文内部滚动，
-     * 底部同意/拒绝按钮不被裁切；窗口本身不超过 78%。
-     */
     private void fitBodyHeight() {
         if (root == null) {
             return;
@@ -174,7 +218,7 @@ public final class UpdateNoticeDialog {
             @Override
             public void run() {
                 Window window = dialog == null ? null : dialog.getWindow();
-                if (window == null || root == null) {
+                if (window == null || root == null || bodyScroll == null) {
                     return;
                 }
                 int maxH = DialogFit.maxWindowHeightPx(activity);
@@ -182,12 +226,6 @@ public final class UpdateNoticeDialog {
                     return;
                 }
                 int width = window.getAttributes().width;
-                if (bodyScroll == null) {
-                    if (root.getHeight() > maxH) {
-                        window.setLayout(width, maxH);
-                    }
-                    return;
-                }
                 int overhead = Math.max(0, root.getHeight() - bodyScroll.getHeight());
                 int available = maxH - overhead;
                 int target = Math.max(Ui.dp(activity, BODY_MIN_DP),
@@ -202,22 +240,6 @@ public final class UpdateNoticeDialog {
                 root.requestLayout();
             }
         });
-    }
-
-    private static ScrollView findScrollView(View view) {
-        if (view instanceof ScrollView) {
-            return (ScrollView) view;
-        }
-        if (view instanceof ViewGroup) {
-            ViewGroup group = (ViewGroup) view;
-            for (int i = 0; i < group.getChildCount(); i++) {
-                ScrollView found = findScrollView(group.getChildAt(i));
-                if (found != null) {
-                    return found;
-                }
-            }
-        }
-        return null;
     }
 
     public boolean isShowing() {

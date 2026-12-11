@@ -2,13 +2,15 @@
 <resources>
     <string name="app_name">词芽</string>
     <string name="app_slogan">每天，长出一个新词</string>
-    <string name="app_version">1.11.36</string>
+    <string name="app_version">1.11.37</string>
     <string name="update_notice_title">安全与隐私更新</string>
     <string name="update_notice_sub">词芽 v%1$s · 请阅读后继续</string>
     <string name="update_notice_update_title">本次更新</string>
-    <string name="update_notice_update_body">· 顶栏真实背景模糊玻璃\n· 单词浮窗 4:3 紧凑排版，不再裁切\n· 学习卡主按钮固定底部；听发音按钮修复样式\n· versionCode 2,000,000,014</string>
+    <string name="update_notice_update_body">· 更新提示拆成「更新日志 / 安全与隐私」两页\n· 顶部图标与页码会动，看完第二页才能同意\n· versionCode 2,000,000,015</string>
     <string name="update_notice_privacy_title">安全与隐私</string>
     <string name="update_notice_privacy_body">· 本应用遵循本地优先、最小必要原则：学习记录与设置仅保存在本机，不收集设备标识、位置、通讯录、相册、麦克风、剪贴板或账号信息。\n· 联网仅在您主动操作时触发：在线真人发音、真题未收录单词释义、检查更新与应用内更新；不上传学习记录。\n· 权限仅有：通知（可选）、开机广播、震动、INTERNET / ACCESS_NETWORK_STATE、REQUEST_INSTALL_PACKAGES（仅用于调起系统安装器）；无存储、定位、通讯录、麦克风权限。\n· 应用内更新会校验安装包 SHA-256、包名、版本与签名，安装由系统安装器完成，不会静默安装。\n· 本次安全加固：仅 HTTPS、更新链接白名单、备份导入 2MB 限制、防界面遮挡点击、内存查杀前落盘、移除调试日志。</string>
+    <string name="update_notice_next">下一步</string>
+    <string name="update_notice_back">返回</string>
     <string name="update_notice_policy">查看完整隐私政策  ›</string>
     <string name="update_notice_decline">退出</string>
     <string name="update_notice_agree">同意并继续</string>

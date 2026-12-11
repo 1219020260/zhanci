@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000000014,
-  "versionName": "1.11.36",
-  "latestTag": "v1.11.36",
+  "versionCode": 2000000015,
+  "versionName": "1.11.37",
+  "latestTag": "v1.11.37",
   "latestUrl": "https://gitee.com/shen-zixiang999/zhanci",
-  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.36.apk",
-  "sha256": "C60973B4FE1468D059C464B44C596F07995B522B8DE6761CB6E7F0AD4EB23927",
+  "apkUrl": "https://gitee.com/shen-zixiang999/zhanci/raw/main/dist/ciya-1.11.37.apk",
+  "sha256": "EC736533F9B0CF22D7BA3C93F02D6DC2B83D04A6D40CAD5A966F99CD70386248",
   "size": 1243961,
-  "notes": "顶栏真实模糊玻璃；PiP 浮窗 4:3；学习按钮固定底部；听发音按钮修复。"
+  "notes": "更新提示拆成更新日志/安全隐私两页，顶部标志动画。"
 }

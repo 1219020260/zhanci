@@ -8,77 +8,83 @@
     android:orientation="vertical"
     android:padding="22dp">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:fontFamily="sans-serif-black"
-        android:text="@string/update_notice_title"
-        android:textColor="@color/text_primary"
-        android:textSize="22sp" />
-
-    <TextView
-        android:id="@+id/tv_notice_sub"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="5dp"
-        android:text="词芽 v1.9.0 · 请阅读后继续"
-        android:textColor="@color/text_secondary"
-        android:textSize="12sp" />
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_notice_icon"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_icon_circle"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:text="🌱"
+            android:textSize="24sp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_notice_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/update_notice_update_title"
+                android:textColor="@color/text_primary"
+                android:textSize="21sp" />
+
+            <TextView
+                android:id="@+id/tv_notice_sub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_notice_step"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_tag"
+            android:paddingLeft="10dp"
+            android:paddingTop="5dp"
+            android:paddingRight="10dp"
+            android:paddingBottom="5dp"
+            android:text="1 / 2"
+            android:textColor="@color/brand"
+            android:textSize="11sp" />
+    </LinearLayout>
 
     <ScrollView
+        android:id="@+id/notice_scroll"
         android:layout_width="match_parent"
         android:layout_height="300dp"
         android:layout_marginTop="14dp"
         android:overScrollMode="never"
         android:scrollbars="none">
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/tv_notice_body"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="sans-serif-medium"
-                android:text="@string/update_notice_update_title"
-                android:textColor="@color/brand"
-                android:textSize="13sp" />
-
-            <TextView
-                android:id="@+id/tv_notice_update"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="5dp"
-                android:lineSpacingMultiplier="1.35"
-                android:textColor="@color/text_secondary"
-                android:textSize="13sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
-                android:fontFamily="sans-serif-medium"
-                android:text="@string/update_notice_privacy_title"
-                android:textColor="@color/brand"
-                android:textSize="13sp" />
-
-            <TextView
-                android:id="@+id/tv_notice_privacy"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="5dp"
-                android:lineSpacingMultiplier="1.35"
-                android:textColor="@color/text_secondary"
-                android:textSize="13sp" />
-        </LinearLayout>
+            android:lineSpacingMultiplier="1.35"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
     </ScrollView>
 
     <TextView
         android:id="@+id/btn_notice_policy"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
+        android:layout_marginTop="8dp"
         android:background="?android:attr/selectableItemBackground"
         android:clickable="true"
         android:focusable="true"
@@ -97,7 +103,7 @@
         android:orientation="horizontal">
 
         <TextView
-            android:id="@+id/btn_notice_decline"
+            android:id="@+id/btn_notice_back"
             android:layout_width="0dp"
             android:layout_height="46dp"
             android:layout_weight="1"
@@ -111,12 +117,12 @@
             android:textSize="14sp" />
 
         <TextView
-            android:id="@+id/btn_notice_agree"
+            android:id="@+id/btn_notice_primary"
             style="@style/Widget.ZhanCi.ButtonPrimary"
             android:layout_width="0dp"
             android:layout_height="46dp"
-            android:layout_weight="1.4"
             android:layout_marginStart="10dp"
-            android:text="@string/update_notice_agree" />
+            android:layout_weight="1.4"
+            android:text="@string/update_notice_next" />
     </LinearLayout>
 </LinearLayout>
